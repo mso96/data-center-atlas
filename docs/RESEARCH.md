@@ -8,8 +8,9 @@ future correction; they do not contribute to public filters, lists, counts or ma
 All mapped records have Overview, Specs and Location pages with available data.
 
 The research queue contains **1,000 candidates in 140 countries**, arranged in ten
-batches of 100. **131 have been reviewed and 57 enriched from primary sources;
-858 remain pending and eleven are in progress** (6 October 2026). The October 5 50-candidate
+batches of 100. **213 have been reviewed and 121 enriched from primary sources;
+776 remain pending and eleven are in progress** (30 November 2026; see
+[UK and nearby session](RESEARCH_2026-11-30.md)). The October 5 50-candidate
 group contains 14 enriched profiles, 35 completed reviews without publishable facts,
 and one unresolved source-access case. A separate audit withdrew 58 unsupported
 automatically generated Equinix reviews and their copied location facts.

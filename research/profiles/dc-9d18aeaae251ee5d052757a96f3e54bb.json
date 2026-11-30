@@ -1,14 +1,78 @@
 {
   "facilityId": "dc-9d18aeaae251ee5d052757a96f3e54bb",
-  "status": "pending",
-  "reviewNote": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved.",
+  "status": "reviewed",
+  "reviewNote": "HE1 matches Hiomotie 32, 00380 Helsinki on a page archived July 2019. HE1 is absent from Equinix's current Helsinki list, so every value is historical. Closure date was not established.",
   "identity": {
-    "nameMatched": false,
-    "operatorMatched": false,
-    "addressMatched": false,
-    "notes": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Archived operator page: HE1, Hiomotie 32, 00380 Helsinki."
   },
-  "aliases": [],
-  "sources": [],
-  "facts": []
+  "website": null,
+  "aliases": [
+    "Equinix HE1"
+  ],
+  "sources": [
+    {
+      "id": "archive",
+      "url": "https://web.archive.org/web/20190723032437/https://www.equinix.com/locations/europe-colocation/finland-colocation/helsinki-data-centers/he1/",
+      "title": "Equinix HE1 — page archived 23 July 2019",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "metro",
+      "url": "https://www.equinix.com/data-centers/europe-colocation/finland-colocation/helsinki-data-centers",
+      "title": "Equinix — current Helsinki data centers",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "HE1 was an Equinix facility in Helsinki; it is absent from the operator's current Helsinki list.",
+      "sourceIds": [
+        "archive",
+        "metro"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Historical operator address (2019)",
+      "value": "Hiomotie 32, 00380 Helsinki, Finland",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical power redundancy (2019)",
+      "value": "N",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Historical cooling redundancy (2019)",
+      "value": "N+1",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    }
+  ]
 }

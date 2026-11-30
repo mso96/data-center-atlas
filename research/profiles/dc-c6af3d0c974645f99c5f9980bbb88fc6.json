@@ -1,0 +1,43 @@
+{
+  "facilityId": "dc-c6af3d0c974645f99c5f9980bbb88fc6",
+  "status": "reviewed",
+  "reviewNote": "The imported address Cessnalaan 50, 1119NL is Digital Realty's AMS7 building in Schiphol-Rijk, not Stockholm. The operator lists STO3 at Esbogatan 11, Building 2, Kista. Because the stored address is wrong, STO3 specifications are not published until the base record is corrected.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": false,
+    "notes": "Name Stockholm 3 and operator match STO3; stored address is a Dutch building."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.digitalrealty.com/data-centers/emea/stockholm/sto3",
+      "title": "Digital Realty STO3 — facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "ams7",
+      "url": "https://www.digitalrealty.com/data-centers/emea/amsterdam/ams7",
+      "title": "Digital Realty AMS7 — facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "location",
+      "category": "Location",
+      "label": "Address",
+      "value": "Esbogatan 11, Building 2, Kista versus imported Cessnalaan 50",
+      "sourceIds": [
+        "operator",
+        "ams7"
+      ],
+      "status": "conflicting"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "facilityId": "dc-80bda4241499fa1dc50a9c1bfd448c11",
+  "status": "reviewed",
+  "reviewNote": "Digital Realty's current list of 12 Amsterdam sites has no AMS2 and no Gyroscoopweg address. Interxion's 2017 campus fact sheet gives no building addresses or building-level values. The archived AMS1 and AMS4 pages returned without content and AMS2 was not archived; those failures are not evidence. A trade-association list shows Amsterdam 1–4 at Gyroscoopweg 58-60, but a directory is not a primary source. No facts published.",
+  "identity": {
+    "nameMatched": false,
+    "operatorMatched": true,
+    "addressMatched": false,
+    "notes": "Operator family confirmed; building not confirmed on a primary source."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "metro",
+      "url": "https://www.digitalrealty.com/data-centers/emea/amsterdam",
+      "title": "Digital Realty — current Amsterdam data centers",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "campus",
+      "url": "https://web.archive.org/web/20170828011502id_/http://www.interxion.com/globalassets/_documents/_fact-sheets/english/campus/amsterdam-campus-factsheet.pdf",
+      "title": "Interxion — Amsterdam campus fact sheet archived 28 August 2017",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": []
+}

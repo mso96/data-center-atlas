@@ -1,0 +1,155 @@
+{
+  "facilityId": "dc-7fc54a262ee3094bd8d9eedcc21689c1",
+  "status": "reviewed",
+  "reviewNote": "The TEL-Rjukan page matches Green Mountain at Rjukan; the record carries no street. Values are for the four-building campus. 50 MW is potential capacity; the average PUE range is the operator's statement. Tier III is a design statement.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Green Mountain's only Rjukan site; locality-level match because neither source gives a street."
+  },
+  "website": {
+    "url": "https://greenmountain.no/data-center/tel-rjukan/",
+    "label": "Green Mountain facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Green Mountain RJU1",
+    "TEL-Rjukan"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://greenmountain.no/data-center/tel-rjukan/",
+      "title": "Green Mountain — TEL-Rjukan",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "TEL-Rjukan is a four-building Green Mountain colocation campus in Telemark, Norway.",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Location (locality only)",
+      "value": "Rjukan, Telemark, Norway",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Build year",
+      "value": "2014",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Campus area",
+      "value": "29,000 m² total campus footprint",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Maximum IT capacity (potential)",
+      "value": "50 MW",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Grid supply",
+      "value": "Two independent supplies; 2 × 10 MW available, with expansion to 2 × 25 MW planned",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Free cooling about 330 days a year; N+1 chillers",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Average PUE",
+      "value": "1.08–1.20 (operator statement)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "24/7 on-site security, biometric access, mantraps, video surveillance and perimeter fence",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "Carrier neutral; two redundant meet-me rooms",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Tier statement",
+      "value": "Operator describes two Tier III and two customer-specific Tier I buildings; certification not confirmed",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
+}

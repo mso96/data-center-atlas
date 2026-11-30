@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:26:11.665Z",
+  "generatedAt": "2026-11-30T22:32:44.368Z",
   "selected": 1000,
   "states": [
     {
@@ -8,14 +8,14 @@
     },
     {
       "status": "pending",
-      "count": 790
+      "count": 776
     },
     {
       "status": "reviewed",
-      "count": 199
+      "count": 213
     }
   ],
-  "enriched": 112,
+  "enriched": 121,
   "batches": [
     {
       "batch": 1,
@@ -45,12 +45,12 @@
     {
       "batch": 3,
       "status": "pending",
-      "count": 98
+      "count": 94
     },
     {
       "batch": 3,
       "status": "reviewed",
-      "count": 2
+      "count": 6
     },
     {
       "batch": 4,
@@ -65,12 +65,12 @@
     {
       "batch": 5,
       "status": "pending",
-      "count": 86
+      "count": 85
     },
     {
       "batch": 5,
       "status": "reviewed",
-      "count": 14
+      "count": 15
     },
     {
       "batch": 6,
@@ -80,22 +80,22 @@
     {
       "batch": 7,
       "status": "pending",
-      "count": 71
+      "count": 67
     },
     {
       "batch": 7,
       "status": "reviewed",
-      "count": 29
+      "count": 33
     },
     {
       "batch": 8,
       "status": "pending",
-      "count": 95
+      "count": 90
     },
     {
       "batch": 8,
       "status": "reviewed",
-      "count": 5
+      "count": 10
     },
     {
       "batch": 9,
@@ -1151,8 +1151,8 @@
     },
     {
       "facility_id": "dc-775deccf2f16c19724e89587f119f658",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "Google confirms a data center in Fredericia, online since 2020. Neither the record nor Google's page gives a street address, so the address check cannot be completed and no facts are published."
     },
     {
       "facility_id": "dc-0ba48b695865a7f2aa84d23d20cd1b16",
@@ -1371,21 +1371,6 @@
     },
     {
       "facility_id": "dc-0ebee441837412451cd850e4c2e235b0",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
-    },
-    {
-      "facility_id": "dc-1b0e16049e30308643ad98522e830ccb",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-9d18aeaae251ee5d052757a96f3e54bb",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
-    },
-    {
-      "facility_id": "dc-a48658ed167348604c3f3024e1818069",
       "status": "pending",
       "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
     },
@@ -2016,11 +2001,6 @@
     },
     {
       "facility_id": "dc-d96f31f7fcf45110dd64fb049c4c2bd5",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-deec44c2b61c52ed26c6ecbcc64e5599",
       "status": "pending",
       "review_note": null
     },
@@ -2786,18 +2766,18 @@
     },
     {
       "facility_id": "dc-80bda4241499fa1dc50a9c1bfd448c11",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "Digital Realty's current list of 12 Amsterdam sites has no AMS2 and no Gyroscoopweg address. Interxion's 2017 campus fact sheet gives no building addresses or building-level values. The archived AMS1 and AMS4 pages returned without content and AMS2 was not archived; those failures are not evidence. A trade-association list shows Amsterdam 1–4 at Gyroscoopweg 58-60, but a directory is not a primary source. No facts published."
     },
     {
       "facility_id": "dc-84e3395000cfb99e79c475ce164621d5",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "Digital Realty's current list of 12 Amsterdam sites has no AMS1 and no Gyroscoopweg address. Interxion's 2017 campus fact sheet gives no building addresses or building-level values. The archived AMS1 and AMS4 pages returned without content and AMS2 was not archived; those failures are not evidence. A trade-association list shows Amsterdam 1–4 at Gyroscoopweg 58-60, but a directory is not a primary source. No facts published."
     },
     {
       "facility_id": "dc-d15dad67304ac409630a3d58ae8beae4",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "Digital Realty's current list of 12 Amsterdam sites has no AMS4 and no Gyroscoopweg address. Interxion's 2017 campus fact sheet gives no building addresses or building-level values. The archived AMS1 and AMS4 pages returned without content and AMS2 was not archived; those failures are not evidence. A trade-association list shows Amsterdam 1–4 at Gyroscoopweg 58-60, but a directory is not a primary source. No facts published."
     },
     {
       "facility_id": "dc-d3c04302e3133c85e3b89caeaef6e0f2",
@@ -2856,11 +2836,6 @@
     },
     {
       "facility_id": "dc-7a9094b45549f6d08d52d224f8c18a81",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-7fc54a262ee3094bd8d9eedcc21689c1",
       "status": "pending",
       "review_note": null
     },
@@ -3385,29 +3360,9 @@
       "review_note": null
     },
     {
-      "facility_id": "dc-263e76a7fc5acb16a01a0eb11e0d4db7",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-3e37bf43e567a4cea03948661948e5b8",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-6a7094626a27c787ef039a7c35ef5eb9",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-b676d39e3303ca76d42fb2abe3faabe5",
-      "status": "pending",
-      "review_note": null
-    },
-    {
       "facility_id": "dc-c6af3d0c974645f99c5f9980bbb88fc6",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "The imported address Cessnalaan 50, 1119NL is Digital Realty's AMS7 building in Schiphol-Rijk, not Stockholm. The operator lists STO3 at Esbogatan 11, Building 2, Kista. Because the stored address is wrong, STO3 specifications are not published until the base record is corrected."
     },
     {
       "facility_id": "dc-110da13fca7537942fc20675a47258b3",

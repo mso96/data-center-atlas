@@ -1,0 +1,88 @@
+{
+  "facilityId": "dc-1b0e16049e30308643ad98522e830ccb",
+  "status": "reviewed",
+  "reviewNote": "Google's page confirms the Hamina site on the former Summa paper mill; imported Ensontie, Summa is consistent by place name. Street and building were not published, so facts are site-level. Planned buildings are not counted as operating capacity.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Google bought the Summa paper mill in Hamina in 2009; imported Summa, Hamina matches at site level. Ensontie not confirmed."
+  },
+  "website": {
+    "url": "https://datacenters.google/locations/hamina-finland/",
+    "label": "Google data center website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Google Hamina"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://datacenters.google/locations/hamina-finland/",
+      "title": "Google — Hamina data center",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Google's Hamina data center occupies the site of the former Summa paper mill.",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Milestones",
+      "value": "Mill and neighbouring land bought in 2009; first data center opened 2011; construction of a seventh announced in 2024",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Site location",
+      "value": "Former Summa paper mill, Hamina, Finland (site level)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Seawater from the Bay of Finland",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Heat recovery",
+      "value": "Off-site heat recovery with Haminan Energia, estimated to meet 80% of the network's demand",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
+}

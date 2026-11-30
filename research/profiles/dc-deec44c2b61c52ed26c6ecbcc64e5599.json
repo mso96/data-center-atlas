@@ -1,0 +1,173 @@
+{
+  "facilityId": "dc-deec44c2b61c52ed26c6ecbcc64e5599",
+  "status": "reviewed",
+  "reviewNote": "Operator's contact page and data sheet match Valhallarbraut 868. Postcode is 262 on the operator's page versus imported 235, and imported Kevlavik is a spelling error. 140+ MW is overall campus capacity, not confirmed operating load. Tier III equivalent is an operator statement.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Verne (formerly Verne Global), Valhallarbraut 868, Reykjanesbaer, Iceland."
+  },
+  "website": {
+    "url": "https://www.verne.co/contact-us",
+    "label": "Verne website",
+    "kind": "operator",
+    "sourceIds": [
+      "contact"
+    ]
+  },
+  "aliases": [
+    "Verne Global Keflavík"
+  ],
+  "sources": [
+    {
+      "id": "sheet",
+      "url": "https://www.verne.co/hubfs/Datasheet-Keflavik.pdf",
+      "title": "Verne — Keflavík campus data sheet",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "contact",
+      "url": "https://www.verne.co/contact-us",
+      "title": "Verne — contact and locations",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Verne's Keflavík campus is a stand-alone data center site on a former NATO base, aimed at high-performance computing.",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "Valhallarbraut 868, 262 Reykjanesbær, Iceland",
+      "sourceIds": [
+        "sheet",
+        "contact"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Campus area",
+      "value": "40 acres (16 ha)",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Overall campus capacity",
+      "value": "140+ MW stated by the operator",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Transmission feeds",
+      "value": "Dual 33 kV",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS redundancy",
+      "value": "2N",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "Generator redundancy",
+      "value": "2N",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Year-round free cooling; N+2; direct liquid cooling supported",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire protection",
+      "value": "VESDA; gas and high-pressure mist suppression",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "On-site security 24/7; CCTV with 90 days' on-site archive",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Listed standards",
+      "value": "ISO 27001:2022, 9001:2015, 14001:2015 and 45001:2018; PCI DSS (operator statement)",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-12",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Tier statement",
+      "value": "Operator states Tier III equivalent; independent certification was not confirmed",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    }
+  ]
+}

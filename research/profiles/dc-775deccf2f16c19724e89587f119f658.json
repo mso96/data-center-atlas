@@ -1,0 +1,23 @@
+{
+  "facilityId": "dc-775deccf2f16c19724e89587f119f658",
+  "status": "reviewed",
+  "reviewNote": "Google confirms a data center in Fredericia, online since 2020. Neither the record nor Google's page gives a street address, so the address check cannot be completed and no facts are published.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": false,
+    "notes": "Name and operator match; no address on either side."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://datacenters.google/locations/fredericia-denmark/",
+      "title": "Google — Fredericia data center",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": []
+}
