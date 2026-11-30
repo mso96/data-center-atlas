@@ -34,7 +34,7 @@
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "Equinix LD4 is a colocation and interconnection facility in Slough. The operator page lists 13,320 m2 (143,375 ft2) of colocation space, which is not the total building area.",
+      "value": "Equinix LD4 is a colocation and interconnection facility in Slough. The operator page lists 13,320 m² (143,375 ft²) of colocation space, which is not the total building area.",
       "sourceIds": [
         "operator"
       ],
@@ -56,7 +56,7 @@
       "section": "specs",
       "category": "Capacity",
       "label": "Colocation space",
-      "value": "13,320 m2 (143,375 ft2)",
+      "value": "13,320 m² (143,375 ft²)",
       "sourceIds": [
         "operator"
       ],
@@ -78,7 +78,7 @@
       "section": "specs",
       "category": "Capacity",
       "label": "Floor load capacity",
-      "value": "Raised: 261 psf (13 kN/m2)",
+      "value": "Raised: 261 psf (13 kN/m²)",
       "sourceIds": [
         "operator"
       ],
@@ -166,7 +166,7 @@
       "section": "specs",
       "category": "Security",
       "label": "Physical security",
-      "value": "On-site security guarding, Combination lock access",
+      "value": "On-site security guarding",
       "sourceIds": [
         "operator"
       ],

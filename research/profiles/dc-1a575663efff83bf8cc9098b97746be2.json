@@ -1,0 +1,119 @@
+{
+  "facilityId": "dc-1a575663efff83bf8cc9098b97746be2",
+  "status": "reviewed",
+  "reviewNote": "DUB1 page matches Interxion Dublin 1 at Unit 35 Lavery Avenue, Park West.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Official DUB1: Unit 35, Lavery Avenue, Parkwest, D12. Interxion combined with Digital Realty in March 2020."
+  },
+  "website": {
+    "url": "https://www.digitalrealty.com/data-centers/emea/dublin/dub1",
+    "label": "Digital Realty facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Digital Realty DUB1",
+    "Interxion DUB1"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.digitalrealty.com/data-centers/emea/dublin/dub1",
+      "title": "Digital Realty DUB1 — facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "merger",
+      "url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-completes-combination-interxion",
+      "title": "Digital Realty — completion of combination with InterXion",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2020-03-13"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "DUB1, formerly Interxion Dublin 1, is a carrier-neutral colocation site in Park West, Dublin 12.",
+      "sourceIds": [
+        "operator",
+        "merger"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "Unit 35, Lavery Avenue, Parkwest, Dublin 12, Ireland",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Total building size",
+      "value": "24,500 ft² (2,300 m²)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "On-site security personnel 24/7, CCTV with 90-day backup, biometric / photo-badge access",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Listed standards",
+      "value": "SOC 2, SOC 3, PCI DSS, ISO 9001, 14001, 22301, 27001 and 50001 (operator facility page)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
+}

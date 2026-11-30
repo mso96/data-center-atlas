@@ -1,0 +1,143 @@
+{
+  "facilityId": "dc-2b52c420382a33dcb2a48c999f69db36",
+  "status": "reviewed",
+  "reviewNote": "Address matches AMS01 exactly. Only AMS01 facts are used; other buildings' capacities and the campus total are excluded. The data sheet alternates between four and five built facilities.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Koolhovenlaan 12, 1119 NE Schiphol-Rijk is EdgeConneX AMS01."
+  },
+  "website": {
+    "url": "https://www.edgeconnex.com/locations/emea/amsterdam-nl/",
+    "label": "EdgeConneX campus website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "EdgeConneX AMS01"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.edgeconnex.com/locations/emea/amsterdam-nl/",
+      "title": "EdgeConneX — Amsterdam data centers",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "sheet",
+      "url": "https://www.edgeconnex.com/wp-content/uploads/2024/09/Amsterdam-Data-Sheet.pdf",
+      "title": "EdgeConneX Amsterdam — data sheet",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "EdgeConneX AMS01 is a colocation building on the operator's Schiphol-Rijk campus.",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "Koolhovenlaan 12, 1119 NE Schiphol-Rijk, Netherlands",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "AMS01 colocation space",
+      "value": "2,846 m² in six data halls",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "AMS01 power",
+      "value": "7 MW, N+1",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Electrical redundancy",
+      "value": "Concurrently maintainable at a minimum of N+1",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 CRACs in separate suites",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire suppression",
+      "value": "Pre-action, zoned dry-pipe sprinklers",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "PIN and live-video authentication, mantraps, CCTV with more than 90 days' online storage",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "AMS01 networks",
+      "value": "Arelion, Colt, Console Connect, Eurofiber, euNetworks, Lumen, EXA Infrastructure, NLIX, Relined, Vodafone Ziggo and Zayo",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
+}

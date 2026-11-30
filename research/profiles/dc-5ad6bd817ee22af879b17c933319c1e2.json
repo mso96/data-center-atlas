@@ -1,0 +1,192 @@
+{
+  "facilityId": "dc-5ad6bd817ee22af879b17c933319c1e2",
+  "status": "reviewed",
+  "reviewNote": "EdgeConneX's Dublin page and data sheet match Grange Castle and Old Nangor Road (printed 'Old Angor Rd'). Building capacities are kept separate; the page's 32 MW total includes the planned DUB03 and is held as conflicting. The imported city '22' is a postal district.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Operator campus: Grange Castle Business Park, Old Angor (Nangor) Rd, Dublin. The record is campus-level and has no building number."
+  },
+  "website": {
+    "url": "https://www.edgeconnex.com/locations/emea/dublin-ie/",
+    "label": "EdgeConneX campus website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "EdgeConneX DUB01 / DUB02"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.edgeconnex.com/locations/emea/dublin-ie/",
+      "title": "EdgeConneX — Dublin data centers",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "sheet",
+      "url": "https://www.edgeconnex.com/wp-content/uploads/2024/09/Dublin-Data-Sheet.pdf",
+      "title": "EdgeConneX Dublin — data sheet (summer 2019)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "EdgeConneX runs a Dublin campus with two purpose-built data centers, DUB01 and DUB02, and land for more.",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published location",
+      "value": "Grange Castle Business Park, Old Nangor Road, Dublin (data sheet prints Old Angor Rd)",
+      "sourceIds": [
+        "sheet",
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Scope",
+      "value": "Campus record; capacities below name the building they belong to.",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "DUB01 power",
+      "value": "18 MW, N+1",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "DUB02 power",
+      "value": "7 MW, N+1",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "DUB03 power",
+      "value": "7 MW, N+1, planned",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "Campus total",
+      "value": "32 MW stated, which equals DUB01, DUB02 and planned DUB03 together",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "Electrical redundancy",
+      "value": "Concurrently maintainable at a minimum of N+1 for PDUs, UPS and generators",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 CRACs in separate suites; 1 m raised floor",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "PIN and live-video authentication, mantraps, CCTV with more than 90 days' online storage",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire suppression",
+      "value": "Pre-action, zoned dry-pipe sprinklers",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-12",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "Network providers",
+      "value": "Aquacomms, Aurora Telecom, Colt, Console Connect, Eir, euNetworks, Hibernia and Lumen; BT Ireland near-net",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-13",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Listed standards",
+      "value": "ISO 27001, PCI DSS and SOC 2 Type 2 (operator statement)",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    }
+  ]
+}

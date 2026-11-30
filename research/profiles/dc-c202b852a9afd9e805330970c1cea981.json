@@ -1,0 +1,35 @@
+{
+  "facilityId": "dc-c202b852a9afd9e805330970c1cea981",
+  "status": "reviewed",
+  "reviewNote": "Amazon's licensed installation is in Clonshaugh Business & Technology Park, Dublin 17 (P1186-01). The document read does not place it on Clonshaugh Road, and no building is named in the record, so the probable campus match was not published.",
+  "identity": {
+    "nameMatched": false,
+    "operatorMatched": true,
+    "addressMatched": false,
+    "notes": "Operator and Dublin 17 Clonshaugh area match; imported Clonshaugh Rd is not given as the site's address."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "aa",
+      "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b2809508fd.pdf",
+      "title": "Amazon Data Services Ireland — appropriate assessment screening, licence P1186-01",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "location",
+      "category": "Location",
+      "label": "Address",
+      "value": "Clonshaugh Business & Technology Park versus imported Clonshaugh Rd",
+      "sourceIds": [
+        "aa"
+      ],
+      "status": "conflicting"
+    }
+  ]
+}

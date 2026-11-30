@@ -34,7 +34,7 @@
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "Equinix LD3 is a colocation and interconnection facility in London. The operator page lists 2,700 m2 (29,063 ft2) of colocation space, which is not the total building area.",
+      "value": "Equinix LD3 is a colocation and interconnection facility in London. The operator page lists 2,700 m² (29,063 ft²) of colocation space, which is not the total building area.",
       "sourceIds": [
         "operator"
       ],
@@ -56,7 +56,7 @@
       "section": "specs",
       "category": "Capacity",
       "label": "Colocation space",
-      "value": "2,700 m2 (29,063 ft2)",
+      "value": "2,700 m² (29,063 ft²)",
       "sourceIds": [
         "operator"
       ],
@@ -64,17 +64,6 @@
     },
     {
       "id": "fact-4",
-      "section": "specs",
-      "category": "Capacity",
-      "label": "Building description",
-      "value": "This data can’t be displayed right now. Please Contact Sales.",
-      "sourceIds": [
-        "operator"
-      ],
-      "status": "verified"
-    },
-    {
-      "id": "fact-5",
       "section": "specs",
       "category": "Power",
       "label": "Minimum cabinet density",
@@ -85,7 +74,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-6",
+      "id": "fact-5",
       "section": "specs",
       "category": "Power",
       "label": "Power distribution",
@@ -96,7 +85,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-7",
+      "id": "fact-6",
       "section": "specs",
       "category": "Power",
       "label": "UPS redundancy",
@@ -107,7 +96,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-8",
+      "id": "fact-7",
       "section": "specs",
       "category": "Power",
       "label": "Generator redundancy",
@@ -118,7 +107,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-9",
+      "id": "fact-8",
       "section": "specs",
       "category": "Power",
       "label": "Generator autonomy",
@@ -129,7 +118,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-10",
+      "id": "fact-9",
       "section": "specs",
       "category": "Cooling",
       "label": "Cooling redundancy",
@@ -140,7 +129,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-11",
+      "id": "fact-10",
       "section": "specs",
       "category": "Security",
       "label": "Fire suppression",
@@ -151,7 +140,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-12",
+      "id": "fact-11",
       "section": "specs",
       "category": "Security",
       "label": "Physical security",
@@ -162,7 +151,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-13",
+      "id": "fact-12",
       "section": "overview",
       "category": "Services",
       "label": "Colocation services",
@@ -173,7 +162,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-14",
+      "id": "fact-13",
       "section": "specs",
       "category": "Connectivity",
       "label": "Interconnection services",

@@ -1,7 +1,7 @@
 {
   "facilityId": "dc-94b2a635daeeeb5271647b957804a0cf",
   "status": "reviewed",
-  "reviewNote": "The imported city 800-935-6966 is a telephone number. The record supplies only Slough and SL1 4PF; Iron Mountain now has LON-1, LON-2 and LON-3, and no official page read tied SL1 4PF to any of them. LON-1 is the probable match, but the address check failed, so LON-1 figures are retained only as unpublished conflicting values. The operator's own LON-1 documents also disagree on size, power and halls.",
+  "reviewNote": "The imported city 800-935-6966 is a telephone number. The record supplies only Slough and SL1 4PF. Iron Mountain publishes LON-1 at 724-729 Dundee Road, SL1 4JU, and also has LON-2 and LON-3; no official page read used SL1 4PF. LON-1 is the probable match, but the address check failed, so LON-1 figures are retained only as unpublished conflicting values. The operator's own LON-1 documents also disagree on size, power and halls.",
   "identity": {
     "nameMatched": false,
     "operatorMatched": true,
@@ -36,6 +36,17 @@
   "facts": [
     {
       "id": "fact-1",
+      "section": "location",
+      "category": "Location",
+      "label": "Address",
+      "value": "LON-1 is at 724-729 Dundee Road, Slough SL1 4JU; imported record gives only Slough SL1 4PF",
+      "sourceIds": [
+        "lon1"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-2",
       "section": "specs",
       "category": "Capacity",
       "label": "LON-1 size and halls",
@@ -47,7 +58,7 @@
       "status": "conflicting"
     },
     {
-      "id": "fact-2",
+      "id": "fact-3",
       "section": "specs",
       "category": "Power",
       "label": "LON-1 power",

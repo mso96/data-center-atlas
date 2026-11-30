@@ -34,7 +34,7 @@
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "Equinix LD6 is a colocation and interconnection facility in Slough. The operator page lists 12,000 m2 (129,167 ft2) of colocation space, which is not the total building area.",
+      "value": "Equinix LD6 is a colocation and interconnection facility in Slough. The operator page lists 12,000 m² (129,167 ft²) of colocation space, which is not the total building area.",
       "sourceIds": [
         "operator"
       ],
@@ -56,7 +56,7 @@
       "section": "specs",
       "category": "Capacity",
       "label": "Colocation space",
-      "value": "12,000 m2 (129,167 ft2)",
+      "value": "12,000 m² (129,167 ft²)",
       "sourceIds": [
         "operator"
       ],

@@ -34,7 +34,7 @@
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "Equinix LD10 is a colocation and interconnection facility in Slough. The operator page lists 4,688 m2 (50,461 ft2) of colocation space, which is not the total building area.",
+      "value": "Equinix LD10 is a colocation and interconnection facility in Slough. The operator page lists 4,688 m² (50,461 ft²) of colocation space, which is not the total building area.",
       "sourceIds": [
         "operator"
       ],
@@ -56,7 +56,7 @@
       "section": "specs",
       "category": "Capacity",
       "label": "Colocation space",
-      "value": "4,688 m2 (50,461 ft2)",
+      "value": "4,688 m² (50,461 ft²)",
       "sourceIds": [
         "operator"
       ],
@@ -166,7 +166,7 @@
       "section": "specs",
       "category": "Security",
       "label": "Physical security",
-      "value": "On-site security guarding, Combination lock access",
+      "value": "On-site security guarding",
       "sourceIds": [
         "operator"
       ],

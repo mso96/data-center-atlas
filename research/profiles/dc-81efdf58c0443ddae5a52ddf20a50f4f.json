@@ -1,0 +1,121 @@
+{
+  "facilityId": "dc-81efdf58c0443ddae5a52ddf20a50f4f",
+  "status": "reviewed",
+  "reviewNote": "Google's own page identifies its Dublin site as Profile Park; the 2022 EPA application uses Grange Castle Business Park South, Baldonnel Rd, D22 X602. Address names differ but identify the same Google site that opened in 2012. Combustion figures for backup generators are not facility capacity.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Google: land and building in Profile Park bought in 2011, opened 2012. EPA: Google Ireland, Grange Castle Business Park South, first data centre commissioned 2012."
+  },
+  "website": {
+    "url": "https://datacenters.google/locations/dublin-ireland/",
+    "label": "Google data center website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Google Dublin"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://datacenters.google/locations/dublin-ireland/",
+      "title": "Google — Dublin data center",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "epa",
+      "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b280853ac3.pdf",
+      "title": "Google Ireland — EPA licence application, non-technical summary",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2022-11-25"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Google's Dublin data center has two main buildings and uses outside air to cool servers.",
+      "sourceIds": [
+        "operator",
+        "epa"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Milestones",
+      "value": "Profile Park land and building bought in 2011; first data center opened 2012; Building 2 became operational in 2016 and 2019 phases.",
+      "sourceIds": [
+        "operator",
+        "epa"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Published location",
+      "value": "Profile Park; EPA address Grange Castle Business Park South, Baldonnel Rd, Dublin 22, D22 X602",
+      "sourceIds": [
+        "operator",
+        "epa"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Licence site area",
+      "value": "About 8 ha within the proposed boundary (2022)",
+      "sourceIds": [
+        "epa"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Grid connection (2022)",
+      "value": "Two on-site 110 kV transformers, each able to supply the whole site",
+      "sourceIds": [
+        "epa"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Backup generators (2022)",
+      "value": "24 diesel generators",
+      "sourceIds": [
+        "epa"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Cool outside air through louvered walls; external air-handling units",
+      "sourceIds": [
+        "operator",
+        "epa"
+      ],
+      "status": "verified"
+    }
+  ]
+}

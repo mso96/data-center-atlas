@@ -1,0 +1,50 @@
+{
+  "facilityId": "dc-d3c04302e3133c85e3b89caeaef6e0f2",
+  "status": "reviewed",
+  "reviewNote": "Google operates at Eemshaven, but imported 'Weg Spijk-Eemshaven' is not the published address. Probable duplicate of dc-df7fe91a8827b51418b2f83285b35ed1, where the confirmed facts are stored.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": false,
+    "notes": "Operator and Eemshaven match; street does not match Oostpolder 4."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://datacenters.google/locations/eemshaven-netherlands-var/",
+      "title": "Google — Eemshaven data center",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "entity",
+      "url": "https://workspace.google.com/terms/subprocessors-20211209/",
+      "title": "Google — Workspace subprocessors (9 December 2021 list)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "permit",
+      "url": "https://www.provinciegroningen.nl/vergunningen/verleende-vergunningen-bedrijven/bedrijf/google-green-box-computing-bv-oostpolder-4-te-eemshaven/",
+      "title": "Province of Groningen — Google / Green Box Computing permits",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "location",
+      "category": "Location",
+      "label": "Address",
+      "value": "Oostpolder 4 versus imported Weg Spijk-Eemshaven",
+      "sourceIds": [
+        "entity",
+        "permit"
+      ],
+      "status": "conflicting"
+    }
+  ]
+}

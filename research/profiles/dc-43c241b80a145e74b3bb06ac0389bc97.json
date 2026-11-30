@@ -1,0 +1,89 @@
+{
+  "facilityId": "dc-43c241b80a145e74b3bb06ac0389bc97",
+  "status": "reviewed",
+  "reviewNote": "EPA documents for licence P1172-01 match Amazon's campus at Snugborough Road, Blanchardstown. Values are whole-campus; no building was selected.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Licensee Amazon Data Services Ireland Limited; Blanchardstown Industrial Park, Snugborough Road, Dublin, D15 V978. Record is campus-level."
+  },
+  "website": null,
+  "aliases": [
+    "AWS Blanchardstown",
+    "EPA licence P1172-01"
+  ],
+  "sources": [
+    {
+      "id": "visit",
+      "url": "https://leap.epa.ie/docs/8f8ea4d6-9f9c-4704-a339-55722841aeb0.pdf",
+      "title": "EPA — site visit report SV32726, licence P1172-01",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2025-07-29"
+    },
+    {
+      "id": "noise",
+      "url": "https://leap.epa.ie/docs/b5fd270e-b0c1-41de-9e00-460f6d300d1f.pdf",
+      "title": "Amazon Data Services Ireland — noise management plan, licence P1172-01",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2023-08-14"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Amazon's Blanchardstown campus at Snugborough Road has four data storage buildings, A to D.",
+      "sourceIds": [
+        "noise"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Licence site address",
+      "value": "Blanchardstown Industrial Park, Snugborough Road, Dublin, D15 V978",
+      "sourceIds": [
+        "visit"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Site area (campus)",
+      "value": "13.08 ha",
+      "sourceIds": [
+        "noise"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Buildings (campus)",
+      "value": "Four data storage buildings",
+      "sourceIds": [
+        "noise"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Backup power",
+      "value": "UPS batteries bridge to generators in a compound at each data storage building",
+      "sourceIds": [
+        "noise"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "facilityId": "dc-2b3376da3e8927cff51d1b2f47fee64b",
+  "status": "reviewed",
+  "reviewNote": "The imported address is itself uncertain ('Upper Ballymount Road? Greenhills Crescent, Greenhills Industrial Estate'). Amazon's licensed site nearby is Hibernian Industrial Estate, Greenhills Road (three buildings, P1177-01). EPA text read does not mention Greenhills Crescent, Ballymount or Greenhills Industrial Estate, so the sites were not merged and no campus figures published.",
+  "identity": {
+    "nameMatched": false,
+    "operatorMatched": true,
+    "addressMatched": false,
+    "notes": "Operator confirmed in the Greenhills area; imported street and estate not confirmed."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "report",
+      "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b2808746ab.pdf",
+      "title": "EPA — inspector's report, licence P1177-01",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "licence",
+      "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b2808746ad.pdf",
+      "title": "EPA — recommended determination, licence P1177-01",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "location",
+      "category": "Location",
+      "label": "Address",
+      "value": "Hibernian Industrial Estate, Greenhills Road versus imported Greenhills Industrial Estate",
+      "sourceIds": [
+        "report",
+        "licence"
+      ],
+      "status": "conflicting"
+    }
+  ]
+}

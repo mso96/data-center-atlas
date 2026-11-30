@@ -34,7 +34,7 @@
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "Equinix LD5 is a colocation and interconnection facility in Slough. The operator page lists 16,000 m2 (172,222 ft2) of colocation space, which is not the total building area.",
+      "value": "Equinix LD5 is a colocation and interconnection facility in Slough. The operator page lists 16,000 m² (172,222 ft²) of colocation space, which is not the total building area.",
       "sourceIds": [
         "operator"
       ],
@@ -56,7 +56,7 @@
       "section": "specs",
       "category": "Capacity",
       "label": "Colocation space",
-      "value": "16,000 m2 (172,222 ft2)",
+      "value": "16,000 m² (172,222 ft²)",
       "sourceIds": [
         "operator"
       ],
@@ -67,7 +67,7 @@
       "section": "specs",
       "category": "Capacity",
       "label": "Building description",
-      "value": "3-Storey,Pupose Built Data Centre",
+      "value": "3-Storey, Purpose Built Data Centre",
       "sourceIds": [
         "operator"
       ],
@@ -109,17 +109,6 @@
     {
       "id": "fact-8",
       "section": "specs",
-      "category": "Power",
-      "label": "Generator redundancy",
-      "value": "This data can’t be displayed right now. Please Contact Sales.",
-      "sourceIds": [
-        "operator"
-      ],
-      "status": "verified"
-    },
-    {
-      "id": "fact-9",
-      "section": "specs",
       "category": "Cooling",
       "label": "Cooling redundancy",
       "value": "N+1",
@@ -129,7 +118,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-10",
+      "id": "fact-9",
       "section": "specs",
       "category": "Security",
       "label": "Fire suppression",
@@ -140,7 +129,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-11",
+      "id": "fact-10",
       "section": "specs",
       "category": "Security",
       "label": "Physical security",
@@ -151,7 +140,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-12",
+      "id": "fact-11",
       "section": "overview",
       "category": "Services",
       "label": "Colocation services",
@@ -162,7 +151,7 @@
       "status": "verified"
     },
     {
-      "id": "fact-13",
+      "id": "fact-12",
       "section": "specs",
       "category": "Connectivity",
       "label": "Interconnection services",

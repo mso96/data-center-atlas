@@ -1,0 +1,30 @@
+{
+  "facilityId": "dc-5e860b4c0930be06c62e94d6b1415fbb",
+  "status": "reviewed",
+  "reviewNote": "A second generic Microsoft record at Old Nangor Rd. Microsoft's campus contains numerous buildings (DUB03–DUB15) and 'Dublin 2' is not an official building name, so this record could not be tied to a distinct facility. Campus facts are on the Nangor Rd record.",
+  "identity": {
+    "nameMatched": false,
+    "operatorMatched": true,
+    "addressMatched": false,
+    "notes": "Operator and business park area match; no distinct building. Related record dc-b5bdcbe2c323917425d63057c60ceae1."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "eiar",
+      "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b280864877.pdf",
+      "title": "Microsoft — DUB14 and DUB15 environmental impact assessment report, November 2020",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "fact",
+      "url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacentres-in-Ireland.pdf",
+      "title": "Microsoft — datacentres in Ireland (October 2025)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": []
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:17:54.707Z",
+  "generatedAt": "2026-11-30T22:26:11.665Z",
   "selected": 1000,
   "states": [
     {
@@ -8,14 +8,14 @@
     },
     {
       "status": "pending",
-      "count": 827
+      "count": 790
     },
     {
       "status": "reviewed",
-      "count": 162
+      "count": 199
     }
   ],
-  "enriched": 82,
+  "enriched": 112,
   "batches": [
     {
       "batch": 1,
@@ -65,7 +65,12 @@
     {
       "batch": 5,
       "status": "pending",
-      "count": 100
+      "count": 86
+    },
+    {
+      "batch": 5,
+      "status": "reviewed",
+      "count": 14
     },
     {
       "batch": 6,
@@ -75,12 +80,12 @@
     {
       "batch": 7,
       "status": "pending",
-      "count": 94
+      "count": 71
     },
     {
       "batch": 7,
       "status": "reviewed",
-      "count": 6
+      "count": 29
     },
     {
       "batch": 8,
@@ -1577,7 +1582,7 @@
     {
       "facility_id": "dc-94b2a635daeeeb5271647b957804a0cf",
       "status": "reviewed",
-      "review_note": "The imported city 800-935-6966 is a telephone number. The record supplies only Slough and SL1 4PF; Iron Mountain now has LON-1, LON-2 and LON-3, and no official page read tied SL1 4PF to any of them. LON-1 is the probable match, but the address check failed, so LON-1 figures are retained only as unpublished conflicting values. The operator's own LON-1 documents also disagree on size, power and halls."
+      "review_note": "The imported city 800-935-6966 is a telephone number. The record supplies only Slough and SL1 4PF. Iron Mountain publishes LON-1 at 724-729 Dundee Road, SL1 4JU, and also has LON-2 and LON-3; no official page read used SL1 4PF. LON-1 is the probable match, but the address check failed, so LON-1 figures are retained only as unpublished conflicting values. The operator's own LON-1 documents also disagree on size, power and halls."
     },
     {
       "facility_id": "dc-94d4658878b191da2fb6c454158bd2fd",
@@ -1880,74 +1885,24 @@
       "review_note": null
     },
     {
-      "facility_id": "dc-0de82ea8a7df860bea8a47c583c30712",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-1a575663efff83bf8cc9098b97746be2",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-1b1e8642104575db99f31c4d1ade5f5b",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-22befb1e84a0b4a4625e06cda585fcde",
-      "status": "pending",
-      "review_note": null
-    },
-    {
       "facility_id": "dc-2b3376da3e8927cff51d1b2f47fee64b",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-4245a0bfe337b2d951cd11b21c64e78b",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
-    },
-    {
-      "facility_id": "dc-43c241b80a145e74b3bb06ac0389bc97",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-5ad6bd817ee22af879b17c933319c1e2",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "The imported address is itself uncertain ('Upper Ballymount Road? Greenhills Crescent, Greenhills Industrial Estate'). Amazon's licensed site nearby is Hibernian Industrial Estate, Greenhills Road (three buildings, P1177-01). EPA text read does not mention Greenhills Crescent, Ballymount or Greenhills Industrial Estate, so the sites were not merged and no campus figures published."
     },
     {
       "facility_id": "dc-5e860b4c0930be06c62e94d6b1415fbb",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-81efdf58c0443ddae5a52ddf20a50f4f",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-863dec4b4a0af1e8b38c1ca88f0099d3",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "A second generic Microsoft record at Old Nangor Rd. Microsoft's campus contains numerous buildings (DUB03–DUB15) and 'Dublin 2' is not an official building name, so this record could not be tied to a distinct facility. Campus facts are on the Nangor Rd record."
     },
     {
       "facility_id": "dc-8c67e4eae2a7c9955c7ba991d15c9c7c",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-b5bdcbe2c323917425d63057c60ceae1",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "Digital Realty operates two facilities with this same address, DUB11 (20,000 sq ft) and DUB12 (126,000 sq ft). The record has no unit, postcode or code, so neither building's specifications were selected."
     },
     {
       "facility_id": "dc-c202b852a9afd9e805330970c1cea981",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "Amazon's licensed installation is in Clonshaugh Business & Technology Park, Dublin 17 (P1186-01). The document read does not place it on Clonshaugh Road, and no building is named in the record, so the probable campus match was not published."
     },
     {
       "facility_id": "dc-c7d382e2ff9260aa0517d6a4c58abaad",
@@ -2825,64 +2780,9 @@
       "review_note": null
     },
     {
-      "facility_id": "dc-0149a7f265fe9e740b5287b0eaa037d5",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-0651c8906e68d9f98969c9476c9c8102",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-0c15c0a8d76a38df7e78df2291f19696",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-0e903d8d673514703bac793fbaa8da02",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-14b48864898c4c032acc2011ced001f3",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-2b52c420382a33dcb2a48c999f69db36",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-2eecc87a9bc2c5f1206e1f0eee37e1d9",
-      "status": "pending",
-      "review_note": null
-    },
-    {
       "facility_id": "dc-4437cdb5362b69892d3594f19ec752a1",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-49d9425fe2f6d1e5ad27b693660c6ffb",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-5007cb3c8d231f33bd6123d0107150a5",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-5c399fd1a154f479c559b93f6f54bdc1",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-6ecbf1ef7f5d25a0bc23484796903d74",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "Microsoft confirms a multi-plot campus at Agriport, Middenmeer, but official pages read do not give Agriport 601 or 1775 TK. Building-level address was not confirmed, so regional cooling and jobs information is unpublished. Same imported address as dc-e1f3667781d4edd01adfeefda8b49005; probable duplicate. Any imported city 'TK' is a postcode fragment."
     },
     {
       "facility_id": "dc-80bda4241499fa1dc50a9c1bfd448c11",
@@ -2890,42 +2790,7 @@
       "review_note": null
     },
     {
-      "facility_id": "dc-833e7fe18cb6483703881d2753af2d56",
-      "status": "pending",
-      "review_note": null
-    },
-    {
       "facility_id": "dc-84e3395000cfb99e79c475ce164621d5",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-8b4767843f76a9fcea469ce77693bf79",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-8f0891205b9e850cbe13fdf1f267b9d2",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-9d9b6065b5910e9f38eeb204ddfe0f99",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-a8f9580646b8515c727e45673b89e053",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-ab08ac3e6a8d2e3d89cae5272da26a29",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-bc85ac75411631ffb1ef2efc2808d045",
       "status": "pending",
       "review_note": null
     },
@@ -2936,23 +2801,13 @@
     },
     {
       "facility_id": "dc-d3c04302e3133c85e3b89caeaef6e0f2",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-df7fe91a8827b51418b2f83285b35ed1",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-e0132d502ddcc02d3429c54ffb9702d5",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "Google operates at Eemshaven, but imported 'Weg Spijk-Eemshaven' is not the published address. Probable duplicate of dc-df7fe91a8827b51418b2f83285b35ed1, where the confirmed facts are stored."
     },
     {
       "facility_id": "dc-e1f3667781d4edd01adfeefda8b49005",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "Microsoft confirms a multi-plot campus at Agriport, Middenmeer, but official pages read do not give Agriport 601 or 1775 TK. Building-level address was not confirmed, so regional cooling and jobs information is unpublished. Same imported address as dc-4437cdb5362b69892d3594f19ec752a1; probable duplicate. Any imported city 'TK' is a postcode fragment."
     },
     {
       "facility_id": "dc-00679a5efa0c9e0be1a5814c2a0d1748",

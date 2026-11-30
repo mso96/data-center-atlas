@@ -1,0 +1,110 @@
+{
+  "facilityId": "dc-2eecc87a9bc2c5f1206e1f0eee37e1d9",
+  "status": "reviewed",
+  "reviewNote": "AMS18 page matches Wenckebachweg 127. Equinix's 2016 release names Amstel Business Park I among sites sold to Digital Realty.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Exact address, postcode and operator. Imported name Amstel Business Park is the business-park name."
+  },
+  "website": {
+    "url": "https://www.digitalrealty.com/data-centers/emea/amsterdam/ams18",
+    "label": "Digital Realty facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Digital Realty AMS18"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.digitalrealty.com/data-centers/emea/amsterdam/ams18",
+      "title": "Digital Realty AMS18 — facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "AMS18 is a Digital Realty facility in Amstel Business Park, Amsterdam.",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "H.J.E. Wenckebachweg 127, 1096 AM Amsterdam, The Netherlands",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Total building size",
+      "value": "31,500 ft² (2,950 m²)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "On-site security personnel 24/7, CCTV with 90-day backup, biometric / photo-badge access",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Listed standards",
+      "value": "SOC 1, SOC 2, SOC 3, PCI DSS, ISO 9001, 14001, 27001, 45001 and 50001 (operator facility page)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
+}

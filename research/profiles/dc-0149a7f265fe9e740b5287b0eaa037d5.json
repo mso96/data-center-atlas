@@ -1,0 +1,166 @@
+{
+  "facilityId": "dc-0149a7f265fe9e740b5287b0eaa037d5",
+  "status": "reviewed",
+  "reviewNote": "Same address as dc-0c15c0a8d76a38df7e78df2291f19696; probable duplicate. Imported postcode is 2031 BE, matching the operator. Current and eventual capacity are separated; full-build figures differ between operator documents and are unpublished.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "J.W. Lucasweg 35, Haarlem matches Iron Mountain AMS-1; the address appears in the operator page's location section."
+  },
+  "website": {
+    "url": "https://www.ironmountain.com/data-centers/locations/emea/amsterdam",
+    "label": "Iron Mountain facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Iron Mountain AMS-1"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.ironmountain.com/data-centers/locations/emea/amsterdam",
+      "title": "Iron Mountain — Amsterdam AMS-1",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "guide",
+      "url": "https://resources.ironmountain.com/solution-guides/d/data-centers-amsterdam-ams-1",
+      "title": "Iron Mountain — AMS-1 solution guide",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2026-04-12"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Iron Mountain AMS-1 is a colocation campus at J.W. Lucasweg 35 in Haarlem.",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "J.W. Lucasweg 35, 2031 BE Haarlem, Netherlands",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Current data center space",
+      "value": "17,000 m²",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Campus area",
+      "value": "23 acres",
+      "sourceIds": [
+        "operator",
+        "guide"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design",
+      "value": "Single-storey facility with seven data halls",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Current power",
+      "value": "13.1 MW",
+      "sourceIds": [
+        "operator",
+        "guide"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "Under development",
+      "value": "10 MW expansion, expected 2027",
+      "sourceIds": [
+        "operator",
+        "guide"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "Full-build capacity",
+      "value": "43.1 MW and 30,000 m² on the facility page; 30 MW critical IT and 40,000 m² in the guide",
+      "sourceIds": [
+        "operator",
+        "guide"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power redundancy",
+      "value": "2N / N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "On-site carriers",
+      "value": "60 carriers",
+      "sourceIds": [
+        "operator",
+        "guide"
+      ],
+      "status": "verified"
+    }
+  ]
+}

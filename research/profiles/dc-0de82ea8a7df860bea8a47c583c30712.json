@@ -1,0 +1,104 @@
+{
+  "facilityId": "dc-0de82ea8a7df860bea8a47c583c30712",
+  "status": "reviewed",
+  "reviewNote": "Amazon Data Services Ireland's 2022 EPA licence report covers its two-building campus at Belgard Road and Airton Road, Tallaght. Figures are campus or building scope as labelled. Thermal input of backup generators is not IT or facility power and is not converted.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Applicant Amazon Data Services Ireland Ltd.; installation at the junction of Belgard Road and Airton Road, Tallaght, Dublin 24. Record is campus-level."
+  },
+  "website": null,
+  "aliases": [
+    "AWS Tallaght",
+    "EPA licence P1173-01"
+  ],
+  "sources": [
+    {
+      "id": "licence",
+      "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b28080aac8.pdf",
+      "title": "EPA — Amazon Data Services Ireland operational report, application LA009874",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Amazon's Tallaght campus at Belgard Road consists of two two-storey data storage buildings.",
+      "sourceIds": [
+        "licence"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Licence site location",
+      "value": "Junction of Belgard Road and Airton Road, Tallaght, Dublin 24",
+      "sourceIds": [
+        "licence"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Site area (campus)",
+      "value": "About 8.058 ha",
+      "sourceIds": [
+        "licence"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building A gross floor area",
+      "value": "22,147 m² including ancillary elements",
+      "sourceIds": [
+        "licence"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building B gross floor area",
+      "value": "23,283 m² including ancillary elements",
+      "sourceIds": [
+        "licence"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Backup generators (campus, when fully fitted)",
+      "value": "27 at 6.46 MWth and 26 at 6.49 MWth thermal input, plus two fire pumps",
+      "sourceIds": [
+        "licence"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Outside-air free cooling with evaporative (adiabatic) mode",
+      "sourceIds": [
+        "licence"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "facilityId": "dc-ab08ac3e6a8d2e3d89cae5272da26a29",
+  "status": "reviewed",
+  "reviewNote": "Address matches Digital Realty's 10-K and the owner's page. Owner areas are current; Digital Realty figures are dated 2016 and use a different measure.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Paul van Vlissingenstraat 16, 1096 BK: owner page and 10-K match."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "owner",
+      "url": "https://www.capitaland-ascendasreit.com/en/our-portfolio/united-kingdom---europe/data-centres/paul-van-vlissingenstraat.html",
+      "title": "CapitaLand Ascendas REIT — Paul van Vlissingenstraat",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "tenk",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000129799617000020/dlr12311610k.htm",
+      "title": "Digital Realty Trust — Form 10-K for 2016 (property table)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Paul van Vlissingenstraat 16 is a three-storey colocation data center formerly held by Digital Realty and now owned by CapitaLand Ascendas REIT.",
+      "sourceIds": [
+        "owner",
+        "tenk"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Ownership history",
+      "value": "Digital Realty acquired it in August 2005; CapitaLand Ascendas REIT lists 17 March 2021 as acquisition date.",
+      "sourceIds": [
+        "tenk",
+        "owner"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Owner-published address",
+      "value": "Paul van Vlissingenstraat 16, 1096 BK and Johann Siegerstraat 9, 1096 BH, Amsterdam",
+      "sourceIds": [
+        "owner"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Gross floor area (owner)",
+      "value": "11,069 m²",
+      "sourceIds": [
+        "owner"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Net lettable area (owner)",
+      "value": "6,158 m²",
+      "sourceIds": [
+        "owner"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Historical net rentable area (end 2016)",
+      "value": "112,472 sq ft",
+      "sourceIds": [
+        "tenk"
+      ],
+      "status": "verified"
+    }
+  ]
+}

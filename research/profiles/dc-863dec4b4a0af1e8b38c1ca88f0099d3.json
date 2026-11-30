@@ -1,0 +1,138 @@
+{
+  "facilityId": "dc-863dec4b4a0af1e8b38c1ca88f0099d3",
+  "status": "reviewed",
+  "reviewNote": "CyrusOne's Dublin campus is in Grange Castle Business Park South. EPA planning material shows CyrusOne adjacent to Baldonnel Road, and neighbouring Google uses that road in its address. 74 MW (2019) is planned eventual power and 14 MW is the currently stated IT capacity. Low-PUE marketing is excluded.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Only CyrusOne campus in Dublin; imported Baldonnel Rd is consistent with the park's road and Amazon's EIAR map. Campus-level match."
+  },
+  "website": {
+    "url": "https://www.cyrusone.com/data-centers/emea/dublin-ireland",
+    "label": "CyrusOne facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "CyrusOne DUB1",
+    "CyrusOne Dublin I"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.cyrusone.com/data-centers/emea/dublin-ireland",
+      "title": "CyrusOne DUB1 — facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "release",
+      "url": "https://www.cyrusone.com/resources/press-releases/dublin-data-center",
+      "title": "CyrusOne — Dublin groundbreaking",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2019-09-19"
+    },
+    {
+      "id": "map",
+      "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b2807f5a4e.pdf",
+      "title": "Amazon — Grange Castle South EIAR showing the CyrusOne site",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "CyrusOne DUB1 is a purpose-built campus at Grange Castle Business Park South, Dublin.",
+      "sourceIds": [
+        "operator",
+        "release"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Campus location",
+      "value": "Grange Castle Business Park South, by Baldonnel Road, Dublin 22",
+      "sourceIds": [
+        "release",
+        "map"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Technical space",
+      "value": "22,854 m² across three buildings (campus total)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Current IT capacity",
+      "value": "14 MW",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power supply",
+      "value": "Dual active/active supplies of 80 MVA",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Planned total (2019)",
+      "value": "74 MW at full build, eventual capacity",
+      "sourceIds": [
+        "release"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "24/7 staff, access control and video surveillance",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "Carrier-neutral with A and B meet-me rooms",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
+}

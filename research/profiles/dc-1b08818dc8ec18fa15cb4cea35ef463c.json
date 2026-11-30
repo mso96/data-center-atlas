@@ -34,7 +34,7 @@
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "Equinix LD9 is a colocation and interconnection facility in London. The operator page lists 15,372 m2 (165,463 ft2) of colocation space, which is not the total building area.",
+      "value": "Equinix LD9 is a colocation and interconnection facility in London. The operator page lists 15,372 m² (165,463 ft²) of colocation space, which is not the total building area.",
       "sourceIds": [
         "operator"
       ],
@@ -56,7 +56,7 @@
       "section": "specs",
       "category": "Capacity",
       "label": "Colocation space",
-      "value": "15,372 m2 (165,463 ft2)",
+      "value": "15,372 m² (165,463 ft²)",
       "sourceIds": [
         "operator"
       ],
@@ -166,7 +166,7 @@
       "section": "specs",
       "category": "Security",
       "label": "Physical security",
-      "value": "On-site security guarding, Combination lock access",
+      "value": "On-site security guarding",
       "sourceIds": [
         "operator"
       ],

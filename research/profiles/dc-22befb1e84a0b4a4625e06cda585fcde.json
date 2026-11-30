@@ -1,0 +1,108 @@
+{
+  "facilityId": "dc-22befb1e84a0b4a4625e06cda585fcde",
+  "status": "reviewed",
+  "reviewNote": "Interxion Dublin 3 is DUB3 at Grange Castle, Nangor Road, Dublin 22. The imported D 12 and city '22' are import errors. The page's 'tier-3' wording is an operator statement and the UPS and cooling redundancy values are blank on the facility page. The metro list shows N+1 cooling.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Official DUB3: Grange Castle Business Park, Nangor Road, D22. Imported Old Nangor Rd, Dublin 22 is the same business park; number not supplied by either."
+  },
+  "website": {
+    "url": "https://www.digitalrealty.com/data-centers/emea/dublin/dub3",
+    "label": "Digital Realty facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Digital Realty DUB3",
+    "Interxion DUB3"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.digitalrealty.com/data-centers/emea/dublin/dub3",
+      "title": "Digital Realty DUB3 — facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "merger",
+      "url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-completes-combination-interxion",
+      "title": "Digital Realty — completion of combination with InterXion",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2020-03-13"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "DUB3, formerly Interxion Dublin 3, is a colocation building on Digital Realty's Grange Castle campus.",
+      "sourceIds": [
+        "operator",
+        "merger"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "Grange Castle Business Park, Nangor Road, Dublin 22, Ireland",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Total building size",
+      "value": "59,500 ft² (5,550 m²)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "On-site security personnel 24/7, CCTV with 90-day backup, biometric / photo-badge access",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Listed standards",
+      "value": "SOC 2, SOC 3, PCI DSS, ISO 9001, 14001, 22301, 27001 and 50001 (operator facility page)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Tier statement",
+      "value": "Operator describes a tier-3 data center; independent certification was not confirmed",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
+}

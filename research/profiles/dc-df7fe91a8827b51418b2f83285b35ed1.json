@@ -1,0 +1,92 @@
+{
+  "facilityId": "dc-df7fe91a8827b51418b2f83285b35ed1",
+  "status": "reviewed",
+  "reviewNote": "Oostpolder 4, Eemshaven is confirmed for Google's Green Box Computing B.V. Google's list uses postcode 9979 XT, not imported 9909 TA, and imported city 'TA' is a postcode fragment. No capacity or area was published by Google.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Google lists Green Box Computing B.V., data center operations, at Oostpolder 4; the province titles the same site Google."
+  },
+  "website": {
+    "url": "https://datacenters.google/locations/eemshaven-netherlands-var/",
+    "label": "Google data center website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Google Eemshaven"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://datacenters.google/locations/eemshaven-netherlands-var/",
+      "title": "Google — Eemshaven data center",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "entity",
+      "url": "https://workspace.google.com/terms/subprocessors-20211209/",
+      "title": "Google — Workspace subprocessors (9 December 2021 list)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "permit",
+      "url": "https://www.provinciegroningen.nl/vergunningen/verleende-vergunningen-bedrijven/bedrijf/google-green-box-computing-bv-oostpolder-4-te-eemshaven/",
+      "title": "Province of Groningen — Google / Green Box Computing permits",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Google's Eemshaven site was its first data center in the Netherlands.",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Milestones",
+      "value": "€600 million investment announced in 2014; opened in December 2016",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Published address",
+      "value": "Oostpolder 4, Eemshaven, Netherlands",
+      "sourceIds": [
+        "entity",
+        "permit"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling water",
+      "value": "Industrial water is used to cool servers, supplied through 28 km of new pipelines in Groningen",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
+}

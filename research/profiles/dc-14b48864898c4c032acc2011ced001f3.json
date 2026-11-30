@@ -1,0 +1,76 @@
+{
+  "facilityId": "dc-14b48864898c4c032acc2011ced001f3",
+  "status": "reviewed",
+  "reviewNote": "The 2016 10-K lists Gyroscoopweg 2E-2F. It is absent from the current Amsterdam page, so size is dated and current status is not asserted.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Exact street and number in the operator's 10-K."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "tenk",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000129799617000020/dlr12311610k.htm",
+      "title": "Digital Realty Trust — Form 10-K for 2016 (property table)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "metro",
+      "url": "https://www.digitalrealty.com/data-centers/emea/amsterdam",
+      "title": "Digital Realty — current Amsterdam data centers",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Gyroscoopweg 2E-2F was a Digital Realty data center in Amsterdam; it is absent from the operator's current list.",
+      "sourceIds": [
+        "tenk",
+        "metro"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-recorded address (2016)",
+      "value": "Gyroscoopweg 2E-2F, Amsterdam",
+      "sourceIds": [
+        "tenk"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Acquisition",
+      "value": "July 2006",
+      "sourceIds": [
+        "tenk"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Net rentable area (end 2016)",
+      "value": "55,585 sq ft",
+      "sourceIds": [
+        "tenk"
+      ],
+      "status": "verified"
+    }
+  ]
+}

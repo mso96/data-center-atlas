@@ -1,0 +1,111 @@
+{
+  "facilityId": "dc-5c399fd1a154f479c559b93f6f54bdc1",
+  "status": "reviewed",
+  "reviewNote": "Address matches NorthC's current Groningen site and Digital Realty's 2016 list. NorthC's figures cover Groningen 1 & 2 and are not assigned to one building. The sale to NorthC was not traced to a document.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Liverpoolweg 10, 9744 TW Groningen; Digital Realty 10-K names Liverpoolweg 10."
+  },
+  "website": null,
+  "aliases": [
+    "NorthC Groningen"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.northcdatacenters.com/en/northc-datacenters/groningen/",
+      "title": "NorthC — Groningen 1 & 2",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "tenk",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000129799617000020/dlr12311610k.htm",
+      "title": "Digital Realty Trust — Form 10-K for 2016 (property table)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Liverpoolweg 10 in Groningen was listed by Digital Realty in 2016 and is now the address of NorthC Groningen 1 & 2.",
+      "sourceIds": [
+        "operator",
+        "tenk"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Current operator address",
+      "value": "Liverpoolweg 10, 9744 TW Groningen",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Digital Realty acquisition",
+      "value": "June 2013",
+      "sourceIds": [
+        "tenk"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Historical net rentable area (end 2016)",
+      "value": "29,986 sq ft",
+      "sourceIds": [
+        "tenk"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Site area (Groningen 1 & 2 together)",
+      "value": "5,300 m² total surface area",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Installed electrical capacity (Groningen 1 & 2 together)",
+      "value": "2.7 MW",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "Emergency power",
+      "value": "Green-hydrogen fuel cells",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
+}
