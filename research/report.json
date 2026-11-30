@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-06T11:31:08.464Z",
+  "generatedAt": "2026-11-30T22:17:54.707Z",
   "selected": 1000,
   "states": [
     {
@@ -8,14 +8,14 @@
     },
     {
       "status": "pending",
-      "count": 858
+      "count": 827
     },
     {
       "status": "reviewed",
-      "count": 131
+      "count": 162
     }
   ],
-  "enriched": 57,
+  "enriched": 82,
   "batches": [
     {
       "batch": 1,
@@ -55,12 +55,12 @@
     {
       "batch": 4,
       "status": "pending",
-      "count": 98
+      "count": 67
     },
     {
       "batch": 4,
       "status": "reviewed",
-      "count": 2
+      "count": 33
     },
     {
       "batch": 5,
@@ -1556,158 +1556,33 @@
     },
     {
       "facility_id": "dc-0595175b50e7e82d64b73a78a9d25daa",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-1b08818dc8ec18fa15cb4cea35ef463c",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
-    },
-    {
-      "facility_id": "dc-27c266ef1ac248429a8d8843c11278e9",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-282270f846f94fa463a100d7d868075c",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-299617f770276f66f5992e66471c41c6",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-366827a776d7485f4645c04a0d1441c9",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-42156ac1113b1284b4b82bbc10969ce4",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
+      "status": "reviewed",
+      "review_note": "Digital Realty's Redhill campus is real and was sold to Castleforge/Galaxy (announced January 2025), but no operator document uses Foxboro Road or RH1 1TD. The likely counterpart is 1 St Anne's Boulevard; number alone was not treated as an address match. No campus or Unit 3 figures were assigned. Galaxy's 12,300 m² and the sale notice's 11,800 m² are campus totals that also disagree."
     },
     {
       "facility_id": "dc-4765091354165f2b4d5f2fdf7a67e116",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-4782a9878b39bc208a4b150e71c28866",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
-    },
-    {
-      "facility_id": "dc-491ff0450304100f1da4147ec4f86e5f",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
-    },
-    {
-      "facility_id": "dc-54cc6fd7b5cdf63ba9bb67eac68d461b",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
-    },
-    {
-      "facility_id": "dc-5b2c94c9344a65d841fdcf28f6a3bcff",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-613d9ffb201eb864bbfb42901421daff",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
-    },
-    {
-      "facility_id": "dc-66fd1183dace05796bd2c105179a6e98",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-6e07f8768c7a27754e206113bdcbe8d2",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
+      "status": "reviewed",
+      "review_note": "The record's name and address point to different NTT buildings. NTT places Slough 2 at 670 Ajax Avenue (1.8 MW) and Slough 3 at 665 Ajax Avenue (2.7 MW). Neither building's specifications were published; the contradiction needs a dataset correction."
     },
     {
       "facility_id": "dc-77882d92808a4f244cd5b8c654b5ed68",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "The imported city +81-3-3500-8111 is a Japanese telephone number, not a place. NTT's current London index lists Slough 2 and Slough 3 but no Slough 1, and no street is imported. A guessed Slough 1 URL returned 404 and is not counted as evidence. No facility could be identified."
     },
     {
       "facility_id": "dc-786bd6ea14ac8944725ee620f67e2a4f",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-90092ca858df8c37bafe0b23d642a414",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
+      "status": "reviewed",
+      "review_note": "Microsoft's Project Natick Northern Isles module operated on the seabed at EMEC's Billia Croo site from 2018 and was retrieved in 2020. Imported Back Rd KW16 3AW is the Stromness office address printed by EMEC, not the module's seabed location, and Microsoft describes a completed research deployment. No data center at the imported address was confirmed, so nothing is published."
     },
     {
       "facility_id": "dc-94b2a635daeeeb5271647b957804a0cf",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "The imported city 800-935-6966 is a telephone number. The record supplies only Slough and SL1 4PF; Iron Mountain now has LON-1, LON-2 and LON-3, and no official page read tied SL1 4PF to any of them. LON-1 is the probable match, but the address check failed, so LON-1 figures are retained only as unpublished conflicting values. The operator's own LON-1 documents also disagree on size, power and halls."
     },
     {
       "facility_id": "dc-94d4658878b191da2fb6c454158bd2fd",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-9e67b76829a6a871a8f82ed28805ac93",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-9f6081850f320c033e6d8657b0497790",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
-    },
-    {
-      "facility_id": "dc-b3149d2c7585ebaccf923a592480770a",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
-    },
-    {
-      "facility_id": "dc-b709ed7e96d05e17c7c98d922057108d",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-b7d252a5615e9374b505e1782bd8ecf2",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-b964b4974e02dc152d8ff36b74e6d903",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-cc4e9c89f239f277a511e55ae27bfd3c",
-      "status": "pending",
-      "review_note": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
-    },
-    {
-      "facility_id": "dc-d4bce1f12f11cf53ff8b9153089e510e",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-d4f7aad53a0876f198cee0cdaba8a60e",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-f6a9ac8fd5a9a30d978401c54704c837",
-      "status": "pending",
-      "review_note": null
-    },
-    {
-      "facility_id": "dc-fa52d43d7922e496c7f321aabc5a21d0",
-      "status": "pending",
-      "review_note": null
+      "status": "reviewed",
+      "review_note": "Digital Realty's Redhill campus is real and was sold to Castleforge/Galaxy (announced January 2025), but no operator document uses Foxboro Road or RH1 1TD. The likely counterpart is LGW11, Unit 2 Foxboro Park; number alone was not treated as an address match. No campus or Unit 3 figures were assigned. Galaxy's 12,300 m² and the sale notice's 11,800 m² are campus totals that also disagree."
     },
     {
       "facility_id": "dc-38e1d9f819c32dac7a47e6eca7e32bf0",

@@ -1,0 +1,214 @@
+{
+  "facilityId": "dc-5b2c94c9344a65d841fdcf28f6a3bcff",
+  "status": "reviewed",
+  "reviewNote": "Bonnington House / 47 Millharbour is now Cloud House West. Specifications are limited to Cloud House West; the LHR19 page's 9,300 m² and 12,900 m² figures cover Cloud House as well and were not copied. Probable duplicate of queue record dc-282270f846f94fa463a100d7d868075c; both retain their IDs. Size differs between the 2019 page (1,771 m²) and the data sheet (1,622 m²), so it is held as conflicting.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "The operator's archived page titled Cloud House West uses the URL 47-millharbour and calls the building Bonnington House, 47 Millharbour. Same building as dc-282270f846f94fa463a100d7d868075c. The LHR19 data sheet's contact address is 1 Muirfield Crescent (Cloud House)."
+  },
+  "website": {
+    "url": "https://www.digitalrealty.com/data-centers/emea/london/lhr19",
+    "label": "Digital Realty LHR19 website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Bonnington House",
+    "Cloud House West",
+    "Digital Realty LHR19"
+  ],
+  "sources": [
+    {
+      "id": "sheet",
+      "url": "https://go2.digitalrealty.com/rs/087-YZJ-646/images/DS_Digital_Realty_2306_LHR19_Cloud_House_West_data_sheet.pdf",
+      "title": "Digital Realty LHR19 Cloud House and Cloud House West — data sheet",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "archive",
+      "url": "https://web.archive.org/web/20190722100341/https://www.digitalrealty.com/data-centers/london/cloud-house-west-47-millharbour",
+      "title": "Digital Realty Cloud House West, 47 Millharbour — page archived 22 July 2019",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "operator",
+      "url": "https://www.digitalrealty.com/data-centers/emea/london/lhr19",
+      "title": "Digital Realty LHR19 — facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "divest",
+      "url": "https://investor.equinix.com/news-events/press-releases/detail/367/equinix-agrees-to-divest-eight-european-assets-to-digital",
+      "title": "Equinix — agreement to divest eight European assets to Digital Realty",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2016-05-16"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Bonnington House at 47 Millharbour is now Cloud House West, part of Digital Realty's LHR19 Docklands site.",
+      "sourceIds": [
+        "sheet",
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Ownership history",
+      "value": "A former TelecityGroup facility that Equinix agreed in May 2016 to divest to Digital Realty.",
+      "sourceIds": [
+        "divest"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published location",
+      "value": "Bonnington House, 47 Millharbour, London (Cloud House West)",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "location",
+      "category": "Location",
+      "label": "Scope",
+      "value": "Building-level facts describe Cloud House West only, not the adjacent Cloud House.",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building structure",
+      "value": "Five storeys (2019 operator page)",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Customer space (2019)",
+      "value": "19,062 sq ft over five floors",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building size",
+      "value": "1,622 m² on the data sheet; 1,771 m² on the 2019 page",
+      "sourceIds": [
+        "sheet",
+        "archive"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "sheet",
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Power",
+      "label": "Utility supply",
+      "value": "Two diverse incoming utility supplies",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Power",
+      "label": "Generator redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical power capacity (2019)",
+      "value": "2,000 kW utility; 720 kW UPS",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-12",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Chillers; N+1",
+      "sourceIds": [
+        "sheet",
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-13",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire suppression",
+      "value": "FM200 gas",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-14",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "24/7 on-site security, anti-tailgate system, card readers and biometric readers",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    }
+  ]
+}

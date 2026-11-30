@@ -1,0 +1,154 @@
+{
+  "facilityId": "dc-b964b4974e02dc152d8ff36b74e6d903",
+  "status": "reviewed",
+  "reviewNote": "The only Digital Realty Watford site found is the Chess Building, 9–17 Caxton Way, WD18 8UA. Imported street, postcode, name and operator agree; the imported number 8 does not and is recorded as a discrepancy. Specifications come from a 2019 Digital Realty page and are dated. Current owner CapitaLand Ascendas REIT reports 24,996 m² gross floor area and 8,412 m² net lettable area, which are distinct from the 7,432 m² in 2019. Tier III is the owner's description, not a checked certification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Operator's archived page titles the site Digital Watford, The Chess Building, 9–17 Caxton Way. Owner page gives 9–17 Caxton Way, Watford WD18 8UA. The imported 'Caxton Way 8' shares street and postcode; the building number differs."
+  },
+  "website": null,
+  "aliases": [
+    "The Chess Building",
+    "Digital Watford"
+  ],
+  "sources": [
+    {
+      "id": "archive",
+      "url": "https://web.archive.org/web/20190724071636/https://www.digitalrealty.com/data-centers/london/the-chess-building-watford-united-kingdom",
+      "title": "Digital Realty The Chess Building, Watford — page archived 24 July 2019",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "owner",
+      "url": "https://www.capitaland-ascendasreit.com/en/our-portfolio/united-kingdom---europe/data-centres/the-chess-building.html",
+      "title": "CapitaLand Ascendas REIT — The Chess Building",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "tenk",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000129799617000020/dlr12311610k.htm",
+      "title": "Digital Realty Trust — Form 10-K for 2016 (property table)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "The Chess Building in Watford was operated by Digital Realty and is now owned by CapitaLand Ascendas REIT.",
+      "sourceIds": [
+        "archive",
+        "owner"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Ownership history",
+      "value": "Acquired by Digital Realty in July 2012; CapitaLand Ascendas REIT lists its acquisition date as 17 August 2023.",
+      "sourceIds": [
+        "tenk",
+        "owner"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Published address",
+      "value": "The Chess Building, 9–17 Caxton Way, Watford WD18 8UA",
+      "sourceIds": [
+        "owner",
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Gross floor area (owner)",
+      "value": "24,996 m²",
+      "sourceIds": [
+        "owner"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Net lettable area (owner)",
+      "value": "8,412 m²",
+      "sourceIds": [
+        "owner"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical power capacity (2019)",
+      "value": "30,948 kW utility; 12,310 kW UPS; 60,000 kW generators",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical UPS redundancy (2019)",
+      "value": "2N",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Historical cooling redundancy (2019)",
+      "value": "N+1",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Security",
+      "label": "Historical security (2019)",
+      "value": "Biometric and card dual authentication; CCTV with 93-day on-site retention",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Tier statement",
+      "value": "Owner describes a Tier III colocation facility; independent certification was not confirmed",
+      "sourceIds": [
+        "owner"
+      ],
+      "status": "verified"
+    }
+  ]
+}

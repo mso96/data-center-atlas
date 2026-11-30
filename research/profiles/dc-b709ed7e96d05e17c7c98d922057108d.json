@@ -1,0 +1,168 @@
+{
+  "facilityId": "dc-b709ed7e96d05e17c7c98d922057108d",
+  "status": "reviewed",
+  "reviewNote": "Digital Realty's 2017 page identifies Manchester Technopark as Reynolds House; Lunar Digital's own contact page places Reynolds House at 4 Archway. The operator's 2017 postcode M15 6SX and Lunar's M15 5RL both differ from imported M15 5RN. Lunar 1 values describe its colocation operation; Volta announced buying Lunar's Manchester sites and now lists MAN1-3 without a building mapping, so Lunar figures are dated to its page. Digital Realty's present ownership was not checked.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Manchester Technopark = Reynolds House (Digital Realty, 2017). Reynolds House = 4 Archway, Manchester (Lunar Digital). Name, historical operator, building and street number match; postcodes vary between sources."
+  },
+  "website": null,
+  "aliases": [
+    "Reynolds House",
+    "Lunar 1"
+  ],
+  "sources": [
+    {
+      "id": "archive",
+      "url": "https://web.archive.org/web/20170304200206/https://www.digitalrealty.com/data-centers/manchester/",
+      "title": "Digital Realty Manchester — page archived 4 March 2017",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "lunar",
+      "url": "https://www.lunardigital.co.uk/data-centres/lunar-1",
+      "title": "Lunar Digital — Lunar 1 facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "contact",
+      "url": "https://www.lunardigital.co.uk/contact-us",
+      "title": "Lunar Digital — contact address",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "volta",
+      "url": "https://voltadatacentres.com/",
+      "title": "Volta Data Centres — Manchester acquisition notice",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "tenk",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000129799617000020/dlr12311610k.htm",
+      "title": "Digital Realty Trust — Form 10-K for 2016 (property table)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Manchester Technopark is Reynolds House, a data center built in 2001 and held by Digital Realty from 2008.",
+      "sourceIds": [
+        "archive",
+        "tenk"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Operator change",
+      "value": "Lunar Digital operated Manchester data centers at Reynolds House; Volta states it has acquired Lunar's Manchester sites, now Volta-MAN1-3.",
+      "sourceIds": [
+        "contact",
+        "volta"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Published address",
+      "value": "Reynolds House, 4 Archway, Manchester (postcode varies between sources)",
+      "sourceIds": [
+        "contact",
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building size (2017)",
+      "value": "38,016 sq ft",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Utility power capacity (2017)",
+      "value": "4 MVA",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Floor loading (2017)",
+      "value": "12 kN/m²",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Lunar 1 space (Lunar Digital page)",
+      "value": "2,684 m² gross; 2,142 m² net customer space; two data halls",
+      "sourceIds": [
+        "lunar"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "Lunar 1 power (Lunar Digital page)",
+      "value": "2 MVA incoming feed; 2(N+1) UPS; N+1 generators with 168 hours' fuel at full load",
+      "sourceIds": [
+        "lunar"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Lunar 1 cooling (Lunar Digital page)",
+      "value": "N+1 DX CRAC units and in-row cooling; target PUE 1.3 (a design target)",
+      "sourceIds": [
+        "lunar"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "Lunar 1 connectivity (Lunar Digital page)",
+      "value": "More than 20 on-net carriers via diverse meet-me rooms",
+      "sourceIds": [
+        "lunar"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "facilityId": "dc-d4f7aad53a0876f198cee0cdaba8a60e",
+  "status": "reviewed",
+  "reviewNote": "CyrusOne's archived Woking specification sheet matches Kestrel Way, GU21 3BA. It describes 10,000 sq ft inside a 200,000 sq ft host building; 94 MW, the 12-acre campus and 132 kVA feeds (apparently 132 kV in the 2013 sheet) are host-campus scale and not CyrusOne capacity. Feed voltage conflicts. CyrusOne's current list shows LON1–LON6 but no Woking page, so values are historical. An uptime SLA is excluded.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Spec sheet: CyrusOne Data Center, Goldsworth Park Trading Estate, Kestrel Way, Woking GU21 3BA. The host building is Digital Realty LGW14, Unit 21 Goldsworth Park, same postcode."
+  },
+  "website": null,
+  "aliases": [
+    "CyrusOne London (Woking)"
+  ],
+  "sources": [
+    {
+      "id": "archive",
+      "url": "https://web.archive.org/web/20211022031552id_/https://cyrusone.com/app/uploads/2020/08/Woking-Spec-Sheet.pdf",
+      "title": "CyrusOne Woking — specification sheet archived 22 October 2021",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "sheet13",
+      "url": "https://web.archive.org/web/20130531233649id_/http://www.cyrusone.com/_content/specs/cyrusone_london.pdf",
+      "title": "CyrusOne London — specification sheet archived 31 May 2013",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "list",
+      "url": "https://www.cyrusone.com/data-centers",
+      "title": "CyrusOne — current data center list",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "host",
+      "url": "https://www.digitalrealty.com/data-centers/emea/london/lgw14",
+      "title": "Digital Realty LGW14 — host building page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "CyrusOne Woking was a carrier-neutral suite of about 10,000 sq ft inside a larger data center on Goldsworth Park Trading Estate.",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Opening and listing",
+      "value": "Open since 2011 according to the operator; no Woking site appears on CyrusOne's current list.",
+      "sourceIds": [
+        "archive",
+        "list"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address (archived)",
+      "value": "Goldsworth Park Trading Estate, Kestrel Way, Woking GU21 3BA",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "location",
+      "category": "Location",
+      "label": "Host building",
+      "value": "Shares its postcode with Digital Realty LGW14, Unit 21 Goldsworth Park Trading Estate; host specifications were not assigned to CyrusOne.",
+      "sourceIds": [
+        "archive",
+        "host"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "CyrusOne raised floor (archived)",
+      "value": "10,000 sq ft within a 200,000 sq ft data center",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power density (archived)",
+      "value": "Up to 150 W per sq ft",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "Redundancy options (archived)",
+      "value": "N, N+1 and 2N",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "Host campus power (archived)",
+      "value": "94 MW at host-campus scale, not CyrusOne's allocation",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Power",
+      "label": "Incoming feed rating",
+      "value": "Two feeds described as 132 kVA in the later sheet and 132 KVA in the 2013 sheet; units appear wrong",
+      "sourceIds": [
+        "archive",
+        "sheet13"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling (archived)",
+      "value": "Airedale chillers and 500-ton Trane chillers; 750 mm raised floor",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire protection (archived)",
+      "value": "VESDA, pre-action system and Novec gas",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-12",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security (archived)",
+      "value": "24/7 guards, man traps, biometric and key-card access, four-metre fence",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-13",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "Carriers (archived)",
+      "value": "Carrier neutral; AboveNet, AT&T, BT, Colt, EasyNet, Virgin and Verizon listed",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    }
+  ]
+}

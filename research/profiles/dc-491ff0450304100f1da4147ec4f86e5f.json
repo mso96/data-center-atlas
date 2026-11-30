@@ -1,14 +1,209 @@
 {
   "facilityId": "dc-491ff0450304100f1da4147ec4f86e5f",
-  "status": "pending",
-  "reviewNote": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved.",
+  "status": "reviewed",
+  "reviewNote": "Individually checked on the official MA4 page. Name Manchester 4, operator, Unit 4 Synergy House and Manchester Science Park match. The imported postcode M15 6SZ differs from the operator's M15 6SY. Colocation area is not relabelled as building area; kVA is not converted to kW; global uptime and certification marketing is excluded.",
   "identity": {
-    "nameMatched": false,
-    "operatorMatched": false,
-    "addressMatched": false,
-    "notes": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name Manchester 4, operator, Unit 4 Synergy House and Manchester Science Park match. The imported postcode M15 6SZ differs from the operator's M15 6SY."
   },
-  "aliases": [],
-  "sources": [],
-  "facts": []
+  "website": {
+    "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma4",
+    "label": "Equinix facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Equinix MA4"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma4",
+      "title": "Equinix MA4 — official facility specifications",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Equinix MA4 is a colocation and interconnection facility in Manchester. The operator page lists 1,203 m2 (12,949 ft2) of colocation space, which is not the total building area.",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "Unit 4 Synergy House, Manchester Science Park, Manchester M15 6SY, United Kingdom",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Colocation space",
+      "value": "1,203 m2 (12,949 ft2)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building description",
+      "value": "3-Storey, Steel Frame with Brick walls",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Floor load capacity",
+      "value": "Raised: 251 psf (12 kN/m2)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Minimum cabinet density",
+      "value": "3kVA",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power distribution",
+      "value": "230v / 400v",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Power",
+      "label": "Generator redundancy",
+      "value": "N",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Power",
+      "label": "Generator autonomy",
+      "value": "30 Hours or more (at full load)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-12",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire suppression",
+      "value": "FM200",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-13",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire detection",
+      "value": "Aspirated (HSSD/VESDA) & Non-Aspirated (duct/ceiling mount)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-14",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "On site Security backed up by site Ops team, Proximity Card",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-15",
+      "section": "overview",
+      "category": "Services",
+      "label": "Colocation services",
+      "value": "Private Cage, Equinix Flex Space, Antenna, Smart Hands®, Equinix Smart Build",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-16",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "Interconnection services",
+      "value": "Equinix Internet Exchange, Equinix Internet Access, Metro Connect, Cross Connects, Fiber Connect",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
 }

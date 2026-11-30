@@ -1,0 +1,175 @@
+{
+  "facilityId": "dc-299617f770276f66f5992e66471c41c6",
+  "status": "reviewed",
+  "reviewNote": "Phoenix House is tied to 1 Coronation Road, Cressex Business Park, HP12 3TA by Tata Communications' published office list, and that address matches Digital Realty's Cressex facility and CapitaLand's owner page. Digital Realty's archived page prints postcode HP12 3SU; the owner page and imported record use HP12 3TA. The owner describes a single-storey unit plus two-storey office; the 2019 page says two storeys, held as conflicting. Present operations are the owner's, so 2019 values are labelled historical.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Digital Realty archived page: Cressex Business Park, 1 Coronation Road, High Wycombe. Owner: same street number, HP12 3TA. Tata Communications lists Phoenix House, 1 Coronation Road, HP12 3TA."
+  },
+  "website": null,
+  "aliases": [
+    "Cressex 1",
+    "Cressex Business Park",
+    "Phoenix House"
+  ],
+  "sources": [
+    {
+      "id": "archive",
+      "url": "https://web.archive.org/web/20190724064344/https://www.digitalrealty.com/data-centers/london/cressex-business-pk-coronation-rd-buckinghamshire",
+      "title": "Digital Realty Cressex Business Park — page archived 24 July 2019",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "owner",
+      "url": "https://www.capitaland-ascendasreit.com/en/our-portfolio/united-kingdom---europe/data-centres/cressex-businesspark.html",
+      "title": "CapitaLand Ascendas REIT — Cressex Business Park",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "tenant",
+      "url": "https://www.crest-approved.org/wp-content/uploads/2023/05/Tata-Consultancy-Additional-Offices.pdf",
+      "title": "Tata Communications — additional office addresses (CREST-hosted)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "tenk",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000129799617000020/dlr12311610k.htm",
+      "title": "Digital Realty Trust — Form 10-K for 2016 (property table)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Phoenix House at Cressex Business Park was a Digital Realty data center and is now owned by CapitaLand Ascendas REIT.",
+      "sourceIds": [
+        "archive",
+        "owner",
+        "tenant"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Ownership history",
+      "value": "Digital Realty recorded Cressex 1 as acquired in December 2007; CapitaLand Ascendas REIT lists 17 March 2021 as its acquisition date.",
+      "sourceIds": [
+        "tenk",
+        "owner"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Published address",
+      "value": "Phoenix House, 1 Coronation Road, Cressex Business Park, High Wycombe HP12 3TA",
+      "sourceIds": [
+        "owner",
+        "tenant"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Gross floor area (owner)",
+      "value": "4,921 m²",
+      "sourceIds": [
+        "owner"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Net lettable area (owner)",
+      "value": "1,953 m²",
+      "sourceIds": [
+        "owner"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Storeys",
+      "value": "Single-storey unit and two-storey office (owner); two storeys (2019 operator page)",
+      "sourceIds": [
+        "owner",
+        "archive"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical power capacity (2019)",
+      "value": "4,800 kW utility; 2 × 1,440 kW UPS; 9,000 kW generators",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical UPS redundancy (2019)",
+      "value": "2N",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Historical cooling redundancy (2019)",
+      "value": "N+1",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Security",
+      "label": "Historical security (2019)",
+      "value": "Biometric and card dual authentication; CCTV with 93-day on-site retention",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Historical compliance (2019)",
+      "value": "ISO 50001 listed",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    }
+  ]
+}

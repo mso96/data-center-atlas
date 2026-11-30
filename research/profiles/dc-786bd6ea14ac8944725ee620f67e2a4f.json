@@ -1,0 +1,50 @@
+{
+  "facilityId": "dc-786bd6ea14ac8944725ee620f67e2a4f",
+  "status": "reviewed",
+  "reviewNote": "Microsoft's Project Natick Northern Isles module operated on the seabed at EMEC's Billia Croo site from 2018 and was retrieved in 2020. Imported Back Rd KW16 3AW is the Stromness office address printed by EMEC, not the module's seabed location, and Microsoft describes a completed research deployment. No data center at the imported address was confirmed, so nothing is published.",
+  "identity": {
+    "nameMatched": false,
+    "operatorMatched": true,
+    "addressMatched": false,
+    "notes": "Microsoft operated Natick near Orkney, but Back Road KW16 3AW is the EMEC office (ORIC, Stromness). Address does not match the deployment."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "microsoft",
+      "url": "https://news.microsoft.com/source/features/sustainability/project-natick-underwater-datacenter/",
+      "title": "Microsoft — Project Natick results",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "research",
+      "url": "https://www.microsoft.com/en-us/research/project/natick/",
+      "title": "Microsoft Research — Project Natick",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "emec",
+      "url": "https://www.emec.org.uk/about-us/research-development-innovation-clients/naval-group/",
+      "title": "EMEC — Naval Group and Project Natick",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "location",
+      "category": "Location",
+      "label": "Location",
+      "value": "Seabed module at Billia Croo versus imported Back Rd office address",
+      "sourceIds": [
+        "emec",
+        "microsoft"
+      ],
+      "status": "conflicting"
+    }
+  ]
+}

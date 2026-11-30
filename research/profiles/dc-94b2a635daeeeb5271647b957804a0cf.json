@@ -1,0 +1,62 @@
+{
+  "facilityId": "dc-94b2a635daeeeb5271647b957804a0cf",
+  "status": "reviewed",
+  "reviewNote": "The imported city 800-935-6966 is a telephone number. The record supplies only Slough and SL1 4PF; Iron Mountain now has LON-1, LON-2 and LON-3, and no official page read tied SL1 4PF to any of them. LON-1 is the probable match, but the address check failed, so LON-1 figures are retained only as unpublished conflicting values. The operator's own LON-1 documents also disagree on size, power and halls.",
+  "identity": {
+    "nameMatched": false,
+    "operatorMatched": true,
+    "addressMatched": false,
+    "notes": "Operator confirmed in Slough. Name London is generic, no street is imported, and postcode SL1 4PF could not be matched on official pages. Telephone-number city is bad imported data."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "lon1",
+      "url": "https://www.ironmountain.com/data-centers/locations/emea/london/lon-1",
+      "title": "Iron Mountain — LON-1 facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "guide",
+      "url": "https://resources.ironmountain.com/solution-guides/d/data-centers-london-lon-1",
+      "title": "Iron Mountain — London LON-1 solution guide",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2026-06-12"
+    },
+    {
+      "id": "campus",
+      "url": "https://datacenter.ironmountain.com/london-data-centers-information-contact",
+      "title": "Iron Mountain — London campus availability",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "LON-1 size and halls",
+      "value": "10,400 m² and four halls on the facility page; 17,000 m² and six halls in the guide",
+      "sourceIds": [
+        "lon1",
+        "guide"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "LON-1 power",
+      "value": "8.75 MW on the facility page; 8.7 MW in the guide",
+      "sourceIds": [
+        "lon1",
+        "guide"
+      ],
+      "status": "conflicting"
+    }
+  ]
+}

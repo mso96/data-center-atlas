@@ -1,0 +1,184 @@
+{
+  "facilityId": "dc-d4bce1f12f11cf53ff8b9153089e510e",
+  "status": "reviewed",
+  "reviewNote": "Interxion London 3 is LON3, Block D at 11 Hanbury Street. The imported record shares one address across three blocks. UPS redundancy differs (2N page, N+1 shared data sheet) and floor area differs, so both are unpublished. 195+ networks is a metro figure.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "LON3 at 11 Hanbury Street (Block D), E1 6QR matches the imported address. Interxion combined with Digital Realty in March 2020."
+  },
+  "website": {
+    "url": "https://www.digitalrealty.com/data-centers/emea/london/lon3",
+    "label": "Digital Realty facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Digital Realty LON3",
+    "Interxion LON3"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.digitalrealty.com/data-centers/emea/london/lon3",
+      "title": "Digital Realty LON3 — facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "sheet",
+      "url": "https://go2.digitalrealty.com/rs/087-YZJ-646/images/DS_Digital_Realty_2306_LON1-3_Hanbury_St_data_sheet.pdf",
+      "title": "Digital Realty LON1–LON3 Hanbury Street — data sheet",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "merger",
+      "url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-completes-combination-interxion",
+      "title": "Digital Realty — completion of combination with InterXion",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2020-03-13"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "LON3, formerly Interxion London 3, occupies Block D of the Hanbury Street colocation site in central London.",
+      "sourceIds": [
+        "operator",
+        "merger"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "11 Hanbury Street (Block D), London E1 6QR",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Floor area",
+      "value": "4,700 m² total building on the LON3 page; 1,820 m² on the data sheet",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS redundancy",
+      "value": "2N on the facility page; N+1 on the LON1–LON3 data sheet",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Site utility supply",
+      "value": "Three main utility feeds (LON1–LON3 combined)",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Site backup generation",
+      "value": "Twelve diesel generators, N+1, with 36 hours' storage (LON1–LON3 combined)",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1; free-cooling chillers and N+1 CRAH units",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire protection (LON1–LON3)",
+      "value": "VESDA; FM200 and Argon / Argonite / IG55 gas suppression",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security (LON1–LON3)",
+      "value": "24/7 on-site security, anti-tailgate system, card and biometric readers, CCTV with 90-day recording",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "London metro connectivity",
+      "value": "195+ networks in the operator's London metro, including LINX and LONAP",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Listed standards",
+      "value": "SOC 2, SOC 3, PCI DSS, ISO 9001, 14001, 22301, 27001 and 50001 (operator facility page)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-12",
+      "section": "specs",
+      "category": "Power",
+      "label": "High-density availability",
+      "value": "Up to 15 kW per rack in LON3",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "facilityId": "dc-4765091354165f2b4d5f2fdf7a67e116",
+  "status": "reviewed",
+  "reviewNote": "The record's name and address point to different NTT buildings. NTT places Slough 2 at 670 Ajax Avenue (1.8 MW) and Slough 3 at 665 Ajax Avenue (2.7 MW). Neither building's specifications were published; the contradiction needs a dataset correction.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": false,
+    "notes": "Name Slough 2 and operator match; imported 665 Ajax Ave is NTT's official Slough 3 address, not Slough 2."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "s2",
+      "url": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/slough-2-data-center",
+      "title": "NTT DATA — Slough 2 Data Center",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "s3",
+      "url": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/slough-3-data-center",
+      "title": "NTT DATA — Slough 3 Data Center",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "sheet",
+      "url": "https://dam.nttdata.com/api/public/content/GDC_FactSheet_Slough2_EN?v=ed9f9139",
+      "title": "NTT — Slough 2 fact sheet",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "location",
+      "category": "Location",
+      "label": "Address",
+      "value": "Slough 2 is at 670 Ajax Avenue; imported 665 Ajax Avenue is Slough 3",
+      "sourceIds": [
+        "s2",
+        "s3",
+        "sheet"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Critical IT load",
+      "value": "1.8 MW if Slough 2; 2.7 MW if Slough 3",
+      "sourceIds": [
+        "s2",
+        "sheet",
+        "s3"
+      ],
+      "status": "conflicting"
+    }
+  ]
+}

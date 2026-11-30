@@ -1,0 +1,205 @@
+{
+  "facilityId": "dc-f6a9ac8fd5a9a30d978401c54704c837",
+  "status": "reviewed",
+  "reviewNote": "LHR20 Sovereign House matches 227 Marsh Wall, E14 9SD and operator. Building size conflicts (6,050 m² page, 8,865 m² data sheet, 6,223 m² in 2019) and is unpublished.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Current LHR20 page, data sheet and archived page all give Sovereign House, 227 Marsh Wall, London E14 9SD."
+  },
+  "website": {
+    "url": "https://www.digitalrealty.com/data-centers/emea/london/lhr20",
+    "label": "Digital Realty facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Digital Realty LHR20",
+    "Sovereign House"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.digitalrealty.com/data-centers/emea/london/lhr20",
+      "title": "Digital Realty LHR20 — facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "sheet",
+      "url": "https://go2.digitalrealty.com/rs/087-YZJ-646/images/DS_Digital_Realty_2306_LHR20-21_Sovereign_House_data_sheet.pdf",
+      "title": "Digital Realty LHR20 Sovereign House — data sheet",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "archive",
+      "url": "https://web.archive.org/web/20190717231631/https://www.digitalrealty.com/data-centers/london/sovereign-house-227-marsh-wall-london",
+      "title": "Digital Realty Sovereign House — page archived 17 July 2019",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "divest",
+      "url": "https://investor.equinix.com/news-events/press-releases/detail/367/equinix-agrees-to-divest-eight-european-assets-to-digital",
+      "title": "Equinix — agreement to divest eight European assets to Digital Realty",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2016-05-16"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Sovereign House (LHR20) is a carrier-neutral Digital Realty colocation building in London Docklands.",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Ownership history",
+      "value": "A former TelecityGroup facility that Equinix agreed in May 2016 to divest to Digital Realty.",
+      "sourceIds": [
+        "divest"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "Sovereign House, 227 Marsh Wall, London E14 9SD",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Customer space",
+      "value": "53,862 sq ft over six floors",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building size",
+      "value": "6,050 m² on the facility page; 8,865 m² on the data sheet; 6,223 m² on the 2019 page",
+      "sourceIds": [
+        "operator",
+        "sheet",
+        "archive"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS redundancy",
+      "value": "N+1; N+2 available on the fifth floor",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "Utility supply",
+      "value": "Two main utility suppliers",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical power capacity (2019)",
+      "value": "8 MW utility; 2,800 kW UPS",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Chilled water, N+1; eight chillers for ground to fourth floors and four for the fifth",
+      "sourceIds": [
+        "sheet",
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire protection",
+      "value": "VESDA and point detection; water mist suppression",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "Iris-scan biometrics, proximity cards, 24/7 security and CCTV with 90-day recording",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-12",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "Cloud connections",
+      "value": "AWS Direct Connect, Oracle FastConnect and IBM Direct Link",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-13",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Listed standards",
+      "value": "SOC 2, SOC 3, PCI DSS, ISO 9001, 14001, 27001, 45001 and 50001 (operator facility page)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
+}

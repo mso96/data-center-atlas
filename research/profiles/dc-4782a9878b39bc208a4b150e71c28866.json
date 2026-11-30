@@ -1,14 +1,187 @@
 {
   "facilityId": "dc-4782a9878b39bc208a4b150e71c28866",
-  "status": "pending",
-  "reviewNote": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved.",
+  "status": "reviewed",
+  "reviewNote": "Individually checked on the official LD6 page. Name London 6, operator and 352 Buckingham Avenue SL1 4PF match exactly. The generator-redundancy field reads N/A and is omitted. Colocation area is not relabelled as building area; kVA is not converted to kW; global uptime and certification marketing is excluded.",
   "identity": {
-    "nameMatched": false,
-    "operatorMatched": false,
-    "addressMatched": false,
-    "notes": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name London 6, operator and 352 Buckingham Avenue SL1 4PF match exactly. The generator-redundancy field reads N/A and is omitted."
   },
-  "aliases": [],
-  "sources": [],
-  "facts": []
+  "website": {
+    "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld6",
+    "label": "Equinix facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Equinix LD6"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld6",
+      "title": "Equinix LD6 — official facility specifications",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Equinix LD6 is a colocation and interconnection facility in Slough. The operator page lists 12,000 m2 (129,167 ft2) of colocation space, which is not the total building area.",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "352 Buckingham Avenue, Slough Trading Estate, Slough SL1 4PF, United Kingdom",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Colocation space",
+      "value": "12,000 m2 (129,167 ft2)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building description",
+      "value": "4-Storey, Purpose Built Data Centre, Steel frame with in-situ concrete slabs",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Minimum cabinet density",
+      "value": "5kVA",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power distribution",
+      "value": "230v / 400v",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS redundancy",
+      "value": "N+2",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "Generator autonomy",
+      "value": "30 Hours or more (at full load)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire suppression",
+      "value": "Fogging (Mist)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire detection",
+      "value": "Aspirated (HSSD/VESDA) & Non-Aspirated (duct/ceiling mount)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-12",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "On-site security guarding, Biometrics, Proximity Card, 24/7 Surveillance Video Recording",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-13",
+      "section": "overview",
+      "category": "Services",
+      "label": "Colocation services",
+      "value": "Private Cage, Equinix Flex Space, Antenna, Smart Hands®, Equinix Smart Build",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-14",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "Interconnection services",
+      "value": "Equinix Internet Exchange, Equinix Internet Access, Metro Connect, Cross Connects, Campus Cross Connects",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
 }

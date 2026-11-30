@@ -1,14 +1,187 @@
 {
   "facilityId": "dc-54cc6fd7b5cdf63ba9bb67eac68d461b",
-  "status": "pending",
-  "reviewNote": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved.",
+  "status": "reviewed",
+  "reviewNote": "Individually checked on the official MA1 page. Name Manchester 1, operator and Unit 3 Williams House match. The imported postcode M2 5HD is not supported; the operator gives Manchester Science Park, M15 6SE and describes the official address as Lloyd Street North. Colocation area is not relabelled as building area; kVA is not converted to kW; global uptime and certification marketing is excluded.",
   "identity": {
-    "nameMatched": false,
-    "operatorMatched": false,
-    "addressMatched": false,
-    "notes": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name Manchester 1, operator and Unit 3 Williams House match. The imported postcode M2 5HD is not supported; the operator gives Manchester Science Park, M15 6SE and describes the official address as Lloyd Street North."
   },
-  "aliases": [],
-  "sources": [],
-  "facts": []
+  "website": {
+    "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma1",
+    "label": "Equinix facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Equinix MA1"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma1",
+      "title": "Equinix MA1 — official facility specifications",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Equinix MA1 is a colocation and interconnection facility in Manchester. The operator page lists 1,669 m2 (17,965 ft2) of colocation space, which is not the total building area.",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "Unit 3 Williams House, Manchester Science Park, Manchester M15 6SE, United Kingdom",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Colocation space",
+      "value": "1,669 m2 (17,965 ft2)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building description",
+      "value": "2-Storey, Steel Frame Brick Walls",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Floor load capacity",
+      "value": "Raised: 251 psf (12 kN/m2)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Minimum cabinet density",
+      "value": "3kVA",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power distribution",
+      "value": "230v / 400v",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Power",
+      "label": "Generator redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Power",
+      "label": "Generator autonomy",
+      "value": "30 Hours or more (at full load)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-12",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "On site Security backed up by site Ops team, Proximity Card",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-13",
+      "section": "overview",
+      "category": "Services",
+      "label": "Colocation services",
+      "value": "Private Cage, Equinix Flex Space, Antenna, Smart Hands®, Equinix Smart Build",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-14",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "Interconnection services",
+      "value": "Equinix Internet Exchange, Equinix Internet Access, Metro Connect, Cross Connects, Fiber Connect",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
 }

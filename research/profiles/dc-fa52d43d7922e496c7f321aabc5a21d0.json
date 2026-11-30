@@ -1,0 +1,150 @@
+{
+  "facilityId": "dc-fa52d43d7922e496c7f321aabc5a21d0",
+  "status": "reviewed",
+  "reviewNote": "215 Marsh Wall matches the archived Digital Realty page for Sovereign North (Meridian Gate / Memaco House). It is absent from the operator's current London list, so all technical values are labelled 2019 and present status is not asserted. The 2019 floor-loading entry lacks a valid unit and is omitted.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Archived page: Sovereign North, London E14 9FJ, with Memaco House, 215 Marsh Wall named in its brochure link."
+  },
+  "website": null,
+  "aliases": [
+    "Sovereign North",
+    "Meridian Gate",
+    "Memaco House"
+  ],
+  "sources": [
+    {
+      "id": "archive",
+      "url": "https://web.archive.org/web/20190722100357/https://www.digitalrealty.com/data-centers/london/sovereign-north-215-marsh-wall",
+      "title": "Digital Realty Sovereign North, 215 Marsh Wall — page archived 22 July 2019",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "tenk",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000129799617000020/dlr12311610k.htm",
+      "title": "Digital Realty Trust — Form 10-K for 2016 (property table)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "divest",
+      "url": "https://investor.equinix.com/news-events/press-releases/detail/367/equinix-agrees-to-divest-eight-european-assets-to-digital",
+      "title": "Equinix — agreement to divest eight European assets to Digital Realty",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2016-05-16"
+    },
+    {
+      "id": "metro",
+      "url": "https://www.digitalrealty.com/data-centers/emea/london",
+      "title": "Digital Realty — current London data centers",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Sovereign North, also named Meridian Gate and Memaco House, was a Digital Realty Docklands facility. It is absent from the operator's current London list.",
+      "sourceIds": [
+        "archive",
+        "metro"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Ownership history",
+      "value": "Meridian Gate was a TelecityGroup facility that Equinix agreed in May 2016 to divest; Digital Realty recorded it as acquired in July 2016.",
+      "sourceIds": [
+        "divest",
+        "tenk"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Historical operator address (2019)",
+      "value": "Memaco House, 215 Marsh Wall, London E14 9FJ",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Historical building size (2019)",
+      "value": "2,356 m²; four or more storeys",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Historical customer space (2019)",
+      "value": "17,545 sq ft over four floors",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical power capacity (2019)",
+      "value": "4,800 kW utility; 1,400 kW UPS",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical UPS redundancy (2019)",
+      "value": "N+1",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Historical cooling redundancy (2019)",
+      "value": "N+1",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Security",
+      "label": "Historical access control (2019)",
+      "value": "Proximity access card",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    }
+  ]
+}

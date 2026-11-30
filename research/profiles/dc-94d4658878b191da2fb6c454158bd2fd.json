@@ -1,0 +1,68 @@
+{
+  "facilityId": "dc-94d4658878b191da2fb6c454158bd2fd",
+  "status": "reviewed",
+  "reviewNote": "Digital Realty's Redhill campus is real and was sold to Castleforge/Galaxy (announced January 2025), but no operator document uses Foxboro Road or RH1 1TD. The likely counterpart is LGW11, Unit 2 Foxboro Park; number alone was not treated as an address match. No campus or Unit 3 figures were assigned. Galaxy's 12,300 m² and the sale notice's 11,800 m² are campus totals that also disagree.",
+  "identity": {
+    "nameMatched": false,
+    "operatorMatched": true,
+    "addressMatched": false,
+    "notes": "Operator confirmed on the campus; building not confirmed. Operator addresses are 1, 2 and 3 St Anne's Boulevard (10-K) and Unit 2 / Unit 3 Foxboro Park, RH1 1AX."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "lgw11",
+      "url": "https://web.archive.org/web/20240414050136/https://www.digitalrealty.com/data-centers/emea/london/lgw11",
+      "title": "Digital Realty LGW11 — page archived 14 April 2024",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "tenk",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000129799617000020/dlr12311610k.htm",
+      "title": "Digital Realty Trust — Form 10-K for 2016 (property table)",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "sale",
+      "url": "https://www.prnewswire.com/news-releases/castleforge-and-galaxy-data-centers-to-acquire-redhill-data-centre-302346076.html",
+      "title": "Castleforge / Galaxy Data Centers — Redhill acquisition",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2025-01-08"
+    },
+    {
+      "id": "galaxy",
+      "url": "https://galaxydatacenters.com/wp-content/uploads/2024/12/RD24551_Redhill-Brochure_v3.pdf",
+      "title": "Galaxy Data Centers — Redhill brochure",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "location",
+      "category": "Location",
+      "label": "Address",
+      "value": "Imported 2 Foxboro Rd RH1 1TD; operator documents use St Anne's Boulevard, Foxboro Park, RH1 1AX",
+      "sourceIds": [
+        "lgw11",
+        "tenk"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "LGW11 building size",
+      "value": "2,880 m² on the archived LGW11 page, if this record is Unit 2",
+      "sourceIds": [
+        "lgw11"
+      ],
+      "status": "conflicting"
+    }
+  ]
+}

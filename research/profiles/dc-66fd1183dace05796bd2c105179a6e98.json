@@ -1,0 +1,212 @@
+{
+  "facilityId": "dc-66fd1183dace05796bd2c105179a6e98",
+  "status": "reviewed",
+  "reviewNote": "LGW15 matches Unit 1, Power Avenue, RH10 9BE; an archived operator page calls the Power Avenue facility the North Building. Building size conflicts (6,150 m² page, 11,283 m² data sheet, 11,148 m² in 2022), as does cooling redundancy (N+1 page, N+2 per hall data sheet). 72 MVA is a two-building campus figure.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Official LGW15: Unit 1, Power Avenue, Manor Royal, Crawley RH10 9BE. Archived operator page: 'Our North Building facility', Power Avenue, RH10 9BE."
+  },
+  "website": {
+    "url": "https://www.digitalrealty.com/data-centers/emea/london/lgw15",
+    "label": "Digital Realty facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Digital Realty LGW15",
+    "Crawley Unit 1",
+    "North Building"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.digitalrealty.com/data-centers/emea/london/lgw15",
+      "title": "Digital Realty LGW15 — facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "sheet",
+      "url": "https://go2.digitalrealty.com/rs/087-YZJ-646/images/DS_Digital_Realty_2306_LGW15_16_Crawley_data_sheet.pdf",
+      "title": "Digital Realty LGW15 and LGW16 Crawley — data sheet",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "archive",
+      "url": "https://web.archive.org/web/20220121030733/https://www.digitalrealty.com/data-centers/london/power-ave-manor-royal-crawley",
+      "title": "Digital Realty Power Avenue, Manor Royal — page archived 21 January 2022",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "LGW15 is Unit 1 of Digital Realty's two-building Crawley campus; an earlier operator page calls it the North Building.",
+      "sourceIds": [
+        "operator",
+        "sheet",
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "Unit 1, Power Avenue, Manor Royal, Crawley RH10 9BE",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Data halls",
+      "value": "Four halls of 1,600 m² each (Unit 1)",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building size",
+      "value": "6,150 m² on the facility page; 11,283 m² on the data sheet; 11,148 m² on the 2022 page",
+      "sourceIds": [
+        "operator",
+        "sheet",
+        "archive"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Floor",
+      "value": "Solid floor (Unit 1)",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Campus power",
+      "value": "72 MVA available across the Crawley campus (LGW15 and LGW16 together)",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "Utility supply",
+      "value": "Two utility suppliers; own 132 kV substation (campus)",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling configuration",
+      "value": "Indirect adiabatic air coolers",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling redundancy",
+      "value": "N+1 on the facility page; N+2 per data hall on the data sheet",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire protection",
+      "value": "VESDA; low-pressure water mist",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-12",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "24/7 on-site security, proximity cards, biometric hall access and CCTV",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-13",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Building sustainability",
+      "value": "BREEAM Excellent (archived operator page); BREEAM and EPC B on the current page",
+      "sourceIds": [
+        "archive",
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-14",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Listed standards",
+      "value": "ISO 9001, 14001, 27001 and 50001; SOC 2, SOC 3 and PCI DSS (operator facility page)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
+}

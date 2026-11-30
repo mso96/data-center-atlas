@@ -1,14 +1,198 @@
 {
   "facilityId": "dc-6e07f8768c7a27754e206113bdcbe8d2",
-  "status": "pending",
-  "reviewNote": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved.",
+  "status": "reviewed",
+  "reviewNote": "Individually checked on the official LD10 page. Name London 10, operator and 13 Liverpool Road match. The imported postcode SL1 4PF differs from the operator's SL1 4QZ. Colocation area is not relabelled as building area; kVA is not converted to kW; global uptime and certification marketing is excluded.",
   "identity": {
-    "nameMatched": false,
-    "operatorMatched": false,
-    "addressMatched": false,
-    "notes": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name London 10, operator and 13 Liverpool Road match. The imported postcode SL1 4PF differs from the operator's SL1 4QZ."
   },
-  "aliases": [],
-  "sources": [],
-  "facts": []
+  "website": {
+    "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld10",
+    "label": "Equinix facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Equinix LD10"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld10",
+      "title": "Equinix LD10 — official facility specifications",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Equinix LD10 is a colocation and interconnection facility in Slough. The operator page lists 4,688 m2 (50,461 ft2) of colocation space, which is not the total building area.",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "13 Liverpool Road, Slough SL1 4QZ, United Kingdom",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Colocation space",
+      "value": "4,688 m2 (50,461 ft2)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building description",
+      "value": "Steel Frame",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Minimum cabinet density",
+      "value": "6kVA",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power distribution",
+      "value": "230v / 400v",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "Generator redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Power",
+      "label": "Generator autonomy",
+      "value": "30 Hours or more (at full load)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire suppression",
+      "value": "Double Interlock Pre-Action",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-12",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire detection",
+      "value": "Aspirated (HSSD/VESDA)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-13",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "On-site security guarding, Combination lock access",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-14",
+      "section": "overview",
+      "category": "Services",
+      "label": "Colocation services",
+      "value": "Private Cage, Equinix Flex Space, Antenna, Smart Hands®, Equinix Smart Build",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-15",
+      "section": "specs",
+      "category": "Connectivity",
+      "label": "Interconnection services",
+      "value": "Equinix Internet Exchange, Equinix Internet Access, Metro Connect, Cross Connects",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
 }

@@ -1,14 +1,133 @@
 {
   "facilityId": "dc-613d9ffb201eb864bbfb42901421daff",
-  "status": "pending",
-  "reviewNote": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved.",
+  "status": "reviewed",
+  "reviewNote": "LD1's name, operator and 101 Finsbury Pavement match an archived Equinix page. LD1 does not appear on the current Equinix London page, so every technical value is labelled historical (2013). Closure date and present use were not established.",
   "identity": {
-    "nameMatched": false,
-    "operatorMatched": false,
-    "addressMatched": false,
-    "notes": "Audit 2026-10-05: previous reviewed status and location fact were generated from the imported address by scripts, without recorded facility-specific primary-source evidence. Review and enrichment withdrawn; individual operator-page and address verification is required. The base imported record is preserved."
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Archived operator page: LD1, 101 Finsbury Pavement, London EC2A 1RS. The imported spelling Finsburry is a typo. Historical LD1 page archived 13 November 2013; LD1 is not in Equinix's current London list."
   },
-  "aliases": [],
-  "sources": [],
-  "facts": []
+  "website": null,
+  "aliases": [
+    "Equinix LD1"
+  ],
+  "sources": [
+    {
+      "id": "archive",
+      "url": "https://web.archive.org/web/20131113044738/http://www.equinix.com/locations/united-kingdom-colocation/london-data-centers/ld1",
+      "title": "Equinix LD1 — specifications, archived 13 November 2013",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "metro",
+      "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers",
+      "title": "Equinix — current London data centers",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "LD1 was Equinix's London City colocation facility. It is absent from the operator's current London list; specifications here are historical.",
+      "sourceIds": [
+        "archive",
+        "metro"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Current listing",
+      "value": "Not listed on Equinix's London page when checked on 30 November 2026",
+      "sourceIds": [
+        "metro"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Historical operator address (2013)",
+      "value": "101 Finsbury Pavement, London EC2A 1RS, United Kingdom",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical cabinet power (2013)",
+      "value": "1.5 kVA per cabinet",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical UPS (2013)",
+      "value": "Three 200 kVA units, N+1",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical utility supply (2013)",
+      "value": "Two 11 kV utility feeders; one 1,000 kVA transformer",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical standby generation (2013)",
+      "value": "One 536 kW and one 560 kW diesel generator, stated N+1",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Historical cooling capacity (2013)",
+      "value": "0.55 kW/m²",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Security",
+      "label": "Historical security (2013)",
+      "value": "Mantrap, 24-hour guards, photo-ID access and CCTV with 90-day retention",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    }
+  ]
 }

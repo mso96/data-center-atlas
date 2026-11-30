@@ -1,0 +1,215 @@
+{
+  "facilityId": "dc-27c266ef1ac248429a8d8843c11278e9",
+  "status": "reviewed",
+  "reviewNote": "LHR18 Oliver's Yard matches 55–71 City Road, EC1Y 1HQ and operator. Building size is published as 3,500 m² (page), 2,450 m² (data sheet) and 2,519 m² (2019 page); this is held as conflicting. UPS N+1 is the current value; the 2019 N+N listing is superseded and not shown.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "The archived operator URL names 1 Oliver's Yard, 55–71 City Road; current LHR18 page gives Oliver's Yard, EC1Y 1HQ."
+  },
+  "website": {
+    "url": "https://www.digitalrealty.com/data-centers/emea/london/lhr18",
+    "label": "Digital Realty facility website",
+    "kind": "facility",
+    "sourceIds": [
+      "operator"
+    ]
+  },
+  "aliases": [
+    "Digital Realty LHR18",
+    "Oliver's Yard"
+  ],
+  "sources": [
+    {
+      "id": "operator",
+      "url": "https://www.digitalrealty.com/data-centers/emea/london/lhr18",
+      "title": "Digital Realty LHR18 — facility page",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "sheet",
+      "url": "https://go2.digitalrealty.com/rs/087-YZJ-646/images/DS_Digital_Realty_LHR18_Olivers_Yard_data-sheet.pdf",
+      "title": "Digital Realty LHR18 Oliver's Yard — data sheet",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "archive",
+      "url": "https://web.archive.org/web/20190823112312/https://www.digitalrealty.com/data-centers/london/1-olivers-yard-55-71-city-road-london",
+      "title": "Digital Realty Oliver's Yard, 55–71 City Road — page archived 23 August 2019",
+      "accessedAt": "2026-11-30",
+      "publishedAt": null
+    },
+    {
+      "id": "divest",
+      "url": "https://investor.equinix.com/news-events/press-releases/detail/367/equinix-agrees-to-divest-eight-european-assets-to-digital",
+      "title": "Equinix — agreement to divest eight European assets to Digital Realty",
+      "accessedAt": "2026-11-30",
+      "publishedAt": "2016-05-16"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-1",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Oliver's Yard (LHR18) is a Digital Realty colocation site in the operator's London City campus.",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Ownership history",
+      "value": "A former TelecityGroup facility that Equinix agreed in May 2016 to divest to Digital Realty.",
+      "sourceIds": [
+        "divest"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Operator-published address",
+      "value": "Oliver's Yard, 55–71 City Road, London EC1Y 1HQ",
+      "sourceIds": [
+        "operator",
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building structure",
+      "value": "Three or more storeys",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-5",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Customer space (2019)",
+      "value": "27,114 sq ft over three floors",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-6",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building size",
+      "value": "3,500 m² on the facility page; 2,450 m² on the data sheet; 2,519 m² on the 2019 page",
+      "sourceIds": [
+        "operator",
+        "sheet",
+        "archive"
+      ],
+      "status": "conflicting"
+    },
+    {
+      "id": "fact-7",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS redundancy",
+      "value": "N+1",
+      "sourceIds": [
+        "operator",
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-8",
+      "section": "specs",
+      "category": "Power",
+      "label": "Utility supply",
+      "value": "Two main utility suppliers",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-9",
+      "section": "specs",
+      "category": "Power",
+      "label": "Backup generation",
+      "value": "Five diesel generators, N+1; stated 100+ hours at full load",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-10",
+      "section": "specs",
+      "category": "Power",
+      "label": "Historical utility capacity (2019)",
+      "value": "3,200 kW",
+      "sourceIds": [
+        "archive"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-11",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Chilled-water system; N+1",
+      "sourceIds": [
+        "sheet",
+        "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-12",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire protection",
+      "value": "VESDA and point detection; FM200 / Argonite suppression",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-13",
+      "section": "specs",
+      "category": "Security",
+      "label": "Physical security",
+      "value": "24/7 on-site security, anti-tailgate entry, card and biometric access, CCTV with 90-day recording",
+      "sourceIds": [
+        "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fact-14",
+      "section": "specs",
+      "category": "Compliance",
+      "label": "Listed standards",
+      "value": "SOC 2, SOC 3, PCI DSS, ISO 9001, 14001, 27001, 45001 and 50001 (operator facility page)",
+      "sourceIds": [
+        "operator"
+      ],
+      "status": "verified"
+    }
+  ]
+}
