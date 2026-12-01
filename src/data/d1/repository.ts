@@ -1,4 +1,5 @@
 import type { D1DatabaseSession } from "@cloudflare/workers-types";
+import { cityClause, correctedCityId, correctionFor } from "../../domain/facility-corrections";
 import { knownCity, knownText, presentFacility } from "../../domain/facility-presentation";
 import { dataCenterSchema } from "../../domain/validation";
 import { researchProfileSchema } from "../../domain/research/profile";
@@ -17,7 +18,8 @@ export class D1DataCenterRepository implements DataCenterRepository {
     const clauses = ["is_demo=?"], values: (string | number)[] = [Number(this.isDemo)];
     if (filters.mappedOnly) clauses.push("latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180");
     if (norm(filters.search)) { clauses.push("instr(search_text,?)>0"); values.push(norm(filters.search)); }
-    for (const [key, column] of [["countryCode","country_code"],["city","city"],["operator","operator"],["status","status"]] as const) {
+    if (norm(filters.city)) { const city = cityClause(norm(filters.city)); clauses.push(city.clause); values.push(...city.values); }
+    for (const [key, column] of [["countryCode","country_code"],["operator","operator"],["status","status"]] as const) {
       if (norm(filters[key])) { clauses.push(`${column}=?`); values.push(norm(filters[key])); }
     }
     return { where: clauses.join(" AND "), values };
@@ -57,13 +59,13 @@ export class D1DataCenterRepository implements DataCenterRepository {
     // Only project option fields, rather than fetching thousands of full profiles.
     const {results} = await this.db.prepare(`SELECT DISTINCT
       json_extract(record,'$.countryCode') AS code, json_extract(record,'$.country') AS country,
-      json_extract(record,'$.city') AS city, json_extract(record,'$.operator') AS operator, status
-      FROM facilities WHERE ${where} ORDER BY id`).bind(...values).all<{code:string|null;country:string|null;city:string|null;operator:string|null;status:FacilityStatus|null}>();
+      json_extract(record,'$.city') AS city, json_extract(record,'$.operator') AS operator, status, ${correctedCityId} AS corrected_id
+      FROM facilities WHERE ${where} ORDER BY id`).bind(...values).all<{corrected_id:string|null;code:string|null;country:string|null;city:string|null;operator:string|null;status:FacilityStatus|null}>();
     const countries = new Map<string,string>();
     for (const r of results) if(r.code && r.country) countries.set(r.code,r.country);
     return {
       countries: [...countries].map(([code,name])=>({code,name})).sort((a,b)=>a.name.localeCompare(b.name)),
-      cities: distinct(results.map(r=>knownCity(r.city))),
+      cities: distinct(results.map(r=>r.corrected_id ? correctionFor(r.corrected_id)?.city ?? null : knownCity(r.city))),
       operators: distinct(results.map(r=>knownText(r.operator))),
       statuses: [...new Set(results.flatMap(r=>r.status ? [r.status] : []))].sort(),
     };

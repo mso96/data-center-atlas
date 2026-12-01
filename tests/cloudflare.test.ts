@@ -23,6 +23,7 @@ test("D1 snapshot round-trip preserves repository results, research, routes and 
   try {
     for(const record of demoFacilities) writeRecord(db,"fixture",{...record,sourceId:record.id,isDemo:false,description:"Fixture's description\nSecond line; keep quoted punctuation."});
     writeRecord(db,"fixture",{...demoFacilities[0],id:"hidden-demo",sourceId:"hidden-demo",isDemo:true});
+    writeRecord(db,"fixture",{...demoFacilities[0],id:"dc-94b2a635daeeeb5271647b957804a0cf",sourceId:"corrected-city",isDemo:false,latitude:null,longitude:null,city:"800-935-6966"});
     saveProfile(db,{facilityId:"demo-003",status:"reviewed",reviewNote:"Fictional test fixture",identity:{nameMatched:true,operatorMatched:true,addressMatched:true,notes:"Fictional identity"},aliases:["Previous name"],sources:[{id:"official",url:"https://example.com/fixture",title:"Fixture official source",accessedAt:"2026-10-06",publishedAt:null}],facts:[{id:"power",section:"specs",category:"Power",label:"Power",value:"12 MW",sourceIds:["official"],status:"verified"}],website:{url:"https://example.com/fixture",label:"Official website",kind:"facility",sourceIds:["official"]}});
     for(const file of readdirSync("migrations").filter(f=>f.endsWith(".sql")).sort()) {
       await proxy.env.DB.batch(unstable_splitSqlQuery(readFileSync(path.join("migrations",file),"utf8")).map(sql=>proxy.env.DB.prepare(sql)));
@@ -34,15 +35,18 @@ test("D1 snapshot round-trip preserves repository results, research, routes and 
     for(const table of snapshotTables) assert.equal((await proxy.env.DB.prepare(`SELECT count(*) AS n FROM ${table}`).first<{n:number}>())!.n,snapshot.manifest.tables[table]);
     const local=new SqliteDataCenterRepository(db);
     const remote=new D1DataCenterRepository(proxy.env.DB.withSession("first-primary"));
-    const queries:DataCenterFilters[]=[{}, {mappedOnly:true},{search:"ember",countryCode:"GB",city:"London",operator:"Fictional Ember Compute",status:"operational",mappedOnly:true},{countryCode:"FI"},{search:"not a facility"}];
+    const queries:DataCenterFilters[]=[{}, {mappedOnly:true},{search:"ember",countryCode:"GB",city:"London",operator:"Fictional Ember Compute",status:"operational",mappedOnly:true},{countryCode:"FI"},{city:"slough"},{city:"800-935-6966"},{search:"not a facility"}];
     for(const filters of queries) {
       assert.deepEqual(await remote.list(filters,{pageSize:1}),await local.list(filters,{pageSize:1}));
       assert.deepEqual(await remote.list(filters,{page:2,pageSize:1}),await local.list(filters,{page:2,pageSize:1}));
       assert.deepEqual(await remote.getMapFeatures(filters),await local.getMapFeatures(filters));
       assert.deepEqual(await remote.getFilterOptions(filters),await local.getFilterOptions(filters));
     }
+    assert.equal((await remote.list({city:"Slough"})).items[0].city,"Slough");
+    assert.equal((await remote.list({city:"800-935-6966"})).total,0);
+    assert.ok((await remote.getFilterOptions({countryCode:"GB"})).cities.includes("Slough"));
     assert.equal((await remote.list()).items[0].id,"demo-003");
-    assert.equal((await remote.getMapFeatures()).missingCoordinatesCount,1);
+    assert.equal((await remote.getMapFeatures()).missingCoordinatesCount,2);
     assert.equal(await remote.getById("hidden-demo"),null);
     const facility=await local.getById("demo-003");
     assert.deepEqual(await remote.getByPath(facility!.detailPath!),facility);
