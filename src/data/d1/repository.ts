@@ -1,5 +1,5 @@
 import type { D1DatabaseSession } from "@cloudflare/workers-types";
-import { knownText, presentFacility } from "../../domain/facility-presentation";
+import { knownCity, knownText, presentFacility } from "../../domain/facility-presentation";
 import { dataCenterSchema } from "../../domain/validation";
 import { researchProfileSchema } from "../../domain/research/profile";
 import type { DataCenterFilters, FacilityStatus } from "../../domain/data-center";
@@ -63,7 +63,7 @@ export class D1DataCenterRepository implements DataCenterRepository {
     for (const r of results) if(r.code && r.country) countries.set(r.code,r.country);
     return {
       countries: [...countries].map(([code,name])=>({code,name})).sort((a,b)=>a.name.localeCompare(b.name)),
-      cities: distinct(results.map(r=>knownText(r.city))).filter(city=>/\p{L}/u.test(city) && !/^[+#]/.test(city.trim())),
+      cities: distinct(results.map(r=>knownCity(r.city))),
       operators: distinct(results.map(r=>knownText(r.operator))),
       statuses: [...new Set(results.flatMap(r=>r.status ? [r.status] : []))].sort(),
     };

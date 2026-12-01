@@ -41,3 +41,14 @@ test("placeholders are hidden without erasing actual names or mutating source re
  assert.equal((await repo.getByPath((await repo.getById(record.id))!.detailPath!))?.id,record.id);
  assert.equal(baseFacilityPath({...record,name:"Équinix / Paris",country:"France",countryCode:"FR"}),"/france/equinix-paris");
 });
+test("phone numbers are never presented as cities or appended to addresses",()=>{
+ const show=(city:string|null,address:string)=>{const {city:c,address:a}=presentFacility({...demoFacilities[0],city,address});return [c,a];};
+ assert.deepEqual(show("+81-3-3500-8111","Slough United Kingdom +81-3-3500-8111"),[null,"Slough United Kingdom"]);
+ assert.deepEqual(show("800-935-6966","SL1 4PF Slough United Kingdom 800-935-6966"),[null,"SL1 4PF Slough United Kingdom"]);
+ assert.deepEqual(show("+(41)526302800","London UK +(41)526302800"),[null,"London UK"]);
+ assert.deepEqual(show("London","N1 6BY London UK 01438 532 300"),["London","N1 6BY London UK"]);
+ assert.deepEqual(show("London","N/A CR7 6JD London United Kingdom"),["London",null]);
+ assert.deepEqual(show("Bristol","to be added Bristol United Kingdom"),["Bristol",null]);
+ assert.deepEqual(show("Leeds","North Street LS7 2AA Leeds United Kingdom"),["Leeds","North Street LS7 2AA Leeds United Kingdom"]);
+ assert.equal(knownText("Unclaimed"),null);
+});
