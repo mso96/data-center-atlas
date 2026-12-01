@@ -52,6 +52,21 @@ test("phone numbers are never presented as cities or appended to addresses",()=>
  assert.deepEqual(show("Leeds","North Street LS7 2AA Leeds United Kingdom"),["Leeds","North Street LS7 2AA Leeds United Kingdom"]);
  assert.equal(knownText("Unclaimed"),null);
 });
+test("UK records with coordinates abroad stay public without a pin",async()=>{
+ const gb={...demoFacilities[0],countryCode:"GB",country:"United Kingdom"};
+ const db=openDatabase(":memory:");migrate(db);
+ try {
+  writeRecord(db,"test",{...gb,id:"abroad",sourceId:"abroad",latitude:33.4484,longitude:-112.074});
+  writeRecord(db,"test",{...gb,id:"orkney",sourceId:"orkney",latitude:58.9619898,longitude:-3.3});
+  const repo=new SqliteDataCenterRepository(db,true);
+  assert.equal((await repo.list({mappedOnly:true})).total,2);
+  const map=await repo.getMapFeatures({mappedOnly:true});
+  assert.deepEqual(map.features.map(f=>f.id),["orkney"]);assert.equal(map.missingCoordinatesCount,1);
+  const abroad=await repo.getById("abroad");
+  assert.equal(abroad?.latitude,null);assert.equal(abroad?.locationWithheld,true);
+  assert.equal((await repo.getById("orkney"))?.locationWithheld,undefined);
+ }finally{db.close();}
+});
 test("reviewed corrections replace or hide known bad imported addresses",()=>{
  const address=(id:string,imported:string)=>presentFacility({...demoFacilities[0],id,address:imported}).address;
  assert.match(address("dc-4765091354165f2b4d5f2fdf7a67e116","665 Ajax Ave SL1 Slough UK")!,/^670 Ajax Avenue/);

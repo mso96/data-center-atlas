@@ -1,6 +1,6 @@
 import type { D1DatabaseSession } from "@cloudflare/workers-types";
 import { cityClause, correctedCityId, correctionFor } from "../../domain/facility-corrections";
-import { knownCity, knownText, presentFacility } from "../../domain/facility-presentation";
+import { isMisplaced, knownCity, knownText, presentFacility } from "../../domain/facility-presentation";
 import { dataCenterSchema } from "../../domain/validation";
 import { researchProfileSchema } from "../../domain/research/profile";
 import type { DataCenterFilters, FacilityStatus } from "../../domain/data-center";
@@ -72,10 +72,10 @@ export class D1DataCenterRepository implements DataCenterRepository {
   }
   async getMapFeatures(filters: DataCenterFilters = {}): Promise<MapFeatures> {
     const {where,values} = this.query(filters);
-    const {results} = await this.db.prepare(`SELECT id, latitude, longitude, is_demo,
+    const {results} = await this.db.prepare(`SELECT id, latitude, longitude, is_demo, json_extract(record,'$.countryCode') AS country_code,
       json_extract(record,'$.name') AS name, json_extract(record,'$.operator') AS operator, status
-      FROM facilities WHERE ${where} ORDER BY id`).bind(...values).all<{id:string;latitude:number|null;longitude:number|null;is_demo:number;name:string;operator:string|null;status:FacilityStatus|null}>();
-    const features: MapFeature[] = results.flatMap(r=>r.latitude!==null && r.longitude!==null && Number.isFinite(r.latitude) && Number.isFinite(r.longitude) && Math.abs(r.latitude)<=90 && Math.abs(r.longitude)<=180 ? [{
+      FROM facilities WHERE ${where} ORDER BY id`).bind(...values).all<{id:string;latitude:number|null;longitude:number|null;is_demo:number;country_code:string|null;name:string;operator:string|null;status:FacilityStatus|null}>();
+    const features: MapFeature[] = results.flatMap(r=>r.latitude!==null && r.longitude!==null && Number.isFinite(r.latitude) && Number.isFinite(r.longitude) && Math.abs(r.latitude)<=90 && Math.abs(r.longitude)<=180 && !isMisplaced({countryCode:r.country_code,latitude:r.latitude,longitude:r.longitude}) ? [{
       type:"Feature" as const,id:r.id,geometry:{type:"Point" as const,coordinates:[r.longitude,r.latitude] as [number,number]},
       properties:{id:r.id,name:r.name,operator:knownText(r.operator),status:r.status,isDemo:Boolean(r.is_demo)},
     }] : []);

@@ -6,7 +6,11 @@ export interface Pagination {
   /** Integer 1–100; defaults to 20. Invalid pagination throws RangeError. */
   pageSize?: number;
 }
-export type PublicFacility = DataCenter & { detailPath?: string };
+export type PublicFacility = DataCenter & {
+  detailPath?: string;
+  /** The imported coordinates are known to be wrong; the facility stays public without a pin. */
+  locationWithheld?: boolean;
+};
 export type FacilityListItem = PublicFacility & {
   /** Derived from completed research with verified facts; never imported as a source claim. */
   sourceVerified?: boolean;
