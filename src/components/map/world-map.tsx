@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Map as LibreMap, NavigationControl, FullscreenControl, AttributionControl, Popup, setWorkerUrl, type GeoJSONSource, type MapLayerMouseEvent } from "maplibre-gl";
+import { LngLatBounds, Map as LibreMap, NavigationControl, FullscreenControl, AttributionControl, Popup, setWorkerUrl, type GeoJSONSource, type MapLayerMouseEvent } from "maplibre-gl";
 import { RotateCcw } from "lucide-react";
 import type { MapFeatures } from "@/data/repository";
 import { hasValidCoordinates, type DataCenter } from "@/domain/data-center";
@@ -18,10 +18,11 @@ const SELECTED_SOURCE = "atlas-selected-source";
 const CLUSTERS = "atlas-clusters";
 const motionDuration = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 1200;
 
-export default function WorldMap({ features, selected, onSelect }: { features: MapFeatures; selected: DataCenter | null; onSelect: (id: string) => void }) {
+export default function WorldMap({ features, selected, onSelect, area = "" }: { features: MapFeatures; selected: DataCenter | null; onSelect: (id: string) => void; /** Changes when the visible area (country/city filter) changes; empty means worldwide. */ area?: string }) {
   const container = useRef<HTMLDivElement>(null);
   const frame = useRef<HTMLDivElement>(null);
   const mapRef = useRef<LibreMap | null>(null);
+  const framedArea = useRef("");
   const [ready, setReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
@@ -136,8 +137,21 @@ export default function WorldMap({ features, selected, onSelect }: { features: M
     mapRef.current?.flyTo({center:[longitude,latitude],zoom:7,duration:motionDuration(),essential:false});
   }, [selectedId, longitude, latitude, ready]);
 
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready || framedArea.current === area) return;
+    framedArea.current = area;
+    // A selected facility already positions the map.
+    if (selectedId && longitude != null && latitude != null) return;
+    if (!area) { map.flyTo({ ...INITIAL_VIEW, duration: motionDuration(), essential: false }); return; }
+    if (!features.features.length) return;
+    const bounds = new LngLatBounds();
+    for (const feature of features.features) bounds.extend(feature.geometry.coordinates);
+    map.fitBounds(bounds, { padding: 60, maxZoom: 9, duration: motionDuration(), essential: false });
+  }, [area, features, ready, selectedId, longitude, latitude]);
+
   function reset() { mapRef.current?.flyTo({ ...INITIAL_VIEW, duration: motionDuration(), essential: false }); }
-  function retry() { setReady(false); setError(null); setAttempt(value => value + 1); }
+  function retry() { framedArea.current = ""; setReady(false); setError(null); setAttempt(value => value + 1); }
 
   return <div className="map-frame" ref={frame}>
     <div className="map-canvas" ref={container} />
