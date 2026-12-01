@@ -56,7 +56,7 @@ export default async function FacilityPage({params,searchParams}:Props){
  return <div className="profile-page">
   <header className="atlas-header"><Link className="wordmark" href={backHref}><Globe2 size={20}/><span>Data Center <strong>Atlas</strong></span></Link><Link className="profile-back" href={backHref}><ArrowLeft size={14}/>Back to map</Link></header>
   <main className="profile-main">
-   <div className="profile-breadcrumb"><Link href={backHref}>Explore</Link><span>/</span><span>{facility.country ?? "Data center"}</span></div>
+   <div className="profile-breadcrumb"><Link href={backHref}>Explore</Link><span>/</span>{facility.country && facility.countryCode ? <Link href={`/?countryCode=${facility.countryCode}`}>{facility.country}</Link> : <span>Data center</span>}</div>
    <section className="profile-hero"><div><p className="eyebrow">DATA CENTER</p><h1>{facility.name.replace(/^Demo — /,"")}</h1>{location && <p className="profile-location"><MapPin size={16}/>{location}</p>}
     <div className="profile-badges">{facility.operator && <span><Server size={13}/>{facility.operator}</span>}{facility.status && <span className="profile-status">{facility.status.replaceAll("-"," ")}</span>}{facility.isDemo && <span>Fictional demo facility</span>}</div>
    </div>{facts.length > 0 ? <div className="profile-verification">
