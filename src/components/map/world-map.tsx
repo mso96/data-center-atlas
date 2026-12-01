@@ -87,9 +87,12 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
       const content = document.createElement("div");
       const title = document.createElement("strong");
       title.textContent = String(feature.properties?.name ?? "Facility").replace(/^Demo — /, "");
-      const operator = document.createElement("span");
-      operator.textContent = String(feature.properties?.operator ?? "Not available");
-      content.append(title, operator);
+      content.append(title);
+      if (feature.properties?.operator) {
+        const operator = document.createElement("span");
+        operator.textContent = String(feature.properties.operator);
+        content.append(operator);
+      }
       popup = new Popup({ closeButton: false, closeOnClick: true, offset: 12, className: "atlas-tooltip" })
         .setLngLat(feature.geometry.coordinates as [number, number]).setDOMContent(content).addTo(map);
     };
