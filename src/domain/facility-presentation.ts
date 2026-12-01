@@ -1,4 +1,5 @@
 import type { DataCenter } from "./data-center";
+import { correctionFor } from "./facility-corrections";
 
 /** Source placeholders are missing information, not publishable values. */
 export function knownText(value: string | null | undefined): string | null {
@@ -17,7 +18,8 @@ function knownAddress(value: string | null): string | null {
   // Some UK source addresses end with the operator's phone number.
   return knownText(value?.replace(/\b(UK|United Kingdom)\s+[+\d(][\d\s().+-]{7,}$/, "$1"));
 }
-export function presentFacility<T extends DataCenter>(record: T): T {
+export function presentFacility<T extends DataCenter>(source: T): T {
+  const record = {...source, ...correctionFor(source.id)};
   return {...record, operator: knownText(record.operator), city: knownCity(record.city),
     address: knownAddress(record.address),
     tier: record.tier ? {...record.tier, certification: knownText(record.tier.certification)} : null};
