@@ -19,11 +19,11 @@
     "cf:build": "ATLAS_RUNTIME=cloudflare opennextjs-cloudflare build && node scripts/check-cloudflare-bundle.mjs",
     "cf:preview": "opennextjs-cloudflare preview --port 3002",
     "cf:deploy": "node scripts/check-cloudflare-deploy.mjs && npm run cf:build && opennextjs-cloudflare deploy",
-    "cf:db:migrate:local": "wrangler d1 migrations apply atlas --local",
-    "cf:db:migrate:remote": "wrangler d1 migrations apply atlas --remote",
+    "cf:db:migrate:local": "wrangler d1 migrations apply atlas-20261201 --local",
+    "cf:db:migrate:remote": "wrangler d1 migrations apply atlas-20261201 --remote",
     "cf:db:export": "node --import tsx scripts/export-d1.ts",
-    "cf:db:import:local": "wrangler d1 execute atlas --local --file data/d1-snapshot.sql",
-    "cf:db:import:remote": "wrangler d1 execute atlas --remote --file data/d1-snapshot.sql"
+    "cf:db:import:local": "wrangler d1 execute atlas-20261201 --local --file data/d1-snapshot.sql",
+    "cf:db:import:remote": "wrangler d1 execute atlas-20261201 --remote --file data/d1-snapshot.sql"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",
