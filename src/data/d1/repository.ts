@@ -1,6 +1,7 @@
 import type { D1DatabaseSession } from "@cloudflare/workers-types";
 import { cityClause, correctedCityId, correctionFor } from "../../domain/facility-corrections";
 import { isMisplaced, knownCity, knownText, presentFacility } from "../../domain/facility-presentation";
+import { searchClause } from "../../domain/search";
 import { dataCenterSchema } from "../../domain/validation";
 import { researchProfileSchema } from "../../domain/research/profile";
 import type { DataCenterFilters, FacilityStatus } from "../../domain/data-center";
@@ -17,7 +18,7 @@ export class D1DataCenterRepository implements DataCenterRepository {
   private query(filters: DataCenterFilters = {}) {
     const clauses = ["is_demo=?"], values: (string | number)[] = [Number(this.isDemo)];
     if (filters.mappedOnly) clauses.push("latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180");
-    if (norm(filters.search)) { clauses.push("instr(search_text,?)>0"); values.push(norm(filters.search)); }
+    if (norm(filters.search)) { const search = searchClause(norm(filters.search)); clauses.push(search.clause); values.push(...search.values); }
     if (norm(filters.city)) { const city = cityClause(norm(filters.city)); clauses.push(city.clause); values.push(...city.values); }
     for (const [key, column] of [["countryCode","country_code"],["operator","operator"],["status","status"]] as const) {
       if (norm(filters[key])) { clauses.push(`${column}=?`); values.push(norm(filters[key])); }

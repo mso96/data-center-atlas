@@ -1,5 +1,5 @@
 import type { DataCenterRepository, PublicFacility, FacilityPage, FilterOptions, MapFeatures } from "./repository";
-import { matchesFilters, type ExplorerQuery } from "../domain/explorer-query";
+import type { ExplorerQuery } from "../domain/explorer-query";
 export interface DatasetCredit { label: string; url: string; notice: string }
 export interface ExplorerResult {
   dataset: DatasetCredit | null;
@@ -15,7 +15,8 @@ export async function loadExplorer(repository: DataCenterRepository, query: Expl
   if(page.page > Math.max(1,page.totalPages)) page = await repository.list(filters,{page:Math.max(1,page.totalPages),pageSize:20});
   const features = await repository.getMapFeatures(filters);
   const candidate = query.selectedId ? await repository.getById(query.selectedId) : null;
-  const selected = candidate && matchesFilters(candidate,filters) ? candidate : null;
+  // The map holds every match, including matches only the repository can judge (official names).
+  const selected = candidate && features.features.some(feature => feature.id === candidate.id) ? candidate : null;
   return { dataset: mode === "imported" && dataset === "ringmast4r" ? { label:"Data centers (c) Ringmast4r — Global-Data-Center-Map", url:"https://github.com/Ringmast4r/Global-Data-Center-Map", notice:"Locations are approximate and may be city or regional centroids." } : null, query:{filters,page:page.page,selectedId:selected?.id ?? null},page,features,selected,mode,
     options:{...scopedOptions,countries:globalOptions.countries} };
 }

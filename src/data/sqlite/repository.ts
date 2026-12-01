@@ -1,4 +1,5 @@
 import { cityClause } from "../../domain/facility-corrections";
+import { searchClause } from "../../domain/search";
 import { presentFacility } from "../../domain/facility-presentation";
 import type { PublicFacility } from "../repository";
 import type { DatabaseSync, SQLInputValue } from "node:sqlite";
@@ -12,7 +13,7 @@ export class SqliteDataCenterRepository implements DataCenterRepository {
   private query(filters: DataCenterFilters = {}) {
     const clauses = ["is_demo=?"]; const values: SQLInputValue[] = [Number(this.isDemo)];
     if (filters.mappedOnly) clauses.push("latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180");
-    if (norm(filters.search)) { clauses.push("instr(search_text,?)>0"); values.push(norm(filters.search)); }
+    if (norm(filters.search)) { const search = searchClause(norm(filters.search)); clauses.push(search.clause); values.push(...search.values); }
     if (norm(filters.city)) { const city = cityClause(norm(filters.city)); clauses.push(city.clause); values.push(...city.values); }
     for (const [key, column] of [["countryCode","country_code"],["operator","operator"],["status","status"]] as const) {
       if (norm(filters[key])) { clauses.push(`${column}=?`); values.push(norm(filters[key])); }

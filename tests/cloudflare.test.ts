@@ -36,7 +36,7 @@ test("D1 snapshot round-trip preserves repository results, research, routes and 
     for(const table of snapshotTables) assert.equal((await proxy.env.DB.prepare(`SELECT count(*) AS n FROM ${table}`).first<{n:number}>())!.n,snapshot.manifest.tables[table]);
     const local=new SqliteDataCenterRepository(db);
     const remote=new D1DataCenterRepository(proxy.env.DB.withSession("first-primary"));
-    const queries:DataCenterFilters[]=[{}, {mappedOnly:true},{search:"ember",countryCode:"GB",city:"London",operator:"Fictional Ember Compute",status:"operational",mappedOnly:true},{countryCode:"FI"},{city:"slough"},{city:"800-935-6966"},{search:"not a facility"}];
+    const queries:DataCenterFilters[]=[{}, {mappedOnly:true},{search:"ember",countryCode:"GB",city:"London",operator:"Fictional Ember Compute",status:"operational",mappedOnly:true},{countryCode:"FI"},{city:"slough"},{search:"previous name"},{search:"quay ember 8"},{search:"compute london ember gb one two three four five six"},{city:"800-935-6966"},{search:"not a facility"}];
     for(const filters of queries) {
       assert.deepEqual(await remote.list(filters,{pageSize:1}),await local.list(filters,{pageSize:1}));
       assert.deepEqual(await remote.list(filters,{page:2,pageSize:1}),await local.list(filters,{page:2,pageSize:1}));

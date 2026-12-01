@@ -43,7 +43,7 @@ export interface MapFeatures {
 }
 export interface DataCenterRepository {
   /** Source-verified profiles first, then stable internal ID within each group.
-   * Demo records have no research verification. Search is case-insensitive substring matching. */
+   * Demo records have no research verification. Search is case-insensitive: the phrase, or every word in any order. */
   list(filters?: DataCenterFilters, pagination?: Pagination): Promise<FacilityPage>;
   getById(id: string): Promise<PublicFacility | null>;
   getByPath(path: string): Promise<PublicFacility | null>;

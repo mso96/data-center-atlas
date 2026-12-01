@@ -8,6 +8,7 @@ import { SqliteDataCenterRepository } from "../src/data/sqlite/repository";
 import { importRecords,normalizeRows } from "../src/import/importer";
 import { demoFacilities } from "../src/data/demo/facilities";
 import { DemoDataCenterRepository } from "../src/data/demo/repository";
+import { saveProfile } from "../src/data/research/profiles";
 import { loadExplorer } from "../src/data/explorer";
 import { parseQuery,serializeQuery } from "../src/domain/explorer-query";
 const csv = readFileSync("fixtures/facilities.csv","utf8");
@@ -95,10 +96,24 @@ test("SQLite and demo filtering agree, including literal wildcard text and missi
   try {
     for(const record of demoFacilities) writeRecord(db,"demo",{...record,sourceId:record.id});
     const sql=new SqliteDataCenterRepository(db,true); const demo=new DemoDataCenterRepository(demoFacilities.map(r=>({...r,sourceId:r.id})));
-    for(const filters of [{},{search:" EMBER "},{countryCode:"gb",city:"LONDON",status:"operational" as const},{operator:"Fictional Ember Compute"},{search:"%"},{search:"' OR 1=1 --"},{countryCode:"FI"}]) {
+    for(const filters of [{},{search:" EMBER "},{countryCode:"gb",city:"LONDON",status:"operational" as const},{operator:"Fictional Ember Compute"},{search:"%"},{search:"london ember quay"},{search:"compute absent"},{search:"gb ember"},{search:"' OR 1=1 --"},{countryCode:"FI"}]) {
       assert.deepEqual(await sql.list(filters),await demo.list(filters));
       assert.deepEqual(await sql.getMapFeatures(filters),await demo.getMapFeatures(filters));
     }
+  } finally { db.close(); }
+});
+test("search finds operator and name together, short words whole, and official names",async()=>{
+  const db=database();
+  try {
+    for(const [n,address] of [["8","9 Harbour Exchange"],["9","8A Volt Avenue"]]) writeRecord(db,"test",{...demoFacilities[0],id:`ld${n}`,sourceId:n,name:`London ${n}`,operator:"Equinix",city:"London",address,description:null});
+    saveProfile(db,{facilityId:"ld8",status:"reviewed",reviewNote:"Fixture",identity:{nameMatched:true,operatorMatched:true,addressMatched:true,notes:"Fixture"},aliases:["Equinix LD8"],sources:[{id:"s",url:"https://example.com/",title:"Fixture",accessedAt:"2026-10-06",publishedAt:null}],facts:[]});
+    const repo=new SqliteDataCenterRepository(db,true);
+    const ids=async(search:string)=>(await repo.list({search})).items.map(r=>r.id);
+    assert.deepEqual(await ids("Equinix London"),["ld8","ld9"]);
+    assert.deepEqual(await ids("Equinix London 8"),["ld8"]);
+    assert.deepEqual(await ids("LD8"),["ld8"]);
+    assert.deepEqual(await ids("London absent"),[]);
+    assert.equal((await loadExplorer(repo,{filters:{search:"LD8"},page:1,selectedId:"ld8"},"demo")).selected?.id,"ld8");
   } finally { db.close(); }
 });
 test("selection survives pagination, is excluded by filters, URL state round-trips, invalid city resets", async () => {
