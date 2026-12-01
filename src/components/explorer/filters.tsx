@@ -23,8 +23,8 @@ export function FilterControls({ value, options, onChange, disabled = false }: {
     <p id="filter-help" className="filter-help"><SlidersHorizontal size={12} aria-hidden="true" />{disabled ? "Filters unavailable while data is unavailable" : "Search and filters apply to the list and map"}</p>
   </section>;
 }
-export function ActiveFilterTags({ value, onRemove }: { value: DataCenterFilters; onRemove: (key: keyof DataCenterFilters) => void }) {
+export function ActiveFilterTags({ value, options, onRemove }: { value: DataCenterFilters; options: FilterOptions; onRemove: (key: keyof DataCenterFilters) => void }) {
   const entries = Object.entries(value).filter(([, v]) => typeof v === "string" && v.trim()) as [keyof DataCenterFilters, string][];
   if (!entries.length) return null;
-  return <div className="filter-tags" aria-label="Active filters">{entries.map(([key, label]) => <button key={key} onClick={() => onRemove(key)} aria-label={`Remove ${key} filter: ${label}`}>{label}<X size={12} /></button>)}</div>;
+  return <div className="filter-tags" aria-label="Active filters">{entries.map(([key, raw]) => [key, key === "countryCode" ? options.countries.find(country => country.code === raw)?.name ?? raw : raw] as const).map(([key, label]) => <button key={key} onClick={() => onRemove(key)} aria-label={`Remove ${key} filter: ${label}`}>{label}<X size={12} /></button>)}</div>;
 }

@@ -77,7 +77,7 @@ export function AppShell({ initial }: { initial: ExplorerResult }) {
           <div className="results-view" hidden={detailsOpen}>
             <div className="explorer-intro"><p className="eyebrow">EXPLORE THE ATLAS</p><h1 id="results-heading" tabIndex={-1}>Discover data centers</h1><p>Explore data center locations, operators, and infrastructure worldwide.</p></div>
             <FilterControls value={query.filters} options={result.options} onChange={changeFilters} />
-            <ActiveFilterTags value={query.filters} onRemove={key => changeFilters({...query.filters,[key]:null,...(key === "countryCode" ? {city:null} : {})})} />
+            <ActiveFilterTags value={query.filters} options={result.options} onRemove={key => changeFilters({...query.filters,[key]:null,...(key === "countryCode" ? {city:null} : {})})} />
             {Object.entries(query.filters).some(([key,value]) => key !== "mappedOnly" && Boolean(value)) && <button className="clear-filters" onClick={() => changeFilters({})}>Clear all filters</button>}
             <ResultCount total={result.page.total} mapped={result.features.features.length} />
             {!!result.features.missingCoordinatesCount && <p className="unmapped-count">{result.features.missingCoordinatesCount} {result.features.missingCoordinatesCount === 1 ? "facility has" : "facilities have"} no valid coordinates and {result.features.missingCoordinatesCount === 1 ? "is" : "are"} not mapped.</p>}
