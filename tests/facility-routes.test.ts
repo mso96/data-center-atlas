@@ -55,5 +55,6 @@ test("phone numbers are never presented as cities or appended to addresses",()=>
 test("reviewed corrections replace or hide known bad imported addresses",()=>{
  const address=(id:string,imported:string)=>presentFacility({...demoFacilities[0],id,address:imported}).address;
  assert.match(address("dc-4765091354165f2b4d5f2fdf7a67e116","665 Ajax Ave SL1 Slough UK")!,/^670 Ajax Avenue/);
+ assert.equal(address("dc-786bd6ea14ac8944725ee620f67e2a4f","Back Rd KW16 3AW Orkney UK"),null);
  assert.equal(address("dc-unlisted","665 Ajax Ave SL1 Slough UK"),"665 Ajax Ave SL1 Slough UK");
 });
