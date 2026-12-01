@@ -8,7 +8,7 @@ import { loadExplorer } from "../src/data/explorer";
 import { selectResearch } from "../src/data/research/selection";
 import { getProfile,saveProfile } from "../src/data/research/profiles";
 import { researchProfileSchema } from "../src/domain/research/profile";
-import { detailHref,returnQuery } from "../src/domain/detail-navigation";
+import { detailHref,facilityTabs,returnQuery } from "../src/domain/detail-navigation";
 import { parseQuery } from "../src/domain/explorer-query";
 
 test("public explorer enforces mapped eligibility for list, map, options and shared selection",async()=>{
@@ -90,4 +90,12 @@ test("official website requires HTTPS, cited identity and survives imported upda
   writeRecord(db,"test",{...demoFacilities[0],sourceId:"stable",name:"Imported update"});
   assert.deepEqual(getProfile(db,"demo-001")!.website,{...website,kind:"host-facility"});
  }finally{db.close();}
+});
+
+test("researched facts lead the default facility view and empty sections are not offered",()=>{
+ const spec={section:"specs",category:"Power"} as const,place={section:"location",category:"Location"} as const;
+ assert.deepEqual(facilityTabs({facts:[spec,place],hasSpecs:false,hasOverview:false}),["overview","specs","location"]);
+ assert.deepEqual(facilityTabs({facts:[place],hasSpecs:false,hasOverview:false}),["location"]);
+ assert.deepEqual(facilityTabs({facts:[],hasSpecs:true,hasOverview:false}),["location","specs"]);
+ assert.deepEqual(facilityTabs({facts:[],hasSpecs:false,hasOverview:false}),["location"]);
 });

@@ -5,13 +5,12 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, Globe2, MapPin, Server, Zap, Check, BookOpen, BadgeCheck } from "lucide-react";
 import { openRepository } from "@/data";
 import { hasValidCoordinates } from "@/domain/data-center";
-import { returnQuery } from "@/domain/detail-navigation";
+import { facilityTabs, returnQuery } from "@/domain/detail-navigation";
 import type { ResearchFact,ResearchProfile } from "@/domain/research/profile";
 import { LocationMap } from "@/components/facility/location-map";
 export const runtime="nodejs";
 export const dynamic="force-dynamic";
 type Props={params:Promise<{country:string;slug:string}>;searchParams:Promise<Record<string,string|string[]|undefined>>};
-const tabs=["location","specs","overview"] as const;
 function Citations({fact,profile}:{fact:ResearchFact;profile:ResearchProfile}){
  return <span className="fact-citations">{fact.sourceIds.map(id=>{const source=profile.sources.find(s=>s.id===id)!;return <a key={id} href={source.url} target="_blank" rel="noreferrer" title={source.title} aria-label={`Source for ${fact.label}: ${source.title}`}><ArrowUpRight size={12}/></a>;})}</span>;
 }
@@ -35,13 +34,11 @@ export default async function FacilityPage({params,searchParams}:Props){
  const [{country,slug},search]=await Promise.all([params,searchParams]);
  const {facility,profile}=await loadFacility(country,slug);
  const id=facility.id;
- const tab=typeof search.tab==="string" && tabs.includes(search.tab as typeof tabs[number]) ? search.tab : "location";
  const backQuery=returnQuery(typeof search.return==="string"?search.return:undefined,id);
  const backHref=`/?${backQuery}`;
  const href=(next:string)=>`${facility.detailPath}?${new URLSearchParams({tab:next,return:backQuery})}`;
  const facts=profile?.status==="reviewed" ? profile.facts.filter(f=>f.status==="verified") : [];
- const sourcedSections=tabs.filter(section=>facts.some(f=>f.section===section || (section==="specs" && f.category==="Services"))).map(section=>section.charAt(0).toUpperCase()+section.slice(1));
- const sectionFacts=facts.filter(f=>f.section===tab || (tab==="specs" && f.category==="Services"));
+ const sourcedSections=(["location","specs","overview"] as const).filter(section=>facts.some(f=>f.section===section || (section==="specs" && f.category==="Services"))).map(section=>section.charAt(0).toUpperCase()+section.slice(1));
  const website=profile?.status==="reviewed" ? profile.website : null;
  const aliases=profile?.aliases.filter(alias=>alias.trim().toLowerCase()!==facility.name.trim().toLowerCase()) ?? [];
  const isRing=facility.sourceUrl?.startsWith("https://github.com/Ringmast4r/Global-Data-Center-Map/");
@@ -50,6 +47,11 @@ export default async function FacilityPage({params,searchParams}:Props){
   ["Facility area",facility.facilityAreaSqM!==null?`${facility.facilityAreaSqM.toLocaleString("en-US")} m²`:null],
   ["PUE",facility.pue], ["Tier",facility.tier?.level], ["Certification",facility.tier?.certification], ["Operational since",facility.operationalYear],
  ].filter(([,value])=>value!==null && value!==undefined && value!=="");
+ // Verified facts lead; sections with nothing to show are not offered as tabs.
+ const tabs=facilityTabs({facts,hasSpecs:baseSpecs.length>0,hasOverview:aliases.length>0 || Boolean(!isRing && facility.description)});
+ const tab=tabs.find(t=>t===search.tab) ?? tabs[0];
+ const sectionFacts=facts.filter(f=>f.section===tab || (tab==="specs" && f.category==="Services"));
+ const keySpecs=facts.filter(f=>f.section==="specs" && !["Summary","Services"].includes(f.category));
  const location=[facility.city,facility.country].filter(Boolean).join(", ");
  return <div className="profile-page">
   <header className="atlas-header"><Link className="wordmark" href={backHref}><Globe2 size={20}/><span>Data Center <strong>Atlas</strong></span></Link><Link className="profile-back" href={backHref}><ArrowLeft size={14}/>Back to map</Link></header>
@@ -66,13 +68,13 @@ export default async function FacilityPage({params,searchParams}:Props){
     {tab==="overview" && <>
      <h2>About this facility</h2>
      {sectionFacts.filter(f=>f.category==="Summary").map(f=><p className="profile-summary" key={f.id}>{f.value}<Citations fact={f} profile={profile!}/></p>)}
-     {!sectionFacts.some(f=>f.category==="Summary") && <p className="profile-summary">{!isRing && facility.description ? facility.description : "An extended overview has not yet been verified from official sources."}</p>}
+     {!sectionFacts.some(f=>f.category==="Summary") && !isRing && facility.description && <p className="profile-summary">{facility.description}</p>}
      {facts.some(f=>f.category==="Services") && <section className="profile-block"><h2>Services</h2><div className="profile-services">{facts.filter(f=>f.category==="Services").map(f=><span key={f.id}><Check size={14}/>{f.value}<Citations fact={f} profile={profile!}/></span>)}</div></section>}
      {sectionFacts.filter(f=>!["Summary","Services"].includes(f.category)).map(f=><section className="profile-block" key={f.id}><h2>{f.label}</h2><p>{f.value}<Citations fact={f} profile={profile!}/></p></section>)}
+     {keySpecs.length>0 && <section className="profile-block"><h2>Key specifications</h2><dl className="profile-specs">{keySpecs.map(f=><div key={f.id}><dt>{f.label}</dt><dd>{f.value}<Citations fact={f} profile={profile!}/></dd></div>)}</dl></section>}
      {aliases.length ? <p className="profile-note">Also known as: {aliases.join(", ")}</p>:null}
     </>}
     {tab==="specs" && <>
-     {sectionFacts.length===0 && baseSpecs.length===0 && <p className="profile-empty">Technical specifications have not been provided or verified for this facility.</p>}
      {sectionFacts.filter(f=>f.category==="Summary").map(f=><p className="profile-note" key={f.id}>{f.value}<Citations fact={f} profile={profile!}/></p>)}
      {sectionFacts.length>0 && [...new Set(sectionFacts.filter(f=>f.category!=="Summary").map(f=>f.category))].map(category=><section key={category} className="profile-block"><h2>{category}</h2><dl className="profile-specs">{sectionFacts.filter(f=>f.category===category).map(f=><div key={f.id}><dt>{f.label}</dt><dd>{f.value}<Citations fact={f} profile={profile!}/></dd></div>)}</dl></section>)}
      {baseSpecs.length>0 && <section className="profile-block"><h2><Zap size={16}/> Imported specifications</h2><p className="profile-note">Reported in the source dataset; scope and current availability are not independently verified.</p><dl className="profile-specs">{baseSpecs.map(([label,value])=><div key={String(label)}><dt>{label}</dt><dd>{value}</dd></div>)}</dl></section>}
