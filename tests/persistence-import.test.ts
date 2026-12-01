@@ -112,4 +112,6 @@ test("selection survives pagination, is excluded by filters, URL state round-tri
   assert.equal(result.selected,null); assert.equal(result.page.total,0); assert.equal(result.query.page,1);
   result=await loadExplorer(new DemoDataCenterRepository(),{filters:{countryCode:"GB",city:"Helsinki"},page:1,selectedId:null},"demo");
   assert.equal(result.query.filters.city,undefined); assert.equal(result.page.total,1);
+  assert.deepEqual(result.options.operators,["Fictional Ember Compute"]); assert.deepEqual(result.options.statuses,["operational"]);
+  assert.ok(result.options.countries.length > 1);
 });

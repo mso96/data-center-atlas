@@ -13,7 +13,13 @@ export function FilterControls({ value, options, onChange, disabled = false }: {
       ["city", "City", options.cities.map(value => ({ value, label: value }))],
       ["operator", "Operator", options.operators.map(value => ({ value, label: value }))],
       ["status", "Status", options.statuses.map(value => ({ value, label: value.replaceAll("-", " ") }))],
-    ] as const).map(([key, label, choices]) => <label key={key}><span>{label}</span><select aria-label={label} disabled={disabled} aria-describedby="filter-help" value={value[key] ?? ""} onChange={event => onChange({ ...value, [key]: event.target.value || null, ...(key === "countryCode" ? { city: null } : {}) })}><option value="">All {key === "countryCode" ? "countries" : key === "city" ? "cities" : key === "status" ? "statuses" : "operators"}</option>{choices.map(choice => <option key={choice.value} value={choice.value}>{choice.label}</option>)}</select></label>)}</div>
+    ] as const).map(([key, label, scoped]) => {
+      const current = value[key];
+      // Keep an active value visible when the selected country does not offer it.
+      const choices = !current || scoped.some(choice => choice.value.toLowerCase() === current.toLowerCase()) ? scoped : [{ value: current, label: key === "status" ? current.replaceAll("-", " ") : current }, ...scoped];
+      // A field the source never fills for this country is not a useful filter.
+      return (disabled || choices.length > 0) && <label key={key}><span>{label}</span><select aria-label={label} disabled={disabled} aria-describedby="filter-help" value={value[key] ?? ""} onChange={event => onChange({ ...value, [key]: event.target.value || null, ...(key === "countryCode" ? { city: null } : {}) })}><option value="">All {key === "countryCode" ? "countries" : key === "city" ? "cities" : key === "status" ? "statuses" : "operators"}</option>{choices.map(choice => <option key={choice.value} value={choice.value}>{choice.label}</option>)}</select></label>;
+    })}</div>
     <p id="filter-help" className="filter-help"><SlidersHorizontal size={12} aria-hidden="true" />{disabled ? "Filters unavailable while data is unavailable" : "Search and filters apply to the list and map"}</p>
   </section>;
 }

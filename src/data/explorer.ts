@@ -17,5 +17,5 @@ export async function loadExplorer(repository: DataCenterRepository, query: Expl
   const candidate = query.selectedId ? await repository.getById(query.selectedId) : null;
   const selected = candidate && matchesFilters(candidate,filters) ? candidate : null;
   return { dataset: mode === "imported" && dataset === "ringmast4r" ? { label:"Data centers (c) Ringmast4r — Global-Data-Center-Map", url:"https://github.com/Ringmast4r/Global-Data-Center-Map", notice:"Locations are approximate and may be city or regional centroids." } : null, query:{filters,page:page.page,selectedId:selected?.id ?? null},page,features,selected,mode,
-    options:{...globalOptions,cities:scopedOptions.cities} };
+    options:{...scopedOptions,countries:globalOptions.countries} };
 }
