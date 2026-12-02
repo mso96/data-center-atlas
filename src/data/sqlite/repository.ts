@@ -1,5 +1,6 @@
 import { cityClause } from "../../domain/facility-corrections";
 import { searchClause } from "../../domain/search";
+import { notHidden } from "../visibility";
 import { presentFacility } from "../../domain/facility-presentation";
 import type { PublicFacility } from "../repository";
 import type { DatabaseSync, SQLInputValue } from "node:sqlite";
@@ -11,7 +12,7 @@ import { norm } from "./database";
 export class SqliteDataCenterRepository implements DataCenterRepository {
   constructor(private db: DatabaseSync, private isDemo = false) {}
   private query(filters: DataCenterFilters = {}) {
-    const clauses = ["is_demo=?"]; const values: SQLInputValue[] = [Number(this.isDemo)];
+    const clauses = ["is_demo=?", notHidden]; const values: SQLInputValue[] = [Number(this.isDemo)];
     if (filters.mappedOnly) clauses.push("latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180");
     if (norm(filters.search)) { const search = searchClause(norm(filters.search)); clauses.push(search.clause); values.push(...search.values); }
     if (norm(filters.city)) { const city = cityClause(norm(filters.city)); clauses.push(city.clause); values.push(...city.values); }
@@ -37,11 +38,11 @@ export class SqliteDataCenterRepository implements DataCenterRepository {
     return { items, total, page, pageSize, totalPages: Math.ceil(total / pageSize) };
   }
   async getById(id: string) {
-    const row = this.db.prepare("SELECT record, (SELECT path FROM facility_routes WHERE facility_id=facilities.id) AS detail_path FROM facilities WHERE id=? AND is_demo=?").get(id, Number(this.isDemo));
+    const row = this.db.prepare(`SELECT record, (SELECT path FROM facility_routes WHERE facility_id=facilities.id) AS detail_path FROM facilities WHERE id=? AND is_demo=? AND ${notHidden}`).get(id, Number(this.isDemo));
     return row ? this.read(row) : null;
   }
   async getByPath(path: string) {
-    const row=this.db.prepare("SELECT f.record, r.path AS detail_path FROM facilities f JOIN facility_routes r ON r.facility_id=f.id WHERE r.path=? AND f.is_demo=?").get(path,Number(this.isDemo));
+    const row=this.db.prepare("SELECT f.record, r.path AS detail_path FROM facilities f JOIN facility_routes r ON r.facility_id=f.id WHERE r.path=? AND f.is_demo=? AND f.id NOT IN (SELECT facility_id FROM facility_hidden)").get(path,Number(this.isDemo));
     return row ? this.read(row) : null;
   }
   private matching(filters: DataCenterFilters) {

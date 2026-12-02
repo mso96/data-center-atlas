@@ -90,7 +90,7 @@ export function normalizeRows(input: string, format: "csv" | "geojson", rawMappi
       const area = numberValue(values.facilityAreaSqM,"facilityAreaSqM");
       const status = values.status ? (mapping.statusAliases[values.status] ?? values.status).toLowerCase() : null;
       const record = dataCenterSchema.parse({
-        id: `dc-${createHash("sha256").update(JSON.stringify([source,sourceId])).digest("hex").slice(0,32)}`,
+        id: facilityId(source,sourceId),
         sourceId,name:values.name,operator:values.operator,countryCode:country?.code ?? null,country:country?.name ?? null,
         city:values.city,address:values.address,latitude,longitude,description:values.description,imageUrl:values.imageUrl,status,
         powerCapacityMw:power === null ? null : power / (mapping.units.power === "kW" ? 1000 : mapping.units.power === "W" ? 1000000 : 1),
@@ -106,6 +106,8 @@ export function normalizeRows(input: string, format: "csv" | "geojson", rawMappi
     }
   });
 }
+/** Stable facility ID for a source namespace and source ID. */
+export const facilityId = (source: string, sourceId: string) => `dc-${createHash("sha256").update(JSON.stringify([source,sourceId])).digest("hex").slice(0,32)}`;
 const comparable = (record: DataCenter) => JSON.stringify({ ...record, importedAt: "" });
 export function importRecords(db: DatabaseSync, input: string, format: "csv" | "geojson", mapping: unknown, source: string, isDemo: boolean, dryRun = false): ImportReport {
   const rows = normalizeRows(input,format,mapping,source,isDemo);

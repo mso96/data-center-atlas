@@ -15,6 +15,7 @@
     "db:migrate": "node --import tsx scripts/migrate.ts",
     "import": "node --import tsx scripts/import.ts",
     "research": "node --import tsx scripts/research.ts",
+    "curate": "node --import tsx scripts/curate.ts",
     "cf:types": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts --include-runtime=false",
     "cf:build": "ATLAS_RUNTIME=cloudflare opennextjs-cloudflare build && node scripts/check-cloudflare-bundle.mjs",
     "cf:preview": "opennextjs-cloudflare preview --port 3002",

@@ -2,6 +2,7 @@ import type { D1DatabaseSession } from "@cloudflare/workers-types";
 import { cityClause, correctedCityId, correctionFor } from "../../domain/facility-corrections";
 import { isMisplaced, knownCity, knownText, presentFacility } from "../../domain/facility-presentation";
 import { searchClause } from "../../domain/search";
+import { notHidden } from "../visibility";
 import { dataCenterSchema } from "../../domain/validation";
 import { researchProfileSchema } from "../../domain/research/profile";
 import type { DataCenterFilters, FacilityStatus } from "../../domain/data-center";
@@ -16,7 +17,7 @@ type Row = Record<string, unknown>;
 export class D1DataCenterRepository implements DataCenterRepository {
   constructor(private db: Pick<D1DatabaseSession, "prepare" | "batch">, private isDemo = false) {}
   private query(filters: DataCenterFilters = {}) {
-    const clauses = ["is_demo=?"], values: (string | number)[] = [Number(this.isDemo)];
+    const clauses = ["is_demo=?", notHidden], values: (string | number)[] = [Number(this.isDemo)];
     if (filters.mappedOnly) clauses.push("latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180");
     if (norm(filters.search)) { const search = searchClause(norm(filters.search)); clauses.push(search.clause); values.push(...search.values); }
     if (norm(filters.city)) { const city = cityClause(norm(filters.city)); clauses.push(city.clause); values.push(...city.values); }
@@ -44,11 +45,11 @@ export class D1DataCenterRepository implements DataCenterRepository {
     return { items: rows.results.map(row => ({...this.read(row), ...(row.source_verified ? {sourceVerified:true} : {})})), total, page, pageSize, totalPages: Math.ceil(total/pageSize) };
   }
   async getById(id: string) {
-    const row = await this.db.prepare(`SELECT record, ${pathColumn} FROM facilities WHERE id=? AND is_demo=?`).bind(id, Number(this.isDemo)).first<Row>();
+    const row = await this.db.prepare(`SELECT record, ${pathColumn} FROM facilities WHERE id=? AND is_demo=? AND ${notHidden}`).bind(id, Number(this.isDemo)).first<Row>();
     return row ? this.read(row) : null;
   }
   async getByPath(path: string) {
-    const row = await this.db.prepare("SELECT f.record, r.path AS detail_path FROM facilities f JOIN facility_routes r ON r.facility_id=f.id WHERE r.path=? AND f.is_demo=?").bind(path,Number(this.isDemo)).first<Row>();
+    const row = await this.db.prepare("SELECT f.record, r.path AS detail_path FROM facilities f JOIN facility_routes r ON r.facility_id=f.id WHERE r.path=? AND f.is_demo=? AND f.id NOT IN (SELECT facility_id FROM facility_hidden)").bind(path,Number(this.isDemo)).first<Row>();
     return row ? this.read(row) : null;
   }
   async getResearch(id: string) {
