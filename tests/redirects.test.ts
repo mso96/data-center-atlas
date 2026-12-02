@@ -11,6 +11,9 @@ test("old facility URLs permanently (301) redirect to the official-name URL", as
     ["/united-kingdom/london-8-2", "/united-kingdom/equinix-ld8"],
     ["/united-kingdom/slough-2-4", "/united-kingdom/ntt-slough-2"],
     ["/united-kingdom/newcastle-east", "/united-kingdom/pulsant-newcastle-ne-2"],
+    // Unhidden in the launch review.
+    ["/united-kingdom/1-camberley", "/united-kingdom/gravity-edge-ldn1"],
+    ["/united-kingdom/tutis-point", "/united-kingdom/docklands-data-centre-city-reach"],
   ]) {
     const rule = redirects.find(r => r.source === from);
     assert.ok(rule, `missing redirect for ${from}`);
