@@ -1,0 +1,2991 @@
+{
+ "description": "Reviewed United Kingdom corrections, hides and official additions. Apply with: npm run curate -- --file research/uk-curation.json",
+ "reviewedAt": "2026-12-02",
+ "country": "GB",
+ "additionSource": "atlas-uk-official",
+ "fixes": [
+  {
+   "id": "dc-026fe2d71b110481d63226f31fd2660f",
+   "name": "Volta Great Sutton Street",
+   "operator": "Volta Data Centres",
+   "city": "London",
+   "address": "36-43 Great Sutton Street, London, EC1V 0AB, United Kingdom",
+   "latitude": 51.523576,
+   "longitude": -0.100785,
+   "sourceUrl": "https://voltadatacentres.com/",
+   "sources": [
+    "https://voltadatacentres.com/"
+   ]
+  },
+  {
+   "id": "dc-048fdd44639b03bfad01b4fca4e720c7",
+   "name": "CyrusOne LON1",
+   "operator": "CyrusOne",
+   "city": "Slough",
+   "address": "12 Liverpool Road, Slough Trading Estate, Slough, SL1 4QZ, United Kingdom",
+   "latitude": 51.522252,
+   "longitude": -0.622812,
+   "sourceUrl": "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON1_DataSheet_SD%20(2).pdf",
+   "sources": [
+    "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON1_DataSheet_SD%20(2).pdf",
+    "https://www.cyrusone.com/data-centers/emea/london-uk-lon1"
+   ]
+  },
+  {
+   "id": "dc-0502be55ae4055d982ae457dbb4bc6cb",
+   "name": "Stellanor London North",
+   "operator": "Stellanor",
+   "city": "London",
+   "address": "260-266 Goswell Road, London, EC1V 7EB, United Kingdom",
+   "latitude": 51.528474,
+   "longitude": -0.10061,
+   "sourceUrl": "https://www.stellanordatacenters.com/our-data-centers/london-north",
+   "sources": [
+    "https://www.stellanordatacenters.com/our-data-centers/london-north"
+   ]
+  },
+  {
+   "id": "dc-05a438de9f7b342664ca24338e80e8b7",
+   "name": "ServerHouse F2",
+   "operator": "ServerHouse",
+   "city": "Fareham",
+   "address": "14 Brunel Way, Segensworth Industrial Estate, Fareham, PO15 5TX, United Kingdom",
+   "latitude": 50.866952,
+   "longitude": -1.24594,
+   "sourceUrl": "https://www.serverhouse.co.uk/contact/",
+   "sources": [
+    "https://www.serverhouse.co.uk/contact/"
+   ]
+  },
+  {
+   "id": "dc-0794170c52bcc942797221591d882e8c",
+   "name": "Vantage LHR1 (LHR11/12)",
+   "operator": "Vantage Data Centers",
+   "city": "London",
+   "address": "2 Black Arrow House, Chandos Road, London, NW10 6NF, United Kingdom",
+   "latitude": 51.527649,
+   "longitude": -0.255321,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-YP3329SB",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-YP3329SB"
+   ]
+  },
+  {
+   "id": "dc-07ff1077cf38f6e367d8d7b37286bea8",
+   "name": "Iomart Maidenhead (DC5)",
+   "operator": "Iomart",
+   "city": "Maidenhead",
+   "address": "Spectrum House, Clivemont Road, Maidenhead, SL6 7FW, United Kingdom",
+   "latitude": 51.528823,
+   "longitude": -0.725284,
+   "sourceUrl": "https://www.iomart.com/our-data-centres/maidenhead-data-centre",
+   "sources": [
+    "https://www.iomart.com/our-data-centres/maidenhead-data-centre"
+   ]
+  },
+  {
+   "id": "dc-0a4faef0d0ed4c178671233049d08a40",
+   "name": "NTT Hemel Hempstead 4",
+   "operator": "NTT Global Data Centers",
+   "city": "Hemel Hempstead",
+   "address": "1 Blossom Way, Hemel Hempstead, HP2 4ZB, United Kingdom",
+   "latitude": 51.757015,
+   "longitude": -0.431857,
+   "sourceUrl": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-4-data-center",
+   "sources": [
+    "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-4-data-center"
+   ]
+  },
+  {
+   "id": "dc-0be577790b7737c7b923c3d8a96bcb94",
+   "name": "Stellanor Reading",
+   "operator": "Stellanor",
+   "city": "Reading",
+   "address": "3-5 Worton Drive, Reading, RG2 0TG, United Kingdom",
+   "latitude": 51.421551,
+   "longitude": -0.975036,
+   "sourceUrl": "https://www.stellanordatacenters.com/our-data-centers/reading",
+   "sources": [
+    "https://www.stellanordatacenters.com/our-data-centers/reading"
+   ]
+  },
+  {
+   "id": "dc-0c50723798d7dbf2d1dfb242af785b79",
+   "name": "nLighten Liverpool (LPL1)",
+   "operator": "nLighten",
+   "city": "Wirral",
+   "address": "Unit 2, Georgia Avenue, Bromborough, Wirral, CH62 3RD, United Kingdom",
+   "latitude": 53.342256,
+   "longitude": -2.972857,
+   "sourceUrl": "https://www.nlighten.com/en/edge-location/liverpool",
+   "sources": [
+    "https://www.nlighten.com/en/edge-location/liverpool"
+   ]
+  },
+  {
+   "id": "dc-121e6c1635e5e77bbeef3bee29353e64",
+   "name": "ANS MaNOC 5",
+   "operator": "ANS",
+   "city": "Manchester",
+   "address": "Unit 19, Blackmore Road, Trafford Park, Manchester, M32 0QY, United Kingdom",
+   "latitude": 53.460533,
+   "longitude": -2.323264,
+   "sourceUrl": "https://www.ans.co.uk/data-centres/",
+   "sources": [
+    "https://www.ans.co.uk/data-centres/"
+   ]
+  },
+  {
+   "id": "dc-1af6c8333cb66f4ff0ce96d34eefe61b",
+   "name": "ANS MaNOC 4",
+   "operator": "ANS",
+   "city": "Manchester",
+   "address": "7 Adbaston Road, Trafford Park, Manchester, M32 0TB, United Kingdom",
+   "latitude": 53.461716,
+   "longitude": -2.327806,
+   "sourceUrl": "https://www.ans.co.uk/data-centres/",
+   "sources": [
+    "https://www.ans.co.uk/data-centres/"
+   ]
+  },
+  {
+   "id": "dc-1b08818dc8ec18fa15cb4cea35ef463c",
+   "name": "Equinix LD9",
+   "operator": "Equinix",
+   "city": "London",
+   "address": "Unit 2 Powergate Business Park, Volt Avenue, London, NW10 6PW, United Kingdom",
+   "latitude": 51.530513,
+   "longitude": -0.257418,
+   "sourceUrl": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld9",
+   "sources": [
+    "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld9",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-TP3500PB"
+   ]
+  },
+  {
+   "id": "dc-1bf35196b9d07c39755e2336e5ca94a3",
+   "name": "aql Salem Chapel",
+   "operator": "aql",
+   "city": "Leeds",
+   "address": "Salem Chapel, Hunslet Road, Leeds, LS10 1JW, United Kingdom",
+   "latitude": 53.79235,
+   "longitude": -1.540475,
+   "sourceUrl": "https://aql.com/green-data-centre",
+   "sources": [
+    "https://aql.com/green-data-centre",
+    "https://aql.com/2017/10/24/vote-for-salem-chapel-as-the-worlds-most-beautiful-data-centre"
+   ]
+  },
+  {
+   "id": "dc-1d70f62bea10c27231b16872ea7d5085",
+   "name": "VIRTUS LONDON14",
+   "operator": "VIRTUS Data Centres",
+   "city": "Hayes",
+   "address": "Unit D, Plot C, Prologis Park Heathrow, Stockley Road, Hayes, UB3 1QF, United Kingdom",
+   "latitude": 51.504211,
+   "longitude": -0.442886,
+   "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/stockley-park-london14",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-UP3624SW",
+    "https://virtusdatacentres.com/locations/uk/london/stockley-park-london14"
+   ]
+  },
+  {
+   "id": "dc-1e1ae78f098303cec284bdac15986f05",
+   "name": "Node4 Northampton Data Centre",
+   "operator": "Node4",
+   "city": "Northampton",
+   "address": "40 Lower Farm Road, Moulton Park Industrial Estate, Northampton, NN3 6XF, United Kingdom",
+   "latitude": 52.280516,
+   "longitude": -0.871294,
+   "sourceUrl": "https://node4.co.uk/our-services/cloud/data-centre-hosting/northampton-data-centre",
+   "sources": [
+    "https://node4.co.uk/our-services/cloud/data-centre-hosting/northampton-data-centre"
+   ]
+  },
+  {
+   "id": "dc-2074804147c6f51a18649bb7b09de5ec",
+   "name": "Serverfarm LON1",
+   "operator": "Serverfarm",
+   "city": "Feltham",
+   "address": "Unit 4, Westgate Industrial Estate, Feltham, TW14 8RS, United Kingdom",
+   "latitude": 51.446434,
+   "longitude": -0.453054,
+   "sourceUrl": "https://www.serverfarmllc.com/contact-ams1/",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-ZP3321SH",
+    "https://www.serverfarmllc.com/contact-ams1/"
+   ]
+  },
+  {
+   "id": "dc-2091fe1dc7c3efe260e643a8d0fac659",
+   "name": "Yondr London Campus (Wexham Road)",
+   "operator": "Yondr Group",
+   "city": "Slough",
+   "address": "Wexham Road, Slough, SL2 5DS, United Kingdom",
+   "latitude": 51.512603,
+   "longitude": -0.583588,
+   "sourceUrl": "https://www.yondrgroup.com/locations/",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-NP3829SP",
+    "https://www.yondrgroup.com/locations/"
+   ]
+  },
+  {
+   "id": "dc-20aa351011cc2fa5bae56f757ea63094",
+   "name": "VIRTUS LONDON1",
+   "operator": "VIRTUS Data Centres",
+   "city": "Enfield",
+   "address": "Unit 3, Trade City, Crown Road, Enfield, EN1 1TH, United Kingdom",
+   "latitude": 51.653507,
+   "longitude": -0.057264,
+   "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/enfield-campus",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-PP3225SX",
+    "https://virtusdatacentres.com/locations/uk/london/enfield-campus"
+   ]
+  },
+  {
+   "id": "dc-24f914f79c3d9cf662a138b57e344fe0",
+   "name": "Stellanor West Yorkshire",
+   "operator": "Stellanor",
+   "city": "Elland",
+   "address": "Unit J1, Lowfields Business Park, Lowfields Way, Elland, HX5 9DA, United Kingdom",
+   "latitude": 53.692865,
+   "longitude": -1.824598,
+   "sourceUrl": "https://www.stellanordatacenters.com/our-data-centers/west-yorkshire",
+   "sources": [
+    "https://www.stellanordatacenters.com/our-data-centers/west-yorkshire"
+   ]
+  },
+  {
+   "id": "dc-27c266ef1ac248429a8d8843c11278e9",
+   "name": "Digital Realty LHR18 (Oliver's Yard)",
+   "operator": "Digital Realty",
+   "city": "London",
+   "address": "Oliver's Yard, 55-71 City Road, London, EC1Y 1HQ, United Kingdom",
+   "latitude": 51.524102,
+   "longitude": -0.087198,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lhr18",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lhr18"
+   ]
+  },
+  {
+   "id": "dc-282270f846f94fa463a100d7d868075c",
+   "name": "Digital Realty LHR19 (Cloud House West)",
+   "operator": "Digital Realty",
+   "city": "London",
+   "address": "Cloud House West (Bonnington House), 47 Millharbour, London, E14 9SZ, United Kingdom",
+   "latitude": 51.496789,
+   "longitude": -0.018337,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lhr19",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lhr19",
+    "https://web.archive.org/web/20190722100341/https://www.digitalrealty.com/data-centers/london/cloud-house-west-47-millharbour"
+   ]
+  },
+  {
+   "id": "dc-2b6f72e8e87cc68c32e4fb723d8b6ab0",
+   "name": "Stellanor Byfleet",
+   "operator": "Stellanor",
+   "city": "West Byfleet",
+   "address": "122 Oyster Lane, West Byfleet, KT14 7JU, United Kingdom",
+   "latitude": 51.347064,
+   "longitude": -0.480326,
+   "sourceUrl": "https://www.stellanordatacenters.com/our-data-centers/byfleet",
+   "sources": [
+    "https://www.stellanordatacenters.com/our-data-centers/byfleet"
+   ]
+  },
+  {
+   "id": "dc-348628db2725fb9a367bdd8a3c356b6e",
+   "name": "Pulsant Edinburgh SC-2 (Medway)",
+   "operator": "Pulsant",
+   "city": "Edinburgh",
+   "address": "7 Bankhead Medway, Sighthill Industrial Estate, Edinburgh, EH11 4BY, United Kingdom",
+   "latitude": 55.926087,
+   "longitude": -3.295067,
+   "sourceUrl": "https://www.pulsant.com/colocation/edinburgh/sc-2",
+   "sources": [
+    "https://www.pulsant.com/colocation/edinburgh/sc-2"
+   ]
+  },
+  {
+   "id": "dc-361a684c4f068d534d814253bdac6bc6",
+   "name": "Stellanor London East",
+   "operator": "Stellanor",
+   "city": "London",
+   "address": "6 Braham Street, London, E1 8EE, United Kingdom",
+   "latitude": 51.513987,
+   "longitude": -0.072474,
+   "sourceUrl": "https://www.stellanordatacenters.com/our-data-centers/london-east",
+   "sources": [
+    "https://www.stellanordatacenters.com/our-data-centers/london-east"
+   ]
+  },
+  {
+   "id": "dc-366827a776d7485f4645c04a0d1441c9",
+   "name": "Digital Realty LON1",
+   "operator": "Digital Realty",
+   "city": "London",
+   "address": "11 Hanbury Street (Block B), London, E1 6QR, United Kingdom",
+   "latitude": 51.520229,
+   "longitude": -0.073104,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lon1",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lon1"
+   ]
+  },
+  {
+   "id": "dc-378ce3c11c582b5c03d66817681221b8",
+   "name": "DataVita DV1",
+   "operator": "DataVita",
+   "city": "Airdrie",
+   "address": "1 York Road, Chapelhall, Airdrie, ML6 8HW, United Kingdom",
+   "latitude": 55.834434,
+   "longitude": -3.952574,
+   "sourceUrl": "https://www.datavita.co.uk/location/dv1-data-centre-lanarkshire",
+   "sources": [
+    "https://www.datavita.co.uk/location/dv1-data-centre-lanarkshire"
+   ]
+  },
+  {
+   "id": "dc-37c827682ea7df12517e3c6857c296ad",
+   "name": "Iomart Nottingham (DC3)",
+   "operator": "Iomart",
+   "city": "Nottingham",
+   "address": "2-6 Fisher Gate, Nottingham, NG1 1FY, United Kingdom",
+   "latitude": 52.95088,
+   "longitude": -1.139294,
+   "sourceUrl": "https://www.iomart.com/our-data-centres/nottingham-data-centre",
+   "sources": [
+    "https://www.iomart.com/our-data-centres/nottingham-data-centre"
+   ]
+  },
+  {
+   "id": "dc-3947639caf4d223ede0acb77a0b19389",
+   "name": "Digital Realty LHR26",
+   "operator": "Digital Realty",
+   "city": "Slough",
+   "address": "630 Ajax Avenue, Slough, SL1 4DG, United Kingdom",
+   "latitude": 51.517136,
+   "longitude": -0.619796,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lhr26",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lhr26",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-YP3935QM"
+   ]
+  },
+  {
+   "id": "dc-3998f4dbaaf500f4e6683747710f7251",
+   "name": "NTT London 1",
+   "operator": "NTT Global Data Centers",
+   "city": "Dagenham",
+   "address": "Yew Tree Avenue, Dagenham, RM10 7FZ, United Kingdom",
+   "latitude": 51.551763,
+   "longitude": 0.152575,
+   "sourceUrl": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/london-1-data-center",
+   "sources": [
+    "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/london-1-data-center",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-CP3902LV"
+   ]
+  },
+  {
+   "id": "dc-3ae531fa07e60051265518d25ec664b0",
+   "name": "Asanti Manchester",
+   "operator": "Asanti",
+   "city": "Manchester",
+   "address": "Bank House, Faulkner Street, Manchester, M1 4EH, United Kingdom",
+   "latitude": 53.47924,
+   "longitude": -2.237985,
+   "sourceUrl": "https://asanti.com/manchester-data-centre",
+   "sources": [
+    "https://asanti.com/manchester-data-centre"
+   ]
+  },
+  {
+   "id": "dc-3b2da38c9267c5a6e7b34fe6edd73e70",
+   "name": "Sota 810 Data Centre",
+   "operator": "Sota Solutions",
+   "city": "Sittingbourne",
+   "address": "300 Cornforth Drive, Kent Science Park, Sittingbourne, ME9 8PX, United Kingdom",
+   "latitude": 51.313329,
+   "longitude": 0.727041,
+   "sourceUrl": "https://sota.co.uk/our-story/our-facilities/",
+   "sources": [
+    "https://sota.co.uk/our-story/our-facilities/",
+    "https://sota.co.uk/services/cloud-computing/datacentres/"
+   ]
+  },
+  {
+   "id": "dc-3d097e03118e52c4d23e2a48412ddbbf",
+   "name": "CyrusOne LON2",
+   "operator": "CyrusOne",
+   "city": "West Drayton",
+   "address": "Unit F, Prologis Park, Stockley Road, West Drayton, UB7 9FN, United Kingdom",
+   "latitude": 51.503702,
+   "longitude": -0.445901,
+   "sourceUrl": "https://www.cyrusone.com/data-centers/emea/london-uk-lon2",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-TP3839QU",
+    "https://www.cyrusone.com/data-centers/emea/london-uk-lon2"
+   ]
+  },
+  {
+   "id": "dc-3f67fa39118b9469ff2ec8b3d417f33f",
+   "name": "Equinix LD13x",
+   "operator": "Equinix",
+   "city": "Slough",
+   "address": "Equinix Slough Campus, Buckingham Avenue, Slough Trading Estate, Slough, SL1 4AX, United Kingdom",
+   "latitude": 51.522155,
+   "longitude": -0.629143,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3205LW",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3205LW"
+   ]
+  },
+  {
+   "id": "dc-4018e6d4b714dad56205ba2b70007943",
+   "name": "Equinix LD7",
+   "operator": "Equinix",
+   "city": "Slough",
+   "address": "1 Banbury Avenue, Slough, SL1 4LH, United Kingdom",
+   "latitude": 51.525471,
+   "longitude": -0.633555,
+   "sourceUrl": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld7",
+   "sources": [
+    "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld7"
+   ]
+  },
+  {
+   "id": "dc-42156ac1113b1284b4b82bbc10969ce4",
+   "name": "Equinix LD4",
+   "operator": "Equinix",
+   "city": "Slough",
+   "address": "2 Buckingham Avenue, Slough Trading Estate, Slough, SL1 4NB, United Kingdom",
+   "latitude": 51.523513,
+   "longitude": -0.636079,
+   "sourceUrl": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld4",
+   "sources": [
+    "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld4"
+   ]
+  },
+  {
+   "id": "dc-4544659caa8cae616b53749dcb564c17",
+   "name": "VIRTUS LONDON9",
+   "operator": "VIRTUS Data Centres",
+   "city": "Slough",
+   "address": "470-474 Malton Avenue, Slough Trading Estate, Slough, SL1 4QU, United Kingdom",
+   "latitude": 51.519328,
+   "longitude": -0.618086,
+   "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/slough-london9",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-CP3347JV",
+    "https://virtusdatacentres.com/locations/uk/london/slough-london9"
+   ]
+  },
+  {
+   "id": "dc-4765091354165f2b4d5f2fdf7a67e116",
+   "name": "NTT Slough 2",
+   "operator": "NTT Global Data Centers",
+   "city": "Slough",
+   "address": "670 Ajax Avenue, Slough Trading Estate, Slough, SL1 4BG, United Kingdom",
+   "latitude": 51.517402,
+   "longitude": -0.617943,
+   "sourceUrl": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/slough-2-data-center",
+   "sources": [
+    "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/slough-2-data-center",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-YP3633QA"
+   ]
+  },
+  {
+   "id": "dc-4782a9878b39bc208a4b150e71c28866",
+   "name": "Equinix LD6",
+   "operator": "Equinix",
+   "city": "Slough",
+   "address": "352 Buckingham Avenue, Slough Trading Estate, Slough, SL1 4PF, United Kingdom",
+   "latitude": 51.521689,
+   "longitude": -0.623103,
+   "sourceUrl": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld6",
+   "sources": [
+    "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld6"
+   ]
+  },
+  {
+   "id": "dc-4827ca24b61534e0c57bb76210dd4695",
+   "name": "Datum MCR2",
+   "operator": "Datum Datacentres",
+   "city": "Manchester",
+   "address": "Wavell Road, Wythenshawe, Manchester, M22 5QZ, United Kingdom",
+   "latitude": 53.379164,
+   "longitude": -2.258593,
+   "sourceUrl": "https://www.datum.co.uk/contact/",
+   "sources": [
+    "https://www.datum.co.uk/contact/",
+    "https://www.datum.co.uk/data-centres/manchester/mcr2/"
+   ]
+  },
+  {
+   "id": "dc-48e37415da012bc8adb3aeec2d20aeea",
+   "name": "Pulsant Croydon LN-1",
+   "operator": "Pulsant",
+   "city": "Croydon",
+   "address": "Unit 1, 35 Imperial Way, Croydon, CR0 4RR, United Kingdom",
+   "latitude": 51.357178,
+   "longitude": -0.120559,
+   "sourceUrl": "https://www.pulsant.com/colocation/croydon/ln-1",
+   "sources": [
+    "https://www.pulsant.com/colocation/croydon/ln-1",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3328SM"
+   ]
+  },
+  {
+   "id": "dc-491ff0450304100f1da4147ec4f86e5f",
+   "name": "Equinix MA4",
+   "operator": "Equinix",
+   "city": "Manchester",
+   "address": "Unit 4 Synergy House, Manchester Science Park, Manchester, M15 6SY, United Kingdom",
+   "latitude": 53.462182,
+   "longitude": -2.237408,
+   "sourceUrl": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma4",
+   "sources": [
+    "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma4"
+   ]
+  },
+  {
+   "id": "dc-4a0a5db17ce63d83104e61a9ef317bf2",
+   "name": "Ark Cody Park",
+   "operator": "Ark Data Centres",
+   "city": "Farnborough",
+   "address": "A57, Cody Park, Old Ively Road, Farnborough, GU14 0LH, United Kingdom",
+   "latitude": 51.281077,
+   "longitude": -0.794769,
+   "sourceUrl": "https://www.ark-d-c.com/locations/cody-park",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VP3235DJ",
+    "https://www.ark-d-c.com/locations/cody-park"
+   ]
+  },
+  {
+   "id": "dc-4b5e1e28da297034707982fe6991f2fe",
+   "name": "Kao Data Harlow",
+   "operator": "Kao Data",
+   "city": "Harlow",
+   "address": "Kao Data Campus, London Road, Harlow, CM17 9NA, United Kingdom",
+   "latitude": 51.771411,
+   "longitude": 0.128977,
+   "sourceUrl": "https://kaodata.com/locations/harlow/",
+   "sources": [
+    "https://kaodata.com/locations/harlow/",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-WE4588AB"
+   ]
+  },
+  {
+   "id": "dc-4b8df12e552945c0087285551ae112c5",
+   "name": "Asanti Livingston",
+   "operator": "Asanti",
+   "city": "Livingston",
+   "address": "1-3 Appleton Place, Livingston, EH54 7EZ, United Kingdom",
+   "latitude": 55.888916,
+   "longitude": -3.557746,
+   "sourceUrl": "https://asanti.com/livingston-data-centre",
+   "sources": [
+    "https://asanti.com/livingston-data-centre"
+   ]
+  },
+  {
+   "id": "dc-4c350c8fd26edcd41b18c798082e9560",
+   "name": "Pulsant Newcastle NE-2",
+   "operator": "Pulsant",
+   "city": "North Shields",
+   "address": "New York Way, North Shields, NE27 0QF, United Kingdom",
+   "latitude": 55.020517,
+   "longitude": -1.495679,
+   "sourceUrl": "https://www.pulsant.com/colocation/newcastle/ne-2",
+   "sources": [
+    "https://www.pulsant.com/colocation/newcastle/ne-2"
+   ]
+  },
+  {
+   "id": "dc-4e0b067b82d8162587cc71911268afca",
+   "name": "Digital Realty LHR13",
+   "operator": "Digital Realty",
+   "city": "Chessington",
+   "address": "Fountain Court, Cox Lane, Chessington, KT9 1SJ, United Kingdom",
+   "latitude": 51.368252,
+   "longitude": -0.291153,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lhr13",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lhr13",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3335JZ"
+   ]
+  },
+  {
+   "id": "dc-4e1df7060596d968d1908bfe90864536",
+   "name": "Vantage LHR2 (LHR21)",
+   "operator": "Vantage Data Centers",
+   "city": "London",
+   "address": "37-39 North Acton Road, London, NW10 6PF, United Kingdom",
+   "latitude": 51.532939,
+   "longitude": -0.259733,
+   "sourceUrl": "https://vantage-dc.com/news/vantage-data-centers-announces-opening-of-second-london-campus-with-landmark-public-art-installation/",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VP3225SC",
+    "https://vantage-dc.com/news/vantage-data-centers-announces-opening-of-second-london-campus-with-landmark-public-art-installation/"
+   ]
+  },
+  {
+   "id": "dc-4eb7ffa42f4498c24ccfdccb5c18b613",
+   "name": "Iomart Leicester (DC4)",
+   "operator": "Iomart",
+   "city": "Leicester",
+   "address": "16 Berkley Street, Leicester, LE1 4AT, United Kingdom",
+   "latitude": 52.640452,
+   "longitude": -1.140355,
+   "sourceUrl": "https://www.iomart.com/our-data-centres/leicester-data-centre",
+   "sources": [
+    "https://www.iomart.com/our-data-centres/leicester-data-centre"
+   ]
+  },
+  {
+   "id": "dc-4ecb6aa9cff136682f9ebe521b24728d",
+   "name": "Global Switch London East",
+   "operator": "Global Switch",
+   "city": "London",
+   "address": "Global Switch House, 3 Nutmeg Lane, London, E14 2AX, United Kingdom",
+   "latitude": 51.510943,
+   "longitude": -0.003455,
+   "sourceUrl": "https://www.globalswitch.com/data-centres/",
+   "sources": [
+    "https://www.globalswitch.com/data-centres/"
+   ]
+  },
+  {
+   "id": "dc-50bc12e037a5411fb746b4bf6f1d6cff",
+   "name": "Green Mountain Romford North",
+   "operator": "Green Mountain",
+   "city": "Romford",
+   "address": "Unit 3, King George Close, Romford, RM7 7PN, United Kingdom",
+   "latitude": 51.586373,
+   "longitude": 0.166942,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3630EU",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3630EU"
+   ]
+  },
+  {
+   "id": "dc-54cc6fd7b5cdf63ba9bb67eac68d461b",
+   "name": "Equinix MA1",
+   "operator": "Equinix",
+   "city": "Manchester",
+   "address": "Unit 3 Williams House, Manchester Science Park, Manchester, M15 6SE, United Kingdom",
+   "latitude": 53.46303,
+   "longitude": -2.236012,
+   "sourceUrl": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma1",
+   "sources": [
+    "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma1"
+   ]
+  },
+  {
+   "id": "dc-5585ba7b3452f31d5dd604b32196159d",
+   "name": "Telehouse West",
+   "operator": "Telehouse",
+   "city": "London",
+   "address": "Coriander Avenue, London, E14 2AA, United Kingdom",
+   "latitude": 51.51207,
+   "longitude": -0.002022,
+   "sourceUrl": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-west/",
+   "sources": [
+    "https://www.telehouse.net/data-centre-services/uk/london/telehouse-west/"
+   ]
+  },
+  {
+   "id": "dc-57a76242629c2ee7724698a9ab5f1d40",
+   "name": "Pulsant Maidenhead SE-2",
+   "operator": "Pulsant",
+   "city": "Maidenhead",
+   "address": "Bluesquare House, Priors Way, Maidenhead, SL6 2HP, United Kingdom",
+   "latitude": 51.499988,
+   "longitude": -0.709767,
+   "sourceUrl": "https://www.pulsant.com/colocation/maidenhead/se-2",
+   "sources": [
+    "https://www.pulsant.com/colocation/maidenhead/se-2"
+   ]
+  },
+  {
+   "id": "dc-59a792b2f6316c55c6fd10c48382f1b5",
+   "name": "Brightsolid Dundee",
+   "operator": "Brightsolid",
+   "city": "Dundee",
+   "address": "Gateway House, Luna Place, Dundee Technology Park, Dundee, DD2 1TP, United Kingdom",
+   "latitude": 56.463405,
+   "longitude": -3.056734,
+   "sourceUrl": "https://brightsolid.com/contact-us",
+   "sources": [
+    "https://brightsolid.com/contact-us"
+   ]
+  },
+  {
+   "id": "dc-59fad69c3560b5d2ce1a351c68a14861",
+   "name": "nLighten Bristol (BRS1)",
+   "operator": "nLighten",
+   "city": "Bristol",
+   "address": "1120 Park Avenue, Aztec West, Almondsbury, Bristol, BS32 4SX, United Kingdom",
+   "latitude": 51.541434,
+   "longitude": -2.582494,
+   "sourceUrl": "https://www.nlighten.com/en/edge-location/bristol",
+   "sources": [
+    "https://www.nlighten.com/en/edge-location/bristol"
+   ]
+  },
+  {
+   "id": "dc-5a754bf887d33fde18e2c0c33908d9dd",
+   "name": "Santander Carlton Park Data Centre",
+   "operator": "Santander UK",
+   "city": "Narborough",
+   "address": "Carlton Park, Narborough, LE19 0AL, United Kingdom",
+   "latitude": 52.583332,
+   "longitude": -1.209052,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-QP3533ED",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-QP3533ED"
+   ]
+  },
+  {
+   "id": "dc-5c059ea8afd1203e653838b5f29d15a1",
+   "name": "VIRTUS LONDON2",
+   "operator": "VIRTUS Data Centres",
+   "city": "Hayes",
+   "address": "Western International Park, Hayes Road, Hayes, UB2 5XX, United Kingdom",
+   "latitude": 51.496295,
+   "longitude": -0.404576,
+   "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/hayes-campus",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3247JV",
+    "https://virtusdatacentres.com/locations/uk/london/hayes-campus"
+   ]
+  },
+  {
+   "id": "dc-5c51657e6c069a0e534d42504dd30dc7",
+   "name": "nLighten Nottingham (EMA1)",
+   "operator": "nLighten",
+   "city": "Nottingham",
+   "address": "Blenheim Industrial Estate, 1 Bennerley Road, Nottingham, NG6 8UY, United Kingdom",
+   "latitude": 53.006627,
+   "longitude": -1.212582,
+   "sourceUrl": "https://www.nlighten.com/en/edge-location/nottingham",
+   "sources": [
+    "https://www.nlighten.com/en/edge-location/nottingham"
+   ]
+  },
+  {
+   "id": "dc-5da82198b5ae700cfd4fdbc2dbd8761e",
+   "name": "Datum MCR1",
+   "operator": "Datum Datacentres",
+   "city": "Manchester",
+   "address": "Wavell Road, Wythenshawe, Manchester, M22 5QZ, United Kingdom",
+   "latitude": 53.379164,
+   "longitude": -2.258593,
+   "sourceUrl": "https://www.datum.co.uk/contact/",
+   "sources": [
+    "https://www.datum.co.uk/contact/"
+   ]
+  },
+  {
+   "id": "dc-5e4e9149f2ec849381c7b752fce3eb87",
+   "name": "Six Degrees Studley",
+   "operator": "Six Degrees",
+   "city": "Studley",
+   "address": "Birmingham Road, Studley, B80 7BG, United Kingdom",
+   "latitude": 52.276277,
+   "longitude": -1.894904,
+   "sourceUrl": "https://www.6dg.co.uk/solution/data-centre/",
+   "sources": [
+    "https://www.6dg.co.uk/solution/data-centre/",
+    "https://www.6dg.co.uk/_ext/7474024.fs1.hubspotusercontent-na1.net/hubfs/7474024/six-degrees-studley-data-centre-product-overview-final.pdf"
+   ]
+  },
+  {
+   "id": "dc-5ed8f34ed1d3b7d7d664d20f6cf3c217",
+   "name": "Pulsant Fareham SE-5",
+   "operator": "Pulsant",
+   "city": "Fareham",
+   "address": "18 Brunel Way, Fareham, PO15 5TX, United Kingdom",
+   "latitude": 50.866952,
+   "longitude": -1.24594,
+   "sourceUrl": "https://www.pulsant.com/hubfs/Data%20Sheets/Fareham%20SE-5.pdf",
+   "sources": [
+    "https://www.pulsant.com/hubfs/Data%20Sheets/Fareham%20SE-5.pdf",
+    "https://www.pulsant.com/colocation/fareham/se-5"
+   ]
+  },
+  {
+   "id": "dc-6001b3d524833edd2504dcfa1376e138",
+   "name": "Pulsant Newcastle NE-1",
+   "operator": "Pulsant",
+   "city": "Newcastle upon Tyne",
+   "address": "5 Bridge View, Stepney Lane, Newcastle upon Tyne, NE1 6PN, United Kingdom",
+   "latitude": 54.973764,
+   "longitude": -1.600964,
+   "sourceUrl": "https://www.pulsant.com/colocation/newcastle/ne-1",
+   "sources": [
+    "https://www.pulsant.com/colocation/newcastle/ne-1"
+   ]
+  },
+  {
+   "id": "dc-62f122559005fe48899bf87f57bffa22",
+   "name": "Asanti Farnborough",
+   "operator": "Asanti",
+   "city": "Farnborough",
+   "address": "B15 & B17, Armstrong Mall, Farnborough, GU14 0NR, United Kingdom",
+   "latitude": 51.293623,
+   "longitude": -0.78704,
+   "sourceUrl": "https://asanti.com/farnborough-data-centre",
+   "sources": [
+    "https://asanti.com/farnborough-data-centre"
+   ]
+  },
+  {
+   "id": "dc-64eb2f213ac831080aac7eff101cbc69",
+   "name": "Digital Realty LGW16 (Crawley Unit 2)",
+   "operator": "Digital Realty",
+   "city": "Crawley",
+   "address": "Unit 2, Connect Way, Manor Royal, Crawley, RH10 9BD, United Kingdom",
+   "latitude": 51.128987,
+   "longitude": -0.177299,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lgw16",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lgw16",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3022ST"
+   ]
+  },
+  {
+   "id": "dc-66fd1183dace05796bd2c105179a6e98",
+   "name": "Digital Realty LGW15 (Crawley Unit 1)",
+   "operator": "Digital Realty",
+   "city": "Crawley",
+   "address": "Unit 1, Power Avenue, Manor Royal, Crawley, RH10 9BE, United Kingdom",
+   "latitude": 51.127502,
+   "longitude": -0.176043,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lgw15",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lgw15"
+   ]
+  },
+  {
+   "id": "dc-699aa1257589956f7b3a3822c7d7644f",
+   "name": "Telehouse North Two",
+   "operator": "Telehouse",
+   "city": "London",
+   "address": "Coriander Avenue, London, E14 2AA, United Kingdom",
+   "latitude": 51.51207,
+   "longitude": -0.002022,
+   "sourceUrl": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-north-two/",
+   "sources": [
+    "https://www.telehouse.net/data-centre-services/uk/london/telehouse-north-two/"
+   ]
+  },
+  {
+   "id": "dc-6cc753598008fa0edd769068c046f752",
+   "name": "Pulsant Reading SE-4",
+   "operator": "Pulsant",
+   "city": "Reading",
+   "address": "Suttons Business Park, Reading, RG6 1AZ, United Kingdom",
+   "latitude": 51.45695,
+   "longitude": -0.941386,
+   "sourceUrl": "https://www.pulsant.com/colocation/reading/se-4",
+   "sources": [
+    "https://www.pulsant.com/colocation/reading/se-4"
+   ]
+  },
+  {
+   "id": "dc-6dc4044cc8220f41e2d1a32edcf73371",
+   "name": "Telehouse North",
+   "operator": "Telehouse",
+   "city": "London",
+   "address": "Coriander Avenue, London, E14 2AA, United Kingdom",
+   "latitude": 51.51207,
+   "longitude": -0.002022,
+   "sourceUrl": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-north/",
+   "sources": [
+    "https://www.telehouse.net/data-centre-services/uk/london/telehouse-north/"
+   ]
+  },
+  {
+   "id": "dc-6e07f8768c7a27754e206113bdcbe8d2",
+   "name": "Equinix LD10",
+   "operator": "Equinix",
+   "city": "Slough",
+   "address": "13 Liverpool Road, Slough, SL1 4QZ, United Kingdom",
+   "latitude": 51.522252,
+   "longitude": -0.622812,
+   "sourceUrl": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld10",
+   "sources": [
+    "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld10"
+   ]
+  },
+  {
+   "id": "dc-7120490451c067dea4ef48a882eb7c1d",
+   "name": "Custodian ME14",
+   "operator": "Custodian Data Centres",
+   "city": "Maidstone",
+   "address": "Vinters Business Park, New Cut Road, Maidstone, ME14 5NZ, United Kingdom",
+   "latitude": 51.279769,
+   "longitude": 0.549178,
+   "sourceUrl": "https://www.custodiandc.com/maidstone-kent/",
+   "sources": [
+    "https://www.custodiandc.com/maidstone-kent/"
+   ]
+  },
+  {
+   "id": "dc-7244c28aedc2ffe4134e0427103bb6a3",
+   "name": "Digital Realty LGW14",
+   "operator": "Digital Realty",
+   "city": "Woking",
+   "address": "Unit 21 Goldsworth Park Trading Estate, Kestrel Way, Woking, GU21 3BA, United Kingdom",
+   "latitude": 51.32451,
+   "longitude": -0.585025,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lgw14",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lgw14",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-TP3530DV"
+   ]
+  },
+  {
+   "id": "dc-74f3c19a6dfab968586c99c3831ef221",
+   "name": "Asanti Leeds",
+   "operator": "Asanti",
+   "city": "Birstall",
+   "address": "Oakwell Way, Birstall, WF17 9LU, United Kingdom",
+   "latitude": 53.742004,
+   "longitude": -1.648459,
+   "sourceUrl": "https://asanti.com/leeds-data-centre",
+   "sources": [
+    "https://asanti.com/leeds-data-centre"
+   ]
+  },
+  {
+   "id": "dc-761519c6be97d25ad2291df15b51a378",
+   "name": "Datum FRN1",
+   "operator": "Datum Datacentres",
+   "city": "Farnborough",
+   "address": "Cody Technology Park, Farnborough, GU14 0LX, United Kingdom",
+   "latitude": 51.276054,
+   "longitude": -0.761524,
+   "sourceUrl": "https://www.datum.co.uk/contact/",
+   "sources": [
+    "https://www.datum.co.uk/contact/"
+   ]
+  },
+  {
+   "id": "dc-81860e1f4712ca02a274d1e15917a61b",
+   "name": "Vantage CWL1 (Cardiff campus)",
+   "operator": "Vantage Data Centers",
+   "city": "Newport",
+   "address": "Celtic Way, Coedkernew, Duffryn, Newport, NP10 8BE, United Kingdom",
+   "latitude": 51.553939,
+   "longitude": -3.040721,
+   "sourceUrl": "https://vantage-dc-cardiff.co.uk/contact-us/",
+   "sources": [
+    "https://vantage-dc-cardiff.co.uk/contact-us/"
+   ]
+  },
+  {
+   "id": "dc-82756f5b3353187431c2c73be135e94c",
+   "name": "Global Switch London North",
+   "operator": "Global Switch",
+   "city": "London",
+   "address": "East India Dock House, 240 East India Dock Road, London, E14 9YY, United Kingdom",
+   "latitude": 51.511149,
+   "longitude": -0.006054,
+   "sourceUrl": "https://www.globalswitch.com/data-centres/",
+   "sources": [
+    "https://www.globalswitch.com/data-centres/",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3530YR"
+   ]
+  },
+  {
+   "id": "dc-83b70291e5b02ed4aaad560b59b9081f",
+   "name": "VIRTUS LONDON3",
+   "operator": "VIRTUS Data Centres",
+   "city": "Slough",
+   "address": "14 Liverpool Road, Slough Trading Estate, Slough, SL1 4QZ, United Kingdom",
+   "latitude": 51.522252,
+   "longitude": -0.622812,
+   "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/london-3-slough",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3945QX",
+    "https://virtusdatacentres.com/locations/uk/london/london-3-slough"
+   ]
+  },
+  {
+   "id": "dc-85e3d39b2263f981094cbde275e6a9f3",
+   "name": "Csquare LHR3",
+   "operator": "Csquare",
+   "city": "Wokingham",
+   "address": "Eskdale Road, Winnersh Triangle, Wokingham, RG41 5TS, United Kingdom",
+   "latitude": 51.438251,
+   "longitude": -0.887435,
+   "sourceUrl": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-LHR-SpecSheet.pdf",
+   "sources": [
+    "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-LHR-SpecSheet.pdf"
+   ]
+  },
+  {
+   "id": "dc-8b269d110898548ef1e9c8062edb0e19",
+   "name": "NTT Hemel Hempstead 3",
+   "operator": "NTT Global Data Centers",
+   "city": "Hemel Hempstead",
+   "address": "Campus, Spring Way, Hemel Hempstead, HP2 7UP, United Kingdom",
+   "latitude": 51.762017,
+   "longitude": -0.436089,
+   "sourceUrl": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-3-data-center",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3800PZ",
+    "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-3-data-center",
+    "https://assets.publishing.service.gov.uk/media/6204fb3ed3bf7f314b6ab82f/Permit_BP3800PZ.pdf"
+   ]
+  },
+  {
+   "id": "dc-8c695669bafe2517036e47e1441b15b9",
+   "name": "Pulsant Birmingham WM-1",
+   "operator": "Pulsant",
+   "city": "Birmingham",
+   "address": "Westwood Avenue, Tyseley, Birmingham, B11 3RZ, United Kingdom",
+   "latitude": 52.45146,
+   "longitude": -1.853128,
+   "sourceUrl": "https://www.pulsant.com/hubfs/Data%20Sheets/Birmingham%20WM-1.pdf",
+   "sources": [
+    "https://www.pulsant.com/hubfs/Data%20Sheets/Birmingham%20WM-1.pdf",
+    "https://www.pulsant.com/colocation/birmingham/wm-1"
+   ]
+  },
+  {
+   "id": "dc-8eb33bf51ff15858a173e3136be131af",
+   "name": "nLighten Leeds (LBA1)",
+   "operator": "nLighten",
+   "city": "Normanton",
+   "address": "White Rose Technology Centre, Don Pedro Avenue, Normanton, WF6 1TD, United Kingdom",
+   "latitude": 53.698157,
+   "longitude": -1.398674,
+   "sourceUrl": "https://www.nlighten.com/en/edge-location/leeds",
+   "sources": [
+    "https://www.nlighten.com/en/edge-location/leeds"
+   ]
+  },
+  {
+   "id": "dc-90092ca858df8c37bafe0b23d642a414",
+   "name": "Equinix LD8",
+   "operator": "Equinix",
+   "city": "London",
+   "address": "6/7/8/9 Harbour Exchange Square, Limeharbour, London, E14 9GE, United Kingdom",
+   "latitude": 51.498934,
+   "longitude": -0.015953,
+   "sourceUrl": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld8",
+   "sources": [
+    "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld8",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-DP3906BE"
+   ]
+  },
+  {
+   "id": "dc-905b5eda908e50d9629bfb89ab7d8828",
+   "name": "ServerHouse Cams (P2 and F1)",
+   "operator": "ServerHouse",
+   "city": "Fareham",
+   "address": "West Barn and Walled Garden, Cams Estate, Fareham, PO16 8UT, United Kingdom",
+   "latitude": 50.848377,
+   "longitude": -1.165626,
+   "sourceUrl": "https://www.serverhouse.co.uk/contact/",
+   "sources": [
+    "https://www.serverhouse.co.uk/contact/"
+   ]
+  },
+  {
+   "id": "dc-92b77b29d001f74ed263df97edc7c845",
+   "name": "Colt London North",
+   "operator": "Colt Data Centre Services",
+   "city": "Welwyn Garden City",
+   "address": "20 Blackfan Road, Welwyn Garden City, AL7 1QA, United Kingdom",
+   "latitude": 51.799982,
+   "longitude": -0.183479,
+   "sourceUrl": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-north",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-KP3139DW",
+    "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-north"
+   ]
+  },
+  {
+   "id": "dc-92c45331788e8ddf8d9c0a6960771c45",
+   "name": "Telehouse East",
+   "operator": "Telehouse",
+   "city": "London",
+   "address": "Coriander Avenue, London, E14 2AA, United Kingdom",
+   "latitude": 51.51207,
+   "longitude": -0.002022,
+   "sourceUrl": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-east/",
+   "sources": [
+    "https://www.telehouse.net/data-centre-services/uk/london/telehouse-east/"
+   ]
+  },
+  {
+   "id": "dc-937d8d5ca63c6810aa0893619723e214",
+   "name": "Custodian DA2",
+   "operator": "Custodian Data Centres",
+   "city": "Dartford",
+   "address": "Unit 11 Newtons Court, Crossways Business Park, Dartford, DA2 6QL, United Kingdom",
+   "latitude": 51.453484,
+   "longitude": 0.256464,
+   "sourceUrl": "https://www.custodiandc.com/",
+   "sources": [
+    "https://www.custodiandc.com/"
+   ]
+  },
+  {
+   "id": "dc-947b746b512f412978c22142aa16b3ae",
+   "name": "Node4 Leeds Data Centre",
+   "operator": "Node4",
+   "city": "Normanton",
+   "address": "Pope Street, Normanton, WF6 2RQ, United Kingdom",
+   "latitude": 53.715272,
+   "longitude": -1.413415,
+   "sourceUrl": "https://node4.co.uk/our-services/cloud/data-centre-hosting/leeds-data-centre",
+   "sources": [
+    "https://node4.co.uk/our-services/cloud/data-centre-hosting/leeds-data-centre"
+   ]
+  },
+  {
+   "id": "dc-94b2a635daeeeb5271647b957804a0cf",
+   "name": "Iron Mountain LON-3",
+   "operator": "Iron Mountain Data Centers",
+   "city": "Slough",
+   "address": "111 Buckingham Avenue, Slough, SL1 4PF, United Kingdom",
+   "latitude": 51.521689,
+   "longitude": -0.623103,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-TP3120LE",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-TP3120LE"
+   ]
+  },
+  {
+   "id": "dc-981db0209ac1a31fb04fd268d4231e92",
+   "name": "Ark Union Park",
+   "operator": "Ark Data Centres",
+   "city": "Hayes",
+   "address": "Union Park, Bulls Bridge Industrial Estate, North Hyde Gardens, Hayes, UB3 4QQ, United Kingdom",
+   "latitude": 51.501058,
+   "longitude": -0.407003,
+   "sourceUrl": "https://www.ark-d-c.com/locations/union-park",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-ZP3527SS",
+    "https://www.ark-d-c.com/locations/union-park"
+   ]
+  },
+  {
+   "id": "dc-9e67b76829a6a871a8f82ed28805ac93",
+   "name": "Digital Realty LHR17",
+   "operator": "Digital Realty",
+   "city": "West Drayton",
+   "address": "1 Airport Gate, Bath Road, West Drayton, UB7 0NA, United Kingdom",
+   "latitude": 51.482387,
+   "longitude": -0.460667,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lhr17",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lhr17"
+   ]
+  },
+  {
+   "id": "dc-9f6081850f320c033e6d8657b0497790",
+   "name": "Equinix LD3",
+   "operator": "Equinix",
+   "city": "London",
+   "address": "Unit 11 Matrix, Coronation Road, London, NW10 7PH, United Kingdom",
+   "latitude": 51.529206,
+   "longitude": -0.273081,
+   "sourceUrl": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld3",
+   "sources": [
+    "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld3"
+   ]
+  },
+  {
+   "id": "dc-a0e53ae2d2a59b59a7632067b3cb275e",
+   "name": "H.A. Hosting Sheffield",
+   "operator": "High Availability Hosting",
+   "city": "Sheffield",
+   "address": "Holbrook Close, Sheffield, S20 3FJ, United Kingdom",
+   "latitude": 53.333806,
+   "longitude": -1.340344,
+   "sourceUrl": "https://hahosting.com/",
+   "sources": [
+    "https://hahosting.com/"
+   ]
+  },
+  {
+   "id": "dc-a1c9f7ca8aeb554c6fd448335aa9a992",
+   "name": "NTT Slough 3",
+   "operator": "NTT Global Data Centers",
+   "city": "Slough",
+   "address": "665 Ajax Avenue, Slough Trading Estate, Slough, SL1 4BG, United Kingdom",
+   "latitude": 51.517402,
+   "longitude": -0.617943,
+   "sourceUrl": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/slough-3-data-center",
+   "sources": [
+    "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/slough-3-data-center",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-YP3633QA"
+   ]
+  },
+  {
+   "id": "dc-a30a1a40e42ddcf695655c32dd6c3106",
+   "name": "VIRTUS LONDON4",
+   "operator": "VIRTUS Data Centres",
+   "city": "Slough",
+   "address": "14 Liverpool Road, Slough Trading Estate, Slough, SL1 4QZ, United Kingdom",
+   "latitude": 51.522252,
+   "longitude": -0.622812,
+   "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/london-4-slough",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3945QX",
+    "https://virtusdatacentres.com/locations/uk/london/london-4-slough"
+   ]
+  },
+  {
+   "id": "dc-a38032daff16435d6cbd93d4f54fd733",
+   "name": "VIRTUS LONDON7",
+   "operator": "VIRTUS Data Centres",
+   "city": "London",
+   "address": "Prologis Park, Horton Road, London, UB11 1HB, United Kingdom",
+   "latitude": 51.508997,
+   "longitude": -0.454626,
+   "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/london7-stockley-park",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AP3903PD",
+    "https://virtusdatacentres.com/locations/uk/london/london7-stockley-park"
+   ]
+  },
+  {
+   "id": "dc-a4b176e19ffdcdeab539c5abc2f6ecff",
+   "name": "Node4 Derby Data Centre",
+   "operator": "Node4",
+   "city": "Derby",
+   "address": "Millennium Way, Pride Park, Derby, DE24 8HZ, United Kingdom",
+   "latitude": 52.917244,
+   "longitude": -1.448708,
+   "sourceUrl": "https://node4.co.uk/contact-us/",
+   "sources": [
+    "https://node4.co.uk/contact-us/",
+    "https://node4.co.uk/our-services/cloud/data-centre-hosting/derby-data-centre"
+   ]
+  },
+  {
+   "id": "dc-a4d0182bb8c5f90bb92d46c837340a3d",
+   "name": "CCS Leeds Data Centre",
+   "operator": "C.C.S. (Leeds) Ltd",
+   "city": "Leeds",
+   "address": "Unit A, Seacroft Trade Park, Coal Road, Leeds, LS14 2AQ, United Kingdom",
+   "latitude": 53.827572,
+   "longitude": -1.456091,
+   "sourceUrl": "https://www.ccsleeds.co.uk/",
+   "sources": [
+    "https://www.ccsleeds.co.uk/"
+   ]
+  },
+  {
+   "id": "dc-a69f9b17ba7a5642d1f18cdd3ac2285d",
+   "name": "Datatech Alvechurch Data Centre",
+   "operator": "Datatech UK",
+   "city": "Alvechurch",
+   "address": "Bordesley Hall, Alvechurch, B48 7QA, United Kingdom",
+   "latitude": 52.337816,
+   "longitude": -1.950047,
+   "sourceUrl": "https://www.datatechuk.com/",
+   "sources": [
+    "https://www.datatechuk.com/"
+   ]
+  },
+  {
+   "id": "dc-ab011d27b0888c48a5163fb37cd91ce0",
+   "name": "nLighten Chester (MAN1)",
+   "operator": "nLighten",
+   "city": "Chester",
+   "address": "Unit 2, Dunkirk Trading Estate, Dunkirk, Chester, CH1 6LT, United Kingdom",
+   "latitude": 53.246752,
+   "longitude": -2.932817,
+   "sourceUrl": "https://www.nlighten.com/en/edge-location/chester",
+   "sources": [
+    "https://www.nlighten.com/en/edge-location/chester"
+   ]
+  },
+  {
+   "id": "dc-b0294659d22ce65dd2d808dc2e339e04",
+   "name": "AWS Didcot",
+   "operator": "Amazon Web Services",
+   "city": "Didcot",
+   "address": "Former Didcot A Power Station, Milton Road, Didcot, OX11 7TT, United Kingdom",
+   "latitude": 51.614461,
+   "longitude": -1.259614,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3005BL",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3005BL"
+   ]
+  },
+  {
+   "id": "dc-b0697580b2a2230950225edb45e2e9bb",
+   "name": "nLighten Birmingham (BHX1)",
+   "operator": "nLighten",
+   "city": "Birmingham",
+   "address": "The Garrison, Technology Park, 10 Westley Street, Birmingham, B9 4ER, United Kingdom",
+   "latitude": 52.477603,
+   "longitude": -1.876968,
+   "sourceUrl": "https://www.nlighten.com/wp-content/uploads/2025/12/nLighten_Datasheet_UK_Birmingham_BHX1_EN.pdf",
+   "sources": [
+    "https://www.nlighten.com/wp-content/uploads/2025/12/nLighten_Datasheet_UK_Birmingham_BHX1_EN.pdf"
+   ]
+  },
+  {
+   "id": "dc-b2abd39a75f95ca92883d11d657b0891",
+   "name": "Stellanor London City",
+   "operator": "Stellanor",
+   "city": "London",
+   "address": "Lifeline House, 80 Clifton Street, London, EC2A 4HB, United Kingdom",
+   "latitude": 51.522704,
+   "longitude": -0.083076,
+   "sourceUrl": "https://www.stellanordatacenters.com/our-data-centers/london-city",
+   "sources": [
+    "https://www.stellanordatacenters.com/our-data-centers/london-city"
+   ]
+  },
+  {
+   "id": "dc-b3149d2c7585ebaccf923a592480770a",
+   "name": "Equinix MA3",
+   "operator": "Equinix",
+   "city": "Manchester",
+   "address": "Joule House, 76 Trafford Wharf Road, Manchester, M17 1HE, United Kingdom",
+   "latitude": 53.467973,
+   "longitude": -2.293343,
+   "sourceUrl": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma3",
+   "sources": [
+    "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma3"
+   ]
+  },
+  {
+   "id": "dc-b7d252a5615e9374b505e1782bd8ecf2",
+   "name": "Digital Realty LON2",
+   "operator": "Digital Realty",
+   "city": "London",
+   "address": "11 Hanbury Street (Block C), London, E1 6QR, United Kingdom",
+   "latitude": 51.520229,
+   "longitude": -0.073104,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lon2",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lon2"
+   ]
+  },
+  {
+   "id": "dc-b964b4974e02dc152d8ff36b74e6d903",
+   "name": "Digital Realty LHR14 (The Chess Building)",
+   "operator": "Digital Realty",
+   "city": "Watford",
+   "address": "The Chess Building, 9-17 Caxton Way, Watford, WD18 8UA, United Kingdom",
+   "latitude": 51.644302,
+   "longitude": -0.427988,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-HP3136DK",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-HP3136DK"
+   ]
+  },
+  {
+   "id": "dc-ba13d3357e50e4081708c98e5e6cc528",
+   "name": "Iomart Glasgow (DC1)",
+   "operator": "Iomart",
+   "city": "Glasgow",
+   "address": "88 Middlesex Street, Glasgow, G41 1EE, United Kingdom",
+   "latitude": 55.85137,
+   "longitude": -4.282626,
+   "sourceUrl": "https://www.iomart.com/our-data-centres/glasgow-data-centre",
+   "sources": [
+    "https://www.iomart.com/our-data-centres/glasgow-data-centre"
+   ]
+  },
+  {
+   "id": "dc-bac91c7d9da4a007f54aaf73294809cb",
+   "name": "Google Waltham Cross",
+   "operator": "Google",
+   "city": "Waltham Cross",
+   "address": "Maxwells Farm West, Great Cambridge Road, Cheshunt, EN8 8XH, United Kingdom",
+   "latitude": 51.697652,
+   "longitude": -0.045404,
+   "sourceUrl": "https://datacenters.google/locations/waltham-cross/",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-ZP3128SD",
+    "https://datacenters.google/locations/waltham-cross/"
+   ]
+  },
+  {
+   "id": "dc-be15603b0aec64bf3edbcf4033ab8d53",
+   "name": "Wildcard Reliance House",
+   "operator": "Wildcard Networks",
+   "city": "Newcastle upon Tyne",
+   "address": "Reliance House, Skinnerburn Road, Newcastle upon Tyne, NE4 7AN, United Kingdom",
+   "latitude": 54.961128,
+   "longitude": -1.631791,
+   "sourceUrl": "https://www.wildcard.net.uk/",
+   "sources": [
+    "https://www.wildcard.net.uk/"
+   ]
+  },
+  {
+   "id": "dc-c0ab79e3bbb44bd85e5bb72643228a30",
+   "name": "Volta Manchester (Reynolds House)",
+   "operator": "Volta Data Centres",
+   "city": "Manchester",
+   "address": "Reynolds House, 4 Archway, Manchester, M15 5RL, United Kingdom",
+   "latitude": 53.464474,
+   "longitude": -2.246308,
+   "sourceUrl": "https://voltadatacentres.com/reynolds-house-manchester-joins-volta/",
+   "sources": [
+    "https://voltadatacentres.com/reynolds-house-manchester-joins-volta/",
+    "https://www.lunardigital.co.uk/contact-us"
+   ]
+  },
+  {
+   "id": "dc-c1843c18fdf412273f432b46a0383e83",
+   "name": "Pulsant Edinburgh SC-1 (South Gyle)",
+   "operator": "Pulsant",
+   "city": "Edinburgh",
+   "address": "The Clocktower, South Gyle Crescent, Edinburgh, EH12 9LB, United Kingdom",
+   "latitude": 55.929333,
+   "longitude": -3.293943,
+   "sourceUrl": "https://www.pulsant.com/colocation/edinburgh/sc-1",
+   "sources": [
+    "https://www.pulsant.com/colocation/edinburgh/sc-1"
+   ]
+  },
+  {
+   "id": "dc-c4e60f42c8c6f3a490aa14c464686150",
+   "name": "VIRTUS LONDON5",
+   "operator": "VIRTUS Data Centres",
+   "city": "London",
+   "address": "Prologis Park, Horton Road, London, UB11 1HB, United Kingdom",
+   "latitude": 51.508997,
+   "longitude": -0.454626,
+   "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/london5-stockley-park",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AP3903PD",
+    "https://virtusdatacentres.com/locations/uk/london/london5-stockley-park"
+   ]
+  },
+  {
+   "id": "dc-c59e52ca8ffa02da0551dbcf2355dc58",
+   "name": "ANS MaNOC 6 & 7",
+   "operator": "ANS",
+   "city": "Manchester",
+   "address": "Blackmore Road, Trafford Park, Manchester, M32 0QY, United Kingdom",
+   "latitude": 53.460533,
+   "longitude": -2.323264,
+   "sourceUrl": "https://www.ans.co.uk/data-centres/",
+   "sources": [
+    "https://www.ans.co.uk/data-centres/"
+   ]
+  },
+  {
+   "id": "dc-c704841a65347870cedaac7eddbb43bb",
+   "name": "Pure DC Brent Cross (LON01)",
+   "operator": "Pure Data Centres",
+   "city": "London",
+   "address": "14 Priestley Way, JVC Business Park, Staples Corner, London, NW2 7BA, United Kingdom",
+   "latitude": 51.570928,
+   "longitude": -0.238338,
+   "sourceUrl": "https://puredc.com/london-brent-cross/",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-QP3706LH",
+    "https://puredc.com/london-brent-cross/"
+   ]
+  },
+  {
+   "id": "dc-c847ad407bed6ff34ce14b89d39c9bb1",
+   "name": "Stellanor Woking",
+   "operator": "Stellanor",
+   "city": "Woking",
+   "address": "Kestrel Way, Woking, GU21 3DW, United Kingdom",
+   "latitude": 51.322805,
+   "longitude": -0.588336,
+   "sourceUrl": "https://www.stellanordatacenters.com/our-data-centers/woking",
+   "sources": [
+    "https://www.stellanordatacenters.com/our-data-centers/woking"
+   ]
+  },
+  {
+   "id": "dc-c9fd8994ef65cde316d49a39040c99a2",
+   "name": "IP House",
+   "operator": "IP House",
+   "city": "London",
+   "address": "20 Lanrick Road, London, E14 0JF, United Kingdom",
+   "latitude": 51.515277,
+   "longitude": 0.002413,
+   "sourceUrl": "https://www.ip-house.co.uk/",
+   "sources": [
+    "https://www.ip-house.co.uk/"
+   ]
+  },
+  {
+   "id": "dc-cb314c5d62df3487bd81307b02e8c8b4",
+   "name": "Pulsant Milton Keynes SE-1",
+   "operator": "Pulsant",
+   "city": "Milton Keynes",
+   "address": "St. Neots House, Rockingham Drive, Milton Keynes, MK14 6LY, United Kingdom",
+   "latitude": 52.056165,
+   "longitude": -0.757935,
+   "sourceUrl": "https://www.pulsant.com/colocation/milton-keynes/se-1",
+   "sources": [
+    "https://www.pulsant.com/colocation/milton-keynes/se-1"
+   ]
+  },
+  {
+   "id": "dc-cc4e9c89f239f277a511e55ae27bfd3c",
+   "name": "Equinix LD5",
+   "operator": "Equinix",
+   "city": "Slough",
+   "address": "8 Buckingham Avenue, Slough Trading Estate, Slough, SL1 4AX, United Kingdom",
+   "latitude": 51.522155,
+   "longitude": -0.629143,
+   "sourceUrl": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld5",
+   "sources": [
+    "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld5"
+   ]
+  },
+  {
+   "id": "dc-cfb1a786c87df11b6d70e7a6f1fc62a1",
+   "name": "Ark Longcross Park",
+   "operator": "Ark Data Centres",
+   "city": "Chertsey",
+   "address": "Longcross Park, Chobham Lane, Longcross, Chertsey, KT16 0EE, United Kingdom",
+   "latitude": 51.3817,
+   "longitude": -0.5923,
+   "sourceUrl": "https://www.ark-d-c.com/locations/longcross-park",
+   "sources": [
+    "https://www.ark-d-c.com/locations/longcross-park",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-SP3004SB"
+   ]
+  },
+  {
+   "id": "dc-d062dc5ac8f5393a01643f129a873e11",
+   "name": "Equinix LD11x",
+   "operator": "Equinix",
+   "city": "Slough",
+   "address": "765 Henley Road, Slough Trading Estate, Slough, SL1 4JW, United Kingdom",
+   "latitude": 51.523092,
+   "longitude": -0.637734,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-CP3409BH",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-CP3409BH"
+   ]
+  },
+  {
+   "id": "dc-d1aae7084612bb3a6bfaf1f4e989353a",
+   "name": "Pulsant Reading SE-3",
+   "operator": "Pulsant",
+   "city": "Reading",
+   "address": "Unit 2, Smallmead Road, Reading, RG2 0QS, United Kingdom",
+   "latitude": 51.428037,
+   "longitude": -0.978387,
+   "sourceUrl": "https://www.pulsant.com/colocation/reading/se-3",
+   "sources": [
+    "https://www.pulsant.com/colocation/reading/se-3"
+   ]
+  },
+  {
+   "id": "dc-d2dcb1d401ae6fff3a552a60817a9f9b",
+   "name": "Pulsant Rotherham YH-1",
+   "operator": "Pulsant",
+   "city": "Rotherham",
+   "address": "Unit 1, Pioneer Close, Manvers, Rotherham, S63 7JZ, United Kingdom",
+   "latitude": 53.502087,
+   "longitude": -1.315229,
+   "sourceUrl": "https://www.pulsant.com/colocation/rotherham/yh-1",
+   "sources": [
+    "https://www.pulsant.com/colocation/rotherham/yh-1"
+   ]
+  },
+  {
+   "id": "dc-d3a352c438c5af6538186927789f8ac9",
+   "name": "Pulsant Edinburgh SC-3 (Newbridge)",
+   "operator": "Pulsant",
+   "city": "Newbridge",
+   "address": "7 Claylands Road, Edinburgh, EH28 8LF, United Kingdom",
+   "latitude": 55.929366,
+   "longitude": -3.409744,
+   "sourceUrl": "https://www.pulsant.com/colocation/edinburgh/sc-3",
+   "sources": [
+    "https://www.pulsant.com/colocation/edinburgh/sc-3"
+   ]
+  },
+  {
+   "id": "dc-d42dd3901c4027aeda7b6d44b17c8d5a",
+   "name": "ARO Liverpool Data Centre (Kilby House)",
+   "operator": "ARO",
+   "city": "Liverpool",
+   "address": "Kilby House, Liverpool Innovation Park, 360 Edge Lane, Liverpool, L7 9NJ, United Kingdom",
+   "latitude": 53.407769,
+   "longitude": -2.933299,
+   "sourceUrl": "https://aro.tech/wp-content/uploads/2026/07/Arrow-IaaS-Product-Schedule-HT.pdf",
+   "sources": [
+    "https://aro.tech/wp-content/uploads/2026/07/Arrow-IaaS-Product-Schedule-HT.pdf",
+    "https://aro.tech/insights/blog/aros-accredited-data-centre-services/"
+   ]
+  },
+  {
+   "id": "dc-d4bce1f12f11cf53ff8b9153089e510e",
+   "name": "Digital Realty LON3",
+   "operator": "Digital Realty",
+   "city": "London",
+   "address": "11 Hanbury Street (Block D), London, E1 6QR, United Kingdom",
+   "latitude": 51.520229,
+   "longitude": -0.073104,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lon3",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lon3"
+   ]
+  },
+  {
+   "id": "dc-d59ef5aa289818428125a9d041577951",
+   "name": "Stellanor London West",
+   "operator": "Stellanor",
+   "city": "Hounslow",
+   "address": "Unit B, Heathrow Corporate Park, Green Lane, Hounslow, TW4 6ER, United Kingdom",
+   "latitude": 51.46758,
+   "longitude": -0.394578,
+   "sourceUrl": "https://www.stellanordatacenters.com/our-data-centers/london-west",
+   "sources": [
+    "https://www.stellanordatacenters.com/our-data-centers/london-west"
+   ]
+  },
+  {
+   "id": "dc-d6e851c60298d575a487354d7b73b6f0",
+   "name": "Pulsant Manchester NW-1",
+   "operator": "Pulsant",
+   "city": "Manchester",
+   "address": "1-2 Ball Green, Cobra Court, Trafford Park, Manchester, M32 0QT, United Kingdom",
+   "latitude": 53.461015,
+   "longitude": -2.324623,
+   "sourceUrl": "https://www.pulsant.com/colocation/manchester/nw-1",
+   "sources": [
+    "https://www.pulsant.com/colocation/manchester/nw-1",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-NP3422SS"
+   ]
+  },
+  {
+   "id": "dc-d867af7532ec98ca3fbf1a1a6ebf5a2f",
+   "name": "AtlasEdge MAN001",
+   "operator": "AtlasEdge",
+   "city": "Salford",
+   "address": "Unit 400 Metroplex Business Park, Broadway, Salford, M50 2UE, United Kingdom",
+   "latitude": 53.475303,
+   "longitude": -2.305929,
+   "sourceUrl": "https://atlasedge.com/data-centres/manchester",
+   "sources": [
+    "https://atlasedge.com/data-centres/manchester"
+   ]
+  },
+  {
+   "id": "dc-d8e714f73f5ade29e4aebad19f010c8d",
+   "name": "Stellium Newcastle",
+   "operator": "Stellium Datacenters",
+   "city": "Newcastle upon Tyne",
+   "address": "9 Cobalt Park Way, Cobalt Business Park, Wallsend, Newcastle upon Tyne, NE28 9EJ, United Kingdom",
+   "latitude": 55.017821,
+   "longitude": -1.502391,
+   "sourceUrl": "https://stelliumdc.com/faqs/",
+   "sources": [
+    "https://stelliumdc.com/faqs/"
+   ]
+  },
+  {
+   "id": "dc-dad27b83ea15239caaf98bde621ef336",
+   "name": "iRack Belle Vue",
+   "operator": "iRack Networks",
+   "city": "Manchester",
+   "address": "545 Hyde Road, Manchester, M12 5NQ, United Kingdom",
+   "latitude": 53.465091,
+   "longitude": -2.193938,
+   "sourceUrl": "https://iracknet.com/iRack_Belle_Vue_Manchester_Brochure.pdf",
+   "sources": [
+    "https://iracknet.com/iRack_Belle_Vue_Manchester_Brochure.pdf"
+   ]
+  },
+  {
+   "id": "dc-dbf1a6da7a829b1976026719f6ccfe2e",
+   "name": "Asanti Hamilton",
+   "operator": "Asanti",
+   "city": "Blantyre",
+   "address": "4 Lister Way, Hamilton International Technology Park, Blantyre, G72 0FT, United Kingdom",
+   "latitude": 55.780975,
+   "longitude": -4.101585,
+   "sourceUrl": "https://asanti.com/hamilton-data-centre",
+   "sources": [
+    "https://asanti.com/hamilton-data-centre"
+   ]
+  },
+  {
+   "id": "dc-dc1a5467f2e95e04ffb59503295a8c81",
+   "name": "CyrusOne LON5",
+   "operator": "CyrusOne",
+   "city": "Slough",
+   "address": "Site C, 225 Bath Road, Slough, SL1 5PP, United Kingdom",
+   "latitude": 51.518854,
+   "longitude": -0.632139,
+   "sourceUrl": "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON5_DataSheet_SD.pdf",
+   "sources": [
+    "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON5_DataSheet_SD.pdf",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3508PS"
+   ]
+  },
+  {
+   "id": "dc-dee218415b49e5eb651dab18ad03a6fb",
+   "name": "Netwise London Central",
+   "operator": "Netwise Hosting",
+   "city": "London",
+   "address": "Netwise House, 24 Old Jamaica Road, London, SE16 4AW, United Kingdom",
+   "latitude": 51.497472,
+   "longitude": -0.070606,
+   "sourceUrl": "https://www.netwise.co.uk/data-centres/london-central/",
+   "sources": [
+    "https://www.netwise.co.uk/data-centres/london-central/"
+   ]
+  },
+  {
+   "id": "dc-e42fca26f8c8818e94cecd3ee18974d3",
+   "name": "Digital Realty LHR27",
+   "operator": "Digital Realty",
+   "city": "Slough",
+   "address": "631 Ajax Avenue, Slough, SL1 4DG, United Kingdom",
+   "latitude": 51.517136,
+   "longitude": -0.619796,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lhr27",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lhr27",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-YP3935QM"
+   ]
+  },
+  {
+   "id": "dc-e71f425364f864956b3b1d2795bb66e4",
+   "name": "CyrusOne LON4",
+   "operator": "CyrusOne",
+   "city": "Slough",
+   "address": "225 Bath Road, Slough, SL1 5PP, United Kingdom",
+   "latitude": 51.518854,
+   "longitude": -0.632139,
+   "sourceUrl": "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON4_DataSheet_SD.pdf",
+   "sources": [
+    "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON4_DataSheet_SD.pdf",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3508PS"
+   ]
+  },
+  {
+   "id": "dc-e896b1a67c849c7b52dc42e88a7dc4ae",
+   "name": "nLighten London - Hoddesdon (STN1)",
+   "operator": "nLighten",
+   "city": "Hoddesdon",
+   "address": "Geddings Road, Hoddesdon, EN11 0NT, United Kingdom",
+   "latitude": 51.759692,
+   "longitude": -0.003094,
+   "sourceUrl": "https://www.nlighten.com/en/edge-location/london/",
+   "sources": [
+    "https://www.nlighten.com/en/edge-location/london/"
+   ]
+  },
+  {
+   "id": "dc-ea79a2e9dc9546442d1d1216cb81f00d",
+   "name": "nLighten Swindon (BRS2)",
+   "operator": "nLighten",
+   "city": "Swindon",
+   "address": "11C Broadmoor Road, Swindon, SN3 4WB, United Kingdom",
+   "latitude": 51.602034,
+   "longitude": -1.730273,
+   "sourceUrl": "https://www.nlighten.com/en/edge-location/swindon",
+   "sources": [
+    "https://www.nlighten.com/en/edge-location/swindon"
+   ]
+  },
+  {
+   "id": "dc-eecaa7f9c2fda9824b24b9bc4e2f6c6b",
+   "name": "Brightsolid Aberdeen",
+   "operator": "Brightsolid",
+   "city": "Aberdeen",
+   "address": "Whitemyres Avenue, Aberdeen, AB16 6HQ, United Kingdom",
+   "latitude": 57.153087,
+   "longitude": -2.157559,
+   "sourceUrl": "https://brightsolid.com/contact-us",
+   "sources": [
+    "https://brightsolid.com/contact-us"
+   ]
+  },
+  {
+   "id": "dc-f12890274399d0f563333d9835e68d5a",
+   "name": "Iron Mountain LON-1",
+   "operator": "Iron Mountain Data Centers",
+   "city": "Slough",
+   "address": "724-729 Dundee Road, Slough, SL1 4JU, United Kingdom",
+   "latitude": 51.526584,
+   "longitude": -0.63185,
+   "sourceUrl": "https://www.ironmountain.com/data-centers/locations/emea/london/lon-1",
+   "sources": [
+    "https://www.ironmountain.com/data-centers/locations/emea/london/lon-1"
+   ]
+  },
+  {
+   "id": "dc-f1775fd3e92cf3a4f173d5c6e84d7c46",
+   "name": "Ark Spring Park",
+   "operator": "Ark Data Centres",
+   "city": "Corsham",
+   "address": "Spring Park, Westwells Road, Corsham, SN13 9GB, United Kingdom",
+   "latitude": 51.418816,
+   "longitude": -2.214751,
+   "sourceUrl": "https://www.ark-d-c.com/locations/spring-park",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-PP3003PW",
+    "https://www.ark-d-c.com/locations/spring-park"
+   ]
+  },
+  {
+   "id": "dc-f3fcb3829cd102e81d940fbe057ba9a2",
+   "name": "Redhill Data Centre (Units 2 and 3)",
+   "operator": "Redhill Data Centre Limited",
+   "city": "Redhill",
+   "address": "Units 2 and 3, St Anne's Boulevard, Redhill, RH1 1AX, United Kingdom",
+   "latitude": 51.247787,
+   "longitude": -0.157219,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-JP3929SJ",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-JP3929SJ"
+   ]
+  },
+  {
+   "id": "dc-f42173559af50017d1cd0fb8ed94bfa8",
+   "name": "Stellanor Gatwick",
+   "operator": "Stellanor",
+   "city": "Crawley",
+   "address": "17-19 Kelvin Lane, Crawley, RH10 9EY, United Kingdom",
+   "latitude": 51.132463,
+   "longitude": -0.175833,
+   "sourceUrl": "https://www.stellanordatacenters.com/our-data-centers/gatwick",
+   "sources": [
+    "https://www.stellanordatacenters.com/our-data-centers/gatwick"
+   ]
+  },
+  {
+   "id": "dc-f43a01acb1d0ef7000e4b7273c2a9b4f",
+   "name": "Ark Meridian Park",
+   "operator": "Ark Data Centres",
+   "city": "London",
+   "address": "10 Ardra Road, London, N9 0BD, United Kingdom",
+   "latitude": 51.621233,
+   "longitude": -0.039965,
+   "sourceUrl": "https://www.ark-d-c.com/locations/meridian-park",
+   "sources": [
+    "https://www.ark-d-c.com/locations/meridian-park",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-JP3300SN"
+   ]
+  },
+  {
+   "id": "dc-f6a9ac8fd5a9a30d978401c54704c837",
+   "name": "Digital Realty LHR20 (Sovereign House)",
+   "operator": "Digital Realty",
+   "city": "London",
+   "address": "Sovereign House, 227 Marsh Wall, London, E14 9SD, United Kingdom",
+   "latitude": 51.499832,
+   "longitude": -0.011116,
+   "sourceUrl": "https://www.digitalrealty.com/data-centers/emea/london/lhr20",
+   "sources": [
+    "https://www.digitalrealty.com/data-centers/emea/london/lhr20"
+   ]
+  },
+  {
+   "id": "dc-f6cc73112ccbcecddc3c2575e523b03a",
+   "name": "Equinix MA5",
+   "operator": "Equinix",
+   "city": "Swinton",
+   "address": "Unit 2 Agecroft Commerce Park, 2 and 4 Firedamp Way, Swinton, M27 8BX, United Kingdom",
+   "latitude": 53.508015,
+   "longitude": -2.304807,
+   "sourceUrl": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma5",
+   "sources": [
+    "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma5"
+   ]
+  },
+  {
+   "id": "dc-f705a52bdb5e01d28797c26c14f76996",
+   "name": "nLighten Milton Keynes (LTN1)",
+   "operator": "nLighten",
+   "city": "Milton Keynes",
+   "address": "1 Brick Close, Kiln Farm, Milton Keynes, MK11 3JB, United Kingdom",
+   "latitude": 52.041691,
+   "longitude": -0.819387,
+   "sourceUrl": "https://www.nlighten.com/en/edge-location/milton-keynes",
+   "sources": [
+    "https://www.nlighten.com/en/edge-location/milton-keynes"
+   ]
+  },
+  {
+   "id": "dc-f8c09e06bc63fba696113266bad9f117",
+   "name": "NTT Hemel Hempstead 2",
+   "operator": "NTT Global Data Centers",
+   "city": "Hemel Hempstead",
+   "address": "150 Maylands Avenue, Hemel Hempstead, HP2 7DF, United Kingdom",
+   "latitude": 51.764917,
+   "longitude": -0.44251,
+   "sourceUrl": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-2-data-center",
+   "sources": [
+    "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-2-data-center"
+   ]
+  },
+  {
+   "id": "dc-fafaf69c477e0c1fecc8bd087ee59b74",
+   "name": "Colt Powergate",
+   "operator": "Colt Data Centre Services",
+   "city": "London",
+   "address": "Unit 9-13, Powergate Business Park, Volt Avenue, London, NW10 6PN, United Kingdom",
+   "latitude": 51.529346,
+   "longitude": -0.258789,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-DP3107LF",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-DP3107LF"
+   ]
+  },
+  {
+   "id": "dc-fce0577ca90c583ecdbc2be320d74dbc",
+   "name": "VIRTUS LONDON6",
+   "operator": "VIRTUS Data Centres",
+   "city": "London",
+   "address": "Prologis Park, Horton Road, London, UB11 1HB, United Kingdom",
+   "latitude": 51.508997,
+   "longitude": -0.454626,
+   "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/london6-stockley-park",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AP3903PD",
+    "https://virtusdatacentres.com/locations/uk/london/london6-stockley-park"
+   ]
+  }
+ ],
+ "additions": [
+  {
+   "sourceId": "asanti-reading",
+   "name": "Asanti Reading",
+   "operator": "Asanti",
+   "city": "Reading",
+   "address": "472 Basingstoke Road, Reading, RG2 0QN, United Kingdom",
+   "latitude": 51.427249,
+   "longitude": -0.971615,
+   "sourceUrl": "https://asanti.com/reading-data-centre",
+   "sources": [
+    "https://asanti.com/reading-data-centre"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "aws-bracknell",
+   "name": "AWS Bracknell",
+   "operator": "Amazon Web Services",
+   "city": "Bracknell",
+   "address": "Amen Corner Business Park, Cain Road, Binfield, Bracknell, RG12 1HN, United Kingdom",
+   "latitude": 51.414218,
+   "longitude": -0.782774,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3900LE",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3900LE"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "aws-hayes",
+   "name": "AWS Hayes",
+   "operator": "Amazon Web Services",
+   "city": "Hayes",
+   "address": "Bulls Bridge Industrial Estate, North Hyde Gardens, Hayes, UB3 4DG, United Kingdom",
+   "latitude": 51.502075,
+   "longitude": -0.41044,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-DP3442QV",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-DP3442QV"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "aws-hemel-hempstead",
+   "name": "AWS Hemel Hempstead",
+   "operator": "Amazon Web Services",
+   "city": "Hemel Hempstead",
+   "address": "3A Blossom Way, Hemel Hempstead, HP2 4ZB, United Kingdom",
+   "latitude": 51.757015,
+   "longitude": -0.431857,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3546QP",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3546QP"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "aws-slough",
+   "name": "AWS Slough (Buckingham Avenue)",
+   "operator": "Amazon Web Services",
+   "city": "Slough",
+   "address": "110 Buckingham Avenue, Slough, SL1 4PF, United Kingdom",
+   "latitude": 51.521689,
+   "longitude": -0.623103,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-PP3309MK",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-PP3309MK"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "aws-swindon",
+   "name": "AWS Swindon",
+   "operator": "Amazon Web Services",
+   "city": "Swindon",
+   "address": "Burderop Park, Brimble Hill, Swindon, SN4 0QD, United Kingdom",
+   "latitude": 51.519901,
+   "longitude": -1.761084,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3000LY",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3000LY"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "barclays-gloucester",
+   "name": "Barclays Gloucester Data Centre",
+   "operator": "Barclays",
+   "city": "Gloucester",
+   "address": "Barnett Way, Barnwood, Gloucester, GL4 3RU, United Kingdom",
+   "latitude": 51.863452,
+   "longitude": -2.198828,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3426SK",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3426SK"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "colt-williamsburg-plaza",
+   "name": "Colt Williamsburg Plaza",
+   "operator": "Colt Technology Services",
+   "city": "London",
+   "address": "Poplar Business Park, Williamsburg Plaza, London, E14 9XX, United Kingdom",
+   "latitude": 51.507993,
+   "longitude": -0.011366,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VB3295YY",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VB3295YY"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "cyrusone-lon3",
+   "name": "CyrusOne LON3",
+   "operator": "CyrusOne",
+   "city": "Slough",
+   "address": "700 Stirling Road, Slough, SL1 4ST, United Kingdom",
+   "latitude": 51.525337,
+   "longitude": -0.62442,
+   "sourceUrl": "https://www.cyrusone.com/data-centers/emea/london-uk-lon3",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3608PM",
+    "https://www.cyrusone.com/data-centers/emea/london-uk-lon3"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "echelon-lcy10",
+   "name": "Echelon LCY10",
+   "operator": "Echelon Data Centres",
+   "city": "London",
+   "address": "Units 1, 2 and 4, Greenwich View Place, London, E14 9NN, United Kingdom",
+   "latitude": 51.494694,
+   "longitude": -0.018342,
+   "sourceUrl": "https://echelon-dc.com/contact/",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-QP3108ST",
+    "https://echelon-dc.com/contact/"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "gtr-gb-one",
+   "name": "GTR GB One",
+   "operator": "Global Technical Realty",
+   "city": "Slough",
+   "address": "Ajax Avenue, Slough, SL1 4BG, United Kingdom",
+   "latitude": 51.517402,
+   "longitude": -0.617943,
+   "sourceUrl": "https://globaltechnicalrealty.com/locations/london-gb-one/",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-CP3042QG",
+    "https://globaltechnicalrealty.com/locations/london-gb-one/"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "kao-northolt",
+   "name": "Kao Data KLON-05 (Northolt)",
+   "operator": "Kao Data",
+   "city": "London",
+   "address": "Rowdell Road, Northolt, London, UB5 5QR, United Kingdom",
+   "latitude": 51.544961,
+   "longitude": -0.36219,
+   "sourceUrl": "https://kaodata.com/locations/northolt/",
+   "sources": [
+    "https://kaodata.com/locations/northolt/"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "kao-slough",
+   "name": "Kao Data KLON-06 (Slough)",
+   "operator": "Kao Data",
+   "city": "Slough",
+   "address": "672 Galvin Road, Slough, SL1 4AN, United Kingdom",
+   "latitude": 51.516156,
+   "longitude": -0.616785,
+   "sourceUrl": "https://kaodata.com/locations/slough/",
+   "sources": [
+    "https://kaodata.com/locations/slough/"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "stellanor-cambridge",
+   "name": "Stellanor Cambridge",
+   "operator": "Stellanor",
+   "city": "Cambridge",
+   "address": "Newton House, Cambridge Business Park, Cowley Road, Cambridge, CB4 0WZ, United Kingdom",
+   "latitude": 52.228817,
+   "longitude": 0.151717,
+   "sourceUrl": "https://www.stellanordatacenters.com/our-data-centers/cambridge",
+   "sources": [
+    "https://www.stellanordatacenters.com/our-data-centers/cambridge"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "stellanor-hemel-hempstead",
+   "name": "Stellanor Hemel Hempstead",
+   "operator": "Stellanor",
+   "city": "Hemel Hempstead",
+   "address": "Unit 2 Hemel Park, Boundary Way, Hemel Hempstead, HP2 7YU, United Kingdom",
+   "latitude": 51.764683,
+   "longitude": -0.430982,
+   "sourceUrl": "https://www.stellanordatacenters.com/our-data-centers/hemel-hempstead",
+   "sources": [
+    "https://www.stellanordatacenters.com/our-data-centers/hemel-hempstead"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "telehouse-south",
+   "name": "Telehouse South",
+   "operator": "Telehouse",
+   "city": "London",
+   "address": "1 Paul Julius Close, Blackwall Way, London, E14 2EH, United Kingdom",
+   "latitude": 51.507269,
+   "longitude": -0.003702,
+   "sourceUrl": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-south/",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-EP3507SL",
+    "https://www.telehouse.net/data-centre-services/uk/london/telehouse-south/"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "virtus-london11",
+   "name": "VIRTUS LONDON11",
+   "operator": "VIRTUS Data Centres",
+   "city": "Slough",
+   "address": "580 Ipswich Road, Slough Trading Estate, Slough, SL1 4HA, United Kingdom",
+   "latitude": 51.518995,
+   "longitude": -0.626485,
+   "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/slough-london11",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-DP3348QS",
+    "https://virtusdatacentres.com/locations/uk/london/slough-london11"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "virtus-london8",
+   "name": "VIRTUS LONDON8",
+   "operator": "VIRTUS Data Centres",
+   "city": "London",
+   "address": "Prologis Park, Horton Road, London, UB11 1HB, United Kingdom",
+   "latitude": 51.508997,
+   "longitude": -0.454626,
+   "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/stockley-park-london8",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AP3903PD",
+    "https://virtusdatacentres.com/locations/uk/london/stockley-park-london8"
+   ],
+   "status": "operational"
+  }
+ ],
+ "hidden": [
+  {
+   "id": "dc-00cdb80f8ff3bf6d452b2e6d9d681e0d",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-03e039870e8acee579dd8dd4d0d570c3",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-0595175b50e7e82d64b73a78a9d25daa",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-09409eb08cbff7f0e7158a390956bca1",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-0b2adda6e9841b5e7fdb69c433f9a16d",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-0fc97af5f620a507aab3c493cd16ca1c",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-10a32d90a899776725360f03c7cd5b7f",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-13e0db37853644a46354e4753ea51c9d",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-1440278ddc9cb39df7af17f0cfeceba0",
+   "reason": "Cable landing station or network point of presence, not a colocation data centre"
+  },
+  {
+   "id": "dc-166100d6dab57bce11d2190dc2ffd937",
+   "reason": "Duplicate of NTT Slough 2 (670 Ajax Avenue)"
+  },
+  {
+   "id": "dc-176bf7db92c81f42fe3a251abf82bf43",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-185788ab6346db5635846b3c6f13ab7c",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-1c8e75aba9cd5a7a9d34540f2e404dc4",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-1d1a9ce7bcdff81ab54ffecb03eeb9ca",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-229286450ad79525ea63c5f6a14db562",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-2411922101e6ac6a8e8c651736f5cfab",
+   "reason": "Duplicate of Pulsant Newcastle NE-2 (New York Way, North Shields)"
+  },
+  {
+   "id": "dc-24e124766248c85e623b358094571c95",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-250743a43cfec34b7d02ea308378798a",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-279eea125121b019f25e697fb467332b",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-281cc342e51f2e1d449110821051dd0d",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-2914790a9982518ca240d7e20e98621f",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-299617f770276f66f5992e66471c41c6",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-2a3f98166d391e450617037893ab3b53",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-2a56d8ba6b6cc5baa1aa1704cae59898",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-2a9532941cdb0c08d0e020581dc600c0",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-2ef0193ecfb72e480f467d59e71ab050",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-305ace1bbb39afe513565e9d9b08f4c1",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-308586003610aade46c1cc09ce881385",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-31664c696ccd30bab80c0709b7a1e936",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-317c6ca271fac4c3a2917c03a1dcb7f1",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-320367d7b0b42906bf3c17982f7f570b",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-32a445aa5f445a4f662582f49a3f6f74",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-3419584b6705e45701c71d04138dba21",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-39ba24d64f453b2b9b920ac4173f0c69",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-39fdd4553e8c2c158a0e650a0737f52c",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-3ad555367c1a7019f326be14e6fcaf69",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-3b5cc3a3ee87a0b47984aefdda70b279",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-3e451e578e5166c1a40051ce670d2d1d",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-3e5cd2ee68a5a6f9afa3756ac57dc7b9",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-3fd2ce41a215fb9fe9182c27f7c9463b",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-3ff6999916b7e8b18e8527746c8f6079",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-4139fe03f1d7cca00b8bbbab8d3e3ae0",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-43b81f4baf9a8d79caccb96001a02351",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-4410c99172abbbb92343bd62158b41c3",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-4675ade8f273dfd8c6b983a94ff62349",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-48415c8a5464e3483d95547e14dbe047",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-487e2b9765d26887de47662ee9c67176",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-4a85e49cf1b8de7a5ef06bd4f2bfe070",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-4b8d04c554c211f129f3e5a4c002461f",
+   "reason": "Phone number in place of the city/address; no street address"
+  },
+  {
+   "id": "dc-4bf7aafbcee078108ac679bd7176f517",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-4d5ce0f0a38bf9a07499a02ea15dd93e",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-50c8b4016c780a903cbd0d1c8ac4140e",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-5153b61ae44c0327af17a5eefba76d6f",
+   "reason": "Duplicate of Pulsant Milton Keynes SE-1 (Rockingham Drive)"
+  },
+  {
+   "id": "dc-51bcec2eadc07fe9f3df77aee43166a0",
+   "reason": "Duplicate of Vantage CWL1 (Celtic Way, Newport)"
+  },
+  {
+   "id": "dc-524984360cdf88031afbbb8ba16e242b",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-5345d7b4c51c38e46465d8dd36e7d62e",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-54e031e0443d4932f913b6f2b8cf9d93",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-55857d79c8165de675fe9b855c3404dc",
+   "reason": "Not a separate data centre: tenant in Equinix LD8 (Harbour Exchange Square)"
+  },
+  {
+   "id": "dc-587b1768f45e3904fad6efe061ac9fb5",
+   "reason": "Duplicate of Volta Manchester (Reynolds House, 4 Archway)"
+  },
+  {
+   "id": "dc-58d29dde7e2602a3942fa3a127678da5",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-59af07e90e7eeec3eea422a3ff92986d",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-5a9ad70ebc93b3865aef2cdef02acdd4",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-5b2c94c9344a65d841fdcf28f6a3bcff",
+   "reason": "Duplicate of Digital Realty LHR19 (47 Millharbour)"
+  },
+  {
+   "id": "dc-5bbf4448569623fb19fd12ff08a6dd93",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-5ccbfce777f72e24db1203f7689689bd",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-5db707acf57489750cce3865d854954b",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-5f5358b56c11482f68de0d7791f0424e",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-5fd14c2454f749c1d138c304b75fb938",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-5fde3a38275557d7fbc0d4ad40f0313d",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-613d9ffb201eb864bbfb42901421daff",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-62be3d503e2a621068b7a692635b7c72",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-655e23cd29f6fb35d37cf7157beded79",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-658f3ed87b35398afc8b9c21ee8e7641",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-68207dacc015d91086a2aeaa7fe81fbe",
+   "reason": "Not a separate data centre: tenant in the CyrusOne LON1/VIRTUS Slough buildings on Liverpool Road"
+  },
+  {
+   "id": "dc-68e3cae87fb10314561a388acfa6bd72",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-6cfda2e46e1da165349e7bbcc03656ca",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-6d2c92328449e01754830358606185c1",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-6ec37ce3c99d580ec6d9e5db995ee59f",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-7066989f2a990e99ca1337b1a4e1b08d",
+   "reason": "Cable landing station or network point of presence, not a colocation data centre"
+  },
+  {
+   "id": "dc-70693dc9f96a0a789c18e9d223e5f23e",
+   "reason": "Phone number in place of the city/address; no street address"
+  },
+  {
+   "id": "dc-710d3efe7dd8f713cc4a4c876fb79384",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-718157f8afba93cde315bdc87219bd83",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-7242d6f4f4d1fd9859b62eb7570d869d",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-726016989325d1aaae4396ae6a6e65db",
+   "reason": "Phone number in place of the city/address; no street address"
+  },
+  {
+   "id": "dc-72f9a535b2d960517d224987c3067cb8",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-7621989b15b24a5a1f61649104852632",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-76bb6c508906e282f176379a6496b182",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-77882d92808a4f244cd5b8c654b5ed68",
+   "reason": "Phone number in place of the city/address; no street address"
+  },
+  {
+   "id": "dc-786bd6ea14ac8944725ee620f67e2a4f",
+   "reason": "Not a data centre: the address is EMEC's office and the Project Natick seabed module was retrieved in 2020"
+  },
+  {
+   "id": "dc-7907ae82cfe95132e7187f78110a4e9e",
+   "reason": "Duplicate of Volta Manchester (Reynolds House, 4 Archway)"
+  },
+  {
+   "id": "dc-7ad63c6efd2b121cd16f6fa9632137a6",
+   "reason": "Duplicate of Pulsant Manchester NW-1 (1-2 Ball Green)"
+  },
+  {
+   "id": "dc-7bdb4925fa4edc9d210be9c84ead4c8e",
+   "reason": "Duplicate of Volta Manchester (Reynolds House, 4 Archway)"
+  },
+  {
+   "id": "dc-7bf51d321e8fe985c22845c04ef2372f",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-7e0887a6785a45fab1676e744d246812",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-7e0ebb2e94f052c12ee11e3f0e41d689",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-7e97e7108e9ae7f40e5febf00976e1be",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-7ea38b585c9565caf6a3bfe504b5a552",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-7f71aa9ed9293505e701337c85299c58",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-81371b2328a25d8bd8c58de64db2b835",
+   "reason": "Duplicate of CyrusOne LON1 (12 Liverpool Road)"
+  },
+  {
+   "id": "dc-815922a598ce29dd266fc069b48d3026",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-815a9adc11360ac81af89128f2ec38c4",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-847619274f6a39e11d3a799e626cba29",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-86b912c20f593fd55ab7551f8d5d4d42",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-87d32713affdc228238351c5498b7120",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-88f5902327670b08955ddc225860ca8c",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-8940ed65ae813fd8af49cbb3d7b698c0",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-8b6c92d42e1335d6f135d5f7160e529e",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-8e8f87da07a404ea86a7b8dcdef46769",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-9015c9a6ce7f1221a527ae8a240e2a85",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-92f43fc602b4a3460d5aeed0912361ef",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-949380517b360ba73b155052d8dc8738",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-94d4658878b191da2fb6c454158bd2fd",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-9646ea023f8cadff938a872614ecbed0",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-96eb17fd322548d4d0ef47ed57b2bfb6",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-98863edb3d76dbb626c205231668a1dd",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-991417d41c8ab19e273ac81114e77387",
+   "reason": "Duplicate of Pulsant Reading SE-4 (Suttons Business Park)"
+  },
+  {
+   "id": "dc-99799ec283eb21f2d6fffce2b57a3cff",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-9aff4cada6a23bba23ebe23e76459fa4",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-9b832059cc42be05fe3a14a7c3c41d77",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-9e6f449db492709c4e52f0653e122549",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-9fa27ffeaa430c34162fce7704b3b535",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-a01881843c0bccf5eb8bfb11a4fbe7af",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-a0d1d4e58fc5c34e98c09e541bdc76bd",
+   "reason": "Cable landing station or network point of presence, not a colocation data centre"
+  },
+  {
+   "id": "dc-a192518c285c0995916b35601210553c",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-a1c1f882628fd96f0b472754afa5cf88",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-a260d632c4232bdf00b0845b76e732ed",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-a311a1dbc11bb9e219918bd9d41a54b7",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-a38c3a9cf87ba70edb2b36db9287b7de",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-a3e3a7822ee03322942178a1bba1bf1d",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-a53e82bcd1b4454b79c86e791ab00c0c",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-a5f8511edc55baa873ecaf776292f6b4",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-a6b71cc66338061a8dc61819cb6381f8",
+   "reason": "Not a separate data centre: Harbour Exchange Square building (Equinix LD8 campus)"
+  },
+  {
+   "id": "dc-a89e858810e9eca8bd878436c9c9888b",
+   "reason": "Duplicate of Datum FRN1 (Cody Technology Park)"
+  },
+  {
+   "id": "dc-a92f8236ae06793dee0aa2e937dfd545",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-ac235d5a09350e35c7ccdb619a6bd0a4",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-ad6a23c8ecd189b2c1e0d696af9d183f",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-adf28ea41a8f7b1edb3f4a0c88521cf2",
+   "reason": "Not a separate data centre: Harbour Exchange Square building (Equinix LD8 campus)"
+  },
+  {
+   "id": "dc-b61da124c5abee900eb6ff1501649d96",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-b709ed7e96d05e17c7c98d922057108d",
+   "reason": "Duplicate of Volta Manchester (Reynolds House, 4 Archway)"
+  },
+  {
+   "id": "dc-b8d071897d7c87287b92056e408afee4",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-ba1e87a3c7694ef394a0fd0eecf08e38",
+   "reason": "Duplicate of CyrusOne LON1 (12 Liverpool Road)"
+  },
+  {
+   "id": "dc-babd83dc6ec3cb840c3ebe8c9b9ae299",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-bae1b83196217f17abda13fb19dcece0",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-bd01eb148e6473e9ab5e0c81c4b34ca6",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-bf1f7e911602b749ef491cc0e50966c8",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-c094ea756da8f1508377fb13d4423481",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-c143084f6651298e01b362ae79628dcd",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-c28e65d71a678159a652d7940e4c2ebe",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-c3df2f50768c2699db12489c9f197dea",
+   "reason": "Duplicate of Global Switch London North (240 East India Dock Road)"
+  },
+  {
+   "id": "dc-c4c284a52ecd19d62c57df9e49375c26",
+   "reason": "Duplicate of Equinix LD3 (Coronation Road, Park Royal)"
+  },
+  {
+   "id": "dc-c53024e5ea90ce8913408ae12262661d",
+   "reason": "Phone number in place of the city/address; no street address"
+  },
+  {
+   "id": "dc-c5d8712fc02c3d13095c3606513536b7",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-c718d9ec6b1664297b6975995d2ecb38",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-c8c6e1da33b91239bee37f7ede0b9eb5",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-ca9955763e6c92dbbb1f9a2e63b4a1d2",
+   "reason": "Duplicate of Volta Manchester (Reynolds House, 4 Archway)"
+  },
+  {
+   "id": "dc-cc0dc40bd97c4d2745de972390c2fea6",
+   "reason": "Duplicate of Digital Realty LHR20 (Sovereign House, 227 Marsh Wall)"
+  },
+  {
+   "id": "dc-ce2fce586d9ebc7b82c3ae655a45327f",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-ce735aa2610dd488988d3f3aed11ee74",
+   "reason": "Cable landing station or network point of presence, not a colocation data centre"
+  },
+  {
+   "id": "dc-ceadf619e9bd553698e6498dd4b18888",
+   "reason": "Duplicate of Six Degrees Studley"
+  },
+  {
+   "id": "dc-d062dd4b73226b5485eeb6bf1eaa8e2b",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-d37ced63072c9a9b297a61e9e3404b2a",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-d4f7aad53a0876f198cee0cdaba8a60e",
+   "reason": "Duplicate of Digital Realty LGW14 (Unit 21 Goldsworth Park, Woking)"
+  },
+  {
+   "id": "dc-d5d151a8c4997be1caf4be5b088a8fed",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-d69a1a4a7fcd33189ee5410974f008d8",
+   "reason": "Duplicate of Digital Realty LHR14 (The Chess Building, Watford)"
+  },
+  {
+   "id": "dc-d81ff04ccdca1ee371dee9b34ea825ef",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-da2a6ca1945bf9c9fbb204487fa402f5",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-daf7e022537f60ef74984c08a79a64ea",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-db11a29eb0d78e4e1502d476e9c0ac3f",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-db347a19b5113525c695416725638016",
+   "reason": "Address is an office or company headquarters, not a data centre"
+  },
+  {
+   "id": "dc-dd413911872dcf0570dd1ef450ecbc03",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-dea6b189c74b3b3e066e343375222de3",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-dfdf8126039040dc923a55bf678c2ba0",
+   "reason": "Not a separate data centre: tenant on Liverpool Road, Slough Trading Estate"
+  },
+  {
+   "id": "dc-e1645423ff8bccb223747bb5125ebd36",
+   "reason": "Phone number in place of the city/address; no street address"
+  },
+  {
+   "id": "dc-e239735c74ff82fc60f48ac1beb17de2",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-e63c2ad2f008042f1f4e7edf890d9fdb",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-e7377ced63590d261bcdac3d7bd4a21b",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-e90c6911f6fbe5f64be0ac68080e2a89",
+   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+  },
+  {
+   "id": "dc-eafa4589cfdf5c27a211525cfacc258e",
+   "reason": "Not a separate data centre: tenant in Equinix LD8 (Harbour Exchange Square)"
+  },
+  {
+   "id": "dc-ec6eefb06581d2341b982b14197f7aed",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-ee0d1a84d3081cd9c5c3377a6ff59978",
+   "reason": "Cable landing station or network point of presence, not a colocation data centre"
+  },
+  {
+   "id": "dc-f04e3d178c7d92acab7c03bf8dae1b40",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-f1909db1d091034cb04d28b8a395d712",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-f297b144b3f09decc75690d25f8e937c",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-f6421ac3bc05d0f1400155a7a3bfb667",
+   "reason": "Listed company is a property owner, agent or investor, not the data-centre operator; no official operator source"
+  },
+  {
+   "id": "dc-f71d29f74ffb6cac53009a486993ac51",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-f9c4b82a9df9d2003b24934f08694361",
+   "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
+  },
+  {
+   "id": "dc-fa1d85327943c0e3e97b62a78f6b7360",
+   "reason": "Duplicate of Pulsant Maidenhead SE-2 (Bluesquare House)"
+  },
+  {
+   "id": "dc-fa52d43d7922e496c7f321aabc5a21d0",
+   "reason": "Not on the operator's current official UK location list"
+  },
+  {
+   "id": "dc-fcae10cd74dc3bce33bb9ae13c9845b3",
+   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
+  },
+  {
+   "id": "dc-fe3447faffd5b30e0a925327e8c3393c",
+   "reason": "Not a separate data centre: tenant in VIRTUS LONDON1 (Trade City, Enfield)"
+  }
+ ]
+}

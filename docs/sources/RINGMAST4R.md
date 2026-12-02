@@ -81,7 +81,16 @@ npm --silent run import -- --file data/ringmast4r/prepared.csv --format csv \
 npm --silent run import -- --file data/ringmast4r/prepared.csv --format csv \
   --mapping docs/sources/ringmast4r.mapping.json --source ringmast4r-atlas \
   --authorized > data/ringmast4r/import-report.json
+# Then re-apply the reviewed UK corrections (a re-import overwrites fixed fields):
+npm run curate -- --file research/uk-curation.json
 ```
+
+`research/uk-curation.json` (reviewed 2 December 2026, audit in
+`research/uk-audit-2026-12.csv`) corrects UK records in place from official operator
+pages and Environment Agency permit records, adds UK sites the import lacks, and hides
+the rest of the mapped UK records that could not be confirmed. Hidden rows stay
+stored (`facility_hidden`) but are never public. Coordinates of corrected and added
+sites are postcode centroids of the official address (postcodes.io, ONS data).
 
 Set these server settings in `.env.local` or the deployment environment:
 
