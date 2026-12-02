@@ -2,7 +2,13 @@ import type { DatabaseSync } from "node:sqlite";
 import { z } from "zod";
 import { facilityId } from "../import/importer";
 import { dataCenterSchema, normalizeCountry } from "../domain/validation";
-import { writeRecord } from "./sqlite/database";
+import { isPathTaken, writeRecord } from "./sqlite/database";
+import { baseFacilityPath } from "../domain/facility-path";
+import type { DataCenter } from "../domain/data-center";
+
+/** Old facility URLs and their current routes, served as 301s by next.config.ts.
+ * Written by `npm run curate`; commit it with the curation. */
+export const redirectsFile = "src/data/facility-redirects.json";
 
 const text = z.string().trim().min(1);
 const https = z.url().refine(url => url.startsWith("https://"), "Sources must be HTTPS URLs");
@@ -23,8 +29,31 @@ export type Curation = z.infer<typeof curationSchema>;
 const identity = ({ name, operator, city, address, latitude, longitude, sourceUrl }: z.infer<typeof official>) =>
   ({ name, operator, city, address, latitude, longitude, sourceUrl });
 
-/** Applies a reviewed country curation in one transaction: corrects records in place (IDs and
- * shared URLs are kept), adds officially sourced facilities and replaces that country's hidden list.
+/** Gives a reviewed facility the route of its official name (e.g. /united-kingdom/equinix-ld8).
+ * The old path is kept in facility_redirects, so shared links redirect permanently, and it is
+ * never given to another facility. Returns true when the route changed. */
+function canonicalizeRoute(db: DatabaseSync, record: DataCenter): boolean {
+  const current = String(db.prepare("SELECT path FROM facility_routes WHERE facility_id=?").get(record.id)!.path);
+  const base = baseFacilityPath(record);
+  const ownRedirect = (path: string) => Boolean(db.prepare("SELECT 1 FROM facility_redirects WHERE path=? AND facility_id=?").get(path, record.id));
+  let target = base, suffix = 2;
+  while (target !== current && isPathTaken(db, target) && !ownRedirect(target)) target = `${base}-${suffix++}`;
+  if (target === current) return false;
+  db.prepare("DELETE FROM facility_redirects WHERE path=?").run(target); // a facility may reclaim its own old path
+  db.prepare("INSERT INTO facility_redirects (path, facility_id) VALUES (?,?)").run(current, record.id);
+  db.prepare("UPDATE facility_routes SET path=? WHERE facility_id=?").run(target, record.id);
+  return true;
+}
+/** Old public paths and where they now lead. Hidden facilities are not redirected (they 404). */
+export function facilityRedirects(db: DatabaseSync): { from: string; to: string }[] {
+  return db.prepare(`SELECT r.path AS old_path, f.path AS new_path FROM facility_redirects r JOIN facility_routes f ON f.facility_id=r.facility_id
+    WHERE r.facility_id NOT IN (SELECT facility_id FROM facility_hidden) ORDER BY r.path`).all()
+    .map(row => ({ from: String(row.old_path), to: String(row.new_path) }));
+}
+
+/** Applies a reviewed country curation in one transaction: corrects records in place (IDs are
+ * kept), adds officially sourced facilities, replaces that country's hidden list and moves each
+ * reviewed visible facility to the URL of its official name, redirecting the old URL.
  * Rows are never deleted. Reapplying the same file is idempotent. */
 export function applyCuration(db: DatabaseSync, input: unknown) {
   const doc = curationSchema.parse(input);
@@ -54,7 +83,12 @@ export function applyCuration(db: DatabaseSync, input: unknown) {
     for (const { id } of doc.hidden) stored(id);
     db.prepare("DELETE FROM facility_hidden WHERE facility_id IN (SELECT id FROM facilities WHERE country_code=?)").run(country.code.toLowerCase());
     for (const { id, reason } of doc.hidden) db.prepare("INSERT INTO facility_hidden (facility_id, reason) VALUES (?,?)").run(id, reason);
+    const hiddenIds = new Set(doc.hidden.map(h => h.id));
+    let renamed = 0;
+    for (const id of [...doc.fixes.map(f => f.id), ...doc.additions.map(a => facilityId(doc.additionSource, a.sourceId))]) {
+      if (!hiddenIds.has(id) && canonicalizeRoute(db, stored(id).record)) renamed++;
+    }
     db.exec("COMMIT");
-    return { fixed: doc.fixes.length, added: doc.additions.length, hidden: doc.hidden.length };
+    return { fixed: doc.fixes.length, added: doc.additions.length, hidden: doc.hidden.length, renamed };
   } catch (error) { db.exec("ROLLBACK"); throw error; }
 }

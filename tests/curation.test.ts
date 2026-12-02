@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { openDatabase, migrate, writeRecord } from "../src/data/sqlite/database";
 import { SqliteDataCenterRepository } from "../src/data/sqlite/repository";
-import { applyCuration } from "../src/data/curation";
+import { applyCuration, facilityRedirects } from "../src/data/curation";
 import { demoFacilities } from "../src/data/demo/facilities";
 
 const base = { ...demoFacilities[0], isDemo: false, countryCode: "GB", country: "United Kingdom" };
@@ -21,20 +21,27 @@ test("curation fixes in place, adds sourced sites and hides bad records without 
     writeRecord(db, "fixture", { ...base, id: "bad", sourceId: "bad", name: "London" });
     const repository = new SqliteDataCenterRepository(db);
     const badPath = (await repository.getById("bad"))!.detailPath!;
-    const path = (await repository.getById("generic"))!.detailPath;
-    assert.deepEqual(applyCuration(db, doc), { fixed: 1, added: 1, hidden: 1 });
-    assert.deepEqual(applyCuration(db, doc), { fixed: 1, added: 1, hidden: 1 });
+    const oldPath = (await repository.getById("generic"))!.detailPath;
+    assert.equal(oldPath, "/united-kingdom/birmingham");
+    assert.deepEqual(applyCuration(db, doc), { fixed: 1, added: 1, hidden: 1, renamed: 1 });
+    assert.deepEqual(applyCuration(db, doc), { fixed: 1, added: 1, hidden: 1, renamed: 0 });
     const list = await repository.list({ countryCode: "GB" });
     assert.deepEqual(list.items.map(f => f.name).sort(), ["Example SL1", "Example SL2"]);
     const fixed = await repository.getById("generic");
     assert.equal(fixed?.operator, "Example Operator");
-    assert.equal(fixed?.detailPath, path); // shared URLs are kept
+    // The official name becomes the URL; the shared old URL redirects to it.
+    assert.equal(fixed?.detailPath, "/united-kingdom/example-sl1");
+    assert.equal((await repository.getByPath("/united-kingdom/example-sl1"))?.id, "generic");
+    assert.deepEqual(facilityRedirects(db), [{ from: "/united-kingdom/birmingham", to: "/united-kingdom/example-sl1" }]);
+    // A retired URL is never given to another facility.
+    writeRecord(db, "fixture", { ...base, id: "later", sourceId: "later", name: "Birmingham" });
+    assert.equal((await repository.getById("later"))?.detailPath, "/united-kingdom/birmingham-2");
     assert.equal(await repository.getById("bad"), null);
     assert.equal(await repository.getByPath(badPath), null);
     assert.ok(!(await repository.getMapFeatures()).features.some(f => f.id === "bad"));
-    assert.equal(db.prepare("SELECT count(*) AS n FROM facilities").get()!.n, 3);
+    assert.equal(db.prepare("SELECT count(*) AS n FROM facilities").get()!.n, 4);
     assert.throws(() => applyCuration(db, { ...doc, hidden: [{ id: "generic", reason: "x" }] }), /twice/);
     assert.throws(() => applyCuration(db, { ...doc, hidden: [{ id: "missing", reason: "x" }] }), /Unknown facility/);
-    assert.equal((await repository.list()).total, 2); // failed runs roll back
+    assert.equal((await repository.list()).total, 3); // failed runs roll back
   } finally { db.close(); }
 });

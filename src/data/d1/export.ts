@@ -1,7 +1,7 @@
 import type { DatabaseSync } from "node:sqlite";
 import { createHash } from "node:crypto";
 
-export const snapshotTables = ["facilities","facility_routes","facility_hidden","research_queue","research_profiles","research_sources","research_facts"] as const;
+export const snapshotTables = ["facilities","facility_routes","facility_hidden","facility_redirects","research_queue","research_profiles","research_sources","research_facts"] as const;
 function literal(value: unknown): string {
   if(value===null) return "NULL";
   if(typeof value==="number" && Number.isFinite(value)) return String(value);

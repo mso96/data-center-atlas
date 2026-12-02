@@ -28,7 +28,7 @@ export function migrate(db: DatabaseSync) {
   }
   db.exec("BEGIN IMMEDIATE");
   try {
-    const used=new Set(db.prepare("SELECT path FROM facility_routes").all().map(row=>String(row.path)));
+    const used=new Set(db.prepare("SELECT path FROM facility_routes UNION SELECT path FROM facility_redirects").all().map(row=>String(row.path)));
     for(const row of db.prepare("SELECT record FROM facilities WHERE id NOT IN (SELECT facility_id FROM facility_routes) ORDER BY id").all()) {
       const record=dataCenterSchema.parse(JSON.parse(String(row.record)));
       db.prepare("INSERT INTO facility_routes (facility_id,path) VALUES (?,?)").run(record.id,allocateFacilityPath(record,used));
@@ -36,11 +36,14 @@ export function migrate(db: DatabaseSync) {
     db.exec("COMMIT");
   } catch(error) { db.exec("ROLLBACK"); throw error; }
 }
+/** A path is taken by a current route or a retired one (old URLs keep redirecting). */
+export const isPathTaken = (db: DatabaseSync, path: string) =>
+  Boolean(db.prepare("SELECT 1 FROM facility_routes WHERE path=? UNION ALL SELECT 1 FROM facility_redirects WHERE path=?").get(path,path));
 function ensureFacilityRoute(db: DatabaseSync, record: DataCenter) {
   if (db.prepare("SELECT 1 FROM facility_routes WHERE facility_id=?").get(record.id)) return;
   const base=baseFacilityPath(record);
   let route=base; let suffix=2;
-  while(db.prepare("SELECT 1 FROM facility_routes WHERE path=?").get(route)) route=`${base}-${suffix++}`;
+  while(isPathTaken(db,route)) route=`${base}-${suffix++}`;
   db.prepare("INSERT INTO facility_routes (facility_id,path) VALUES (?,?)").run(record.id,route);
 }
 export function writeRecord(db: DatabaseSync, source: string, value: DataCenter) {

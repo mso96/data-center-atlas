@@ -1,0 +1,546 @@
+[
+ {
+  "from": "/united-kingdom/1000-eskdale-rd",
+  "to": "/united-kingdom/csquare-lhr3"
+ },
+ {
+  "from": "/united-kingdom/14-green-co",
+  "to": "/united-kingdom/serverhouse-f2"
+ },
+ {
+  "from": "/united-kingdom/227-marsh-wall",
+  "to": "/united-kingdom/digital-realty-lhr20-sovereign-house"
+ },
+ {
+  "from": "/united-kingdom/31-great-sutton-street",
+  "to": "/united-kingdom/volta-great-sutton-street"
+ },
+ {
+  "from": "/united-kingdom/55-71-city-rd",
+  "to": "/united-kingdom/digital-realty-lhr18-oliver-s-yard"
+ },
+ {
+  "from": "/united-kingdom/aberdeen",
+  "to": "/united-kingdom/brightsolid-aberdeen"
+ },
+ {
+  "from": "/united-kingdom/ajax-avenue-630",
+  "to": "/united-kingdom/digital-realty-lhr26"
+ },
+ {
+  "from": "/united-kingdom/ajax-avenue-631",
+  "to": "/united-kingdom/digital-realty-lhr27"
+ },
+ {
+  "from": "/united-kingdom/alvechurch",
+  "to": "/united-kingdom/datatech-alvechurch-data-centre"
+ },
+ {
+  "from": "/united-kingdom/belle-vue-manchester",
+  "to": "/united-kingdom/irack-belle-vue"
+ },
+ {
+  "from": "/united-kingdom/birmingham-wm-1",
+  "to": "/united-kingdom/pulsant-birmingham-wm-1"
+ },
+ {
+  "from": "/united-kingdom/bonnington-house",
+  "to": "/united-kingdom/digital-realty-lhr19-cloud-house-west"
+ },
+ {
+  "from": "/united-kingdom/brightsolid-online-technology",
+  "to": "/united-kingdom/brightsolid-dundee"
+ },
+ {
+  "from": "/united-kingdom/carlton-park-data-center",
+  "to": "/united-kingdom/santander-carlton-park-data-centre"
+ },
+ {
+  "from": "/united-kingdom/ccs-dc14",
+  "to": "/united-kingdom/ccs-leeds-data-centre"
+ },
+ {
+  "from": "/united-kingdom/cody-park",
+  "to": "/united-kingdom/ark-cody-park"
+ },
+ {
+  "from": "/united-kingdom/croydon-ln-1",
+  "to": "/united-kingdom/pulsant-croydon-ln-1"
+ },
+ {
+  "from": "/united-kingdom/da2-facility",
+  "to": "/united-kingdom/custodian-da2"
+ },
+ {
+  "from": "/united-kingdom/dc2-kilby-house",
+  "to": "/united-kingdom/aro-liverpool-data-centre-kilby-house"
+ },
+ {
+  "from": "/united-kingdom/derby",
+  "to": "/united-kingdom/node4-derby-data-centre"
+ },
+ {
+  "from": "/united-kingdom/didcot",
+  "to": "/united-kingdom/aws-didcot"
+ },
+ {
+  "from": "/united-kingdom/dv1-data-centre-lanarkshire",
+  "to": "/united-kingdom/datavita-dv1"
+ },
+ {
+  "from": "/united-kingdom/edinburgh",
+  "to": "/united-kingdom/pulsant-edinburgh-sc-2-medway"
+ },
+ {
+  "from": "/united-kingdom/elland-data-center",
+  "to": "/united-kingdom/stellanor-west-yorkshire"
+ },
+ {
+  "from": "/united-kingdom/enfield-2",
+  "to": "/united-kingdom/virtus-london1"
+ },
+ {
+  "from": "/united-kingdom/fareham-se-5",
+  "to": "/united-kingdom/pulsant-fareham-se-5"
+ },
+ {
+  "from": "/united-kingdom/farnborough-data-centre",
+  "to": "/united-kingdom/asanti-farnborough"
+ },
+ {
+  "from": "/united-kingdom/galaxy-data-centers-redhill-campus",
+  "to": "/united-kingdom/redhill-data-centre-units-2-and-3"
+ },
+ {
+  "from": "/united-kingdom/gatwick-data-center",
+  "to": "/united-kingdom/stellanor-gatwick"
+ },
+ {
+  "from": "/united-kingdom/gx-networks-serverbank-manchester",
+  "to": "/united-kingdom/asanti-manchester"
+ },
+ {
+  "from": "/united-kingdom/hamilton-data-centre",
+  "to": "/united-kingdom/asanti-hamilton"
+ },
+ {
+  "from": "/united-kingdom/hayes-3",
+  "to": "/united-kingdom/virtus-london2"
+ },
+ {
+  "from": "/united-kingdom/hemel-hempstead-3-data-center",
+  "to": "/united-kingdom/ntt-hemel-hempstead-3"
+ },
+ {
+  "from": "/united-kingdom/hemel-hempstead-4-data-center",
+  "to": "/united-kingdom/ntt-hemel-hempstead-4"
+ },
+ {
+  "from": "/united-kingdom/hemel-hemptead-2",
+  "to": "/united-kingdom/ntt-hemel-hempstead-2"
+ },
+ {
+  "from": "/united-kingdom/hoddesdon",
+  "to": "/united-kingdom/nlighten-london-hoddesdon-stn1-2"
+ },
+ {
+  "from": "/united-kingdom/hounslow",
+  "to": "/united-kingdom/stellanor-london-west"
+ },
+ {
+  "from": "/united-kingdom/iomart-dc3-nottingham",
+  "to": "/united-kingdom/iomart-nottingham-dc3"
+ },
+ {
+  "from": "/united-kingdom/iomart-dc4-leicester",
+  "to": "/united-kingdom/iomart-leicester-dc4"
+ },
+ {
+  "from": "/united-kingdom/iomart-maidenhead",
+  "to": "/united-kingdom/iomart-maidenhead-dc5"
+ },
+ {
+  "from": "/united-kingdom/kent",
+  "to": "/united-kingdom/custodian-me14"
+ },
+ {
+  "from": "/united-kingdom/kent-science-park",
+  "to": "/united-kingdom/sota-810-data-centre"
+ },
+ {
+  "from": "/united-kingdom/ld11x-london-xscale-data-center",
+  "to": "/united-kingdom/equinix-ld11x"
+ },
+ {
+  "from": "/united-kingdom/ld13x-london-xscale-data-center",
+  "to": "/united-kingdom/equinix-ld13x"
+ },
+ {
+  "from": "/united-kingdom/ld7-london-data-center",
+  "to": "/united-kingdom/equinix-ld7"
+ },
+ {
+  "from": "/united-kingdom/leeds-3",
+  "to": "/united-kingdom/node4-leeds-data-centre"
+ },
+ {
+  "from": "/united-kingdom/leeds-data-centre",
+  "to": "/united-kingdom/asanti-leeds"
+ },
+ {
+  "from": "/united-kingdom/leeds-dc2",
+  "to": "/united-kingdom/aql-salem-chapel"
+ },
+ {
+  "from": "/united-kingdom/lhr1-london-data-center-campus-building-1",
+  "to": "/united-kingdom/vantage-lhr1-lhr11-12"
+ },
+ {
+  "from": "/united-kingdom/lhr2-london-ii-data-center-campus",
+  "to": "/united-kingdom/vantage-lhr2-lhr21"
+ },
+ {
+  "from": "/united-kingdom/livingston-data-centre",
+  "to": "/united-kingdom/asanti-livingston"
+ },
+ {
+  "from": "/united-kingdom/lon-1-london-data-center",
+  "to": "/united-kingdom/iron-mountain-lon-1"
+ },
+ {
+  "from": "/united-kingdom/lon01-data-center",
+  "to": "/united-kingdom/pure-dc-brent-cross-lon01"
+ },
+ {
+  "from": "/united-kingdom/lon2-london-data-center",
+  "to": "/united-kingdom/cyrusone-lon2"
+ },
+ {
+  "from": "/united-kingdom/lon4-london-data-center",
+  "to": "/united-kingdom/cyrusone-lon4"
+ },
+ {
+  "from": "/united-kingdom/lon5-london-data-center",
+  "to": "/united-kingdom/cyrusone-lon5"
+ },
+ {
+  "from": "/united-kingdom/london-1",
+  "to": "/united-kingdom/digital-realty-lon1"
+ },
+ {
+  "from": "/united-kingdom/london-1-data-center",
+  "to": "/united-kingdom/ntt-london-1"
+ },
+ {
+  "from": "/united-kingdom/london-10-2",
+  "to": "/united-kingdom/equinix-ld10"
+ },
+ {
+  "from": "/united-kingdom/london-19",
+  "to": "/united-kingdom/iron-mountain-lon-3"
+ },
+ {
+  "from": "/united-kingdom/london-2-3",
+  "to": "/united-kingdom/digital-realty-lon2"
+ },
+ {
+  "from": "/united-kingdom/london-21",
+  "to": "/united-kingdom/serverfarm-lon1"
+ },
+ {
+  "from": "/united-kingdom/london-3-2",
+  "to": "/united-kingdom/digital-realty-lon3"
+ },
+ {
+  "from": "/united-kingdom/london-3-3",
+  "to": "/united-kingdom/equinix-ld3"
+ },
+ {
+  "from": "/united-kingdom/london-4-2",
+  "to": "/united-kingdom/equinix-ld4"
+ },
+ {
+  "from": "/united-kingdom/london-5-2",
+  "to": "/united-kingdom/equinix-ld5"
+ },
+ {
+  "from": "/united-kingdom/london-6-2",
+  "to": "/united-kingdom/equinix-ld6"
+ },
+ {
+  "from": "/united-kingdom/london-8-2",
+  "to": "/united-kingdom/equinix-ld8"
+ },
+ {
+  "from": "/united-kingdom/london-9",
+  "to": "/united-kingdom/stellanor-london-city"
+ },
+ {
+  "from": "/united-kingdom/london-9-2",
+  "to": "/united-kingdom/equinix-ld9"
+ },
+ {
+  "from": "/united-kingdom/london-braham-street",
+  "to": "/united-kingdom/stellanor-london-east"
+ },
+ {
+  "from": "/united-kingdom/london-campus",
+  "to": "/united-kingdom/yondr-london-campus-wexham-road"
+ },
+ {
+  "from": "/united-kingdom/london-east",
+  "to": "/united-kingdom/global-switch-london-east"
+ },
+ {
+  "from": "/united-kingdom/london-east-2",
+  "to": "/united-kingdom/telehouse-east"
+ },
+ {
+  "from": "/united-kingdom/london-goswell-road",
+  "to": "/united-kingdom/stellanor-london-north"
+ },
+ {
+  "from": "/united-kingdom/london-lgw14-data-center",
+  "to": "/united-kingdom/digital-realty-lgw14"
+ },
+ {
+  "from": "/united-kingdom/london-lgw16-data-center",
+  "to": "/united-kingdom/digital-realty-lgw16-crawley-unit-2"
+ },
+ {
+  "from": "/united-kingdom/london-lhr13-data-center",
+  "to": "/united-kingdom/digital-realty-lhr13"
+ },
+ {
+  "from": "/united-kingdom/london-north",
+  "to": "/united-kingdom/global-switch-london-north"
+ },
+ {
+  "from": "/united-kingdom/london-north-2",
+  "to": "/united-kingdom/colt-london-north"
+ },
+ {
+  "from": "/united-kingdom/london-north-3",
+  "to": "/united-kingdom/telehouse-north"
+ },
+ {
+  "from": "/united-kingdom/london-north-two",
+  "to": "/united-kingdom/telehouse-north-two"
+ },
+ {
+  "from": "/united-kingdom/london-one",
+  "to": "/united-kingdom/kao-data-harlow"
+ },
+ {
+  "from": "/united-kingdom/london-one-2",
+  "to": "/united-kingdom/cyrusone-lon1"
+ },
+ {
+  "from": "/united-kingdom/london-west",
+  "to": "/united-kingdom/telehouse-west"
+ },
+ {
+  "from": "/united-kingdom/london-west-data-center",
+  "to": "/united-kingdom/colt-powergate"
+ },
+ {
+  "from": "/united-kingdom/longcross-park-1",
+  "to": "/united-kingdom/ark-longcross-park"
+ },
+ {
+  "from": "/united-kingdom/lunar-1",
+  "to": "/united-kingdom/volta-manchester-reynolds-house"
+ },
+ {
+  "from": "/united-kingdom/ma5-manchester-ibx-data-center",
+  "to": "/united-kingdom/equinix-ma5"
+ },
+ {
+  "from": "/united-kingdom/maidenhead",
+  "to": "/united-kingdom/pulsant-maidenhead-se-2"
+ },
+ {
+  "from": "/united-kingdom/man001-manchester-data-center",
+  "to": "/united-kingdom/atlasedge-man001"
+ },
+ {
+  "from": "/united-kingdom/manchester-1",
+  "to": "/united-kingdom/equinix-ma1"
+ },
+ {
+  "from": "/united-kingdom/manchester-3",
+  "to": "/united-kingdom/datum-mcr1"
+ },
+ {
+  "from": "/united-kingdom/manchester-3-2",
+  "to": "/united-kingdom/equinix-ma3"
+ },
+ {
+  "from": "/united-kingdom/manchester-4-2",
+  "to": "/united-kingdom/equinix-ma4"
+ },
+ {
+  "from": "/united-kingdom/manchester-nw-1",
+  "to": "/united-kingdom/pulsant-manchester-nw-1"
+ },
+ {
+  "from": "/united-kingdom/manoc-4",
+  "to": "/united-kingdom/ans-manoc-4"
+ },
+ {
+  "from": "/united-kingdom/manoc-5",
+  "to": "/united-kingdom/ans-manoc-5"
+ },
+ {
+  "from": "/united-kingdom/manoc-6-7",
+  "to": "/united-kingdom/ans-manoc-6-and-7"
+ },
+ {
+  "from": "/united-kingdom/mcr2-data-center",
+  "to": "/united-kingdom/datum-mcr2"
+ },
+ {
+  "from": "/united-kingdom/meridian-park",
+  "to": "/united-kingdom/ark-meridian-park"
+ },
+ {
+  "from": "/united-kingdom/milton-keynes-5",
+  "to": "/united-kingdom/pulsant-milton-keynes-se-1"
+ },
+ {
+  "from": "/united-kingdom/netwise-hosting-central",
+  "to": "/united-kingdom/netwise-london-central"
+ },
+ {
+  "from": "/united-kingdom/newbridge",
+  "to": "/united-kingdom/pulsant-edinburgh-sc-3-newbridge"
+ },
+ {
+  "from": "/united-kingdom/newcastle-central",
+  "to": "/united-kingdom/pulsant-newcastle-ne-1"
+ },
+ {
+  "from": "/united-kingdom/newcastle-data-center",
+  "to": "/united-kingdom/stellium-newcastle"
+ },
+ {
+  "from": "/united-kingdom/newcastle-east",
+  "to": "/united-kingdom/pulsant-newcastle-ne-2"
+ },
+ {
+  "from": "/united-kingdom/next-generation-data",
+  "to": "/united-kingdom/vantage-cwl1-cardiff-campus"
+ },
+ {
+  "from": "/united-kingdom/north-building-digital-realty-campus-manor-royal",
+  "to": "/united-kingdom/digital-realty-lgw15-crawley-unit-1"
+ },
+ {
+  "from": "/united-kingdom/northampton-data-centre",
+  "to": "/united-kingdom/node4-northampton-data-centre"
+ },
+ {
+  "from": "/united-kingdom/reading",
+  "to": "/united-kingdom/stellanor-reading"
+ },
+ {
+  "from": "/united-kingdom/reading-east",
+  "to": "/united-kingdom/pulsant-reading-se-4"
+ },
+ {
+  "from": "/united-kingdom/reading-se-3",
+  "to": "/united-kingdom/pulsant-reading-se-3"
+ },
+ {
+  "from": "/united-kingdom/reliance-house-newcastle",
+  "to": "/united-kingdom/wildcard-reliance-house"
+ },
+ {
+  "from": "/united-kingdom/romford-north",
+  "to": "/united-kingdom/green-mountain-romford-north"
+ },
+ {
+  "from": "/united-kingdom/rotherham-yh-1",
+  "to": "/united-kingdom/pulsant-rotherham-yh-1"
+ },
+ {
+  "from": "/united-kingdom/sheffield",
+  "to": "/united-kingdom/h-a-hosting-sheffield"
+ },
+ {
+  "from": "/united-kingdom/slough-2-4",
+  "to": "/united-kingdom/ntt-slough-2"
+ },
+ {
+  "from": "/united-kingdom/slough-3-data-center",
+  "to": "/united-kingdom/ntt-slough-3"
+ },
+ {
+  "from": "/united-kingdom/slough1",
+  "to": "/united-kingdom/virtus-london3"
+ },
+ {
+  "from": "/united-kingdom/south-gyle",
+  "to": "/united-kingdom/pulsant-edinburgh-sc-1-south-gyle"
+ },
+ {
+  "from": "/united-kingdom/spring-park",
+  "to": "/united-kingdom/ark-spring-park"
+ },
+ {
+  "from": "/united-kingdom/studley",
+  "to": "/united-kingdom/six-degrees-studley"
+ },
+ {
+  "from": "/united-kingdom/union-park-1",
+  "to": "/united-kingdom/ark-union-park"
+ },
+ {
+  "from": "/united-kingdom/unit-1-airport-gate-bath-rd",
+  "to": "/united-kingdom/digital-realty-lhr17"
+ },
+ {
+  "from": "/united-kingdom/virtus-london-14",
+  "to": "/united-kingdom/virtus-london14"
+ },
+ {
+  "from": "/united-kingdom/virtus-london-4",
+  "to": "/united-kingdom/virtus-london4"
+ },
+ {
+  "from": "/united-kingdom/virtus-london-5",
+  "to": "/united-kingdom/virtus-london5"
+ },
+ {
+  "from": "/united-kingdom/virtus-london-6",
+  "to": "/united-kingdom/virtus-london6"
+ },
+ {
+  "from": "/united-kingdom/virtus-london-7",
+  "to": "/united-kingdom/virtus-london7"
+ },
+ {
+  "from": "/united-kingdom/virtus-london-9",
+  "to": "/united-kingdom/virtus-london9"
+ },
+ {
+  "from": "/united-kingdom/waltham-cross",
+  "to": "/united-kingdom/google-waltham-cross"
+ },
+ {
+  "from": "/united-kingdom/watford",
+  "to": "/united-kingdom/digital-realty-lhr14-the-chess-building"
+ },
+ {
+  "from": "/united-kingdom/west-barn",
+  "to": "/united-kingdom/serverhouse-cams-p2-and-f1"
+ },
+ {
+  "from": "/united-kingdom/west-byfleet",
+  "to": "/united-kingdom/stellanor-byfleet"
+ },
+ {
+  "from": "/united-kingdom/woking-3",
+  "to": "/united-kingdom/stellanor-woking"
+ }
+]
