@@ -1,5 +1,9 @@
 [
  {
+  "from": "/united-kingdom/1-camberley",
+  "to": "/united-kingdom/gravity-edge-ldn1"
+ },
+ {
   "from": "/united-kingdom/1000-eskdale-rd",
   "to": "/united-kingdom/csquare-lhr3"
  },
@@ -114,6 +118,10 @@
  {
   "from": "/united-kingdom/gatwick-data-center",
   "to": "/united-kingdom/stellanor-gatwick"
+ },
+ {
+  "from": "/united-kingdom/gv7-data-centre",
+  "to": "/united-kingdom/keppel-gv7-data-centre"
  },
  {
   "from": "/united-kingdom/gx-networks-serverbank-manchester",
@@ -490,6 +498,10 @@
  {
   "from": "/united-kingdom/studley",
   "to": "/united-kingdom/six-degrees-studley"
+ },
+ {
+  "from": "/united-kingdom/tutis-point",
+  "to": "/united-kingdom/docklands-data-centre-city-reach"
  },
  {
   "from": "/united-kingdom/union-park-1",

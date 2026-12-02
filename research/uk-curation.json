@@ -1964,6 +1964,49 @@
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AP3903PD",
     "https://virtusdatacentres.com/locations/uk/london/london6-stockley-park"
    ]
+  },
+  {
+   "id": "dc-3fd2ce41a215fb9fe9182c27f7c9463b",
+   "name": "Docklands Data Centre (City Reach)",
+   "operator": "Docklands Data Centre Ltd",
+   "city": "London",
+   "address": "City Reach, 5 Greenwich View Place, London, E14 9NN, United Kingdom",
+   "latitude": 51.494694,
+   "longitude": -0.018342,
+   "sourceUrl": "https://docklands-dc.com/building/",
+   "sources": [
+    "https://docklands-dc.com/building/",
+    "https://docklands-dc.com/contact-us/"
+   ]
+  },
+  {
+   "id": "dc-87d32713affdc228238351c5498b7120",
+   "name": "Gravity Edge LDN1",
+   "operator": "Gravity Edge",
+   "city": "Camberley",
+   "address": "Stanhope Road, Camberley, GU15 3BW, United Kingdom",
+   "latitude": 51.332667,
+   "longitude": -0.764609,
+   "sourceUrl": "https://gravityedge.com/data-centres/",
+   "sources": [
+    "https://gravityedge.com/data-centres/",
+    "https://gravityedge.com/contact/"
+   ]
+  },
+  {
+   "id": "dc-09409eb08cbff7f0e7158a390956bca1",
+   "name": "Keppel GV7 Data Centre",
+   "operator": "Keppel Data Centres",
+   "city": "London",
+   "address": "GV7, Greenwich View Place, London, E14 9NN, United Kingdom",
+   "latitude": 51.494694,
+   "longitude": -0.018342,
+   "sourceUrl": "https://www.keppeldatacentres.com/locations/europe/united-kingdom/gv7-data-centre/",
+   "sources": [
+    "https://www.keppeldatacentres.com/locations/europe/united-kingdom/gv7-data-centre/",
+    "https://www.keppeldcreit.com/en/portfolio/united-kingdom/gv7-data-centre/",
+    "https://docklands-dc.com/building/"
+   ]
   }
  ],
  "additions": [
@@ -2224,6 +2267,95 @@
     "https://virtusdatacentres.com/locations/uk/london/stockley-park-london8"
    ],
    "status": "operational"
+  },
+  {
+   "sourceId": "datacentreplus-salford",
+   "name": "Datacentreplus Salford",
+   "operator": "Datacentreplus",
+   "city": "Salford",
+   "address": "4 Carolina Way, Salford, M50 2ZY, United Kingdom",
+   "latitude": 53.47973,
+   "longitude": -2.296845,
+   "sourceUrl": "https://datacentreplus.co.uk/company/our-facility",
+   "sources": [
+    "https://datacentreplus.co.uk/company/our-facility",
+    "https://datacentreplus.co.uk/support/contact"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "vodafone-gloucester",
+   "name": "Vodafone Gloucester Data Centre",
+   "operator": "Vodafone",
+   "city": "Gloucester",
+   "address": "Falcon Close, Quedgeley, Gloucester, GL2 4LS, United Kingdom",
+   "latitude": 51.832454,
+   "longitude": -2.277594,
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-XP3624MN",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-XP3624MN"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "colt-london-4",
+   "name": "Colt London 4 (Hayes)",
+   "operator": "Colt Data Centre Services",
+   "city": "Hayes",
+   "address": "Beaconsfield Road, Hayes, UB4 0SL, United Kingdom",
+   "latitude": 51.509787,
+   "longitude": -0.395012,
+   "sourceUrl": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-4",
+   "sources": [
+    "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-4",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3721SQ"
+   ],
+   "status": "under-construction"
+  },
+  {
+   "sourceId": "civo-welwyn",
+   "name": "Civo Welwyn Garden City",
+   "operator": "Civo",
+   "city": "Welwyn Garden City",
+   "address": "Tewin Road, Welwyn Garden City, AL7 1BD, United Kingdom",
+   "latitude": 51.803712,
+   "longitude": -0.193903,
+   "sourceUrl": "https://www.civo.com/newsroom/civo-unveils-first-of-40-uk-edge-data-centres",
+   "sources": [
+    "https://www.civo.com/newsroom/civo-unveils-first-of-40-uk-edge-data-centres",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-TP3723UA"
+   ],
+   "status": "under-construction"
+  },
+  {
+   "sourceId": "kao-data-manchester",
+   "name": "Kao Data Manchester (Stockport)",
+   "operator": "Kao Data",
+   "city": "Stockport",
+   "address": "Kenwood Point, Kenwood Road, Reddish, Stockport, SK5 6PH, United Kingdom",
+   "latitude": 53.451508,
+   "longitude": -2.165883,
+   "sourceUrl": "https://kaodata.com/locations/manchester/",
+   "sources": [
+    "https://kaodata.com/locations/manchester/"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "google-north-weald",
+   "name": "Google North Weald",
+   "operator": "Google",
+   "city": "North Weald Bassett",
+   "address": "Land west of Merlin Way, North Weald Airfield, North Weald Bassett, CM16 6AA, United Kingdom",
+   "latitude": 51.714876,
+   "longitude": 0.155013,
+   "sourceUrl": "https://www.northweald-pc.gov.uk/news/google-data-centre/",
+   "sources": [
+    "https://www.northweald-pc.gov.uk/news/google-data-centre/",
+    "https://northwealddatacentre.co.uk/",
+    "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv000007HGNhIAO/epf084925"
+   ],
+   "status": "planned"
   }
  ],
  "hidden": [
@@ -2238,10 +2370,6 @@
   {
    "id": "dc-0595175b50e7e82d64b73a78a9d25daa",
    "reason": "Not on the operator's current official UK location list"
-  },
-  {
-   "id": "dc-09409eb08cbff7f0e7158a390956bca1",
-   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
   },
   {
    "id": "dc-0b2adda6e9841b5e7fdb69c433f9a16d",
@@ -2384,10 +2512,6 @@
    "reason": "Name is only a place name and the address is missing or a placeholder; no official facility page found"
   },
   {
-   "id": "dc-3fd2ce41a215fb9fe9182c27f7c9463b",
-   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
-  },
-  {
    "id": "dc-3ff6999916b7e8b18e8527746c8f6079",
    "reason": "Could not confirm the facility, its operator or its address from an official operator source"
   },
@@ -2525,7 +2649,7 @@
   },
   {
    "id": "dc-68e3cae87fb10314561a388acfa6bd72",
-   "reason": "Operator no longer trades or no longer offers this site (official site gone, for sale or redirected)"
+   "reason": "Duplicate of Keppel GV7 Data Centre (Greenwich View Place)"
   },
   {
    "id": "dc-6cfda2e46e1da165349e7bbcc03656ca",
@@ -2638,10 +2762,6 @@
   {
    "id": "dc-86b912c20f593fd55ab7551f8d5d4d42",
    "reason": "Address is an office or company headquarters, not a data centre"
-  },
-  {
-   "id": "dc-87d32713affdc228238351c5498b7120",
-   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
   },
   {
    "id": "dc-88f5902327670b08955ddc225860ca8c",
