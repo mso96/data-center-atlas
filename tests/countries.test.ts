@@ -2,7 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { DemoDataCenterRepository } from "../src/data/demo/repository";
 import { loadExplorer } from "../src/data/explorer";
-import { defaultCountry, enabledCountries, isCountryEnabled } from "../src/domain/countries";
+import { readFileSync } from "node:fs";
+import { coverage, defaultCountry, enabledCountries, isCountryEnabled } from "../src/domain/countries";
+
+test("the UK coverage date matches the last official-source review", { skip: coverage?.code !== "GB" }, () => {
+  const curation = JSON.parse(readFileSync("research/uk-curation.json", "utf8"));
+  assert.equal(coverage!.reviewedAt, curation.reviewedAt);
+});
 
 test("closed countries fall back to the default country and are listed as coming soon", { skip: enabledCountries === null }, async () => {
   const repository = new DemoDataCenterRepository();

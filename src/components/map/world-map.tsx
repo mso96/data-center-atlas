@@ -7,10 +7,12 @@ import type { MapFeatures } from "@/data/repository";
 import { hasValidCoordinates, type DataCenter } from "@/domain/data-center";
 import { Button } from "@/components/ui/button";
 import { LoadingState, ErrorState } from "@/components/explorer/states";
+import { coverage } from "@/domain/countries";
 
 // Verified against the Dark button in https://openfreemap.org/quick_start/.
 export const DARK_STYLE = "https://tiles.openfreemap.org/styles/dark";
-const INITIAL_VIEW = { center: [15, 22] as [number, number], zoom: 1.4, bearing: 0, pitch: 0 };
+// A single-country atlas opens on that country rather than spinning in from the globe.
+const INITIAL_VIEW = { ...(coverage?.view ?? { center: [15, 22] as [number, number], zoom: 1.4 }), bearing: 0, pitch: 0 };
 const SOURCE = "atlas-facilities";
 const POINTS = "atlas-points";
 const SELECTED = "atlas-selected";
@@ -51,7 +53,7 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
     map.addControl(new NavigationControl({ visualizePitch: true }), "top-right");
     map.addControl(new FullscreenControl({ container: frame.current ?? undefined }), "top-right");
     map.addControl(new AttributionControl({ compact: false }), "bottom-right");
-    map.getCanvas().setAttribute("aria-label", "Interactive world map. Use arrow keys to pan, plus and minus to zoom. Select facilities from the list for keyboard access.");
+    map.getCanvas().setAttribute("aria-label", "Interactive map. Use arrow keys to pan, plus and minus to zoom. Select facilities from the list for keyboard access.");
 
     map.on("style.load", () => {
       try { map.setProjection({ type: "globe" }); }
@@ -153,14 +155,23 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
     map.fitBounds(bounds, { padding: 60, maxZoom: 9, duration: motionDuration(), essential: false });
   }, [area, features, ready, selectedId, longitude, latitude]);
 
-  function reset() { mapRef.current?.flyTo({ ...INITIAL_VIEW, duration: motionDuration(), essential: false }); }
+  function reset() {
+    const map = mapRef.current;
+    if (!map) return;
+    // Back to the filtered area (country/city) when there is one, else the opening view.
+    if (area && features.features.length) {
+      const bounds = new LngLatBounds();
+      for (const feature of features.features) bounds.extend(feature.geometry.coordinates);
+      map.fitBounds(bounds, { padding: 60, maxZoom: 9, duration: motionDuration(), essential: false });
+    } else map.flyTo({ ...INITIAL_VIEW, duration: motionDuration(), essential: false });
+  }
   function retry() { framedArea.current = ""; setReady(false); setError(null); setAttempt(value => value + 1); }
 
   return <div className="map-frame" ref={frame}>
     <div className="map-canvas" ref={container} />
-    <div className="map-caption"><span className="eyebrow">GLOBAL INFRASTRUCTURE</span><span>{projection} overview</span></div>
-    <Button className="reset-map" variant="outline" size="sm" onClick={reset} disabled={!ready} aria-label="Reset to global view"><RotateCcw size={13} />Global view</Button>
-    {!ready && !error && <div className="map-message"><LoadingState message="Loading world map…" /></div>}
+    <div className="map-caption"><span className="eyebrow">{coverage ? coverage.name.toUpperCase() : "GLOBAL INFRASTRUCTURE"}</span><span>{coverage ? `${features.features.length} ${features.features.length === 1 ? "site" : "sites"} mapped` : `${projection} overview`}</span></div>
+    <Button className="reset-map" variant="outline" size="sm" onClick={reset} disabled={!ready} aria-label={coverage ? "Reset the map view" : "Reset to global view"}><RotateCcw size={13} />{coverage ? "Reset view" : "Global view"}</Button>
+    {!ready && !error && <div className="map-message"><LoadingState message="Loading map…" /></div>}
     {error && <div className="map-message"><ErrorState message={error} onRetry={retry} /></div>}
 
   </div>;
