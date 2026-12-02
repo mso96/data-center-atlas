@@ -4,6 +4,9 @@ import facilityRedirects from "./src/data/facility-redirects.json";
 const nextConfig: NextConfig = {
   // Resolve local profile metadata before headers, including true 404 responses.
   htmlLimitedBots: /.*/,
+  // Inline the public origin at build time; Workers only see wrangler vars at runtime, so a
+  // runtime lookup fell back to localhost in canonical and Open Graph URLs.
+  ...(process.env.ATLAS_SITE_URL ? { env: { ATLAS_SITE_URL: process.env.ATLAS_SITE_URL } } : {}),
   // Facility URLs retired by `npm run curate` (renamed to the official name) keep working.
   // 301 rather than Next's default 308: these are GET-only pages and 301 is universally cached.
   async redirects() {
