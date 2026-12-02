@@ -30,12 +30,14 @@ export async function generateMetadata({params}:Props):Promise<Metadata> {
  const location=[facility.city,facility.country].filter(Boolean).join(", ");
  const name=facility.name.replace(/^Demo — /,"");
  const title=`${name}${facility.city ? `, ${facility.city}` : ""}: data centre`;
- const description=`${name} is a data centre${location ? ` in ${location}` : ""}${facility.operator ? `, operated by ${facility.operator}` : ""}.${facility.address ? ` Address: ${facility.address}.` : ""} See it on the map with its official source.`;
+ const stage=facility.status==="planned" ? "a planned data centre" : facility.status==="under-construction" ? "a data centre under construction" : "a data centre";
+ const description=`${name} is ${stage}${location ? ` in ${location}` : ""}${facility.operator ? `, operated by ${facility.operator}` : ""}.${facility.address ? ` Address: ${facility.address}.` : ""} See it on the map with its official source.`;
  const image=ogImages.facility;
  return {title,description,alternates:{canonical:facility.detailPath},
   openGraph:{type:"website",siteName,locale:"en_GB",title:`${title} | ${siteName}`,description,url:facility.detailPath,images:[{...image,alt:`${name} on ${siteName}`}]},
   twitter:{card:"summary_large_image",title:`${title} | ${siteName}`,description,images:[image.url]},
-  ...(facility.isDemo ? {robots:{index:false,follow:true}} : {})};
+  // Unmapped imported records are not on the map or in the sitemap and are unreviewed: keep them out of search.
+  ...(facility.isDemo || !hasValidCoordinates(facility) ? {robots:{index:false,follow:true}} : {})};
 }
 export default async function FacilityPage({params,searchParams}:Props){
  const [{country,slug},search]=await Promise.all([params,searchParams]);
