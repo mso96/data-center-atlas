@@ -9,6 +9,7 @@ import { isCountryEnabled } from "@/domain/countries";
 import { facilityTabs, returnQuery } from "@/domain/detail-navigation";
 import type { ResearchFact,ResearchProfile } from "@/domain/research/profile";
 import { LocationMap } from "@/components/facility/location-map";
+import { ogImages, siteName } from "@/lib/site";
 export const runtime="nodejs";
 export const dynamic="force-dynamic";
 type Props={params:Promise<{country:string;slug:string}>;searchParams:Promise<Record<string,string|string[]|undefined>>};
@@ -27,9 +28,14 @@ export async function generateMetadata({params}:Props):Promise<Metadata> {
  const {country,slug}=await params;
  const {facility}=await loadFacility(country,slug);
  const location=[facility.city,facility.country].filter(Boolean).join(", ");
- const title=`${facility.name} | ${location || "Data center"} | Data Center Atlas`;
- const description=`Explore ${facility.name}${location ? ` in ${location}` : ""}${facility.operator ? `, operated by ${facility.operator}` : ""}. View its location, available specifications, and sources.`;
- return {title,description,alternates:{canonical:facility.detailPath},openGraph:{title,description,url:facility.detailPath,type:"website"},...(facility.isDemo ? {robots:{index:false,follow:true}} : {})};
+ const name=facility.name.replace(/^Demo — /,"");
+ const title=`${name}${facility.city ? `, ${facility.city}` : ""}: data centre`;
+ const description=`${name} is a data centre${location ? ` in ${location}` : ""}${facility.operator ? `, operated by ${facility.operator}` : ""}.${facility.address ? ` Address: ${facility.address}.` : ""} See it on the map with its official source.`;
+ const image=ogImages.facility;
+ return {title,description,alternates:{canonical:facility.detailPath},
+  openGraph:{type:"website",siteName,locale:"en_GB",title:`${title} | ${siteName}`,description,url:facility.detailPath,images:[{...image,alt:`${name} on ${siteName}`}]},
+  twitter:{card:"summary_large_image",title:`${title} | ${siteName}`,description,images:[image.url]},
+  ...(facility.isDemo ? {robots:{index:false,follow:true}} : {})};
 }
 export default async function FacilityPage({params,searchParams}:Props){
  const [{country,slug},search]=await Promise.all([params,searchParams]);
@@ -55,10 +61,10 @@ export default async function FacilityPage({params,searchParams}:Props){
  const keySpecs=facts.filter(f=>f.section==="specs" && !["Summary","Services"].includes(f.category));
  const location=[facility.city,facility.country].filter(Boolean).join(", ");
  return <div className="profile-page">
-  <header className="atlas-header"><Link className="wordmark" href={backHref}><Globe2 size={20}/><span>Data Center <strong>Atlas</strong></span></Link><Link className="profile-back" href={backHref}><ArrowLeft size={14}/>Back to map</Link></header>
+  <header className="atlas-header"><Link className="wordmark" href={backHref}><Globe2 size={20}/><span>Data Center <strong>Atlas</strong></span></Link><nav className="header-nav" aria-label="Site"><Link href="/about">About &amp; sources</Link><Link className="profile-back" href={backHref}><ArrowLeft size={14}/>Back to map</Link></nav></header>
   <main className="profile-main">
    <div className="profile-breadcrumb"><Link href={backHref}>Explore</Link><span>/</span>{facility.country && facility.countryCode ? <Link href={`/?countryCode=${facility.countryCode}`}>{facility.country}</Link> : <span>Data center</span>}</div>
-   <section className="profile-hero"><div><p className="eyebrow">DATA CENTER</p><h1>{facility.name.replace(/^Demo — /,"")}</h1>{location && <p className="profile-location"><MapPin size={16}/>{location}</p>}
+   <section className="profile-hero"><div><p className="eyebrow">{facility.countryCode === "GB" ? "DATA CENTRE" : "DATA CENTER"}</p><h1>{facility.name.replace(/^Demo — /,"")}</h1>{location && <p className="profile-location"><MapPin size={16}/>{location}</p>}
     <div className="profile-badges">{facility.operator && <span><Server size={13}/>{facility.operator}</span>}{facility.status && <span className="profile-status">{facility.status.replaceAll("-"," ")}</span>}{facility.isDemo && <span>Fictional demo facility</span>}</div>
    </div>{facts.length > 0 ? <div className="profile-verification">
     <span className="profile-verified-badge" aria-describedby="profile-verification-note"><BadgeCheck size={16} aria-hidden="true"/>Source-verified</span>

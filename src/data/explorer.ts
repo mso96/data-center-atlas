@@ -1,6 +1,6 @@
 import type { DataCenterRepository, PublicFacility, FacilityPage, FilterOptions, MapFeatures } from "./repository";
 import type { ExplorerQuery } from "../domain/explorer-query";
-import { defaultCountry, isCountryEnabled } from "../domain/countries";
+import { coverage, defaultCountry, isCountryEnabled } from "../domain/countries";
 export interface DatasetCredit { label: string; url: string; notice: string }
 export interface ExplorerResult {
   dataset: DatasetCredit | null;
@@ -21,6 +21,6 @@ export async function loadExplorer(repository: DataCenterRepository, requested: 
   const candidate = query.selectedId ? await repository.getById(query.selectedId) : null;
   // The map holds every match, including matches only the repository can judge (official names).
   const selected = candidate && features.features.some(feature => feature.id === candidate.id) ? candidate : null;
-  return { dataset: mode === "imported" && dataset === "ringmast4r" ? { label:"Data centers (c) Ringmast4r — Global-Data-Center-Map", url:"https://github.com/Ringmast4r/Global-Data-Center-Map", notice:"Locations are approximate and may be city or regional centroids." } : null, query:{filters,page:page.page,selectedId:selected?.id ?? null},page,features,selected,mode,
+  return { dataset: mode === "imported" && dataset === "ringmast4r" ? { label:"Data centers (c) Ringmast4r — Global-Data-Center-Map", url:"https://github.com/Ringmast4r/Global-Data-Center-Map", notice: coverage ? "The starting list of sites, reviewed one by one: names, operators and addresses were corrected from official sources, and pins moved to the official postcode." : "Locations are approximate and may be city or regional centroids." } : null, query:{filters,page:page.page,selectedId:selected?.id ?? null},page,features,selected,mode,
     options:{...scopedOptions,countries:globalOptions.countries} };
 }

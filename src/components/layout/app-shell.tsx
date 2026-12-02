@@ -7,7 +7,7 @@ import type { DataCenterFilters } from "@/domain/data-center";
 import type { DatasetCredit, ExplorerResult } from "@/data/explorer";
 import { parseQuery,serializeQuery,type ExplorerQuery } from "@/domain/explorer-query";
 import { FilterControls,ActiveFilterTags,countryLocked } from "@/components/explorer/filters";
-import { defaultCountry } from "@/domain/countries";
+import { coverage } from "@/domain/countries";
 import { FacilityList,ResultCount } from "@/components/explorer/facility-list";
 import { FacilityDetails } from "@/components/explorer/facility-details";
 import { LoadingState,ErrorState } from "@/components/explorer/states";
@@ -69,14 +69,14 @@ export function AppShell({ initial }: { initial: ExplorerResult }) {
   const selected = result.selected;
   const detailsOpen = showDetails && selected !== null;
   return <div className="atlas-shell">
-    <header className="atlas-header"><Link className="wordmark" href="/" aria-label="Data Center Atlas home"><Globe2 size={20} strokeWidth={1.4} /><span>Data Center <strong>Atlas</strong></span></Link>{result.mode === "demo" && <span className="demo-pill"><span />Demo data</span>}</header>
+    <header className="atlas-header"><Link className="wordmark" href="/" aria-label="Data Center Atlas home"><Globe2 size={20} strokeWidth={1.4} /><span>Data Center <strong>Atlas</strong></span></Link><nav className="header-nav" aria-label="Site">{result.mode === "demo" && <span className="demo-pill"><span />Demo data</span>}<Link href="/about">About &amp; sources</Link></nav></header>
     <div className={`atlas-workspace ${expanded ? "sheet-expanded" : "sheet-collapsed"}`}>
       <aside className="explorer" aria-label="Facility explorer">
         <button className="sheet-toggle" aria-expanded={expanded} aria-controls="explorer-content" onClick={() => setExpanded(value => !value)}><span className="sheet-grip" /><span>{detailsOpen ? "Facility details" : `${result.page.total} ${result.page.total === 1 ? "facility" : "facilities"}`}</span>{expanded ? <ChevronDown size={16} /> : <ChevronUp size={16} />}</button>
         <div id="explorer-content" className="explorer-content" aria-busy={pending}>
           {error && <ErrorState message={error} onRetry={() => setRetry(value => value+1)} />}
           <div className="results-view" hidden={detailsOpen}>
-            <div className="explorer-intro"><p className="eyebrow">EXPLORE THE ATLAS</p><h1 id="results-heading" tabIndex={-1}>Discover data centers</h1><p>{countryLocked ? `Explore data center locations and operators in ${result.options.countries.find(country => country.code === defaultCountry)?.name ?? "this country"}. More countries are coming soon.` : "Explore data center locations, operators, and infrastructure worldwide."}</p></div>
+            <div className="explorer-intro">{coverage ? <><p className="eyebrow">UK DATA CENTRE ATLAS</p><h1 id="results-heading" tabIndex={-1}>Data centres in the {coverage.name}</h1><p>Operational sites, each checked against the operator’s own website or a UK government record. <Link href="/about">How sites are verified</Link></p></> : <><p className="eyebrow">EXPLORE THE ATLAS</p><h1 id="results-heading" tabIndex={-1}>Discover data centers</h1><p>Explore data center locations, operators, and infrastructure worldwide.</p></>}</div>
             <FilterControls value={query.filters} options={result.options} onChange={changeFilters} />
             <ActiveFilterTags value={query.filters} options={result.options} onRemove={key => changeFilters({...query.filters,[key]:null,...(key === "countryCode" ? {city:null} : {})})} />
             {Object.entries(query.filters).some(([key,value]) => key !== "mappedOnly" && !(key === "countryCode" && countryLocked) && Boolean(value)) && <button className="clear-filters" onClick={() => changeFilters({})}>Clear all filters</button>}
@@ -89,7 +89,7 @@ export function AppShell({ initial }: { initial: ExplorerResult }) {
           {detailsOpen && selected && <div className="details-scroll">{pending && <LoadingState message="Updating facility…" />}<FacilityDetails facility={selected} onBack={back} returnQuery={queryKey} /><ExplorerFooter dataset={result.dataset} mode={result.mode} /></div>}
         </div>
       </aside>
-      <main className="map-region" aria-label="Data center world map"><WorldMap features={result.features} selected={selected} onSelect={select} area={[result.query.filters.countryCode,result.query.filters.city].filter(Boolean).join("/")} />{(pending || error) && <div className="map-pending" aria-live="polite">{error ? "Map shows the last successful results" : "Updating list and map…"}</div>}</main>
+      <main className="map-region" aria-label={coverage ? `Map of data centres in the ${coverage.name}` : "Data center world map"}><WorldMap features={result.features} selected={selected} onSelect={select} area={[result.query.filters.countryCode,result.query.filters.city].filter(Boolean).join("/")} />{(pending || error) && <div className="map-pending" aria-live="polite">{error ? "Map shows the last successful results" : "Updating list and map…"}</div>}</main>
     </div>
     <span className="sr-only" role="status" aria-live="polite">{selected ? `${selected.name} selected` : `${result.page.total} matching facilities`}</span>
   </div>;
@@ -97,6 +97,7 @@ export function AppShell({ initial }: { initial: ExplorerResult }) {
 
 function ExplorerFooter({ dataset, mode }: { dataset: DatasetCredit | null; mode: ExplorerResult["mode"] }) {
   return <footer className="explorer-footer">
+    {coverage && mode === "imported" && <p className="sources-credit">Sources: operator websites and UK government records (Environment Agency permits, planning portals). Contains public sector information licensed under the Open Government Licence v3.0. <Link href="/about">About &amp; sources</Link></p>}
     {dataset ? <div className="dataset-credit"><a href={dataset.url} target="_blank" rel="noreferrer">{dataset.label}</a><p>{dataset.notice}</p></div> : <p>{mode === "demo" ? "Illustrative locations. Fictional facilities." : "See each facility’s source."}</p>}
     <p className="builder-credit">Built by <a href="https://twitter.com/msefaoruc" target="_blank" rel="noreferrer">Sefa Oruc</a><span aria-hidden="true"> · </span>marketing engineer &amp; indie app builder<span aria-hidden="true"> · </span><a href="https://sefaoruc.com/" target="_blank" rel="noreferrer">sefaoruc.com</a></p>
   </footer>;
