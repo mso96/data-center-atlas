@@ -96,6 +96,7 @@ input:disabled, select:disabled { cursor: not-allowed; opacity: .5; }
 .facility-name { font-size: 13px; font-weight: 500; }
 .facility-verified { display:inline-flex; align-items:center; gap:5px; color:var(--accent); font-size:10px; }
 .facility-operator { font-size: 10px; color: var(--secondary-text); }
+.facility-status { align-self:flex-start; padding:1px 6px; border:1px solid var(--border); border-radius:999px; font-size:9px; letter-spacing:.4px; text-transform:uppercase; color:var(--secondary-text); }
 .facility-location { display: flex; align-items: center; gap: 5px; margin-top: 5px; font-size: 10px; color: var(--secondary-text); }
 .card-arrow { color: #737373; margin-top: 2px; }
 .location-unavailable { display: flex; align-items: center; gap: 5px; font-size: 10px; color: var(--secondary-text); }
