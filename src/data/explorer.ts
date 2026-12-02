@@ -1,13 +1,17 @@
 import type { DataCenterRepository, PublicFacility, FacilityPage, FilterOptions, MapFeatures } from "./repository";
 import type { ExplorerQuery } from "../domain/explorer-query";
+import { defaultCountry, isCountryEnabled } from "../domain/countries";
 export interface DatasetCredit { label: string; url: string; notice: string }
 export interface ExplorerResult {
   dataset: DatasetCredit | null;
   query: ExplorerQuery; page: FacilityPage; options: FilterOptions; features: MapFeatures;
   selected: PublicFacility | null; mode: "demo" | "imported";
 }
-export async function loadExplorer(repository: DataCenterRepository, query: ExplorerQuery, mode: "demo"|"imported", dataset = process.env.ATLAS_DATASET): Promise<ExplorerResult> {
-  const globalOptions = await repository.getFilterOptions({mappedOnly:true});
+export async function loadExplorer(repository: DataCenterRepository, requested: ExplorerQuery, mode: "demo"|"imported", dataset = process.env.ATLAS_DATASET): Promise<ExplorerResult> {
+  // Closed countries are not navigable: their requests fall back to the default country.
+  const query = isCountryEnabled(requested.filters.countryCode) ? requested : {...requested,filters:{...requested.filters,countryCode:defaultCountry}};
+  const allCountries = await repository.getFilterOptions({mappedOnly:true});
+  const globalOptions = {...allCountries,countries:allCountries.countries.map(country => isCountryEnabled(country.code) ? country : {...country,comingSoon:true})};
   const scopedOptions = query.filters.countryCode ? await repository.getFilterOptions({countryCode:query.filters.countryCode,mappedOnly:true}) : globalOptions;
   const filters = {...query.filters,mappedOnly:true};
   if (filters.city && !scopedOptions.cities.some(city => city.toLowerCase() === filters.city!.toLowerCase())) delete filters.city;

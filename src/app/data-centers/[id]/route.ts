@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { openRepository } from "@/data";
 import { hasValidCoordinates } from "@/domain/data-center";
+import { isCountryEnabled } from "@/domain/countries";
 import { returnQuery } from "@/domain/detail-navigation";
 export const runtime="nodejs";
 export const dynamic="force-dynamic";
@@ -8,7 +9,7 @@ export async function GET(request:NextRequest,{params}:{params:Promise<{id:strin
  const {id}=await params;
  const context=openRepository();
  const facility=await (async()=>{try{return await context.repository.getById(id);}finally{context.close();}})();
- if(!facility?.detailPath || (!hasValidCoordinates(facility) && !facility.locationWithheld)) return new NextResponse("Facility not found",{status:404});
+ if(!facility?.detailPath || !isCountryEnabled(facility.countryCode) || (!hasValidCoordinates(facility) && !facility.locationWithheld)) return new NextResponse("Facility not found",{status:404});
  const destination=new URL(facility.detailPath,request.url);
  const tab=request.nextUrl.searchParams.get("tab");
  if(tab && ["location","specs","overview"].includes(tab)) destination.searchParams.set("tab",tab);

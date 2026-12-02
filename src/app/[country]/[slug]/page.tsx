@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, Globe2, MapPin, Server, Zap, Check, BookOpen, BadgeCheck } from "lucide-react";
 import { openRepository } from "@/data";
 import { hasValidCoordinates } from "@/domain/data-center";
+import { isCountryEnabled } from "@/domain/countries";
 import { facilityTabs, returnQuery } from "@/domain/detail-navigation";
 import type { ResearchFact,ResearchProfile } from "@/domain/research/profile";
 import { LocationMap } from "@/components/facility/location-map";
@@ -18,7 +19,7 @@ const loadFacility = cache(async (country:string,slug:string) => {
  const context=openRepository();
  try {
   const facility=await context.repository.getByPath(`/${country}/${slug}`);
-  if(!facility || (!hasValidCoordinates(facility) && !facility.locationWithheld)) notFound();
+  if(!facility || !isCountryEnabled(facility.countryCode) || (!hasValidCoordinates(facility) && !facility.locationWithheld)) notFound();
   return {facility,profile:await context.getResearch(facility.id)};
  } finally { context.close(); }
 });

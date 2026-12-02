@@ -6,7 +6,8 @@ import { ChevronDown, ChevronUp, Globe2 } from "lucide-react";
 import type { DataCenterFilters } from "@/domain/data-center";
 import type { DatasetCredit, ExplorerResult } from "@/data/explorer";
 import { parseQuery,serializeQuery,type ExplorerQuery } from "@/domain/explorer-query";
-import { FilterControls,ActiveFilterTags } from "@/components/explorer/filters";
+import { FilterControls,ActiveFilterTags,countryLocked } from "@/components/explorer/filters";
+import { defaultCountry } from "@/domain/countries";
 import { FacilityList,ResultCount } from "@/components/explorer/facility-list";
 import { FacilityDetails } from "@/components/explorer/facility-details";
 import { LoadingState,ErrorState } from "@/components/explorer/states";
@@ -75,10 +76,10 @@ export function AppShell({ initial }: { initial: ExplorerResult }) {
         <div id="explorer-content" className="explorer-content" aria-busy={pending}>
           {error && <ErrorState message={error} onRetry={() => setRetry(value => value+1)} />}
           <div className="results-view" hidden={detailsOpen}>
-            <div className="explorer-intro"><p className="eyebrow">EXPLORE THE ATLAS</p><h1 id="results-heading" tabIndex={-1}>Discover data centers</h1><p>Explore data center locations, operators, and infrastructure worldwide.</p></div>
+            <div className="explorer-intro"><p className="eyebrow">EXPLORE THE ATLAS</p><h1 id="results-heading" tabIndex={-1}>Discover data centers</h1><p>{countryLocked ? `Explore data center locations and operators in ${result.options.countries.find(country => country.code === defaultCountry)?.name ?? "this country"}. More countries are coming soon.` : "Explore data center locations, operators, and infrastructure worldwide."}</p></div>
             <FilterControls value={query.filters} options={result.options} onChange={changeFilters} />
             <ActiveFilterTags value={query.filters} options={result.options} onRemove={key => changeFilters({...query.filters,[key]:null,...(key === "countryCode" ? {city:null} : {})})} />
-            {Object.entries(query.filters).some(([key,value]) => key !== "mappedOnly" && Boolean(value)) && <button className="clear-filters" onClick={() => changeFilters({})}>Clear all filters</button>}
+            {Object.entries(query.filters).some(([key,value]) => key !== "mappedOnly" && !(key === "countryCode" && countryLocked) && Boolean(value)) && <button className="clear-filters" onClick={() => changeFilters({})}>Clear all filters</button>}
             <ResultCount total={result.page.total} mapped={result.features.features.length} />
             {!!result.features.missingCoordinatesCount && <p className="unmapped-count">{result.features.missingCoordinatesCount} {result.features.missingCoordinatesCount === 1 ? "facility has" : "facilities have"} no valid coordinates and {result.features.missingCoordinatesCount === 1 ? "is" : "are"} not mapped.</p>}
             <div className="results-scroll" inert={pending || !!error}>{pending && <LoadingState message="Updating results…" />}<FacilityList facilities={result.page.items} selectedId={query.selectedId} returnQuery={queryKey} /></div>

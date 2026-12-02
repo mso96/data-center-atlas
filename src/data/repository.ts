@@ -23,7 +23,8 @@ export interface FacilityPage {
   totalPages: number;
 }
 export interface FilterOptions {
-  countries: { code: string; name: string }[];
+  /** `comingSoon` countries are listed but not selectable (see domain/countries). */
+  countries: { code: string; name: string; comingSoon?: boolean }[];
   cities: string[];
   operators: string[];
   statuses: FacilityStatus[];

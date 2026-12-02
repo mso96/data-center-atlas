@@ -10,6 +10,7 @@ import { getProfile,saveProfile } from "../src/data/research/profiles";
 import { researchProfileSchema } from "../src/domain/research/profile";
 import { detailHref,facilityTabs,returnQuery } from "../src/domain/detail-navigation";
 import { parseQuery } from "../src/domain/explorer-query";
+import { isCountryEnabled } from "../src/domain/countries";
 
 test("public explorer enforces mapped eligibility for list, map, options and shared selection",async()=>{
  const db=openDatabase(":memory:");migrate(db);
@@ -17,7 +18,8 @@ test("public explorer enforces mapped eligibility for list, map, options and sha
   for(const r of demoFacilities)writeRecord(db,"test",{...r,sourceId:r.id});
   for(const repo of [new DemoDataCenterRepository(),new SqliteDataCenterRepository(db,true)]){
    const r=await loadExplorer(repo,{filters:{mappedOnly:false},page:1,selectedId:"demo-004"},"demo");
-   assert.equal(r.page.total,3);assert.equal(r.features.features.length,3);assert.equal(r.features.missingCoordinatesCount,0);assert.equal(r.selected,null);
+   const open=demoFacilities.filter(f=>f.latitude!==null && isCountryEnabled(f.countryCode)).length; // explorer opens on the enabled countries
+   assert.equal(r.page.total,open);assert.equal(r.features.features.length,open);assert.equal(r.features.missingCoordinatesCount,0);assert.equal(r.selected,null);
    assert.ok(!r.options.cities.includes("Helsinki"));assert.ok(!r.options.operators.includes("Fictional Aurora Works"));
    assert.equal((await repo.list()).total,4); // retained for administration/imports
   }
