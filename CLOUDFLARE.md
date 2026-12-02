@@ -64,12 +64,14 @@ with MapLibre's browser DOM types. Re-run `cf:types` after changing bindings.
 4. Verify counts against `data/d1-snapshot.sql.json`:
 
    ```sh
-   npx wrangler d1 execute atlas --remote --command "SELECT count(*) AS facilities FROM facilities; SELECT count(*) AS mapped FROM facilities WHERE is_demo=0 AND latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180; SELECT count(*) AS profiles FROM research_profiles; SELECT count(*) AS facts FROM research_facts; SELECT count(*) AS routes FROM facility_routes;"
+   npx wrangler d1 execute atlas --remote --command "SELECT count(*) AS facilities FROM facilities; SELECT count(*) AS mapped FROM facilities WHERE is_demo=0 AND latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180; SELECT count(*) AS profiles FROM research_profiles; SELECT count(*) AS facts FROM research_facts; SELECT count(*) AS routes FROM facility_routes; SELECT count(*) AS hidden FROM facility_hidden;"
    ```
 
-   Prepared snapshot: **17,875 stored / 6,086 mapped**, 190 profiles, 422 facts,
-   17,875 routes. Only mapped imported facilities are shown in discovery. Not all
-   research profiles contain verified facts. Attribution and location accuracy notes remain.
+   Prepared snapshot (2 December 2026, after `npm run curate -- --file research/uk-curation.json`):
+   **17,893 stored / 6,165 mapped** (190 of them hidden), 258 profiles, 1,089 facts,
+   17,893 routes. Only mapped, non-hidden imported facilities are shown in discovery, and
+   only in the countries opened in `src/domain/countries.ts` (currently the UK: 165 sites).
+   Not all research profiles contain verified facts. Attribution and location accuracy notes remain.
 5. Choose the public origin (your custom domain or actual `workers.dev` address), then:
 
    ```sh
