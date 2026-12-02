@@ -12,8 +12,8 @@
   },
   "d1_databases": [{
     "binding": "DB",
-    "database_name": "atlas-20261201",
-    "database_id": "138c72a7-a047-4fab-8984-90dfefc81886",
+    "database_name": "atlas-20261202",
+    "database_id": "24c51389-f3c3-4814-9db3-dbdc73ef023c",
     "migrations_dir": "migrations"
   }]
 }
