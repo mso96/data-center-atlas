@@ -51,8 +51,10 @@ with MapLibre's browser DOM types. Re-run `cf:types` after changing bindings.
 
 1. Authenticate with `npx wrangler login`, then confirm the intended account with
    `npx wrangler whoami`. For CI use a scoped Cloudflare API token stored as a secret.
-2. Create a D1 database: `npx wrangler d1 create atlas`. Copy its `database_id` into
-   `wrangler.jsonc`. In a multi-account environment also set the intended `account_id`.
+2. Create a D1 database: `npx wrangler d1 create atlas-YYYYMMDD`. Copy its `database_name` and
+   `database_id` into the `DB` binding in `wrangler.jsonc`. That binding is the only place the
+   database is named: every `cf:db:*` script addresses it as `DB`. In a multi-account environment
+   also set the intended `account_id`.
 3. Apply schema and transfer the local authorized snapshot:
 
    ```sh
@@ -64,7 +66,7 @@ with MapLibre's browser DOM types. Re-run `cf:types` after changing bindings.
 4. Verify counts against `data/d1-snapshot.sql.json`:
 
    ```sh
-   npx wrangler d1 execute atlas --remote --command "SELECT count(*) AS facilities FROM facilities; SELECT count(*) AS mapped FROM facilities WHERE is_demo=0 AND latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180; SELECT count(*) AS profiles FROM research_profiles; SELECT count(*) AS facts FROM research_facts; SELECT count(*) AS routes FROM facility_routes; SELECT count(*) AS hidden FROM facility_hidden;"
+   npx wrangler d1 execute DB --remote --command "SELECT count(*) AS facilities FROM facilities; SELECT count(*) AS mapped FROM facilities WHERE is_demo=0 AND latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180; SELECT count(*) AS profiles FROM research_profiles; SELECT count(*) AS facts FROM research_facts; SELECT count(*) AS routes FROM facility_routes; SELECT count(*) AS hidden FROM facility_hidden;"
    ```
 
    Prepared snapshot (2 December 2026, after `npm run curate -- --file research/uk-curation.json`):
