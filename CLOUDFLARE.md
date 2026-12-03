@@ -5,8 +5,12 @@ OpenFreeMap and all country/facility URLs. The OpenNext adapter packages server 
 D1 replaces the Node-only SQLite repository. Local Node development still uses SQLite
 (or the explicit fictional demo repository).
 
-No Cloudflare resources have been created or published by this preparation. The checked-in
-D1 ID is a placeholder. Data files, credentials and local D1 state are intentionally ignored.
+**Live:** https://data-center-atlas.sefa9620.workers.dev, the UK-only atlas (worker
+`data-center-atlas`, D1 `atlas-20261203`, deployed from main `fe34a9a`). The `DB` binding in
+`wrangler.jsonc` names the database the next deploy will read. See
+[Production state and the next deploy](#production-state-and-the-next-deploy) for the
+current databases, the exact deploy and rollback commands, and which old databases can go.
+Data files, credentials and local D1 state are intentionally ignored by Git.
 
 ## Local verification
 
@@ -69,12 +73,14 @@ with MapLibre's browser DOM types. Re-run `cf:types` after changing bindings.
    npx wrangler d1 execute DB --remote --command "SELECT count(*) AS facilities FROM facilities; SELECT count(*) AS mapped FROM facilities WHERE is_demo=0 AND latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180; SELECT count(*) AS profiles FROM research_profiles; SELECT count(*) AS facts FROM research_facts; SELECT count(*) AS routes FROM facility_routes; SELECT count(*) AS hidden FROM facility_hidden; SELECT count(*) AS redirects FROM facility_redirects;"
    ```
 
-   Prepared snapshot (2 December 2026, UK launch review, after
+   Prepared snapshot (3 December 2026, UK coverage sweep, after
    `npm run curate -- --file research/uk-curation.json`):
-   **17,899 stored / 6,171 mapped** (187 of them hidden), 258 profiles, 1,089 facts,
-   17,899 routes, 139 facility redirects. Only mapped, non-hidden imported facilities are
-   shown in discovery, and only in the countries opened in `src/domain/countries.ts`
-   (currently the UK: 174 sites, 4 of them under construction or planned).
+   **17,902 stored / 6,174 mapped** (186 of them hidden), 258 profiles, 1,089 facts,
+   17,902 routes, 140 facility redirects, 1,000 queue entries, 357 sources;
+   sha256 `33e0e0778bda6683d611e9f3fe88a49593b582ee6405e441bd33d94a861d569a`.
+   Only mapped, non-hidden imported facilities are shown in discovery, and only in the
+   countries opened in `src/domain/countries.ts` (currently the UK: 178 sites, 8 of them
+   under construction or planned).
    Not all research profiles contain verified facts. Attribution and location accuracy notes remain.
 5. Choose the public origin (your custom domain or actual `workers.dev` address), then:
 
@@ -115,12 +121,64 @@ Keep SQLite backups and the export manifest outside Git. D1 remains persistent s
 from Worker deployments. Public routes are read-only and uncached; no R2 cache bucket,
 image service, API key for OpenFreeMap, or public administrative credentials are required.
 
+## Production state and the next deploy
+
+The site is UK-only (`enabledCountries = ["GB"]`) and served from `workers.dev`; there is
+no custom domain. D1 databases on the account:
+
+| database | state |
+| --- | --- |
+| `atlas-20261203` | **live** (UK launch: 174 sites, 187 hidden, 139 redirects) |
+| `atlas-20261202` | previous live database (165 sites, old slugs, no `facility_redirects`) |
+| `atlas-20261201`, `atlas` | older snapshots |
+
+The branch after the UK coverage sweep needs a fresh database (suggested name
+`atlas-20261204`) because the snapshot adds 3 sites, unhides 1, changes 1 stage and adds
+1 redirect. The code still works against `atlas-20261203` (no new migration), but the new
+sites would 404 until the data is imported. Steps, from the merged main:
+
+```sh
+npx wrangler whoami                                   # confirm the account
+npx wrangler d1 create atlas-20261204                 # note the database_id
+# Put database_name/database_id into the DB binding in wrangler.jsonc, commit
+# ("Point the D1 binding at atlas-20261204"), then:
+npm run cf:db:migrate:remote                          # 001–005
+npm run cf:db:export                                  # check sha256 and counts above
+npm run cf:db:import:remote > /tmp/atlas-d1-remote-import.log
+npx wrangler d1 execute DB --remote --command "SELECT count(*) FROM facilities; SELECT count(*) FROM facility_hidden; SELECT count(*) FROM facility_redirects; SELECT count(*) FROM facilities WHERE country_code='gb' AND is_demo=0 AND latitude IS NOT NULL AND id NOT IN (SELECT facility_id FROM facility_hidden);"
+# expect 17,902 / 186 / 140 / 178
+ATLAS_SITE_URL=https://data-center-atlas.sefa9620.workers.dev npm run cf:deploy
+npx wrangler deployments list                         # note the new and previous version IDs
+```
+
+Live checks after the deploy (B=https://data-center-atlas.sefa9620.workers.dev):
+`/` 200 with "178 sites mapped"; `/united-kingdom/greenscale-derry-campus` and
+`/united-kingdom/colt-london-5-hayes` 200 with a "Planned" badge;
+`/united-kingdom/iron-mountain-lon-3` 200 with "Under construction";
+`/united-kingdom/oni` 301 → `/united-kingdom/thrive-luton-data-centre`;
+`/united-kingdom/london-8-2` 301 → `/united-kingdom/equinix-ld8`;
+`/data-centers/dc-90092ca858df8c37bafe0b23d642a414` 308 → `/united-kingdom/equinix-ld8`;
+`/sitemap.xml` 180 `<loc>` on `$B` (no localhost); `/robots.txt` names `$B/sitemap.xml`;
+the home canonical and `og:image` are on `$B`; POST `/api/explorer` 405; an unknown
+facility 404; the status filter tag reads "Under construction".
+
+**Rollback:** `npx wrangler rollback` (or `npx wrangler rollback <previous-version-id>`).
+A Worker version carries its own bindings, so the previous version comes back with
+`atlas-20261203` and needs no data change. To roll back through Git instead, revert the
+binding commit on main and redeploy with `ATLAS_SITE_URL` set. Never re-import into a
+database that a live Worker is reading.
+
+**Old databases:** once `atlas-20261204` has been live and stable for about a week,
+`atlas`, `atlas-20261201` and `atlas-20261202` can be deleted
+(`npx wrangler d1 delete <name>`); nothing deployed can roll back to them any more.
+Keep `atlas-20261203` until the following deploy is stable, because it is the rollback
+target for `atlas-20261204`.
+
 ## Verification and remaining requirements
 
-Validated locally: 25 tests, lint, TypeScript, Node production build, Cloudflare bundle,
-D1 schema/import, deployment dry run (1,246.97 KiB compressed Worker), and UI preview
-with the real snapshot. Remote deployment, custom-domain
-DNS, account quotas and production load testing remain account-specific steps.
+Validated locally on each change: lint, TypeScript, the test suite (including real local
+D1 bindings), the Node production build, the Cloudflare bundle and the D1 schema/import.
+Account quotas and production load testing remain account-specific steps.
 
 The dependency audit currently reports nine linked advisories in the existing
 `braces`/`micromatch` build-tool dependency chain (ESLint/shadcn). No compatible patched

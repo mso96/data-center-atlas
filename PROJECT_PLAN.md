@@ -1,7 +1,37 @@
 # Data Center Atlas — application and research progress
 
-**Current local data: 17,875 imported facilities from Ringmast4r's attributed
-Global-Data-Center-Map snapshot; 6,086 are mapped.** This is a static snapshot, not
+## Current state (3 December 2026)
+
+**The atlas is finished as a UK-only site.** Ireland, the rest of Europe and a custom
+domain are out of scope.
+
+- **Live:** https://data-center-atlas.sefa9620.workers.dev, on Cloudflare Workers with D1
+  `atlas-20261203` (main `fe34a9a`): 174 UK sites, 187 hidden records, 139 old-URL redirects.
+- **Next deploy** (branch `polish/uk-finish`, coverage sweep of 3 December): **178 sites**
+  (170 operational, 3 under construction, 5 planned) from 59 operators in 74 towns, 186 hidden,
+  140 redirects. It needs a new D1 database (`atlas-20261204`); see
+  [CLOUDFLARE.md](CLOUDFLARE.md#production-state-and-the-next-deploy) for the commands,
+  live checks, rollback, and which old databases can be deleted once it is stable.
+- **Data rules:** every visible site traces to the operator's own page or a UK government
+  record (Environment Agency permit, council or planning record), and its pin is the
+  postcode centroid of that official address (postcodes.io). Directories (Data Center Map,
+  Baxtel, datacenters.com and others) are used only to find candidates. Records that are
+  offices, duplicates, closed or unverifiable are hidden with a reason, never deleted.
+- **Where the decisions live:** `research/uk-curation.json` (fixes, additions with status,
+  hidden list; applied with `npm run curate`), `research/uk-audit-2026-12.csv` (one row per
+  decision), `src/data/facility-redirects.json` (301s from old slugs).
+- **Pages:** map explorer with search and operator/town/status filters, a page per site
+  with its official source, About & sources, `sitemap.xml`, `robots.txt` and share images
+  (`node scripts/og-images.mjs`).
+- **Known gaps:** sites that publish no street address (Microsoft, several Iomart and VIRTUS
+  buildings, CyrusOne LON6 and others) are not shown until an official source gives one.
+
+Everything below is the development history; its figures are as of the dates given.
+
+## History
+
+**Local data in October 2026: 17,875 imported facilities from Ringmast4r's attributed
+Global-Data-Center-Map snapshot; 6,086 were mapped.** This is a static snapshot, not
 a live feed. Demo mode remains available and is the default for a clean checkout.
 See [source, license, mapping, exclusions and reproduction](docs/sources/RINGMAST4R.md).
 

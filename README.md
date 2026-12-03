@@ -7,8 +7,12 @@ pin sits at the official postcode (postcodes.io, ONS/OS open data). Each facilit
 to its source. The public About page (`/about`) explains coverage, verification and how to
 report a correction.
 
-**174 UK sites are shown** (2 December 2026): 170 operational, 2 under construction and
-2 planned, each labelled with its status. Records that turned out to be offices, closed
+Live at https://data-center-atlas.sefa9620.workers.dev (Cloudflare Workers + D1). The atlas
+covers the UK only; there are no plans to open other countries or add a custom domain.
+
+**178 UK sites are shown** (last reviewed 3 December 2026) from 59 operators in England,
+Scotland, Wales and Northern Ireland: 170 operational, 3 under construction and 5 planned,
+each labelled with its status. Records that turned out to be offices, closed
 sites, duplicates or unverifiable are hidden, not deleted. The review, decision by decision,
 is in [`research/uk-audit-2026-12.csv`](research/uk-audit-2026-12.csv); it is applied from
 [`research/uk-curation.json`](research/uk-curation.json) with `npm run curate`, which also
@@ -18,7 +22,8 @@ The starting list came from Ringmast4r's
 [Global-Data-Center-Map](https://github.com/Ringmast4r/Global-Data-Center-Map); see
 [source attribution, license and import instructions](docs/sources/RINGMAST4R.md). Other
 countries from that import stay in storage behind the country flag in
-`src/domain/countries.ts` and are not shown. Research profiles with cited specifications
+`src/domain/countries.ts` and are not shown. Sites found in industry directories but not yet
+confirmed by an official source are left off the map until they are. Research profiles with cited specifications
 are described in [Research status](docs/RESEARCH.md).
 
 The app is a dark facility explorer (OpenFreeMap Dark, MapLibre clusters, URL-synchronised
@@ -35,7 +40,7 @@ before dev/build. Run `npm run validate` for lint, type checking, tests and the 
 `node scripts/og-images.mjs` redraws the share images in `public/og` from the local data.
 
 - [Project plan and verification](PROJECT_PLAN.md)
-- [Cloudflare Workers + D1 setup](CLOUDFLARE.md)
+- [Cloudflare Workers + D1: live setup, next deploy and rollback](CLOUDFLARE.md)
 - [SQLite setup and deployment](docs/DEPLOYMENT.md)
 - [Authorized CSV/GeoJSON imports and column mappings](docs/DATA_IMPORT.md)
 
