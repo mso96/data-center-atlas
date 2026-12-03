@@ -3,11 +3,10 @@ import Link from "next/link";
 import { detailHref } from "@/domain/detail-navigation";
 import { ArrowLeft, ExternalLink, MapPinOff } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { hasValidCoordinates } from "@/domain/data-center";
+import { hasValidCoordinates, statusLabel } from "@/domain/data-center";
 import { facilityName } from "./facility-list";
 
 const quantity = (value: number | null, unit: string) => value === null ? null : `${value.toLocaleString("en-US")} ${unit}`;
-const statusLabels = { planned: "Planned", "under-construction": "Under construction", operational: "Operational", closed: "Closed" };
 
 export function FacilityDetails({ facility, onBack, returnQuery }: { facility: PublicFacility; onBack: () => void; returnQuery: string }) {
   const isRingmast4r = Boolean(facility.sourceUrl?.startsWith("https://github.com/Ringmast4r/Global-Data-Center-Map/"));
@@ -29,7 +28,7 @@ export function FacilityDetails({ facility, onBack, returnQuery }: { facility: P
       <h2 tabIndex={-1} id="detail-title">{facilityName(facility.name)}</h2>
       {location && <p>{location}</p>}
       <div className="detail-badges">
-        {facility.status && <span className="demo-pill" title="Status reported by the source">{statusLabels[facility.status]}</span>}
+        {facility.status && <span className="demo-pill" title="Status reported by the source">{statusLabel(facility.status)}</span>}
         {facility.isDemo && <span className="demo-pill">Fictional demo facility</span>}
       </div>
     </div>

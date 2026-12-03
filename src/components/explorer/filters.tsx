@@ -1,5 +1,5 @@
 import { Search, SlidersHorizontal, X } from "lucide-react";
-import type { DataCenterFilters } from "@/domain/data-center";
+import { filterLabel, statusLabel, type DataCenterFilters } from "@/domain/data-center";
 import type { FilterOptions } from "@/data/repository";
 import { enabledCountries } from "@/domain/countries";
 /** With one open country, its filter is fixed: no removable tag. */
@@ -15,11 +15,11 @@ export function FilterControls({ value, options, onChange, disabled = false }: {
       ["countryCode", "Country", options.countries.map(c => ({ value: c.code, label: c.comingSoon ? `${c.name} — coming soon` : c.name, comingSoon: c.comingSoon }))],
       ["city", "City", options.cities.map(value => ({ value, label: value }))],
       ["operator", "Operator", options.operators.map(value => ({ value, label: value }))],
-      ["status", "Status", options.statuses.map(value => ({ value, label: value.replaceAll("-", " ") }))],
+      ["status", "Status", options.statuses.map(value => ({ value, label: statusLabel(value) }))],
     ] as const).map(([key, label, scoped]) => {
       const current = value[key];
       // Keep an active value visible when the selected country does not offer it.
-      const choices: { value: string; label: string; comingSoon?: boolean }[] = !current || scoped.some(choice => choice.value.toLowerCase() === current.toLowerCase()) ? scoped : [{ value: current, label: key === "status" ? current.replaceAll("-", " ") : current }, ...scoped];
+      const choices: { value: string; label: string; comingSoon?: boolean }[] = !current || scoped.some(choice => choice.value.toLowerCase() === current.toLowerCase()) ? scoped : [{ value: current, label: filterLabel(key, current) }, ...scoped];
       // While only some countries are open, there is no "All countries" view.
       const anyOption = !(key === "countryCode" && enabledCountries);
       // A field the source never fills for this country is not a useful filter.
@@ -31,5 +31,5 @@ export function FilterControls({ value, options, onChange, disabled = false }: {
 export function ActiveFilterTags({ value, options, onRemove }: { value: DataCenterFilters; options: FilterOptions; onRemove: (key: keyof DataCenterFilters) => void }) {
   const entries = Object.entries(value).filter(([key, v]) => typeof v === "string" && v.trim() && !(key === "countryCode" && countryLocked)) as [keyof DataCenterFilters, string][];
   if (!entries.length) return null;
-  return <div className="filter-tags" aria-label="Active filters">{entries.map(([key, raw]) => [key, key === "countryCode" ? options.countries.find(country => country.code === raw)?.name ?? raw : raw] as const).map(([key, label]) => <button key={key} onClick={() => onRemove(key)} aria-label={`Remove ${key} filter: ${label}`}>{label}<X size={12} /></button>)}</div>;
+  return <div className="filter-tags" aria-label="Active filters">{entries.map(([key, raw]) => [key, filterLabel(key, raw, options.countries)] as const).map(([key, label]) => <button key={key} onClick={() => onRemove(key)} aria-label={`Remove ${key} filter: ${label}`}>{label}<X size={12} /></button>)}</div>;
 }

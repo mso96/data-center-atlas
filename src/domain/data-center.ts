@@ -46,6 +46,17 @@ export interface DataCenterFilters {
   status?: FacilityStatus | null;
 }
 
+const statusLabels: Record<FacilityStatus, string> = { planned: "Planned", "under-construction": "Under construction", operational: "Operational", closed: "Closed" };
+/** Reader-facing name of a facility stage, e.g. "Under construction" for `under-construction`. */
+export function statusLabel(status: string): string {
+  return statusLabels[status as FacilityStatus] ?? status.replaceAll("-", " ");
+}
+/** Label of an active filter value: country names for codes, stage names for statuses. */
+export function filterLabel(key: keyof DataCenterFilters, value: string, countries: { code: string; name: string }[] = []): string {
+  if (key === "countryCode") return countries.find(country => country.code === value)?.name ?? value;
+  return key === "status" ? statusLabel(value) : value;
+}
+
 export function hasValidCoordinates<T extends Pick<DataCenter, "latitude" | "longitude">>(
   record: T,
 ): record is T & { latitude: number; longitude: number } {
