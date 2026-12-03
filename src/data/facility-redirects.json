@@ -448,6 +448,10 @@
   "to": "/united-kingdom/node4-northampton-data-centre"
  },
  {
+  "from": "/united-kingdom/oni",
+  "to": "/united-kingdom/thrive-luton-data-centre"
+ },
+ {
   "from": "/united-kingdom/reading",
   "to": "/united-kingdom/stellanor-reading"
  },

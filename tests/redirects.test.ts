@@ -14,6 +14,8 @@ test("old facility URLs permanently (301) redirect to the official-name URL", as
     // Unhidden in the launch review.
     ["/united-kingdom/1-camberley", "/united-kingdom/gravity-edge-ldn1"],
     ["/united-kingdom/tutis-point", "/united-kingdom/docklands-data-centre-city-reach"],
+    // Unhidden in the December 2026 coverage sweep (ONI is now Thrive).
+    ["/united-kingdom/oni", "/united-kingdom/thrive-luton-data-centre"],
   ]) {
     const rule = redirects.find(r => r.source === from);
     assert.ok(rule, `missing redirect for ${from}`);

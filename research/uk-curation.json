@@ -1,6 +1,6 @@
 {
  "description": "Reviewed United Kingdom corrections, hides and official additions. Apply with: npm run curate -- --file research/uk-curation.json",
- "reviewedAt": "2026-12-02",
+ "reviewedAt": "2026-12-03",
  "country": "GB",
  "additionSource": "atlas-uk-official",
  "fixes": [
@@ -1162,10 +1162,12 @@
    "address": "111 Buckingham Avenue, Slough, SL1 4PF, United Kingdom",
    "latitude": 51.521689,
    "longitude": -0.623103,
-   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-TP3120LE",
+   "sourceUrl": "https://www.ironmountain.com/data-centers/locations/emea/london/lon-3",
    "sources": [
+    "https://www.ironmountain.com/data-centers/locations/emea/london/lon-3",
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-TP3120LE"
-   ]
+   ],
+   "status": "under-construction"
   },
   {
    "id": "dc-981db0209ac1a31fb04fd268d4231e92",
@@ -2007,6 +2009,20 @@
     "https://www.keppeldcreit.com/en/portfolio/united-kingdom/gv7-data-centre/",
     "https://docklands-dc.com/building/"
    ]
+  },
+  {
+   "id": "dc-ec6eefb06581d2341b982b14197f7aed",
+   "name": "Thrive Luton Data Centre",
+   "operator": "Thrive",
+   "city": "Luton",
+   "address": "16-22 Crawley Green Road, Luton, LU2 0QX, United Kingdom",
+   "latitude": 51.879685,
+   "longitude": -0.402006,
+   "sourceUrl": "https://thrivenextgen.com/wp-content/uploads/Colocation-Service-Description.pdf?lang=en-gb",
+   "sources": [
+    "https://thrivenextgen.com/wp-content/uploads/Colocation-Service-Description.pdf?lang=en-gb",
+    "https://thrivenextgen.com/locations/luton-uk/"
+   ]
   }
  ],
  "additions": [
@@ -2354,6 +2370,50 @@
     "https://www.northweald-pc.gov.uk/news/google-data-centre/",
     "https://northwealddatacentre.co.uk/",
     "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv000007HGNhIAO/epf084925"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "colt-london-5",
+   "name": "Colt London 5 (Hayes)",
+   "operator": "Colt Data Centre Services",
+   "city": "Hayes",
+   "address": "Beaconsfield Road, Hayes, UB4 0SL, United Kingdom",
+   "latitude": 51.509787,
+   "longitude": -0.395012,
+   "sourceUrl": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-5",
+   "sources": [
+    "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-5",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3721SQ"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "colt-london-6-7-8",
+   "name": "Colt London 6, 7 and 8 (Hayes)",
+   "operator": "Colt Data Centre Services",
+   "city": "Hayes",
+   "address": "Beaconsfield Road, Hayes, UB4 0SL, United Kingdom",
+   "latitude": 51.509787,
+   "longitude": -0.395012,
+   "sourceUrl": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-6-7-8",
+   "sources": [
+    "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-6-7-8",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3721SQ"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "greenscale-derry",
+   "name": "GreenScale Derry Campus",
+   "operator": "GreenScale Data Centres",
+   "city": "Derry",
+   "address": "Maydown Road, Derry, BT47 6UJ, United Kingdom",
+   "latitude": 55.034224,
+   "longitude": -7.251549,
+   "sourceUrl": "https://greenscaledc.com/data-centres/derry-campus/",
+   "sources": [
+    "https://greenscaledc.com/data-centres/derry-campus/"
    ],
    "status": "planned"
   }
@@ -3058,10 +3118,6 @@
   {
    "id": "dc-eafa4589cfdf5c27a211525cfacc258e",
    "reason": "Not a separate data centre: tenant in Equinix LD8 (Harbour Exchange Square)"
-  },
-  {
-   "id": "dc-ec6eefb06581d2341b982b14197f7aed",
-   "reason": "Could not confirm the facility, its operator or its address from an official operator source"
   },
   {
    "id": "dc-ee0d1a84d3081cd9c5c3377a6ff59978",
