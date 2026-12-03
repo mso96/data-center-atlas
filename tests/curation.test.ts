@@ -45,3 +45,19 @@ test("curation fixes in place, adds sourced sites and hides bad records without 
     assert.equal((await repository.list()).total, 3); // failed runs roll back
   } finally { db.close(); }
 });
+
+test("a fix can set the stage the operator reports, and a fix without one keeps the stored stage", async () => {
+  const db = openDatabase(":memory:"); migrate(db);
+  try {
+    writeRecord(db, "fixture", { ...base, id: "building", sourceId: "building", name: "Slough", status: null });
+    writeRecord(db, "fixture", { ...base, id: "live", sourceId: "live", name: "Slough", status: "operational" });
+    applyCuration(db, { ...doc, additions: [], hidden: [], fixes: [
+      { id: "building", name: "Example SL3", ...official, status: "under-construction" },
+      { id: "live", name: "Example SL4", ...official },
+    ] });
+    const repository = new SqliteDataCenterRepository(db);
+    assert.equal((await repository.getById("building"))?.status, "under-construction");
+    assert.equal((await repository.getById("live"))?.status, "operational");
+    assert.throws(() => applyCuration(db, { ...doc, fixes: [{ id: "live", name: "Example SL4", ...official, status: "closed" }] }));
+  } finally { db.close(); }
+});

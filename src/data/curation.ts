@@ -18,11 +18,13 @@ const official = z.object({
   latitude: z.number().min(-90).max(90), longitude: z.number().min(-180).max(180),
   sourceUrl: https, sources: z.array(https).min(1),
 }).strict();
+const stage = z.enum(["planned", "under-construction", "operational"]);
 export const curationSchema = z.object({
   description: z.string(), reviewedAt: z.iso.date(), country: z.string().regex(/^[A-Z]{2}$/),
   additionSource: z.string().regex(/^[a-z0-9][a-z0-9._-]{0,79}$/),
-  fixes: z.array(official.extend({ id: text })),
-  additions: z.array(official.extend({ sourceId: text, status: z.enum(["planned","under-construction","operational"]) })),
+  // A fix may also set the stage the operator reports (e.g. a building still under construction).
+  fixes: z.array(official.extend({ id: text, status: stage.optional() })),
+  additions: z.array(official.extend({ sourceId: text, status: stage })),
   hidden: z.array(z.object({ id: text, reason: text }).strict()),
 }).strict();
 export type Curation = z.infer<typeof curationSchema>;
@@ -71,7 +73,7 @@ export function applyCuration(db: DatabaseSync, input: unknown) {
     };
     for (const fix of doc.fixes) {
       const { source, record } = stored(fix.id);
-      writeRecord(db, source, { ...record, ...identity(fix) });
+      writeRecord(db, source, { ...record, ...identity(fix), ...(fix.status ? { status: fix.status } : {}) });
     }
     for (const add of doc.additions) {
       writeRecord(db, doc.additionSource, dataCenterSchema.parse({
