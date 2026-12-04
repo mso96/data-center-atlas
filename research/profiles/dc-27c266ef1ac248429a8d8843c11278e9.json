@@ -48,18 +48,26 @@
       "title": "Equinix — agreement to divest eight European assets to Digital Realty",
       "accessedAt": "2026-11-30",
       "publishedAt": "2016-05-16"
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/3399",
+      "title": "PeeringDB — Digital Realty London LHR18",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
     }
   ],
   "facts": [
     {
-      "id": "fact-1",
+      "id": "summary",
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "Oliver's Yard (LHR18) is a Digital Realty colocation site in the operator's London City campus.",
+      "value": "Oliver's Yard (LHR18) on City Road is a Digital Realty colocation building in its London City campus. It is a former TelecityGroup site that Equinix agreed in 2016 to divest to Digital Realty. It has N+1 UPS and chilled-water cooling, and five N+1 diesel generators with more than 100 hours of fuel at full load.",
       "sourceIds": [
         "operator",
-        "sheet"
+        "sheet",
+        "divest"
       ],
       "status": "verified"
     },
@@ -208,6 +216,35 @@
       "value": "SOC 2, SOC 3, PCI DSS, ISO 9001, 14001, 27001, 45001 and 50001 (operator facility page)",
       "sourceIds": [
         "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 8 networks, 1 carrier and 2 internet exchanges at this facility (record \"Digital Realty London LHR18\")",
+      "items": [
+        "LINX LON1",
+        "LINX LON2"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "euNetworks",
+      "items": [
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

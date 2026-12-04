@@ -41,18 +41,26 @@
       "title": "Equinix — agreement to divest eight European assets to Digital Realty",
       "accessedAt": "2026-11-30",
       "publishedAt": "2016-05-16"
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/35",
+      "title": "PeeringDB — Digital Realty London LHR17",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
     }
   ],
   "facts": [
     {
-      "id": "fact-1",
+      "id": "summary",
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "LHR17 is Digital Realty's West Drayton colocation site, offering cabinets, cages and private rooms west of London.",
+      "value": "Digital Realty LHR17 at Airport Gate on Bath Road, West Drayton, is a 4,000 m² colocation site west of London, with 2,100 m² of customer space over two floors. It came to Digital Realty from Equinix in 2016 as a condition of the European Commission's clearance of the Equinix–Telecity deal. Power is N+1 with six diesel generators, and cooling is chilled water with dry air coolers.",
       "sourceIds": [
         "operator",
-        "sheet"
+        "sheet",
+        "divest"
       ],
       "status": "verified"
     },
@@ -85,6 +93,7 @@
       "category": "Capacity",
       "label": "Building size",
       "value": "4,000 m²",
+      "glance": "space",
       "sourceIds": [
         "operator",
         "sheet"
@@ -189,6 +198,31 @@
       "value": "SOC 2, SOC 3, PCI DSS, ISO 9001, 14001, 27001, 45001 and 50001 (operator facility page)",
       "sourceIds": [
         "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 15 networks and 1 carrier at this facility (record \"Digital Realty London LHR17\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "euNetworks",
+      "items": [
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

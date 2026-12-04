@@ -38,14 +38,15 @@
   ],
   "facts": [
     {
-      "id": "fact-1",
+      "id": "summary",
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "The Chess Building in Watford was operated by Digital Realty and is now owned by CapitaLand Ascendas REIT.",
+      "value": "The Chess Building on Caxton Way in Watford is a colocation data centre that Digital Realty acquired in 2012 and that is now owned by CapitaLand Ascendas REIT. The owner lists a gross floor area of 24,996 m² and a net lettable area of 8,412 m². Digital Realty's 2019 page gave 12,310 kW of UPS capacity with 2N UPS and N+1 cooling.",
       "sourceIds": [
-        "archive",
-        "owner"
+        "owner",
+        "tenk",
+        "archive"
       ],
       "status": "verified"
     },
@@ -79,6 +80,7 @@
       "category": "Capacity",
       "label": "Gross floor area (owner)",
       "value": "24,996 m²",
+      "glance": "space",
       "sourceIds": [
         "owner"
       ],

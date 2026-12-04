@@ -49,18 +49,26 @@
       "title": "Equinix — agreement to divest eight European assets to Digital Realty",
       "accessedAt": "2026-11-30",
       "publishedAt": "2016-05-16"
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/43",
+      "title": "PeeringDB — Digital Realty London LHR19",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
     }
   ],
   "facts": [
     {
-      "id": "fact-1",
+      "id": "summary",
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "Bonnington House at 47 Millharbour is now Cloud House West, part of Digital Realty's LHR19 Docklands site.",
+      "value": "Cloud House West (formerly Bonnington House) at 47 Millharbour is part of Digital Realty's LHR19 site in London Docklands, separate from the adjacent Cloud House. It is a former TelecityGroup building that Equinix agreed in 2016 to divest to Digital Realty. It has two diverse utility supplies, N+1 UPS, generators and chillers, and FM200 gas suppression.",
       "sourceIds": [
         "sheet",
-        "archive"
+        "archive",
+        "divest"
       ],
       "status": "verified"
     },
@@ -207,6 +215,42 @@
       "value": "24/7 on-site security, anti-tailgate system, card readers and biometric readers",
       "sourceIds": [
         "sheet"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 38 networks, 6 carriers and 4 internet exchanges at this facility (record \"Digital Realty London LHR19\")",
+      "items": [
+        "LINX LON1",
+        "LINX LON2",
+        "LONAP",
+        "NetIX"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "Arelion, EDGOO NETWORKS, EXA Infrastructure, RETN, ZET.NET Backbone, euNetworks",
+      "items": [
+        "Arelion",
+        "EDGOO NETWORKS",
+        "EXA Infrastructure",
+        "RETN",
+        "ZET.NET Backbone",
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

@@ -1,0 +1,96 @@
+{
+  "facilityId": "dc-3947639caf4d223ede0acb77a0b19389",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Digital Realty's LHR26 page gives this 630 Ajax Avenue address.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Digital Realty's LHR26 page gives this 630 Ajax Avenue address."
+  },
+  "website": {
+    "url": "https://www.digitalrealty.com/data-centers/emea/london/lhr26",
+    "label": "Digital Realty LHR26",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.digitalrealty.com/data-centers/emea/london/lhr26",
+      "title": "Digital Realty — London LHR26 (Slough)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Digital Realty LHR26 at 630 Ajax Avenue is part of Digital Realty's Slough data centre campus on the Slough Trading Estate, about 15 minutes from Heathrow. The 98,500 sq ft (9,150 m²) building has N+1 UPS and cooling and runs on 100% renewable energy.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building",
+      "value": "98,500 sq ft (9,150 m²)",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "N+1 UPS; N+1 cooling",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "SOC 2, SOC 3, PCI DSS, ISO 14001, ISO 27701, ISO 50001, ISO 9001",
+      "items": [
+        "SOC 2",
+        "SOC 3",
+        "PCI DSS",
+        "ISO 14001",
+        "ISO 27701",
+        "ISO 50001",
+        "ISO 9001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}
