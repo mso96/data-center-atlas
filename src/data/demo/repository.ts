@@ -47,7 +47,7 @@ export class DemoDataCenterRepository implements DataCenterRepository {
     const features: MapFeature[] = records.filter(hasValidCoordinates).map(record => ({
       type: "Feature", id: record.id,
       geometry: { type: "Point", coordinates: [record.longitude, record.latitude] },
-      properties: { id: record.id, name: record.name, operator: record.operator, status: record.status, isDemo: record.isDemo },
+      properties: { id: record.id, name: record.name, operator: record.operator, status: record.status, isDemo: record.isDemo, ...(record.detailPath ? { detailPath: record.detailPath } : {}) },
     }));
     return { type: "FeatureCollection" as const, features, matchingCount: records.length,
       missingCoordinatesCount: records.length - features.length };

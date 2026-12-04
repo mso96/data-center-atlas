@@ -33,7 +33,7 @@ export interface MapFeature {
   type: "Feature";
   id: string;
   geometry: { type: "Point"; /** GeoJSON order: [longitude, latitude]. */ coordinates: [number, number] };
-  properties: Pick<DataCenter, "id" | "name" | "operator" | "status" | "isDemo">;
+  properties: Pick<DataCenter, "id" | "name" | "operator" | "status" | "isDemo"> & { /** The facility page, e.g. /united-kingdom/equinix-ld8. */ detailPath?: string };
 }
 export interface MapFeatures {
   type: "FeatureCollection";

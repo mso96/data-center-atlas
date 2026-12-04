@@ -1,10 +1,12 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { LngLatBounds, Map as LibreMap, NavigationControl, FullscreenControl, AttributionControl, Popup, setWorkerUrl, type GeoJSONSource, type MapLayerMouseEvent } from "maplibre-gl";
 import { RotateCcw } from "lucide-react";
-import type { MapFeatures } from "@/data/repository";
+import type { MapFeature, MapFeatures } from "@/data/repository";
 import { hasValidCoordinates, type DataCenter } from "@/domain/data-center";
+import { clusterAction, sitesOf, stackFeatures, type StackedFeatures, type StackFeature } from "@/domain/map-stacks";
+import { detailHref } from "@/domain/detail-navigation";
 import { Button } from "@/components/ui/button";
 import { LoadingState, ErrorState } from "@/components/explorer/states";
 import { coverage } from "@/domain/countries";
@@ -18,7 +20,34 @@ const POINTS = "atlas-points";
 const SELECTED = "atlas-selected";
 const SELECTED_SOURCE = "atlas-selected-source";
 const CLUSTERS = "atlas-clusters";
+const STACK_COUNT = "atlas-stack-count";
 const motionDuration = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 1200;
+const displayName = (name: unknown) => String(name ?? "Facility").replace(/^Demo — /, "");
+
+/** A list of every site behind a marker or cluster that zooming cannot separate, each linking to its page. */
+function siteList(sites: MapFeature[]): HTMLElement {
+  const content = document.createElement("div");
+  const title = document.createElement("strong");
+  title.textContent = `${sites.length} sites at this location`;
+  const list = document.createElement("ul");
+  list.className = "atlas-site-list";
+  const query = window.location.search.slice(1);
+  for (const site of sites) {
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = detailHref({ id: site.id, detailPath: site.properties.detailPath }, query);
+    link.textContent = displayName(site.properties.name);
+    item.append(link);
+    if (site.properties.operator) {
+      const operator = document.createElement("span");
+      operator.textContent = site.properties.operator;
+      item.append(operator);
+    }
+    list.append(item);
+  }
+  content.append(title, list);
+  return content;
+}
 
 export default function WorldMap({ features, selected, onSelect, area = "" }: { features: MapFeatures; selected: DataCenter | null; onSelect: (id: string) => void; /** Changes when the visible area (country/city filter) changes; empty means worldwide. */ area?: string }) {
   const container = useRef<HTMLDivElement>(null);
@@ -29,6 +58,9 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
   const [error, setError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
   const [projection, setProjection] = useState("Globe");
+  // Sites on (practically) the same point share one marker that knows its site count.
+  const stacked = useMemo(() => stackFeatures(features.features), [features]);
+  const stackedRef = useRef<StackedFeatures>(stacked);
 
   useEffect(() => {
     if (!container.current) return;
@@ -37,6 +69,7 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
     let disposed = false;
     let hasLoaded = false;
     let popup: Popup | null = null;
+    let listPopup: Popup | null = null;
     const timer = window.setTimeout(() => {
       if (!disposed && !hasLoaded) setError("The map is taking longer than expected. Check your connection and retry.");
     }, 25000);
@@ -58,17 +91,30 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
     map.on("style.load", () => {
       try { map.setProjection({ type: "globe" }); }
       catch { map.setProjection({ type: "mercator" }); setProjection("World map · globe unavailable"); }
-      map.addSource(SOURCE, { type: "geojson", data: { type: "FeatureCollection", features: [] }, cluster: true, clusterMaxZoom: 14, clusterRadius: 45 });
+      // Clusters sum the site count of their markers, so the number shown is the number of sites inside.
+      map.addSource(SOURCE, { type: "geojson", data: { type: "FeatureCollection", features: [] }, cluster: true, clusterMaxZoom: 14, clusterRadius: 45,
+        clusterProperties: { sites: ["+", ["get", "count"]] } });
       map.addLayer({ id: CLUSTERS, type: "circle", source: SOURCE, filter: ["has", "point_count"],
-        paint: { "circle-color": "#262626", "circle-radius": ["step", ["get", "point_count"], 18, 100, 23, 1000, 29], "circle-stroke-color": "#A3A3A3", "circle-stroke-width": 1 } });
+        paint: { "circle-color": "#262626", "circle-radius": ["step", ["get", "sites"], 18, 100, 23, 1000, 29], "circle-stroke-color": "#A3A3A3", "circle-stroke-width": 1 } });
       map.addLayer({ id: "atlas-cluster-count", type: "symbol", source: SOURCE, filter: ["has", "point_count"],
-        layout: { "text-field": "{point_count_abbreviated}", "text-font": ["Noto Sans Regular"], "text-size": 12 }, paint: { "text-color": "#F5F5F5" } });
+        layout: { "text-field": ["number-format", ["get", "sites"], { locale: "en-GB" }], "text-font": ["Noto Sans Regular"], "text-size": 12 }, paint: { "text-color": "#F5F5F5" } });
       map.addSource(SELECTED_SOURCE, { type: "geojson", data: {type:"FeatureCollection",features:[]} });
+      // A marker for several sites at one point is larger and shows how many it holds.
       map.addLayer({ id: POINTS, type: "circle", source: SOURCE, filter: ["!", ["has", "point_count"]],
-        paint: { "circle-radius": 6, "circle-color": "#F5F5F5", "circle-stroke-width": 2, "circle-stroke-color": "#050505" } });
+        paint: { "circle-radius": ["case", [">", ["get", "count"], 1], 11, 6], "circle-color": ["case", [">", ["get", "count"], 1], "#262626", "#F5F5F5"],
+          "circle-stroke-width": 2, "circle-stroke-color": ["case", [">", ["get", "count"], 1], "#F5F5F5", "#050505"] } });
       map.addLayer({ id: SELECTED, type: "circle", source: SELECTED_SOURCE,
         paint: { "circle-radius": 9, "circle-color": "#F97316", "circle-stroke-width": 5, "circle-stroke-color": "#F97316", "circle-stroke-opacity": 0.22 } });
+      // Above the selection, so a selected site inside a shared marker still shows the marker's count.
+      map.addLayer({ id: STACK_COUNT, type: "symbol", source: SOURCE, filter: ["all", ["!", ["has", "point_count"]], [">", ["get", "count"], 1]],
+        layout: { "text-field": ["to-string", ["get", "count"]], "text-font": ["Noto Sans Regular"], "text-size": 11, "text-allow-overlap": true }, paint: { "text-color": "#F5F5F5" } });
     });
+    const showList = (coordinates: [number, number], sites: MapFeature[]) => {
+      popup?.remove(); listPopup?.remove();
+      listPopup = new Popup({ closeButton: true, closeOnClick: true, offset: 14, maxWidth: "300px", className: "atlas-tooltip atlas-list-popup" })
+        .setLngLat(coordinates).setDOMContent(siteList(sites)).addTo(map);
+      listPopup.getElement().querySelector<HTMLAnchorElement>(".atlas-site-list a")?.focus({ preventScroll: true });
+    };
     map.on("load", () => {
       hasLoaded = true; window.clearTimeout(timer); setReady(true); setError(null);
     });
@@ -78,8 +124,13 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
     map.on("idle", () => { if (hasLoaded && map.areTilesLoaded()) setError(null); });
     map.on("webglcontextlost", () => setError("The map graphics context was interrupted. Retry to restore the map."));
     const click = (event: MapLayerMouseEvent) => {
-      const id = event.features?.[0]?.properties?.id;
-      if (typeof id === "string") { popup?.remove(); onSelect(id); }
+      const feature = event.features?.[0];
+      const id = feature?.properties?.id;
+      if (typeof id !== "string") return;
+      const sites = stackedRef.current.sites.get(id);
+      // A marker for several sites lists them all; a single site is selected as before.
+      if (sites && sites.length > 1 && feature?.geometry.type === "Point") showList(feature.geometry.coordinates as [number, number], sites);
+      else if (!id.startsWith("stack:")) { popup?.remove(); onSelect(id); }
     };
     const hover = (event: MapLayerMouseEvent) => {
       map.getCanvas().style.cursor = "pointer";
@@ -88,7 +139,7 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
       popup?.remove();
       const content = document.createElement("div");
       const title = document.createElement("strong");
-      title.textContent = String(feature.properties?.name ?? "Facility").replace(/^Demo — /, "");
+      title.textContent = displayName(feature.properties?.name);
       content.append(title);
       if (feature.properties?.operator) {
         const operator = document.createElement("span");
@@ -103,30 +154,40 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
     map.on("click", CLUSTERS, async event => {
       const feature = event.features?.[0];
       if (!feature || feature.geometry.type !== "Point") return;
+      const center = feature.geometry.coordinates as [number, number];
       try {
-        const zoom = await map.getSource<GeoJSONSource>(SOURCE)!.getClusterExpansionZoom(Number(feature.properties.cluster_id));
-        if(!disposed) map.easeTo({center:feature.geometry.coordinates as [number,number],zoom,duration:motionDuration(),essential:false});
+        const source = map.getSource<GeoJSONSource>(SOURCE)!;
+        const clusterId = Number(feature.properties.cluster_id);
+        const zoom = await source.getClusterExpansionZoom(clusterId);
+        const markers = await source.getClusterLeaves(clusterId, Infinity, 0) as unknown as StackFeature[];
+        if (disposed) return;
+        // Zoom in while that separates the markers; otherwise (one point, or the deepest zoom) list every site.
+        if (clusterAction({ expansionZoom: zoom, maxZoom: map.getMaxZoom(), markers }) === "list") {
+          showList(center, sitesOf(markers.map(marker => String(marker.properties.id)), stackedRef.current.sites));
+        } else map.easeTo({ center, zoom, duration: motionDuration(), essential: false });
       } catch { if(!disposed) setError("This cluster changed. Try selecting it again."); }
     });
     map.on("mouseenter", CLUSTERS, () => { map.getCanvas().style.cursor="pointer"; });
     map.on("mouseleave", CLUSTERS, () => { map.getCanvas().style.cursor=""; });
     map.on("mouseenter", POINTS, hover);
     map.on("mouseleave", POINTS, () => { map.getCanvas().style.cursor = ""; popup?.remove(); });
-    const escape = (event: KeyboardEvent) => { if (event.key === "Escape") popup?.remove(); };
-    map.getCanvas().addEventListener("keydown", escape);
+    const escape = (event: KeyboardEvent) => { if (event.key === "Escape") { popup?.remove(); listPopup?.remove(); } };
+    const frameElement = frame.current;
+    frameElement?.addEventListener("keydown", escape);
     const observer = new ResizeObserver(() => map.resize());
     observer.observe(container.current);
     return () => {
-      disposed = true; window.clearTimeout(timer); observer.disconnect(); popup?.remove();
-      map.getCanvas().removeEventListener("keydown", escape);
+      disposed = true; window.clearTimeout(timer); observer.disconnect(); popup?.remove(); listPopup?.remove();
+      frameElement?.removeEventListener("keydown", escape);
       map.remove(); mapRef.current = null;
     };
   }, [onSelect, attempt]);
 
   useEffect(() => {
     const source = mapRef.current?.getSource<GeoJSONSource>(SOURCE);
-    if (ready && source) source.setData({ type: "FeatureCollection", features: features.features });
-  }, [features, ready]);
+    stackedRef.current = stacked;
+    if (ready && source) source.setData({ type: "FeatureCollection", features: stacked.features });
+  }, [stacked, ready]);
 
   useEffect(() => {
     const map = mapRef.current;
