@@ -1,0 +1,185 @@
+{
+  "facilityId": "dc-b0697580b2a2230950225edb45e2e9bb",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); nLighten's Birmingham datasheet describes BHX1.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); nLighten's Birmingham datasheet describes BHX1."
+  },
+  "website": {
+    "url": "https://www.nlighten.com/wp-content/uploads/2025/12/nLighten_Datasheet_UK_Birmingham_BHX1_EN.pdf",
+    "label": "nLighten BHX1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.nlighten.com/wp-content/uploads/2025/12/nLighten_Datasheet_UK_Birmingham_BHX1_EN.pdf",
+      "title": "nLighten — Birmingham edge data center (BHX1) datasheet",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/13025",
+      "title": "PeeringDB — nLighten Birmingham BHX1",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "nLighten BHX1 is an edge data centre at The Garrison Technology Park near Birmingham city centre, close to the M6. It offers 930 m² of colocation space with an end-state site capacity of 9,600 kW, built to a Tier III design target with a design PUE of 1.29. The site is carrier-neutral, supports AI-ready high-density racks, and runs on carbon-free energy backed by Guarantees of Origin.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Colocation space",
+      "value": "930 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Site capacity (end-state)",
+      "value": "9,600 kW",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Tier III design target (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power and density",
+      "value": "Independent A and B feeds to each cabinet; 2–7 kW standard, up to 15 kW air-cooled; high density 15 kW to 150+ kW",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling and efficiency",
+      "value": "Design PUE of 1.29; cooling and humidity to ASHRAE A1 allowable",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; diverse fibre entry points and meet-me areas",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% carbon-free energy backed by Guarantees of Origin; power purchase agreements; heat recovery to local heating networks under study",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security",
+      "value": "Dual-factor (PIN and biometric) access, full CCTV coverage, fire suppression in the data hall; 24/7 service desk and NOC",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation, connectivity via the nConnect platform and on-site engineering services",
+      "items": [
+        "Colocation",
+        "nConnect connectivity",
+        "On-site services"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-10",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 3 networks, 1 carrier and 1 internet exchange at this facility (record \"nLighten Birmingham BHX1\")",
+      "items": [
+        "Edge IX Birmingham"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-11",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "Telcom Infrastructure Ltd",
+      "items": [
+        "Telcom Infrastructure Ltd"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

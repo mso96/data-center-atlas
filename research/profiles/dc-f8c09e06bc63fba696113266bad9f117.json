@@ -1,0 +1,111 @@
+{
+  "facilityId": "dc-f8c09e06bc63fba696113266bad9f117",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); NTT DATA's Hemel Hempstead 2 page gives this address and specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); NTT DATA's Hemel Hempstead 2 page gives this address and specification."
+  },
+  "website": {
+    "url": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-2-data-center",
+    "label": "NTT Hemel Hempstead 2",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-2-data-center",
+      "title": "NTT DATA — Hemel Hempstead 2 Data Center",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "NTT's Hemel Hempstead 2 data centre on Maylands Avenue is about 35 km north-west of London and one of seven NTT data centres in Hemel Hempstead, Slough and Dagenham. It has more than 2,200 m² of server space and 5.8 MW of IT load, fed by dual dedicated 11 kV grid connections and 2N substations on site. The building is carrier-neutral with redundant meet-me rooms.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT load",
+      "value": "5.8 MW",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Server space",
+      "value": "2,200+ m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "5.8 MW of critical IT load; dual dedicated 11 kV grid connections (2N) and 2N redundant HV substations on site",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Centrally managed primary cooling linked to the BMS, with room air-conditioning units and regulated humidity",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; carriers from global Tier 1 to regional suppliers, with redundant carrier meet-me rooms",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security",
+      "value": "24/7 on-site security, proximity cards with man-trap access, biometric identification and IP CCTV",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

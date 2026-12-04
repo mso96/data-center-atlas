@@ -1,0 +1,150 @@
+{
+  "facilityId": "dc-ea79a2e9dc9546442d1d1216cb81f00d",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); nLighten's Swindon location page describes BRS2.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); nLighten's Swindon location page describes BRS2."
+  },
+  "website": {
+    "url": "https://www.nlighten.com/en/edge-location/swindon",
+    "label": "nLighten BRS2",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.nlighten.com/en/edge-location/swindon",
+      "title": "nLighten — Swindon edge data center (BRS2)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "nLighten BRS2 is an edge data centre on Broadmoor Road in the north of Swindon, close to the A420 and M4. It offers 1,580 m² of colocation space with an end-state site capacity of 19,300 kW, built to a Tier III design target with a design PUE of 1.29. The site is carrier-neutral, supports AI-ready high-density racks, and runs on carbon-free energy backed by Guarantees of Origin.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Colocation space",
+      "value": "1,580 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Site capacity (end-state)",
+      "value": "19,300 kW",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Tier III design target (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power and density",
+      "value": "Independent A and B feeds to each cabinet; 2–7 kW standard, up to 15 kW air-cooled; high density 15 kW to 150+ kW",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling and efficiency",
+      "value": "Design PUE of 1.29; cooling and humidity to ASHRAE A1 allowable",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; diverse fibre entry points and meet-me areas",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% carbon-free energy backed by Guarantees of Origin; power purchase agreements; heat recovery to local heating networks under study",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security",
+      "value": "Dual-factor (PIN and biometric) access, full CCTV coverage, fire suppression in the data hall; 24/7 service desk and NOC",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation, connectivity via the nConnect platform and on-site engineering services",
+      "items": [
+        "Colocation",
+        "nConnect connectivity",
+        "On-site services"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

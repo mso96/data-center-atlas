@@ -1,0 +1,182 @@
+{
+  "facilityId": "dc-f705a52bdb5e01d28797c26c14f76996",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); nLighten's Milton Keynes location page describes LTN1.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); nLighten's Milton Keynes location page describes LTN1."
+  },
+  "website": {
+    "url": "https://www.nlighten.com/en/edge-location/milton-keynes",
+    "label": "nLighten LTN1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.nlighten.com/en/edge-location/milton-keynes",
+      "title": "nLighten — Milton Keynes edge data center (LTN1)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/1843",
+      "title": "PeeringDB — nLighten Milton Keynes LTN1",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "nLighten LTN1 is an edge data centre at Kiln Farm in the west of Milton Keynes, close to the A5 and M1. It offers 500 m² of colocation space with an end-state site capacity of 6,000 kW, built to a Tier III design target with a design PUE of 1.29. The site is carrier-neutral, supports AI-ready high-density racks, and runs on carbon-free energy backed by Guarantees of Origin.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Colocation space",
+      "value": "500 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Site capacity (end-state)",
+      "value": "6,000 kW",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Tier III design target (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power and density",
+      "value": "Independent A and B feeds to each cabinet; 2–7 kW standard, up to 15 kW air-cooled; high density 15 kW to 150+ kW",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling and efficiency",
+      "value": "Design PUE of 1.29; cooling and humidity to ASHRAE A1 allowable",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; diverse fibre entry points and meet-me areas",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% carbon-free energy backed by Guarantees of Origin; power purchase agreements; heat recovery to local heating networks under study",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security",
+      "value": "Dual-factor (PIN and biometric) access, full CCTV coverage, fire suppression in the data hall; 24/7 service desk and NOC",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation, connectivity via the nConnect platform and on-site engineering services",
+      "items": [
+        "Colocation",
+        "nConnect connectivity",
+        "On-site services"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-10",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 4 networks and 1 carrier at this facility (record \"nLighten Milton Keynes LTN1\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-11",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "EXA Infrastructure",
+      "items": [
+        "EXA Infrastructure"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}
