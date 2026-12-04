@@ -1,0 +1,127 @@
+{
+  "facilityId": "dc-4b5e1e28da297034707982fe6991f2fe",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (kaodata.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (kaodata.com) describes this site."
+  },
+  "website": {
+    "url": "https://kaodata.com/locations/harlow/",
+    "label": "Kao Data Harlow",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://kaodata.com/locations/harlow/",
+      "title": "Kao Data — Harlow",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Kao Data's Harlow campus is a 15-acre, £230m+ development between Cambridge and London, on the site where Sir Charles Kao's work on fibre-optic communications took place in 1966. When complete, its four carrier-neutral data centres will support 71 MW of IT load across 150,000 sq ft of technical space, all on 100% renewable energy. Free-air cooling gives an SLA-backed PUE of 1.2, and the campus could later grow to 150 MW.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT load",
+      "value": "71 MW when complete; potential to grow to 150 MW",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Technical space",
+      "value": "14,000 m² (150,000 sq ft) in 16 × 850 m² technology suites across four buildings",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Campus size",
+      "value": "61,000 m² (15 acres)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling and PUE",
+      "value": "Free-air cooling; SLA-backed PUE of 1.2",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; on-net connectivity specialists and cloud on-ramp providers",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy; HVO-fuelled generators; BREEAM Excellent",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Concurrently maintainable technology suites for high-density and AI compute; OCP-Ready",
+      "items": [
+        "Wholesale colocation",
+        "High-density / AI",
+        "OCP-Ready"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "facilityId": "dc-3b2da38c9267c5a6e7b34fe6edd73e70",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (sota.co.uk) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (sota.co.uk) describes this site."
+  },
+  "website": {
+    "url": "https://sota.co.uk/our-story/our-facilities/",
+    "label": "Sota facilities",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://sota.co.uk/our-story/our-facilities/",
+      "title": "Sota — Our facilities",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Sota's 810 datacentre is a high-specification hosting and colocation facility at Kent Science Park near Sittingbourne, about 40 miles from London. It is built as a sealed, fire-safe pod inside a modern technology unit, with dual-path power, resilient UPS, dual generators and hot-aisle containment. Sota's own fibre ring links it to London hubs, Tier 1 transit providers and the LINX and LONAP exchanges.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "Redundant dual-path power distribution, resilient UPS and dual auxiliary generators",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Redundant air handling with high-efficiency hot-aisle containment",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire and security",
+      "value": "Very early smoke detection, automatic gas suppression; razor-wire perimeter, 24/7 security and CCTV on campus",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Network",
+      "value": "Sota fibre ring to London hubs with Tier 1 transit and LINX and LONAP peering",
+      "items": [
+        "LINX",
+        "LONAP"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Hosting, colocation, cloud and backup, plus a 100-seat workplace recovery suite",
+      "items": [
+        "Colocation",
+        "Hosting",
+        "Cloud and backup",
+        "Workplace recovery"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "facilityId": "dc-c0ab79e3bbb44bd85e5bb72643228a30",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (voltadatacentres.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (voltadatacentres.com) describes this site."
+  },
+  "website": {
+    "url": "https://voltadatacentres.com/reynolds-house-manchester-joins-volta/",
+    "label": "Volta Reynolds House",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://voltadatacentres.com/reynolds-house-manchester-joins-volta/",
+      "title": "Volta Data Centres — Reynolds House Manchester joins Volta",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/78",
+      "title": "PeeringDB — Volta Manchester",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Reynolds House is a carrier-neutral colocation site in Manchester's south-central connectivity cluster, the city's main networking hub. Volta Data Centres acquired the business from Lunar Digital as its first site outside London. More than 15 carriers are on site, along with a LINX point of presence and a direct dark-fibre link to Equinix MA1.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; 15+ carriers on site",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Interconnection",
+      "value": "LINX point of presence; direct dark-fibre link to Equinix MA1",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Ownership",
+      "value": "Acquired by Volta from Lunar Digital; Volta's first site outside London",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation and connectivity",
+      "items": [
+        "Colocation",
+        "Connectivity"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 41 networks, 4 carriers and 1 internet exchange at this facility (record \"Volta Manchester\")",
+      "items": [
+        "LINX Manchester"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "Exascale, Inferno Communications, RETN, Rocket Fibre",
+      "items": [
+        "Exascale",
+        "Inferno Communications",
+        "RETN",
+        "Rocket Fibre"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

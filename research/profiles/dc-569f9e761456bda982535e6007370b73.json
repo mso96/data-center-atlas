@@ -1,0 +1,130 @@
+{
+  "facilityId": "dc-569f9e761456bda982535e6007370b73",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (www.cyrusone.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (www.cyrusone.com) describes this site."
+  },
+  "website": {
+    "url": "https://www.cyrusone.com/data-centers/emea/london-uk-lon3",
+    "label": "CyrusOne LON3",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.cyrusone.com/data-centers/emea/london-uk-lon3",
+      "title": "CyrusOne — London, UK: LON3",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "CyrusOne LON3 on Stirling Road, Slough, near Heathrow, delivers 9 MW of IT capacity to 3,600 m² of technical space in one two-storey building. It uses indirect adiabatic air cooling for a very low PUE, with on-site mechanical and electrical engineers around the clock.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT capacity",
+      "value": "9 MW",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Technical space",
+      "value": "3,600 m² in one building over two storeys",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Indirect adiabatic air cooling",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes, with diverse fibre connectivity",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 14001",
+      "items": [
+        "ISO 14001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% powered by renewable energy since 2021 (operator claim)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Custom-built data halls with 24/7 on-site M&E engineers",
+      "items": [
+        "Wholesale colocation",
+        "Build-to-suit data halls",
+        "24/7 on-site engineers"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

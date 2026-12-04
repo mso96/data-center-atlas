@@ -1,0 +1,115 @@
+{
+  "facilityId": "dc-0ea55411047f479a3e4261babb42d096",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (kaodata.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (kaodata.com) describes this site."
+  },
+  "website": {
+    "url": "https://kaodata.com/locations/slough/",
+    "label": "Kao Data Slough",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://kaodata.com/locations/slough/",
+      "title": "Kao Data — Slough",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Kao Data KLON-06 on Galvin Road, Slough Trading Estate, provides 20 MW of Tier 3 equivalent colocation in the West London availability zone used by hyperscale cloud providers. The redeveloped 30,000 m² building has eight technology suites and runs at an SLA-backed PUE of 1.25, with all IT load on 100% renewable energy.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT capacity",
+      "value": "20 MW",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Size",
+      "value": "30,000 m² with 8 technology suites",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Tier 3 equivalent, concurrently maintainable (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "PUE",
+      "value": "1.25 (SLA-backed, including at partial load)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy; HVO-fuelled generators",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Enterprise and cloud colocation",
+      "items": [
+        "Enterprise colocation",
+        "Cloud deployments"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

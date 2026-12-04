@@ -1,0 +1,79 @@
+{
+  "facilityId": "dc-dc68d82b18c0bcc9161fb7cab957343b",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (www.capitaland.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (www.capitaland.com) describes this site."
+  },
+  "website": {
+    "url": "https://www.capitaland.com/en/find-a-property/global-property-listing/data-centres/croydon.html",
+    "label": "CapitaLand Croydon",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.capitaland.com/en/find-a-property/global-property-listing/data-centres/croydon.html",
+      "title": "CapitaLand — Croydon data centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "CapitaLand Croydon is a two-storey colocation data centre on Beddington Lane, 19 km south of central London, near the Beddington Lane tram stop. CapitaLand lists a gross floor area of 12,868 m² and a net lettable area of 5,133 m². It acquired the property on 17 March 2021.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Floor area",
+      "value": "12,868 m² gross; 5,133 m² net lettable",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Ownership",
+      "value": "Acquired by CapitaLand on 17 March 2021",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation",
+      "items": [
+        "Colocation"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

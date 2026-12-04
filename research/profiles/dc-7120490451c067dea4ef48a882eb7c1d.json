@@ -1,0 +1,139 @@
+{
+  "facilityId": "dc-7120490451c067dea4ef48a882eb7c1d",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (www.custodiandc.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (www.custodiandc.com) describes this site."
+  },
+  "website": {
+    "url": "https://www.custodiandc.com/maidstone-kent/",
+    "label": "Custodian ME14 Maidstone",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.custodiandc.com/maidstone-kent/",
+      "title": "Custodian Data Centres — ME14 Maidstone",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/2682",
+      "title": "PeeringDB — Custodian CDC Maidstone 1",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Custodian ME14 at Vinters Business Park in Maidstone is Custodian Data Centres' original site, operating for more than ten years. It is arranged over three data floors with capacity for more than 800 racks and an evaporative cooling system, giving an annualised PUE of 1.2. The site is carrier-agnostic, with multiple Tier 1 carriers and Custodian's own dark-fibre network.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Rack capacity",
+      "value": "800+ racks over 3 data floors",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling and PUE",
+      "value": "Evaporative cooling; annualised PUE of 1.2",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Carrier-agnostic: multiple Tier 1 carriers plus Custodian's own dark-fibre network",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 27001",
+      "items": [
+        "ISO 27001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "History",
+      "label": "Operating history",
+      "value": "Custodian's original site, operating for over 10 years with a 100% uptime record (operator claim)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Quarter racks to secure suites, with an in-house 24/7 NOC",
+      "items": [
+        "Rack colocation",
+        "Secure suites",
+        "24/7 NOC"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 10 networks and 1 internet exchange at this facility (record \"Custodian CDC Maidstone 1\")",
+      "items": [
+        "Kent Internet Exchange Point"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

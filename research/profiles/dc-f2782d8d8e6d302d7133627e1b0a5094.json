@@ -1,0 +1,117 @@
+{
+  "facilityId": "dc-f2782d8d8e6d302d7133627e1b0a5094",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the VIRTUS LONDON8 page describes this building.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the VIRTUS LONDON8 page describes this building."
+  },
+  "website": {
+    "url": "https://virtusdatacentres.com/locations/uk/london/stockley-park-london8",
+    "label": "VIRTUS LONDON8",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://virtusdatacentres.com/locations/uk/london/stockley-park-london8",
+      "title": "VIRTUS Data Centres — LONDON8 (Stockley Park campus)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "VIRTUS LONDON8 is part of VIRTUS's newer Stockley Park campus at Prologis Park, Horton Road. It has over 7,000 m² of net technical space in a bespoke design and supports racks of up to 80 kW.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Net technical space",
+      "value": "Over 7,000 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Rack density",
+      "value": "Up to 80 kW per rack",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Designed and built to an Uptime Tier III standard (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; wide choice of Tier I and Tier II carriers and on-ramps to major cloud platforms",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "From single racks in shared colocation to private suites or whole data halls with dedicated power and cooling",
+      "items": [
+        "Rack colocation",
+        "Private suites",
+        "Dedicated data halls",
+        "Cloud on-ramps"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security",
+      "value": "Defence-in-depth approach with a dedicated 24/7 on-site security team",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

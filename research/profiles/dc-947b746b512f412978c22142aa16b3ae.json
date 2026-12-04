@@ -1,0 +1,139 @@
+{
+  "facilityId": "dc-947b746b512f412978c22142aa16b3ae",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (node4.co.uk) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (node4.co.uk) describes this site."
+  },
+  "website": {
+    "url": "https://node4.co.uk/our-services/cloud/data-centre-hosting/leeds-data-centre",
+    "label": "Node4 Leeds data centre",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://node4.co.uk/our-services/cloud/data-centre-hosting/leeds-data-centre",
+      "title": "Node4 — Leeds data centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Node4's Leeds Data Centre at Normanton spans 26,000 sq ft over four data halls with capacity for 450 racks. Node4 says it is built to Tier 3+ standards, guarantees 100% power and cooling uptime, and offers carrier-neutral connections to multiple Tier 1 providers. Power comes through N+N UPS and four N+1 generators with 72 hours of fuel.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "26,000 sq ft; four data halls; 450 racks",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Tier 3+ (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "N+N UPS with 20 minutes' autonomy; 4 × SDMO generators N+1 with 72 hours of fuel; dual feeds up to 32 A per rack",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire suppression",
+      "value": "IG55 and FM200 in data halls",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; connections to multiple Tier 1 providers",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 9001, 14001, 20000-1, 22301, 27001, 27017, 27018, 50001; PCI DSS; Cyber Essentials and Cyber Essentials Plus",
+      "items": [
+        "ISO 9001",
+        "ISO 14001",
+        "ISO 20000-1",
+        "ISO 22301",
+        "ISO 27001",
+        "ISO 27017",
+        "ISO 27018",
+        "ISO 50001",
+        "PCI DSS",
+        "Cyber Essentials Plus"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Quarter and half racks up to multi-rack colocation, with remote hands",
+      "items": [
+        "Rack colocation",
+        "Remote hands",
+        "Connectivity"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

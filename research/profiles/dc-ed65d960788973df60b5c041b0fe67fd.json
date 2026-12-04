@@ -1,0 +1,103 @@
+{
+  "facilityId": "dc-ed65d960788973df60b5c041b0fe67fd",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (kaodata.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (kaodata.com) describes this site."
+  },
+  "website": {
+    "url": "https://kaodata.com/locations/manchester/",
+    "label": "Kao Data Manchester",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://kaodata.com/locations/manchester/",
+      "title": "Kao Data — Manchester",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Kao Data's proposed KMAN-01 at Kenwood Point in Reddish, Stockport, is a £350 million data centre planned to open in Q3 2027 as Northern England's largest. The design provides 11,000 m² of technical space for more than 4,000 racks within a 40,000 m² building, at a PUE of 1.2 and on 100% renewable energy. Kao Data plans BREEAM Excellent architecture.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Technical space",
+      "value": "11,000 m² (building 40,000 m²); 4,000+ racks estimated",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Opening",
+      "value": "Planned for Q3 2027; £350 million investment",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Design PUE",
+      "value": "1.2",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy; BREEAM Excellent design",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Multi-megawatt technology suites designed to hyperscale standards",
+      "items": [
+        "Hyperscale",
+        "Enterprise colocation"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

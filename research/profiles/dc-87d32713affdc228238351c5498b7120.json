@@ -1,0 +1,161 @@
+{
+  "facilityId": "dc-87d32713affdc228238351c5498b7120",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (gravityedge.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (gravityedge.com) describes this site."
+  },
+  "website": {
+    "url": "https://gravityedge.com/data-centres/",
+    "label": "Gravity Edge LDN1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://gravityedge.com/data-centres/",
+      "title": "Gravity Edge — LDN1 and LDN2 data centres",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Gravity Edge LDN1 sits on a 5.4-acre freehold campus in Camberley, just west of London, with sub-millisecond latency to Docklands, Slough and the City. The 145,585 sq ft building has 40,000 sq ft of white space in four halls; a tier 1 financial institution has run two halls there for over a decade. New East and West halls are being fitted out for up to 22 MW of high-density AI capacity with direct liquid cooling.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building size",
+      "value": "145,585 sq ft (13,525 m²) on a 5.4-acre freehold campus",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "White space",
+      "value": "40,000 sq ft in four halls",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Capacity",
+      "value": "Up to 22 MW in the new East and West halls; 2.5 MW leased to a tier 1 financial institution",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Tier 3 equivalent, concurrently maintainable (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Utility and generation",
+      "value": "2 × 11 kV supplies to the main building and the new East Hall; gas supply with 6.5 MW+ on-site fuel-cell (SOFC) baseload generation",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS and backup",
+      "value": "N+1 UPS; HVO-ready generators with dual bulk tanks for 48 hours at full load",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Dual chilled-water loops with economiser chillers; liquid cooling up to 200 kW per rack (DLC); PUE target below 1.2 for liquid",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire and security",
+      "value": "VESDA detection; Inergen/IG-55 gas suppression; full CCTV coverage",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "Dual meet-me rooms with diverse carrier entry; direct access to London's fibre ring",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-10",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Powered shell, suites or cages, tailored to rack density and lease needs",
+      "items": [
+        "Powered shell",
+        "Private suites",
+        "Cages",
+        "AI / high-density"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}
