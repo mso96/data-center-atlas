@@ -1,20 +1,23 @@
 # Data Center Atlas — application and research progress
 
-## Current state (3 December 2026)
+## Current state (4 December 2026)
 
 **The atlas is finished as a UK-only site.** Ireland, the rest of Europe and a custom
 domain are out of scope.
 
 - **Live:** https://data-center-atlas.sefa9620.workers.dev, on Cloudflare Workers with D1
-  `atlas-20261203` (main `fe34a9a`): 174 UK sites, 187 hidden records, 139 old-URL redirects.
-- **Next deploy** (branch `polish/uk-finish`, coverage sweep of 3 December): **178 sites**
-  (170 operational, 3 under construction, 5 planned) from 59 operators in 74 towns, 186 hidden,
-  140 redirects. It needs a new D1 database (`atlas-20261204`); see
+  `atlas-20261204` (main `9974bae`): **178 sites** (170 operational, 3 under construction,
+  5 planned) from 59 operators in 74 towns, 186 hidden records, 140 old-URL redirects.
+- **Next deploy** (branch `polish/uk-map-pins`): sites that share one point now share one
+  marker that shows its site count and lists every site; 15 stacked pins move to official
+  site points. Counts are unchanged. It needs a new D1 database (`atlas-20261204b`); see
   [CLOUDFLARE.md](CLOUDFLARE.md#production-state-and-the-next-deploy) for the commands,
   live checks, rollback, and which old databases can be deleted once it is stable.
 - **Data rules:** every visible site traces to the operator's own page or a UK government
-  record (Environment Agency permit, council or planning record), and its pin is the
-  postcode centroid of that official address (postcodes.io). Directories (Data Center Map,
+  record (Environment Agency permit, council or planning record). Its pin is the postcode
+  centroid of that official address (postcodes.io), unless an official source places the
+  building (an operator's own map) or the site (an Environment Agency permit grid reference);
+  each record says which (`locationPrecision`). Directories (Data Center Map,
   Baxtel, datacenters.com and others) are used only to find candidates. Records that are
   offices, duplicates, closed or unverifiable are hidden with a reason, never deleted.
 - **Where the decisions live:** `research/uk-curation.json` (fixes, additions with status,

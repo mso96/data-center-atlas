@@ -6,7 +6,7 @@ D1 replaces the Node-only SQLite repository. Local Node development still uses S
 (or the explicit fictional demo repository).
 
 **Live:** https://data-center-atlas.sefa9620.workers.dev, the UK-only atlas (worker
-`data-center-atlas`, D1 `atlas-20261203`, deployed from main `fe34a9a`). The `DB` binding in
+`data-center-atlas`, D1 `atlas-20261204`, deployed from main `9974bae`). The `DB` binding in
 `wrangler.jsonc` names the database the next deploy will read. See
 [Production state and the next deploy](#production-state-and-the-next-deploy) for the
 current databases, the exact deploy and rollback commands, and which old databases can go.
@@ -73,11 +73,12 @@ with MapLibre's browser DOM types. Re-run `cf:types` after changing bindings.
    npx wrangler d1 execute DB --remote --command "SELECT count(*) AS facilities FROM facilities; SELECT count(*) AS mapped FROM facilities WHERE is_demo=0 AND latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180; SELECT count(*) AS profiles FROM research_profiles; SELECT count(*) AS facts FROM research_facts; SELECT count(*) AS routes FROM facility_routes; SELECT count(*) AS hidden FROM facility_hidden; SELECT count(*) AS redirects FROM facility_redirects;"
    ```
 
-   Prepared snapshot (3 December 2026, UK coverage sweep, after
+   Prepared snapshot (4 December 2026, map pins, after
    `npm run curate -- --file research/uk-curation.json`):
    **17,902 stored / 6,174 mapped** (186 of them hidden), 258 profiles, 1,089 facts,
    17,902 routes, 140 facility redirects, 1,000 queue entries, 357 sources;
-   sha256 `33e0e0778bda6683d611e9f3fe88a49593b582ee6405e441bd33d94a861d569a`.
+   sha256 `562277f7fff63765c95bc91e0749e3abce0fff1ab10f2add4fa626d54094a68c`.
+   (The live `atlas-20261204` holds the 3 December snapshot, sha256 `33e0e077…569a`.)
    Only mapped, non-hidden imported facilities are shown in discovery, and only in the
    countries opened in `src/domain/countries.ts` (currently the UK: 178 sites, 8 of them
    under construction or planned).
@@ -128,28 +129,37 @@ no custom domain. D1 databases on the account:
 
 | database | state |
 | --- | --- |
-| `atlas-20261203` | **live** (UK launch: 174 sites, 187 hidden, 139 redirects) |
-| `atlas-20261202` | previous live database (165 sites, old slugs, no `facility_redirects`) |
+| `atlas-20261204` | **live** (UK coverage sweep: 178 sites, 186 hidden, 140 redirects; main `9974bae`) |
+| `atlas-20261203` | previous live database (UK launch: 174 sites, 187 hidden, 139 redirects) |
+| `atlas-20261202` | older live database (165 sites, old slugs, no `facility_redirects`) |
 | `atlas-20261201`, `atlas` | older snapshots |
 
-The branch after the UK coverage sweep needs a fresh database (suggested name
-`atlas-20261204`) because the snapshot adds 3 sites, unhides 1, changes 1 stage and adds
-1 redirect. The code still works against `atlas-20261203` (no new migration), but the new
-sites would 404 until the data is imported. Steps, from the merged main:
+**Next deploy (map pins).** The map-pins branch moves 15 stacked pins to official site
+points and records each reviewed pin's precision (`building`, `site` or `postcode`) in the
+facility record. Counts do not change. It needs a fresh database (suggested name
+`atlas-20261204b`). There is no new migration: the code also runs against `atlas-20261204`,
+where shared pins already open a list of their sites, but the pins stay on the old postcode
+points until the new data is imported. Steps, from the merged main:
 
 ```sh
 npx wrangler whoami                                   # confirm the account
-npx wrangler d1 create atlas-20261204                 # note the database_id
+npx wrangler d1 create atlas-20261204b                # note the database_id
 # Put database_name/database_id into the DB binding in wrangler.jsonc, commit
-# ("Point the D1 binding at atlas-20261204"), then:
+# ("Point the D1 binding at atlas-20261204b"), then:
 npm run cf:db:migrate:remote                          # 001–005
 npm run cf:db:export                                  # check sha256 and counts above
 npm run cf:db:import:remote > /tmp/atlas-d1-remote-import.log
-npx wrangler d1 execute DB --remote --command "SELECT count(*) FROM facilities; SELECT count(*) FROM facility_hidden; SELECT count(*) FROM facility_redirects; SELECT count(*) FROM facilities WHERE country_code='gb' AND is_demo=0 AND latitude IS NOT NULL AND id NOT IN (SELECT facility_id FROM facility_hidden);"
-# expect 17,902 / 186 / 140 / 178
+npx wrangler d1 execute DB --remote --command "SELECT count(*) FROM facilities; SELECT count(*) FROM facility_hidden; SELECT count(*) FROM facility_redirects; SELECT count(*) FROM facilities WHERE country_code='gb' AND is_demo=0 AND latitude IS NOT NULL AND id NOT IN (SELECT facility_id FROM facility_hidden); SELECT json_extract(record,'$.locationPrecision') AS precision, count(*) FROM facilities WHERE country_code='gb' AND is_demo=0 AND id NOT IN (SELECT facility_id FROM facility_hidden) GROUP BY 1;"
+# expect 17,902 / 186 / 140 / 178; precision building 1, site 14, postcode 163
 ATLAS_SITE_URL=https://data-center-atlas.sefa9620.workers.dev npm run cf:deploy
 npx wrangler deployments list                         # note the new and previous version IDs
 ```
+
+Extra live checks for this deploy: at East India Dock the Telehouse marker shows "4", and
+selecting it lists Telehouse East, North, North Two and West, each linking to its page;
+`/united-kingdom/echelon-lcy10?tab=location` says "site location recorded in the
+Environment Agency permit"; `/united-kingdom/serverhouse-f2?tab=location` says "marks
+the building itself".
 
 Live checks after the deploy (B=https://data-center-atlas.sefa9620.workers.dev):
 `/` 200 with "178 sites mapped"; `/united-kingdom/greenscale-derry-campus` and
@@ -164,15 +174,15 @@ facility 404; the status filter tag reads "Under construction".
 
 **Rollback:** `npx wrangler rollback` (or `npx wrangler rollback <previous-version-id>`).
 A Worker version carries its own bindings, so the previous version comes back with
-`atlas-20261203` and needs no data change. To roll back through Git instead, revert the
-binding commit on main and redeploy with `ATLAS_SITE_URL` set. Never re-import into a
-database that a live Worker is reading.
+its own database (`atlas-20261204` for the map-pins deploy) and needs no data change.
+To roll back through Git instead, revert the binding commit on main and redeploy with
+`ATLAS_SITE_URL` set. Never re-import into a database that a live Worker is reading.
 
 **Old databases:** once `atlas-20261204` has been live and stable for about a week,
 `atlas`, `atlas-20261201` and `atlas-20261202` can be deleted
 (`npx wrangler d1 delete <name>`); nothing deployed can roll back to them any more.
-Keep `atlas-20261203` until the following deploy is stable, because it is the rollback
-target for `atlas-20261204`.
+Keep `atlas-20261203` until `atlas-20261204` is stable, and keep `atlas-20261204` until
+`atlas-20261204b` is stable, because each is the rollback target for the next.
 
 ## Verification and remaining requirements
 

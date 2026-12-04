@@ -3,7 +3,9 @@
 A map of the United Kingdom's data centres, built from official sources. Every site on the
 map has its name, operator and street address checked against the operator's own website
 or a UK government record (Environment Agency permits, council planning portals), and its
-pin sits at the official postcode (postcodes.io, ONS/OS open data). Each facility page links
+pin sits at the official postcode (postcodes.io, ONS/OS open data), or at the site point of
+its Environment Agency permit or the operator's own map where one exists. Sites that share a
+point share one marker, which lists them all. Each facility page links
 to its source. The public About page (`/about`) explains coverage, verification and how to
 report a correction.
 
