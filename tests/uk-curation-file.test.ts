@@ -45,3 +45,23 @@ test("sites added from government registers cite the register and carry the stag
   for (const site of didcot) assert.notDeepEqual([site.latitude, site.longitude], [existing.latitude, existing.longitude]);
   assert.notDeepEqual([didcot[0].latitude, didcot[0].longitude], [didcot[1].latitude, didcot[1].longitude]);
 });
+
+test("operating data centres confirmed by an operator page and a register both cite the register", () => {
+  const byId = new Map(doc.additions.map(a => [a.sourceId, a]));
+  const register = /^https:\/\/(environment\.data\.gov\.uk\/public-register\/|webservices\.sepa\.org\.uk\/)/;
+  const cases: [string, RegExp, string][] = [
+    ["capitaland-croydon", /^https:\/\/www\.capitaland\.com\//, "CR0 4TD"],
+    ["atlasedge-leeds", /^https:\/\/atlasedge\.com\//, "LS12 6DS"],
+    ["datavita-dv2-glasgow", /^https:\/\/www\.datavita\.co\.uk\//, "G2 7EL"],
+  ];
+  for (const [id, operatorPage, postcode] of cases) {
+    const site = byId.get(id);
+    assert.ok(site, `missing ${id}`);
+    assert.equal(site.status, "operational");
+    assert.match(site.sourceUrl, operatorPage, `${id}: the operator's own page is the main source`);
+    assert.ok(site.sources.some(s => register.test(s)), `${id}: the register record is cited`);
+    assert.ok(site.address.includes(postcode));
+    // An EA permit site point may place the pin; otherwise it is the postcode centroid.
+    if (site.location) assert.ok(site.sources.includes(site.location.source) && register.test(site.location.source));
+  }
+});

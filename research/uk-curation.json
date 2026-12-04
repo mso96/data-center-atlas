@@ -2652,6 +2652,60 @@
     "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations/export?authorisationNo=PPC/B/SEPA2021-7025"
    ],
    "status": "operational"
+  },
+  {
+   "sourceId": "capitaland-croydon",
+   "name": "CapitaLand Croydon Data Centre",
+   "operator": "CapitaLand",
+   "city": "Croydon",
+   "address": "Unit B, Beddington Lane, Croydon, CR0 4TD, United Kingdom",
+   "latitude": 51.384798,
+   "longitude": -0.137382,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-NP3735JX"
+   },
+   "sourceUrl": "https://www.capitaland.com/en/find-a-property/global-property-listing/data-centres/croydon.html",
+   "sources": [
+    "https://www.capitaland.com/en/find-a-property/global-property-listing/data-centres/croydon.html",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-NP3735JX"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "atlasedge-leeds",
+   "name": "AtlasEdge Leeds",
+   "operator": "AtlasEdge",
+   "city": "Leeds",
+   "address": "Cornelius House, Gelderd Close, Leeds, LS12 6DS, United Kingdom",
+   "latitude": 53.780083,
+   "longitude": -1.583559,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-RP3529SJ"
+   },
+   "sourceUrl": "https://atlasedge.com/atlasedge-speaker-series/leeds-event/",
+   "sources": [
+    "https://atlasedge.com/atlasedge-speaker-series/leeds-event/",
+    "https://atlasedge.com/atlasedge-unveils-upgraded-leeds-data-centre/",
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-RP3529SJ"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "datavita-dv2-glasgow",
+   "name": "DataVita DV2 (Glasgow)",
+   "operator": "DataVita",
+   "city": "Glasgow",
+   "address": "177 Bothwell Street, Glasgow, G2 7EL, United Kingdom",
+   "latitude": 55.861789,
+   "longitude": -4.265019,
+   "sourceUrl": "https://www.datavita.co.uk/location/glasgow",
+   "sources": [
+    "https://www.datavita.co.uk/location/glasgow",
+    "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations/export?authorisationNo=PPC/B/5006946"
+   ],
+   "status": "operational"
   }
  ],
  "hidden": [
