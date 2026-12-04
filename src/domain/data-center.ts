@@ -1,6 +1,12 @@
 /** Shared contract. All unknown values are explicit nulls, never invented zeroes. */
 export type FacilityStatus = "planned" | "under-construction" | "operational" | "closed";
 export type TierLevel = "I" | "II" | "III" | "IV";
+/** How exactly a reviewed pin places the facility:
+ * `building`, on the building, from an official map; `site`, the site point in an official register
+ * (e.g. an Environment Agency permit grid reference), shared by buildings on one campus;
+ * `postcode`, the centroid of the official address's postcode. */
+export const locationPrecisions = ["building", "site", "postcode"] as const;
+export type LocationPrecision = typeof locationPrecisions[number];
 
 export interface DataCenter {
   id: string;
@@ -15,6 +21,10 @@ export interface DataCenter {
   /** WGS84 decimal degrees: latitude [-90, 90], longitude [-180, 180]. */
   latitude: number | null;
   longitude: number | null;
+  /** Set by review; absent or null for imported coordinates nobody has checked. */
+  locationPrecision?: LocationPrecision | null;
+  /** The official page a `building` or `site` pin was taken from. */
+  locationSource?: string | null;
   description: string | null;
   imageUrl: string | null;
   status: FacilityStatus | null;
@@ -55,6 +65,19 @@ export function statusLabel(status: string): string {
 export function filterLabel(key: keyof DataCenterFilters, value: string, countries: { code: string; name: string }[] = []): string {
   if (key === "countryCode") return countries.find(country => country.code === value)?.name ?? value;
   return key === "status" ? statusLabel(value) : value;
+}
+
+const hostname = (url: string) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return url; } };
+/** Where a reviewed pin's position comes from, for the facility's location tab. Null when it was not reviewed. */
+export function locationNote({ locationPrecision, locationSource }: Pick<DataCenter, "locationPrecision" | "locationSource">): string | null {
+  const source = locationSource ? hostname(locationSource) : null;
+  const register = source === "environment.data.gov.uk" ? "the Environment Agency permit for this site" : source;
+  switch (locationPrecision) {
+    case "building": return `The pin marks the building itself${register ? `, placed from ${register}` : ""}.`;
+    case "site": return `The pin marks the site location recorded in ${register ?? "an official register"}. Buildings on the same campus share this point.`;
+    case "postcode": return "The pin marks the postcode of the address published by the operator or in a government record, so it can sit a short distance from the building.";
+    default: return null;
+  }
 }
 
 export function hasValidCoordinates<T extends Pick<DataCenter, "latitude" | "longitude">>(

@@ -12,10 +12,12 @@ export const redirectsFile = "src/data/facility-redirects.json";
 
 const text = z.string().trim().min(1);
 const https = z.url().refine(url => url.startsWith("https://"), "Sources must be HTTPS URLs");
-/** Official identity of a facility. Coordinates come from geocoding the official address. */
+/** Official identity of a facility. Coordinates are the official address's postcode centroid,
+ * unless `location` names an official source that places the building or the permitted site. */
 const official = z.object({
   name: text, operator: text, city: text, address: text,
   latitude: z.number().min(-90).max(90), longitude: z.number().min(-180).max(180),
+  location: z.object({ precision: z.enum(["building", "site"]), source: https }).strict().optional(),
   sourceUrl: https, sources: z.array(https).min(1),
 }).strict();
 const stage = z.enum(["planned", "under-construction", "operational"]);
@@ -28,8 +30,9 @@ export const curationSchema = z.object({
   hidden: z.array(z.object({ id: text, reason: text }).strict()),
 }).strict();
 export type Curation = z.infer<typeof curationSchema>;
-const identity = ({ name, operator, city, address, latitude, longitude, sourceUrl }: z.infer<typeof official>) =>
-  ({ name, operator, city, address, latitude, longitude, sourceUrl });
+const identity = ({ name, operator, city, address, latitude, longitude, location, sourceUrl }: z.infer<typeof official>) =>
+  ({ name, operator, city, address, latitude, longitude, sourceUrl,
+    locationPrecision: location?.precision ?? "postcode" as const, locationSource: location?.source ?? null });
 
 /** Gives a reviewed facility the route of its official name (e.g. /united-kingdom/equinix-ld8).
  * The old path is kept in facility_redirects, so shared links redirect permanently, and it is

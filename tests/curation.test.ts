@@ -4,6 +4,7 @@ import { openDatabase, migrate, writeRecord } from "../src/data/sqlite/database"
 import { SqliteDataCenterRepository } from "../src/data/sqlite/repository";
 import { applyCuration, facilityRedirects } from "../src/data/curation";
 import { demoFacilities } from "../src/data/demo/facilities";
+import { locationNote } from "../src/domain/data-center";
 
 const base = { ...demoFacilities[0], isDemo: false, countryCode: "GB", country: "United Kingdom" };
 const official = { operator: "Example Operator", city: "Slough", address: "1 Example Road, Slough, SL1 1AA, United Kingdom", latitude: 51.51, longitude: -0.6, sourceUrl: "https://example.com/dc", sources: ["https://example.com/dc"] };
@@ -43,6 +44,32 @@ test("curation fixes in place, adds sourced sites and hides bad records without 
     assert.throws(() => applyCuration(db, { ...doc, hidden: [{ id: "generic", reason: "x" }] }), /twice/);
     assert.throws(() => applyCuration(db, { ...doc, hidden: [{ id: "missing", reason: "x" }] }), /Unknown facility/);
     assert.equal((await repository.list()).total, 3); // failed runs roll back
+  } finally { db.close(); }
+});
+
+test("a reviewed pin records how precise it is: postcode by default, or the official building or site point", async () => {
+  const db = openDatabase(":memory:"); migrate(db);
+  try {
+    writeRecord(db, "fixture", { ...base, id: "campus", sourceId: "campus", name: "Slough" });
+    writeRecord(db, "fixture", { ...base, id: "plain", sourceId: "plain", name: "Slough" });
+    const permit = "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AB1234CD";
+    applyCuration(db, { ...doc, hidden: [], fixes: [
+      { id: "campus", name: "Example SL5", ...official, latitude: 51.5206, longitude: -0.6216, location: { precision: "site", source: permit } },
+      { id: "plain", name: "Example SL6", ...official },
+    ], additions: [{ sourceId: "mapped", name: "Example SL7", status: "operational", ...official, location: { precision: "building", source: "https://example.com/map" } }] });
+    const repository = new SqliteDataCenterRepository(db);
+    const campus = (await repository.getById("campus"))!;
+    assert.deepEqual([campus.latitude, campus.longitude, campus.locationPrecision, campus.locationSource], [51.5206, -0.6216, "site", permit]);
+    assert.match(locationNote(campus)!, /site location recorded in the Environment Agency permit/);
+    const plain = (await repository.getById("plain"))!;
+    assert.deepEqual([plain.locationPrecision, plain.locationSource], ["postcode", null]);
+    assert.match(locationNote(plain)!, /postcode of the address/);
+    const added = (await repository.list({ search: "Example SL7" })).items[0];
+    assert.equal(added.locationPrecision, "building");
+    assert.equal(locationNote(added), "The pin marks the building itself, placed from example.com.");
+    // Unreviewed imported coordinates make no precision claim.
+    assert.equal(locationNote({ locationPrecision: undefined, locationSource: undefined }), null);
+    assert.throws(() => applyCuration(db, { ...doc, fixes: [{ id: "plain", name: "X", ...official, location: { precision: "postcode", source: permit } }] }));
   } finally { db.close(); }
 });
 

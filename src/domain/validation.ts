@@ -1,6 +1,7 @@
 import { z } from "zod";
 import countries from "i18n-iso-countries";
 import en from "i18n-iso-countries/langs/en.json";
+import { locationPrecisions } from "./data-center";
 countries.registerLocale(en);
 export const statuses = ["planned", "under-construction", "operational", "closed"] as const;
 const text = z.string().trim().min(1).nullable();
@@ -10,6 +11,7 @@ export const dataCenterSchema = z.object({
   countryCode: z.string().refine(value => /^[A-Z]{2}$/.test(value) && countries.isValid(value), "Invalid ISO country code").nullable(),
   country: text, city: text, address: text,
   latitude: z.number().min(-90).max(90).nullable(), longitude: z.number().min(-180).max(180).nullable(),
+  locationPrecision: z.enum(locationPrecisions).nullable().optional(), locationSource: httpUrl.optional(),
   description: text, imageUrl: httpUrl, status: z.enum(statuses).nullable(),
   powerCapacityMw: z.number().nonnegative().nullable(), facilityAreaSqM: z.number().nonnegative().nullable(),
   tier: z.object({ level: z.enum(["I", "II", "III", "IV"]).nullable(), certification: text }).nullable(),
