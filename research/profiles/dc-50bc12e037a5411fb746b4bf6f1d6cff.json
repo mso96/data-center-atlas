@@ -1,0 +1,159 @@
+{
+  "facilityId": "dc-50bc12e037a5411fb746b4bf6f1d6cff",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency register names Green Mountain DC UK Limited at King George Close, Romford, which Green Mountain markets as LON-East.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency register names Green Mountain DC UK Limited at King George Close, Romford, which Green Mountain markets as LON-East."
+  },
+  "website": {
+    "url": "https://greenmountain.no/data-center/lon-east/",
+    "label": "Green Mountain LON-East",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3630EU",
+      "title": "Environment Agency public register — permit EPR/FP3630EU (Green Mountain DC UK Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "op",
+      "url": "https://greenmountain.no/data-center/lon-east/",
+      "title": "Green Mountain — LON-East data centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Green Mountain's LON-East data centre in Romford, east London, was built in 2009 and has 11,000 m² of space in its existing building on an 8.6-acre site. Green Mountain has secured 37 MW of power and is building a further 5,546 m², with 2N grid supplies, chilled-water cooling with free cooling and HVO-fuelled standby generators. The site is designed to Tier III specifications and runs on 100% certified renewable power.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "11,000 m² in the existing building; 5,546 m² under construction",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Secured power",
+      "value": "37 MW",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Built",
+      "value": "2009",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Designed and built to Tier III specifications (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Chilled water with free cooling; liquid cooling options; racks of 100 kW+ for HPC and AI",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "10 independent fibre providers; two fully redundant meet-me rooms; about 1 ms to the City",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 9001, ISO 20000, ISO 27001, ISO 45001, ISO 14001",
+      "items": [
+        "ISO 9001",
+        "ISO 20000",
+        "ISO 27001",
+        "ISO 45001",
+        "ISO 14001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% certified renewable power; HVO-fuelled standby generators",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/FP3630EU, held by Green Mountain DC UK Limited; issued 21 April 2015 for a combustion installation of 50 MW thermal input or more",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

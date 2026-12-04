@@ -1,0 +1,89 @@
+{
+  "facilityId": "dc-eecaa7f9c2fda9824b24b9bc4e2f6c6b",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Brightsolid home page names its Aberdeen and Dundee data centres.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Brightsolid home page names its Aberdeen and Dundee data centres."
+  },
+  "website": {
+    "url": "https://brightsolid.com/",
+    "label": "Brightsolid",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://brightsolid.com/",
+      "title": "Brightsolid — home page",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/2417",
+      "title": "PeeringDB — Brightsolid Aberdeen Data Centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Brightsolid's Aberdeen data centre on Whitemyres Avenue is one of the company's two purpose-built colocation sites in Scotland, alongside Dundee. Brightsolid describes both as Tier III designed, secure facilities where customers lease space, power and services for servers, storage and network equipment, with hybrid cloud and backup services alongside.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Tier III designed (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation, hybrid cloud, managed detection and response, backup as a service",
+      "items": [
+        "Colocation",
+        "Hybrid cloud",
+        "Cyber security",
+        "Backup as a service"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 5 networks at this facility (record \"Brightsolid Aberdeen Data Centre\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

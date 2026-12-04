@@ -1,0 +1,87 @@
+{
+  "facilityId": "dc-6b91505d4bc8c03385c5415f110ad86d",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency register names Amazon Data Services UK Limited at Purchas Road; the Didcot Data Campus site describes the Purchas Road data centre.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency register names Amazon Data Services UK Limited at Purchas Road; the Didcot Data Campus site describes the Purchas Road data centre."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-MP3620MR",
+      "title": "Environment Agency public register — permit EPR/MP3620MR (Amazon Data Services UK Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "camp",
+      "url": "https://deliveringdidcotdatacampus.co.uk/",
+      "title": "Delivering Didcot Data Campus — project website",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "AWS Didcot (Purchas Road) is a smaller data centre planned for the south-east corner of the former Didcot A power station site, with access from Purchas Road. The developer says it will have the same operator as the wider Didcot Data Campus, with rooftop solar panels and air source heat pumps in its energy strategy. The Environment Agency issued a medium combustion plant permit to Amazon Data Services UK Limited in January 2026.",
+      "sourceIds": [
+        "camp",
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Stage",
+      "value": "Planned; a separate full planning application from the Didcot Data Campus hybrid permission",
+      "sourceIds": [
+        "camp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy strategy",
+      "value": "Rooftop PV panels and high-efficiency air source heat pumps",
+      "sourceIds": [
+        "camp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "Amazon states it has matched 100% of the electricity used by its global operations with renewable energy since 2023",
+      "sourceIds": [
+        "camp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/MP3620MR, held by Amazon Data Services UK Limited; issued 15 January 2026 for medium combustion plant (standby generation)",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

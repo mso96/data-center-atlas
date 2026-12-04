@@ -1,0 +1,99 @@
+{
+  "facilityId": "dc-9bb20bff0bc9e5e1937dacf67d8be2a6",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3000LY",
+      "title": "Environment Agency public register — permit EPR/FP3000LY (Amazon Data Services UK Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "dcd",
+      "url": "https://www.datacenterdynamics.com/en/news/swindon-approves-amazon-data-center-on-burderop-hospital-site/",
+      "title": "DCD — Swindon approves Amazon data center on Burderop Hospital site (26 August 2021)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": "2021-08-26"
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "AWS Swindon is an Amazon Web Services data centre on the former Burderop Hospital site at Brimble Hill, south of Swindon, which Hewlett-Packard used for two data centres from the 1990s until 2020. Planning approval in 2021 covered a 27 MW, four-hall single-storey building with 11 diesel backup generators and a BREEAM Excellent condition. The Environment Agency issued its combustion permit to Amazon Data Services UK Limited in March 2022.",
+      "sourceIds": [
+        "dcd",
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Planned capacity (2021 application)",
+      "value": "27 MW across four halls",
+      "glance": "totalPower",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Backup power",
+      "value": "11 diesel generators with 40,000 litres of fuel storage; direct National Grid connection",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "History",
+      "value": "Former Burderop Hospital site used by HP for two data centres until 2020; Swindon Borough Council approved the AWS plan in August 2021",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Planning conditions",
+      "value": "Building required to meet BREEAM Excellent",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/FP3000LY, held by Amazon Data Services UK Limited; issued 10 March 2022 for a combustion installation of 50 MW thermal input or more",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

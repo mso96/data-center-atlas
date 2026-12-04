@@ -1,0 +1,99 @@
+{
+  "facilityId": "dc-b0294659d22ce65dd2d808dc2e339e04",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the BBC report and the Didcot Data Campus project site describe Amazon's plans for the former Didcot A power station.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the BBC report and the Didcot Data Campus project site describe Amazon's plans for the former Didcot A power station."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/cg7y5g429jko",
+      "title": "BBC News — Amazon plans data centre at former power plant site (14 January 2026)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": "2026-01-14"
+    },
+    {
+      "id": "camp",
+      "url": "https://deliveringdidcotdatacampus.co.uk/",
+      "title": "Delivering Didcot Data Campus — project website",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "AWS Didcot is Amazon's planned data campus on the site of the former coal-fired Didcot A power station, about 13 miles south of Oxford. Hybrid planning permission was granted in July 2025, and a reserved matters application details four data centre buildings with generator compounds, a substation and a security gatehouse. The campus forms part of Amazon's planned £8bn UK data centre investment for 2024–2028.",
+      "sourceIds": [
+        "bbc",
+        "camp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Planning",
+      "value": "Hybrid planning permission granted in July 2025; reserved matters for four data centre buildings submitted to Vale of White Horse District Council",
+      "sourceIds": [
+        "camp",
+        "bbc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Site history",
+      "value": "Former Didcot A coal-fired power station, commissioned in 1964 and closed in March 2013",
+      "sourceIds": [
+        "bbc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Buildings",
+      "value": "Four data centre buildings with generator compounds and rooftop plant, plus a substation",
+      "sourceIds": [
+        "camp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Sustainability",
+      "value": "Designed to achieve BREEAM Excellent; direct evaporative cooling using mainly outside air",
+      "sourceIds": [
+        "camp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "Amazon states it has matched 100% of the electricity used by its global operations with renewable energy since 2023",
+      "sourceIds": [
+        "camp"
+      ],
+      "status": "verified"
+    }
+  ]
+}

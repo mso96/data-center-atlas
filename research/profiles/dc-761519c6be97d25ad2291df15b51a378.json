@@ -1,0 +1,137 @@
+{
+  "facilityId": "dc-761519c6be97d25ad2291df15b51a378",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Datum London & South East page describes FRN1 at Cody Technology Park.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Datum London & South East page describes FRN1 at Cody Technology Park."
+  },
+  "website": {
+    "url": "https://www.datum.co.uk/data-centres/london-south-east/",
+    "label": "Datum London & South East",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.datum.co.uk/data-centres/london-south-east/",
+      "title": "Datum — London & South East data centres",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "spec",
+      "url": "https://www.datum.co.uk/insights/downloads/frn1-technical-specification/",
+      "title": "Datum — FRN1 technical specification",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/2277",
+      "title": "PeeringDB — Datum",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Datum FRN1 is the company's flagship data centre inside the high-security Cody Technology Park in Farnborough, about 40 minutes by train from London Waterloo. Opened in 2013 and built to Tier 3+ standards, it has 22,000 sq ft of technical space for 1,200 racks across four halls, with up to 30 kW per rack and an operational PUE of 1.25. Datum began building FRN2 next door in December 2025.",
+      "sourceIds": [
+        "op",
+        "spec"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Technical space",
+      "value": "22,000 sq ft; 1,200 racks across four halls",
+      "glance": "space",
+      "sourceIds": [
+        "spec"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "2013",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Tier 3+ (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "spec"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Rack density",
+      "value": "Average 3.5 kW per rack; up to 30 kW per rack",
+      "sourceIds": [
+        "spec"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Efficiency",
+      "value": "Operational PUE of 1.25; separate 10,000 sq ft energy centre for backup power",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "History",
+      "label": "Campus",
+      "value": "FRN2, linked to FRN1, under construction since December 2025 with two halls and 1,200 racks",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 12 networks at this facility (record \"Datum\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

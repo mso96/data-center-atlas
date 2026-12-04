@@ -1,0 +1,96 @@
+{
+  "facilityId": "dc-0794170c52bcc942797221591d882e8c",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency register names VDC LHR11 Limited at 2 Black Arrow House, and Vantage's press release describes its LHR1 campus in North Acton.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency register names VDC LHR11 Limited at 2 Black Arrow House, and Vantage's press release describes its LHR1 campus in North Acton."
+  },
+  "website": {
+    "url": "https://vantage-dc.com/data-center-locations/emea/london-i-united-kingdom/",
+    "label": "Vantage LHR1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://vantage-dc.com/news/vantage-data-centers-announces-opening-of-second-london-campus-with-landmark-public-art-installation/",
+      "title": "Vantage Data Centers — Second London campus opens (11 September 2025)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": "2025-09-11"
+    },
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-YP3329SB",
+      "title": "Environment Agency public register — permit EPR/YP3329SB (VDC LHR11 Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Vantage LHR1 is Vantage Data Centers' first London campus, at Chandos Road in North Acton, west London. Vantage says it comprises two facilities totalling 430,000 sq ft (40,000 m²) that will provide a combined 55 MW of IT capacity once complete. The Environment Agency permitted its standby generation in August 2024 as a combustion installation of 50 MW thermal input or more.",
+      "sourceIds": [
+        "op",
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT capacity (campus, when complete)",
+      "value": "55 MW across two facilities",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Size (campus)",
+      "value": "430,000 sq ft (40,000 m²)",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Campus",
+      "value": "One of two Vantage campuses in London, alongside LHR2 in Park Royal",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/YP3329SB, held by VDC LHR11 Limited; issued 28 August 2024 for a combustion installation of 50 MW thermal input or more",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

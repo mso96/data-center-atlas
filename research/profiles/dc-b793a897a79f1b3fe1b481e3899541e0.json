@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-b793a897a79f1b3fe1b481e3899541e0",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3127LV",
+      "title": "Environment Agency public register — permit EPR/GP3127LV (Amazon Data Services UK Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "AWS Didcot North Campus is an Amazon data centre development on the former Didcot A power station site, north-west of Didcot in Oxfordshire. In August 2026 the Environment Agency issued Amazon Data Services UK Limited a permit for its standby generation as a combustion installation of 50 MW thermal input or more.",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/GP3127LV, held by Amazon Data Services UK Limited; issued 3 August 2026 for a combustion installation of 50 MW thermal input or more",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

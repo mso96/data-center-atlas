@@ -1,0 +1,111 @@
+{
+  "facilityId": "dc-3f7a8dd68e5ee6d447783fd8f8e146fd",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Civo's announcement and DCD's report identify the Hertfordshire site as the first of its 40 UK edge data centres.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Civo's announcement and DCD's report identify the Hertfordshire site as the first of its 40 UK edge data centres."
+  },
+  "website": {
+    "url": "https://www.civo.com/blog/civo-40-uk-edge-data-centers",
+    "label": "Civo edge data centres",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.civo.com/blog/civo-40-uk-edge-data-centers",
+      "title": "Civo — What are Civo's 40 UK edge data centres? (5 November 2026)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": "2026-11-05"
+    },
+    {
+      "id": "dcd",
+      "url": "https://www.datacenterdynamics.com/en/news/civo-plans-8mw-edge-data-center-for-ai-in-hertfordshire-uk/",
+      "title": "DCD — Civo plans 8MW Edge data center for AI in Hertfordshire, UK (1 October 2026)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": "2026-10-01"
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Civo's Welwyn Garden City site in Hertfordshire is the first of 40 liquid-cooled edge data centres the cloud provider plans across the UK, unveiled on 22 September 2026. It starts with 8 MW being fitted out and is planned to scale to 38 MW. The sites are built for direct-to-chip liquid cooling and sovereign AI compute around NVIDIA Vera Rubin, with heat recovery designed for district heating.",
+      "sourceIds": [
+        "op",
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Capacity",
+      "value": "8 MW initially (being fitted out), planned to scale to 38 MW",
+      "glance": "itPower",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Announced",
+      "value": "22 September 2026, as the first of 40 UK edge sites",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Direct-to-chip liquid cooling, designed around NVIDIA Vera Rubin NVL72",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Heat reuse",
+      "value": "Designed so waste heat can feed district heating networks",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Sovereign GPU cloud for AI inference",
+      "items": [
+        "GPU cloud",
+        "AI inference",
+        "Sovereign cloud"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

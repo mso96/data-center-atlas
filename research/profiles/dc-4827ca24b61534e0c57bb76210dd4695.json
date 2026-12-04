@@ -1,0 +1,69 @@
+{
+  "facilityId": "dc-4827ca24b61534e0c57bb76210dd4695",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Invest Manchester reports on Datum's new MCR2 data centre in Wythenshawe.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Invest Manchester reports on Datum's new MCR2 data centre in Wythenshawe."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "im",
+      "url": "https://www.investmanchester.co.uk/news/mike-kane-mp-visits-datum-datacentres-new-manchester-data-centre/",
+      "title": "Invest Manchester — Mike Kane MP visits Datum Datacentres' new Manchester data centre (29 July 2025)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": "2025-07-29"
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Datum MCR2 is a new data centre in Wythenshawe, Manchester, officially launched at the end of June 2025 as the first completed project in the area's £500 million regeneration plan. It has a design PUE of 1.25, free cooling, heat-exchange technology to support local community heating, and data halls with flexible power density for SMEs through to large enterprises.",
+      "sourceIds": [
+        "im"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "June 2025",
+      "glance": "opened",
+      "sourceIds": [
+        "im"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Efficiency",
+      "value": "Design PUE of 1.25; high-efficiency free cooling",
+      "sourceIds": [
+        "im"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Sustainability",
+      "value": "Voluntary carbon impact assessment; heat exchange to support local community heating",
+      "sourceIds": [
+        "im"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "facilityId": "dc-3dab230e7e3dda3b16d0fa9ee0ccd978",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3426SK",
+      "title": "Environment Agency public register — permit EPR/LP3426SK (Barclays Execution Services Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "gov",
+      "url": "https://www.gov.uk/government/publications/gl4-3ru-barclays-execution-services-limited-environmental-permit-application-advertisement-eprlp3426ska001/gl4-3ru-barclays-execution-services-limited-environmental-permit-application-advertisement-eprlp3426ska001",
+      "title": "GOV.UK — Barclays Execution Services Limited permit application advertisement EPR/LP3426SK/A001",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Barclays Gloucester Data Centre on Barnett Way in Barnwood is one of Barclays' own data centres. The Environment Agency permit, held by Barclays Execution Services Limited and issued in September 2025, covers combustion plant used as emergency back-up if the electricity supply fails.",
+      "sourceIds": [
+        "ea",
+        "gov"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/LP3426SK, held by Barclays Execution Services Limited; issued 5 September 2025 for a combustion installation of 50 MW thermal input or more",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-5e464147b54d053517c4f69d15973b45",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency register names Virgin Media Limited at its Langley data centre.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency register names Virgin Media Limited at its Langley data centre."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FB3795YE",
+      "title": "Environment Agency public register — permit EPR/FB3795YE (Virgin Media Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Virgin Media's Langley data centre sits within its Digital Media Centre on Heron Drive in Langley, Slough. The Environment Agency issued Virgin Media Limited a medium combustion plant permit for the site's standby generation in April 2022.",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/FB3795YE, held by Virgin Media Limited; issued 6 April 2022 for medium combustion plant (standby generation)",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}
