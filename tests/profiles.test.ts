@@ -11,6 +11,7 @@ import { researchProfileSchema } from "../src/domain/research/profile";
 import { detailHref,facilityTabs,returnQuery } from "../src/domain/detail-navigation";
 import { parseQuery } from "../src/domain/explorer-query";
 import { isCountryEnabled } from "../src/domain/countries";
+import { facilityBiography, isDatasetProvenance } from "../src/domain/facility-presentation";
 
 test("public explorer enforces mapped eligibility for list, map, options and shared selection",async()=>{
  const db=openDatabase(":memory:");migrate(db);
@@ -100,4 +101,24 @@ test("researched facts lead the default facility view and empty sections are not
  assert.deepEqual(facilityTabs({facts:[place],hasSpecs:false,hasOverview:false}),["location"]);
  assert.deepEqual(facilityTabs({facts:[],hasSpecs:true,hasOverview:false}),["location","specs"]);
  assert.deepEqual(facilityTabs({facts:[],hasSpecs:false,hasOverview:false}),["location"]);
+});
+
+test("key facts are unique per At a glance slot, list items are optional and cited like any fact",()=>{
+ const power={id:"power",section:"specs",category:"Power",label:"IT power",value:"10 MW",glance:"itPower",sourceIds:["operator"],status:"verified"} as const;
+ const carriers={id:"carriers",section:"overview",category:"Connectivity",label:"Carriers on site",value:"BT, Zayo",items:["BT","Zayo"],sourceIds:["operator"],status:"verified"} as const;
+ assert.equal(researchProfileSchema.safeParse({...profile,facts:[power,carriers]}).success,true);
+ assert.equal(researchProfileSchema.safeParse({...profile,facts:[power,{...power,id:"power-2"}]}).success,false);
+ assert.equal(researchProfileSchema.safeParse({...profile,facts:[power,{...power,id:"power-2",status:"conflicting"}]}).success,true);
+ assert.equal(researchProfileSchema.safeParse({...profile,facts:[{...power,glance:"capacity"}]}).success,false);
+ assert.equal(researchProfileSchema.safeParse({...profile,facts:[{...power,section:"location"}]}).success,false);
+ assert.equal(researchProfileSchema.safeParse({...profile,facts:[{...carriers,items:[]}]}).success,false);
+});
+
+test("dataset provenance text is never shown as a facility description",()=>{
+ const ring="Data centers (c) Ringmast4r - Global-Data-Center-Map. Source coordinates may represent a city, state or country centroid; not verified facility locations.";
+ assert.equal(isDatasetProvenance(ring),true);
+ assert.equal(facilityBiography(ring),null);
+ assert.equal(facilityBiography("  A purpose-built colocation site.  "),"A purpose-built colocation site.");
+ assert.equal(facilityBiography("N/A"),null);
+ assert.equal(facilityBiography(null),null);
 });

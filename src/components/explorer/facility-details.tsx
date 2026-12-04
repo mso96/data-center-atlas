@@ -4,6 +4,7 @@ import { detailHref } from "@/domain/detail-navigation";
 import { ArrowLeft, ExternalLink, MapPinOff } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { hasValidCoordinates, statusLabel } from "@/domain/data-center";
+import { facilityBiography } from "@/domain/facility-presentation";
 import { facilityName } from "./facility-list";
 
 const quantity = (value: number | null, unit: string) => value === null ? null : `${value.toLocaleString("en-US")} ${unit}`;
@@ -11,8 +12,8 @@ const quantity = (value: number | null, unit: string) => value === null ? null :
 export function FacilityDetails({ facility, onBack, returnQuery }: { facility: PublicFacility; onBack: () => void; returnQuery: string }) {
   const isRingmast4r = Boolean(facility.sourceUrl?.startsWith("https://github.com/Ringmast4r/Global-Data-Center-Map/"));
   const location = [facility.city, facility.country].filter(Boolean).join(", ");
-  // The Ringmast4r adapter's description is provenance, not a facility biography.
-  const description = isRingmast4r ? null : facility.description;
+  // The Ringmast4r adapter's description is provenance, not a facility biography (also on corrected records).
+  const description = isRingmast4r ? null : facilityBiography(facility.description);
   const fields = [
     ["Operator", facility.operator], ["Address", facility.address],
     ["Power capacity", quantity(facility.powerCapacityMw, "MW")],

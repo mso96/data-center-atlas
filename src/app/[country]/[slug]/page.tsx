@@ -2,20 +2,18 @@ import type { Metadata } from "next";
 import { cache } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, Globe2, MapPin, Server, Zap, Check, BookOpen, BadgeCheck } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Globe2, MapPin, Server, Zap, BookOpen, BadgeCheck } from "lucide-react";
 import { openRepository } from "@/data";
 import { hasValidCoordinates, locationNote } from "@/domain/data-center";
 import { isCountryEnabled } from "@/domain/countries";
 import { facilityTabs, returnQuery } from "@/domain/detail-navigation";
-import type { ResearchFact,ResearchProfile } from "@/domain/research/profile";
+import { facilityBiography, isDatasetProvenance } from "@/domain/facility-presentation";
 import { LocationMap } from "@/components/facility/location-map";
+import { Citations, FacilityOverview, GlanceRows } from "@/components/facility/overview";
 import { ogImages, siteName } from "@/lib/site";
 export const runtime="nodejs";
 export const dynamic="force-dynamic";
 type Props={params:Promise<{country:string;slug:string}>;searchParams:Promise<Record<string,string|string[]|undefined>>};
-function Citations({fact,profile}:{fact:ResearchFact;profile:ResearchProfile}){
- return <span className="fact-citations">{fact.sourceIds.map(id=>{const source=profile.sources.find(s=>s.id===id)!;return <a key={id} href={source.url} target="_blank" rel="noreferrer" title={source.title} aria-label={`Source for ${fact.label}: ${source.title}`}><ArrowUpRight size={12}/></a>;})}</span>;
-}
 const loadFacility = cache(async (country:string,slug:string) => {
  const context=openRepository();
  try {
@@ -51,17 +49,19 @@ export default async function FacilityPage({params,searchParams}:Props){
  const website=profile?.status==="reviewed" ? profile.website : null;
  const aliases=profile?.aliases.filter(alias=>alias.trim().toLowerCase()!==facility.name.trim().toLowerCase()) ?? [];
  const isRing=facility.sourceUrl?.startsWith("https://github.com/Ringmast4r/Global-Data-Center-Map/");
+ // Corrected records keep the dataset's provenance text as their description: credit it at the bottom, never as the "About" text.
+ const fromDataset=isRing || isDatasetProvenance(facility.description);
+ const biography=isRing ? null : facilityBiography(facility.description);
  const baseSpecs=[
   ["Power capacity",facility.powerCapacityMw!==null?`${facility.powerCapacityMw.toLocaleString("en-US")} MW`:null],
   ["Facility area",facility.facilityAreaSqM!==null?`${facility.facilityAreaSqM.toLocaleString("en-US")} m²`:null],
   ["PUE",facility.pue], ["Tier",facility.tier?.level], ["Certification",facility.tier?.certification], ["Operational since",facility.operationalYear],
  ].filter(([,value])=>value!==null && value!==undefined && value!=="");
  // Verified facts lead; sections with nothing to show are not offered as tabs.
- const tabs=facilityTabs({facts,hasSpecs:baseSpecs.length>0,hasOverview:aliases.length>0 || Boolean(!isRing && facility.description)});
+ const tabs=facilityTabs({facts,hasSpecs:baseSpecs.length>0,hasOverview:aliases.length>0 || Boolean(biography)});
  const tab=tabs.find(t=>t===search.tab) ?? tabs[0];
  const sectionFacts=facts.filter(f=>f.section===tab || (tab==="specs" && f.category==="Services"));
- const keySpecs=facts.filter(f=>f.section==="specs" && !["Summary","Services"].includes(f.category));
- const location=[facility.city,facility.country].filter(Boolean).join(", ");
+  const location=[facility.city,facility.country].filter(Boolean).join(", ");
  return <div className="profile-page">
   <header className="atlas-header"><Link className="wordmark" href={backHref}><Globe2 size={20}/><span>Data Center <strong>Atlas</strong></span></Link><nav className="header-nav" aria-label="Site"><Link href="/about">About &amp; sources</Link><Link className="profile-back" href={backHref}><ArrowLeft size={14}/>Back to map</Link></nav></header>
   <main className="profile-main">
@@ -74,23 +74,19 @@ export default async function FacilityPage({params,searchParams}:Props){
    </div> : <div className="profile-research-label"><BookOpen size={16} aria-hidden="true"/>{isRing ? "Dataset profile" : "Checked against an official source"}</div>}</section>
    <nav className="profile-tabs" aria-label="Facility sections">{tabs.map(t=><Link prefetch={false} key={t} href={href(t)} aria-current={tab===t?"page":undefined}>{t.charAt(0).toUpperCase()+t.slice(1)}</Link>)}</nav>
    <div className="profile-columns"><article className="profile-content">
-    {tab==="overview" && <>
-     <h2>About this facility</h2>
-     {sectionFacts.filter(f=>f.category==="Summary").map(f=><p className="profile-summary" key={f.id}>{f.value}<Citations fact={f} profile={profile!}/></p>)}
-     {!sectionFacts.some(f=>f.category==="Summary") && !isRing && facility.description && <p className="profile-summary">{facility.description}</p>}
-     {facts.some(f=>f.category==="Services") && <section className="profile-block"><h2>Services</h2><div className="profile-services">{facts.filter(f=>f.category==="Services").map(f=><span key={f.id}><Check size={14}/>{f.value}<Citations fact={f} profile={profile!}/></span>)}</div></section>}
-     {sectionFacts.filter(f=>!["Summary","Services"].includes(f.category)).map(f=><section className="profile-block" key={f.id}><h2>{f.label}</h2><p>{f.value}<Citations fact={f} profile={profile!}/></p></section>)}
-     {keySpecs.length>0 && <section className="profile-block"><h2>Key specifications</h2><dl className="profile-specs">{keySpecs.map(f=><div key={f.id}><dt>{f.label}</dt><dd>{f.value}<Citations fact={f} profile={profile!}/></dd></div>)}</dl></section>}
-     {aliases.length ? <p className="profile-note">Also known as: {aliases.join(", ")}</p>:null}
-    </>}
+    {tab==="overview" && <FacilityOverview facts={facts} profile={profile} fallbackDescription={biography} aliases={aliases}/>}
     {tab==="specs" && <>
      {sectionFacts.filter(f=>f.category==="Summary").map(f=><p className="profile-note" key={f.id}>{f.value}<Citations fact={f} profile={profile!}/></p>)}
      {sectionFacts.length>0 && [...new Set(sectionFacts.filter(f=>f.category!=="Summary").map(f=>f.category))].map(category=><section key={category} className="profile-block"><h2>{category}</h2><dl className="profile-specs">{sectionFacts.filter(f=>f.category===category).map(f=><div key={f.id}><dt>{f.label}</dt><dd>{f.value}<Citations fact={f} profile={profile!}/></dd></div>)}</dl></section>)}
      {baseSpecs.length>0 && <section className="profile-block"><h2><Zap size={16}/> Imported specifications</h2><p className="profile-note">Reported in the source dataset; scope and current availability are not independently verified.</p><dl className="profile-specs">{baseSpecs.map(([label,value])=><div key={String(label)}><dt>{label}</dt><dd>{value}</dd></div>)}</dl></section>}
     </>}
     {tab==="location" && <><h2>Location</h2>{facility.address && <p className="profile-summary">{facility.address}</p>}{hasValidCoordinates(facility) ? <><p className="profile-note">{locationNote(facility) ?? (isRing ? "This map uses the imported location. It may identify a city or regional centre rather than the facility building." : "The pin marks the postcode of the address published by the operator or in a government record, so it can sit a short distance from the building.")}{facility.locationSource && facility.locationPrecision!=="postcode" && <> <a className="profile-location-source" href={facility.locationSource} target="_blank" rel="noreferrer">Location source<ArrowUpRight size={12} aria-hidden="true"/></a></>}</p><LocationMap facility={facility}/></> : <p className="profile-note">No map is shown because the imported coordinates are not in this facility’s country.</p>}{sectionFacts.map(f=><p className="profile-note" key={f.id}>{f.value}<Citations fact={f} profile={profile!}/></p>)}</>}
-   </article><aside className="profile-aside" aria-label="Facility information"><h2>At a glance</h2><dl>{[["Operator",facility.operator],["Country",facility.country],["City",facility.city],["Address",facility.address]].filter(([,v])=>v).map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}{website && <div><dt>{website.kind==="host-facility" ? "Host facility website" : "Website"}</dt><dd><a className="profile-website" href={website.url} target="_blank" rel="noreferrer">{website.label}<ArrowUpRight size={13} aria-hidden="true"/></a></dd></div>}</dl><p className="profile-note">Only available information is shown. Source details may change over time.</p></aside></div>
-   <footer className="profile-sources"><h2>Sources & attribution</h2>{facility.sourceUrl && <a href={facility.sourceUrl} target="_blank" rel="noreferrer">{isRing ? "Data centers © Ringmast4r — Global-Data-Center-Map" : `Official source: ${new URL(facility.sourceUrl).hostname.replace(/^www\./,"")}`}<ArrowUpRight size={13}/></a>}{isRing ? <p>Imported snapshot. Coordinates may be approximate.</p> : <p>Name, operator and address checked against this source. <Link href="/about">How this atlas is verified</Link>.</p>}{profile?.sources.map(s=><div key={s.id}><a href={s.url} target="_blank" rel="noreferrer">{s.title}<ArrowUpRight size={13}/></a><p>Accessed {s.accessedAt}{s.publishedAt ? ` · Published ${s.publishedAt}` : ""}</p></div>)}</footer>
+   </article><aside className="profile-aside" aria-label="Facility information"><h2>At a glance</h2><dl>{[["Operator",facility.operator],["Stage",facility.status ? facility.status.charAt(0).toUpperCase()+facility.status.slice(1).replaceAll("-"," ") : null]].filter(([,v])=>v).map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}{profile && <GlanceRows facts={facts} profile={profile}/>}{[["City",facility.city],["Address",facility.address]].filter(([,v])=>v).map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}{website && <div><dt>{website.kind==="host-facility" ? "Host facility website" : "Website"}</dt><dd><a className="profile-website" href={website.url} target="_blank" rel="noreferrer">{website.label}<ArrowUpRight size={13} aria-hidden="true"/></a></dd></div>}</dl><p className="profile-note">Only available information is shown. Source details may change over time.</p></aside></div>
+   <footer className="profile-sources"><h2>Sources & attribution</h2>
+    {profile && profile.sources.length>0 && <ul className="profile-source-list">{profile.sources.map(s=><li key={s.id}><a href={s.url} target="_blank" rel="noreferrer">{s.title}<ArrowUpRight size={13}/></a><p>Accessed {s.accessedAt}{s.publishedAt ? ` · Published ${s.publishedAt}` : ""}</p></li>)}</ul>}
+    {facility.sourceUrl && !isRing && <div><a href={facility.sourceUrl} target="_blank" rel="noreferrer">{`Official record: ${new URL(facility.sourceUrl).hostname.replace(/^www\./,"")}`}<ArrowUpRight size={13}/></a><p>Name, operator and address checked against this source. <Link href="/about">How this atlas is verified</Link>.</p></div>}
+    {fromDataset && <div className="profile-attribution"><a href={isRing && facility.sourceUrl ? facility.sourceUrl : "https://github.com/Ringmast4r/Global-Data-Center-Map"} target="_blank" rel="noreferrer">Data centers © Ringmast4r — Global-Data-Center-Map<ArrowUpRight size={13}/></a><p>{isRing ? "Imported snapshot. Coordinates may be approximate." : "Original listing; corrected from the sources above."}</p></div>}
+   </footer>
   </main>
  </div>;
 }
