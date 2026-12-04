@@ -23,8 +23,12 @@
    "operator": "CyrusOne",
    "city": "Slough",
    "address": "12 Liverpool Road, Slough Trading Estate, Slough, SL1 4QZ, United Kingdom",
-   "latitude": 51.522252,
-   "longitude": -0.622812,
+   "latitude": 51.522578,
+   "longitude": -0.624412,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-NP3121LF"
+   },
    "sourceUrl": "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON1_DataSheet_SD%20(2).pdf",
    "sources": [
     "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON1_DataSheet_SD%20(2).pdf",
@@ -50,8 +54,12 @@
    "operator": "ServerHouse",
    "city": "Fareham",
    "address": "14 Brunel Way, Segensworth Industrial Estate, Fareham, PO15 5TX, United Kingdom",
-   "latitude": 50.866952,
-   "longitude": -1.24594,
+   "latitude": 50.86687,
+   "longitude": -1.244873,
+   "location": {
+    "precision": "building",
+    "source": "https://www.serverhouse.co.uk/contact/"
+   },
    "sourceUrl": "https://www.serverhouse.co.uk/contact/",
    "sources": [
     "https://www.serverhouse.co.uk/contact/"
@@ -438,8 +446,12 @@
    "operator": "Equinix",
    "city": "Slough",
    "address": "Equinix Slough Campus, Buckingham Avenue, Slough Trading Estate, Slough, SL1 4AX, United Kingdom",
-   "latitude": 51.522155,
-   "longitude": -0.629143,
+   "latitude": 51.521699,
+   "longitude": -0.629239,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3205LW"
+   },
    "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3205LW",
    "sources": [
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3205LW"
@@ -491,8 +503,12 @@
    "operator": "NTT Global Data Centers",
    "city": "Slough",
    "address": "670 Ajax Avenue, Slough Trading Estate, Slough, SL1 4BG, United Kingdom",
-   "latitude": 51.517402,
-   "longitude": -0.617943,
+   "latitude": 51.516216,
+   "longitude": -0.614126,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-YP3633QA"
+   },
    "sourceUrl": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/slough-2-data-center",
    "sources": [
     "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/slough-2-data-center",
@@ -1011,8 +1027,12 @@
    "operator": "VIRTUS Data Centres",
    "city": "Slough",
    "address": "14 Liverpool Road, Slough Trading Estate, Slough, SL1 4QZ, United Kingdom",
-   "latitude": 51.522252,
-   "longitude": -0.622812,
+   "latitude": 51.52278,
+   "longitude": -0.621711,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3945QX"
+   },
    "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/london-3-slough",
    "sources": [
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3945QX",
@@ -1160,14 +1180,18 @@
    "operator": "Iron Mountain Data Centers",
    "city": "Slough",
    "address": "111 Buckingham Avenue, Slough, SL1 4PF, United Kingdom",
-   "latitude": 51.521689,
-   "longitude": -0.623103,
+   "latitude": 51.520159,
+   "longitude": -0.619815,
+   "status": "under-construction",
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-TP3120LE"
+   },
    "sourceUrl": "https://www.ironmountain.com/data-centers/locations/emea/london/lon-3",
    "sources": [
     "https://www.ironmountain.com/data-centers/locations/emea/london/lon-3",
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-TP3120LE"
-   ],
-   "status": "under-construction"
+   ]
   },
   {
    "id": "dc-981db0209ac1a31fb04fd268d4231e92",
@@ -1228,8 +1252,12 @@
    "operator": "NTT Global Data Centers",
    "city": "Slough",
    "address": "665 Ajax Avenue, Slough Trading Estate, Slough, SL1 4BG, United Kingdom",
-   "latitude": 51.517402,
-   "longitude": -0.617943,
+   "latitude": 51.516216,
+   "longitude": -0.614126,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-YP3633QA"
+   },
    "sourceUrl": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/slough-3-data-center",
    "sources": [
     "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/slough-3-data-center",
@@ -1242,8 +1270,12 @@
    "operator": "VIRTUS Data Centres",
    "city": "Slough",
    "address": "14 Liverpool Road, Slough Trading Estate, Slough, SL1 4QZ, United Kingdom",
-   "latitude": 51.522252,
-   "longitude": -0.622812,
+   "latitude": 51.52278,
+   "longitude": -0.621711,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3945QX"
+   },
    "sourceUrl": "https://virtusdatacentres.com/locations/uk/london/london-4-slough",
    "sources": [
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3945QX",
@@ -2074,13 +2106,17 @@
    "operator": "Amazon Web Services",
    "city": "Hemel Hempstead",
    "address": "3A Blossom Way, Hemel Hempstead, HP2 4ZB, United Kingdom",
-   "latitude": 51.757015,
-   "longitude": -0.431857,
+   "latitude": 51.755847,
+   "longitude": -0.434969,
+   "status": "operational",
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3546QP"
+   },
    "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3546QP",
    "sources": [
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-BP3546QP"
-   ],
-   "status": "operational"
+   ]
   },
   {
    "sourceId": "aws-slough",
@@ -2088,13 +2124,17 @@
    "operator": "Amazon Web Services",
    "city": "Slough",
    "address": "110 Buckingham Avenue, Slough, SL1 4PF, United Kingdom",
-   "latitude": 51.521689,
-   "longitude": -0.623103,
+   "latitude": 51.520602,
+   "longitude": -0.621604,
+   "status": "operational",
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-PP3309MK"
+   },
    "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-PP3309MK",
    "sources": [
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-PP3309MK"
-   ],
-   "status": "operational"
+   ]
   },
   {
    "sourceId": "aws-swindon",
@@ -2159,14 +2199,18 @@
    "operator": "Echelon Data Centres",
    "city": "London",
    "address": "Units 1, 2 and 4, Greenwich View Place, London, E14 9NN, United Kingdom",
-   "latitude": 51.494694,
-   "longitude": -0.018342,
+   "latitude": 51.495521,
+   "longitude": -0.018195,
+   "status": "operational",
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-QP3108ST"
+   },
    "sourceUrl": "https://echelon-dc.com/contact/",
    "sources": [
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-QP3108ST",
     "https://echelon-dc.com/contact/"
-   ],
-   "status": "operational"
+   ]
   },
   {
    "sourceId": "gtr-gb-one",
@@ -2174,14 +2218,18 @@
    "operator": "Global Technical Realty",
    "city": "Slough",
    "address": "Ajax Avenue, Slough, SL1 4BG, United Kingdom",
-   "latitude": 51.517402,
-   "longitude": -0.617943,
+   "latitude": 51.517617,
+   "longitude": -0.618552,
+   "status": "operational",
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-CP3042QG"
+   },
    "sourceUrl": "https://globaltechnicalrealty.com/locations/london-gb-one/",
    "sources": [
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-CP3042QG",
     "https://globaltechnicalrealty.com/locations/london-gb-one/"
-   ],
-   "status": "operational"
+   ]
   },
   {
    "sourceId": "kao-northolt",
@@ -2319,14 +2367,18 @@
    "operator": "Colt Data Centre Services",
    "city": "Hayes",
    "address": "Beaconsfield Road, Hayes, UB4 0SL, United Kingdom",
-   "latitude": 51.509787,
-   "longitude": -0.395012,
+   "latitude": 51.509654,
+   "longitude": -0.394237,
+   "status": "under-construction",
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3721SQ"
+   },
    "sourceUrl": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-4",
    "sources": [
     "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-4",
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3721SQ"
-   ],
-   "status": "under-construction"
+   ]
   },
   {
    "sourceId": "civo-welwyn",
@@ -2379,14 +2431,18 @@
    "operator": "Colt Data Centre Services",
    "city": "Hayes",
    "address": "Beaconsfield Road, Hayes, UB4 0SL, United Kingdom",
-   "latitude": 51.509787,
-   "longitude": -0.395012,
+   "latitude": 51.509654,
+   "longitude": -0.394237,
+   "status": "planned",
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3721SQ"
+   },
    "sourceUrl": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-5",
    "sources": [
     "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-5",
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3721SQ"
-   ],
-   "status": "planned"
+   ]
   },
   {
    "sourceId": "colt-london-6-7-8",
@@ -2394,14 +2450,18 @@
    "operator": "Colt Data Centre Services",
    "city": "Hayes",
    "address": "Beaconsfield Road, Hayes, UB4 0SL, United Kingdom",
-   "latitude": 51.509787,
-   "longitude": -0.395012,
+   "latitude": 51.509654,
+   "longitude": -0.394237,
+   "status": "planned",
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3721SQ"
+   },
    "sourceUrl": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-6-7-8",
    "sources": [
     "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-6-7-8",
     "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3721SQ"
-   ],
-   "status": "planned"
+   ]
   },
   {
    "sourceId": "greenscale-derry",
