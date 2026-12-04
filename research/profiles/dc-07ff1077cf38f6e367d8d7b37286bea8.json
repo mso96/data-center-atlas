@@ -1,0 +1,150 @@
+{
+  "facilityId": "dc-07ff1077cf38f6e367d8d7b37286bea8",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); iomart's Maidenhead page describes DC5 at Spectrum House.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); iomart's Maidenhead page describes DC5 at Spectrum House."
+  },
+  "website": {
+    "url": "https://www.iomart.com/our-data-centres/maidenhead-data-centre",
+    "label": "iomart Maidenhead DC5",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.iomart.com/our-data-centres/maidenhead-data-centre",
+      "title": "iomart — Maidenhead Data Centre (DC5)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/2894",
+      "title": "PeeringDB — iomart DC5 Maidenhead",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "iomart's Maidenhead Data Centre (DC5), known as Spectrum House, is the largest site in iomart's portfolio: a 2,800 m² Tier 3 facility west of London, 2 miles from the M4. It has dual 8 MVA 11 kV supplies on diverse routes, N+1 UPS and six 1.5 MVA N+1 generators with 36 hours of fuel. A 24-hour on-site NOC staffs the building, with fibre on three diverse routes and peering into LINX, Telehouse and Equinix.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Size",
+      "value": "2,800 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Tier",
+      "value": "Tier 3 (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "2 × 11 kV 8 MVA supplies on diverse routes; 6 × 600 kVA and 4 × 500 kVA UPS (N+1); 6 × 1.5 MVA generators (N+1) with 36 hours at full occupancy; PUE 1.6",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 CRAC with redundant air handling",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "Three diverse fibre routes; carriers BT, Level 3, Virgin Media and Zayo; peering into LINX, Telehouse and Equinix",
+      "items": [
+        "BT",
+        "Level 3",
+        "Virgin Media",
+        "Zayo",
+        "LINX"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "PCI DSS Level 1; Cyber Essentials Plus",
+      "items": [
+        "PCI DSS Level 1",
+        "Cyber Essentials Plus"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire protection",
+      "value": "Fike gas suppression with VESDA and double-knock detection",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 7 networks at this facility (record \"iomart DC5 Maidenhead\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

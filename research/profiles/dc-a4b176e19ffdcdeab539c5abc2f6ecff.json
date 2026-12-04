@@ -1,0 +1,115 @@
+{
+  "facilityId": "dc-a4b176e19ffdcdeab539c5abc2f6ecff",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Node4's Derby page describes this Pride Park data centre.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Node4's Derby page describes this Pride Park data centre."
+  },
+  "website": {
+    "url": "https://node4.co.uk/our-services/cloud/data-centre-hosting/derby-data-centre",
+    "label": "Node4 Derby data centre",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://node4.co.uk/our-services/cloud/data-centre-hosting/derby-data-centre",
+      "title": "Node4 — Derby data centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Node4's Derby Data Centre at Pride Park is a purpose-built Midlands colocation site and part of Node4's core MPLS network. It has 16,000 sq ft of space in four data halls with capacity for 330 racks, built to Tier 2+ standards, ISO 27001 accredited and PCI compliant. Power is backed by N+1 UPS and N+1 generators with at least 48 hours of fuel, and the site has carrier-neutral connections to multiple Tier 1 providers.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "16,000 sq ft; four data halls; 330 racks",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Tier 2+ (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "2.5 MVA across two buildings; N+1 UPS with 15 minutes' autonomy; N+1 generators with at least 48 hours of fuel; up to 32 A per rack",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 Airedale and Stulz CRAC units; cold-aisle containment; FM200 suppression",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; multiple Tier 1 providers; resilient links to Telehouse, Global Switch and Telecity",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 27001; PCI compliant",
+      "items": [
+        "ISO 27001",
+        "PCI DSS"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

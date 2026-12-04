@@ -1,16 +1,30 @@
 {
   "facilityId": "dc-4827ca24b61534e0c57bb76210dd4695",
   "status": "reviewed",
-  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Invest Manchester reports on Datum's new MCR2 data centre in Wythenshawe.",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Datum's Manchester technical specification page and Invest Manchester describe MCR2 on its Wythenshawe site.",
   "identity": {
     "nameMatched": true,
     "operatorMatched": true,
     "addressMatched": true,
-    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Invest Manchester reports on Datum's new MCR2 data centre in Wythenshawe."
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Datum's Manchester technical specification page and Invest Manchester describe MCR2 on its Wythenshawe site."
   },
-  "website": null,
+  "website": {
+    "url": "https://www.datum.co.uk/data-centres/manchester/technical-specifications/",
+    "label": "Datum Manchester",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
   "aliases": [],
   "sources": [
+    {
+      "id": "op",
+      "url": "https://www.datum.co.uk/data-centres/manchester/technical-specifications/",
+      "title": "Datum — Manchester data centres technical specifications",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
     {
       "id": "im",
       "url": "https://www.investmanchester.co.uk/news/mike-kane-mp-visits-datum-datacentres-new-manchester-data-centre/",
@@ -25,8 +39,9 @@
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "Datum MCR2 is a new data centre in Wythenshawe, Manchester, officially launched at the end of June 2025 as the first completed project in the area's £500 million regeneration plan. It has a design PUE of 1.25, free cooling, heat-exchange technology to support local community heating, and data halls with flexible power density for SMEs through to large enterprises.",
+      "value": "Datum MCR2 in Wythenshawe, Manchester, launched in June 2025 next to MCR1 as the first completed project in the area's £500 million regeneration plan. It has 24,000 sq ft of technical space for 1,200 racks across multiple halls, designed to at least Tier 3+ with 2N UPS to every rack position. Its design PUE is 1.25, with free cooling and heat exchange to support local community heating.",
       "sourceIds": [
+        "op",
         "im"
       ],
       "status": "verified"
@@ -35,16 +50,52 @@
       "id": "ov-1",
       "section": "overview",
       "category": "History",
-      "label": "Opened",
+      "label": "Launched",
       "value": "June 2025",
       "glance": "opened",
       "sourceIds": [
+        "op",
         "im"
       ],
       "status": "verified"
     },
     {
       "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Technical space",
+      "value": "24,000 sq ft; 1,200 racks across multiple data halls",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Designed to a minimum of Tier 3+ (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "2N UPS redundancy to every rack position",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
       "section": "specs",
       "category": "Cooling",
       "label": "Efficiency",
@@ -55,7 +106,34 @@
       "status": "verified"
     },
     {
-      "id": "ov-3",
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 27001 (BSI); protected by the on-site NSI Gold BS 5979 security centre",
+      "items": [
+        "ISO 27001",
+        "NSI Gold BS 5979"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
       "section": "overview",
       "category": "Sustainability",
       "label": "Sustainability",

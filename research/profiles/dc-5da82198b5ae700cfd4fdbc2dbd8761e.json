@@ -1,0 +1,117 @@
+{
+  "facilityId": "dc-5da82198b5ae700cfd4fdbc2dbd8761e",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Datum's Manchester technical specification page describes MCR1 on its Wythenshawe site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Datum's Manchester technical specification page describes MCR1 on its Wythenshawe site."
+  },
+  "website": {
+    "url": "https://www.datum.co.uk/data-centres/manchester/technical-specifications/",
+    "label": "Datum Manchester",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.datum.co.uk/data-centres/manchester/technical-specifications/",
+      "title": "Datum — Manchester data centres technical specifications",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Datum MCR1 in Wythenshawe is the company's original Manchester data centre, launched in 2007. It has 22,000 sq ft of technical space across five data halls with 320 racks, designed to at least Tier 3+ with up to 2N UPS redundancy. The site is carrier-neutral, ISO 27001 certified and has an on-site, police-linked alarm receiving centre approved to NSI Gold.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Launched",
+      "value": "2007",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Technical space",
+      "value": "22,000 sq ft; 320 racks across five data halls",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Designed to a minimum of Tier 3+ (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "Up to 2N UPS redundancy",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; carrier-neutral connectivity hub",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 27001 (BSI); NSI Gold approved BS 5979 alarm receiving centre on site; PASF (Police-Assured Secure Facilities)",
+      "items": [
+        "ISO 27001",
+        "NSI Gold BS 5979",
+        "PASF"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

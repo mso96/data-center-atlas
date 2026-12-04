@@ -1,0 +1,130 @@
+{
+  "facilityId": "dc-2074804147c6f51a18649bb7b09de5ec",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Serverfarm's LON1 page and case study describe this Feltham data centre.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Serverfarm's LON1 page and case study describe this Feltham data centre."
+  },
+  "website": {
+    "url": "https://www.serverfarmllc.com/london-data-center/",
+    "label": "Serverfarm LON1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.serverfarmllc.com/london-data-center/",
+      "title": "Serverfarm — LON1 London data center",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "cs",
+      "url": "https://www.serverfarmllc.com/case-studies/case-study-sf-lon1/",
+      "title": "Serverfarm — Case study: SF LON1",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Serverfarm LON1 in Feltham, close to Heathrow, is a three-storey, 130,000 sq ft data centre that Serverfarm bought in March 2018 through a sale and partial leaseback from a global telco. It has an 18 MVA utility supply, 11.4 MW of IT capacity at N+1 across up to nine halls and a PUE of 1.25. Serverfarm modernised it into a multi-tenant site with chilled-water cooling and direct connections to Slough and Docklands.",
+      "sourceIds": [
+        "op",
+        "cs"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT capacity",
+      "value": "11.4 MW at N+1",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Utility supply",
+      "value": "18 MVA",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building",
+      "value": "Three storeys, 130,000 sq ft; up to nine halls",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Chilled-water distribution to CRAC units; PUE 1.25; 1.5–3.5 kW/m²",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "7 telcos and 2 meet-me rooms; carriers CityFibre (dark), Colt, euNetworks, Telia Carrier and Zayo; cloud access to AWS, Azure and GCP",
+      "items": [
+        "CityFibre",
+        "Colt",
+        "euNetworks",
+        "Telia Carrier",
+        "Zayo",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "History",
+      "label": "History",
+      "value": "Acquired by Serverfarm in March 2018 (10.5 MW at acquisition); refurbished while live, winning SDC and DCD awards in 2019",
+      "sourceIds": [
+        "cs",
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}
