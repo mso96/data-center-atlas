@@ -1,0 +1,184 @@
+{
+  "facilityId": "dc-0502be55ae4055d982ae457dbb4bc6cb",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Stellanor's London North page gives this address and specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Stellanor's London North page gives this address and specification."
+  },
+  "website": {
+    "url": "https://www.stellanordatacenters.com/our-data-centers/london-north",
+    "label": "Stellanor London North",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.stellanordatacenters.com/our-data-centers/london-north",
+      "title": "Stellanor — London North data center",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/354",
+      "title": "PeeringDB — Level(3) London (Goswell Road)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Stellanor London North at 260–266 Goswell Road, Clerkenwell, opened in 2000 at the height of the dot-com boom as a large customer data centre. It is the largest Stellanor site, with 25,143 m² over seven floors, 12,212 m² of fitted colocation space in fourteen IT zones and a maximum site power of 20 MVA. It sits at the crossroads of the City, King's Cross and Old Street.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "25,143 m² total; 12,212 m² fully fitted colocation",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Maximum site power",
+      "value": "20 MVA",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "2000",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "Dual redundant 10 MVA underground cable feeds to a dedicated transformer station; 4 × 4.3 MVA generators with 24 hours of fuel",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "750 W/m² average over the gross space; positively pressurised technical areas",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers",
+      "value": "Lumen, Colt, BT, Vodafone, Interoute, Neos, Cogent, euNetworks, Fibernet, Kingston, Verizon, AT&T",
+      "items": [
+        "Lumen",
+        "Colt",
+        "BT",
+        "Vodafone",
+        "Interoute",
+        "Neos",
+        "Cogent",
+        "euNetworks",
+        "Fibernet",
+        "Kingston",
+        "Verizon",
+        "AT&T"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy from solar, wind and hydro",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 32 networks, 2 carriers and 1 internet exchange at this facility (record \"Level(3) London (Goswell Road)\")",
+      "items": [
+        "Global Peer Exchange"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-10",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "RETN, euNetworks",
+      "items": [
+        "RETN",
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "facilityId": "dc-0be577790b7737c7b923c3d8a96bcb94",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Stellanor's Reading page gives this address and specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Stellanor's Reading page gives this address and specification."
+  },
+  "website": {
+    "url": "https://www.stellanordatacenters.com/our-data-centers/reading",
+    "label": "Stellanor Reading",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.stellanordatacenters.com/our-data-centers/reading",
+      "title": "Stellanor — Reading data center",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Stellanor Reading on Worton Drive sits on the M4 corridor, close to London and Heathrow, and serves the south of England. It has 1,477 m² over two floors with 1,340 m² of fitted colocation space, dual 2 MVA feeds, N+1 UPS and a 2.4 MVA generator with 72 hours of fuel. Cooling combines free air with DX units.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "1,477 m² total; 1,340 m² fully fitted colocation",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Maximum site power",
+      "value": "2 MVA",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "Dual 2 MVA feeds; N+1 UPS (1,600 kW); 2.4 MVA generator with 72 hours of fuel",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Free air with DX cooling, 1.2 MW at N+2; N+1 per floor with CCUs",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers",
+      "value": "BT, Virgin Media, Colt, Lumen, C&W",
+      "items": [
+        "BT",
+        "Virgin Media",
+        "Colt",
+        "Lumen",
+        "C&W"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy from solar, wind and hydro",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

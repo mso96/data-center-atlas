@@ -1,0 +1,108 @@
+{
+  "facilityId": "dc-78ca81a2e20f436614650a9677590379",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Stellanor's Cambridge page gives this address and specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Stellanor's Cambridge page gives this address and specification."
+  },
+  "website": {
+    "url": "https://www.stellanordatacenters.com/our-data-centers/cambridge",
+    "label": "Stellanor Cambridge",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.stellanordatacenters.com/our-data-centers/cambridge",
+      "title": "Stellanor — Cambridge data center",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Stellanor Cambridge is at Newton House on Cambridge Business Park, giving direct connectivity into the Cambridge Science Park ecosystem with easy access to the M11 and A14. It offers ISO-certified racks of about 3 kW, protected by three 100 kVA double-conversion UPS units and a standby generator sized for the whole facility, and runs on 100% renewable energy.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "3 kW per cabinet; three online double-conversion 100 kVA UPS; auto-start diesel generator for 100% of the load",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Close-control downflow or multi-unit air cooling",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers",
+      "value": "BT, Neos Networks, Vodafone, Cogent, Trooli, Virtual1, EU Networks, Virgin Media",
+      "items": [
+        "BT",
+        "Neos Networks",
+        "Vodafone",
+        "Cogent",
+        "Trooli",
+        "Virtual1",
+        "EU Networks",
+        "Virgin Media"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy from solar, wind and hydro",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

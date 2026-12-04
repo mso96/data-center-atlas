@@ -1,0 +1,170 @@
+{
+  "facilityId": "dc-d59ef5aa289818428125a9d041577951",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Stellanor's London West page gives this address and specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Stellanor's London West page gives this address and specification."
+  },
+  "website": {
+    "url": "https://www.stellanordatacenters.com/our-data-centers/london-west",
+    "label": "Stellanor London West",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.stellanordatacenters.com/our-data-centers/london-west",
+      "title": "Stellanor — London West data center",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/7500",
+      "title": "PeeringDB — Sungard AS London Technology Centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Stellanor London West at Heathrow Corporate Park in Hounslow is just off the M4, close to Heathrow and London. It has 18,116 m² over two floors and 12,077 m² of fitted colocation space, with 22 MVA of incoming supply, 2N+1 UPS and generators totalling 25 MVA. The site supports AI and HPC racks of up to 100 kW, plus private suites, whole data halls and disaster-recovery office space.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "18,116 m² total; 12,077 m² fully fitted colocation",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Maximum site power",
+      "value": "22 MVA",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "Dual redundant 22 MVA supply; 2N+1 UPS (3,000 kW); generators totalling 25 MVA with 72 hours of fuel; up to 100 kW per rack",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Chilled water: 8 chillers, 8.5 MW, N+1 with CCUs",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers",
+      "value": "BT, Openreach (via BT), Zayo, Virgin Media, Colt, EU Networks, Verizon, IPC, SSE Telecom, Exponential-E, CenturyLink, Neos, Lumen, Fibreroute",
+      "items": [
+        "BT",
+        "Openreach (via BT)",
+        "Zayo",
+        "Virgin Media",
+        "Colt",
+        "EU Networks",
+        "Verizon",
+        "IPC",
+        "SSE Telecom",
+        "Exponential-E",
+        "CenturyLink",
+        "Neos",
+        "Lumen",
+        "Fibreroute"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy from solar, wind and hydro",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 4 networks and 1 carrier at this facility (record \"Sungard AS London Technology Centre\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "euNetworks",
+      "items": [
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}
