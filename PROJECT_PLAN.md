@@ -6,11 +6,13 @@
 domain are out of scope.
 
 - **Live:** https://data-center-atlas.sefa9620.workers.dev, on Cloudflare Workers with D1
-  `atlas-20261204` (main `9974bae`): **178 sites** (170 operational, 3 under construction,
+  `atlas-20261204b` (main `30c3cf2`): **178 sites** (170 operational, 3 under construction,
   5 planned) from 59 operators in 74 towns, 186 hidden records, 140 old-URL redirects.
-- **Next deploy** (branch `polish/uk-map-pins`): sites that share one point now share one
-  marker that shows its site count and lists every site; 15 stacked pins move to official
-  site points. Counts are unchanged. It needs a new D1 database (`atlas-20261204b`); see
+  Sites that share one point share one marker, which lists every site.
+- **Next deploy** (branch `polish/uk-gov-registers`): 13 sites from the Environment Agency
+  and SEPA registers bring the map to **191 sites** (178 operational, 3 under construction,
+  10 planned) from 64 operators in 78 towns; hidden records and redirects are unchanged.
+  It needs a new D1 database (`atlas-20261205`); see
   [CLOUDFLARE.md](CLOUDFLARE.md#production-state-and-the-next-deploy) for the commands,
   live checks, rollback, and which old databases can be deleted once it is stable.
 - **Data rules:** every visible site traces to the operator's own page or a UK government

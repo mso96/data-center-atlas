@@ -12,8 +12,8 @@ report a correction.
 Live at https://data-center-atlas.sefa9620.workers.dev (Cloudflare Workers + D1). The atlas
 covers the UK only; there are no plans to open other countries or add a custom domain.
 
-**178 UK sites are shown** (last reviewed 3 December 2026) from 59 operators in England,
-Scotland, Wales and Northern Ireland: 170 operational, 3 under construction and 5 planned,
+**191 UK sites are shown** (last reviewed 4 December 2026) from 64 operators in England,
+Scotland, Wales and Northern Ireland: 178 operational, 3 under construction and 10 planned,
 each labelled with its status. Records that turned out to be offices, closed
 sites, duplicates or unverifiable are hidden, not deleted. The review, decision by decision,
 is in [`research/uk-audit-2026-12.csv`](research/uk-audit-2026-12.csv); it is applied from
