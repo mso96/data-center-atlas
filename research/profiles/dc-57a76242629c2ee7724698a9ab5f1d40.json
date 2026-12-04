@@ -1,0 +1,134 @@
+{
+  "facilityId": "dc-57a76242629c2ee7724698a9ab5f1d40",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Pulsant's Maidenhead SE-2 page gives this site's specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Pulsant's Maidenhead SE-2 page gives this site's specification."
+  },
+  "website": {
+    "url": "https://www.pulsant.com/colocation/maidenhead/se-2",
+    "label": "Pulsant Maidenhead SE-2",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.pulsant.com/colocation/maidenhead/se-2",
+      "title": "Pulsant — Maidenhead SE-2 colocation data centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/334",
+      "title": "PeeringDB — Pulsant Maidenhead SE-2",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Pulsant Maidenhead SE-2 at Bluesquare House is west of London, 5 miles from Slough, and offers a cost-effective alternative to London for production or disaster recovery. It has 860 m² of data hall space and 1 MW of IT power, with 2N UPS redundancy and 100% renewable energy procurement, and connects to Pulsant's other UK sites over the Edge Fabric network.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Total IT power",
+      "value": "1 MW",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Data hall space",
+      "value": "860 m² (building 941 m²)",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "UPS 2N; standby power N+1; cooling N+1",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; on the Pulsant Edge Fabric 100 Gb national network",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy procurement",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Full, half and quarter racks, with remote hands",
+      "items": [
+        "Full, half and quarter racks",
+        "Remote hands",
+        "Edge Fabric connectivity"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 12 networks at this facility (record \"Pulsant Maidenhead SE-2\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}
