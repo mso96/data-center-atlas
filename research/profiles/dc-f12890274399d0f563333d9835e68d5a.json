@@ -1,0 +1,168 @@
+{
+  "facilityId": "dc-f12890274399d0f563333d9835e68d5a",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Iron Mountain's LON-1 page describes this Dundee Road facility in Slough.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Iron Mountain's LON-1 page describes this Dundee Road facility in Slough."
+  },
+  "website": {
+    "url": "https://www.ironmountain.com/data-centers/locations/emea/london/lon-1",
+    "label": "Iron Mountain LON-1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.ironmountain.com/data-centers/locations/emea/london/lon-1",
+      "title": "Iron Mountain Data Centers — LON-1 London",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/6347",
+      "title": "PeeringDB — Iron Mountain Data Center - London (LON-1)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Iron Mountain LON-1 in Slough was originally built for Credit Suisse to banking standards and has since been extensively upgraded for enterprise colocation. The 10,400 m² (112,000 sq ft) facility has four data halls and 8.75 MW of power with N+1 block redundancy, on a secure 4.5-acre campus. It is carrier-neutral, with more than 15 on-site networks, direct LINX connectivity and power matched by 100% renewable energy.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Total power",
+      "value": "8.75 MW with N+1 block redundancy",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Size",
+      "value": "10,400 m² (112,000 sq ft); four data halls; 4.5-acre campus",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "History",
+      "value": "Originally built for Credit Suisse; extensively upgraded and extended",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; 15+ on-site carriers, direct LINX connectivity and dark fibre to 100+ networks",
+      "items": [
+        "LINX"
+      ],
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "SOC 2 Type II, SOC 3, PCI DSS, HITRUST, ISO 27001, 22301, 50001, 14001, 45001",
+      "items": [
+        "SOC 2 Type II",
+        "SOC 3",
+        "PCI DSS",
+        "HITRUST",
+        "ISO 27001",
+        "ISO 22301",
+        "ISO 50001",
+        "ISO 14001",
+        "ISO 45001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 block-redundant cooling; up to 15 kW per rack on review",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "Matched by 100% renewable energy; utility supply from Slough Heat and Power",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 7 networks and 1 carrier at this facility (record \"Iron Mountain Data Center - London (LON-1)\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "euNetworks",
+      "items": [
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}
