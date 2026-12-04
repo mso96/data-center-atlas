@@ -1,0 +1,145 @@
+{
+  "facilityId": "dc-d705aaaa10c0bf4a0558a18c006f363a",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Telehouse's Telehouse South page describes this building on its Docklands campus.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Telehouse's Telehouse South page describes this building on its Docklands campus."
+  },
+  "website": {
+    "url": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-south/",
+    "label": "Telehouse South",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-south/",
+      "title": "Telehouse — Telehouse South data centre, London",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/12045",
+      "title": "PeeringDB — Telehouse - London (Docklands South)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Telehouse South at Blackwall Yard opened in 2022 as an expansion of Telehouse's London Docklands campus. It has 31,000 m² of gross area and 18 MW of total power, with 2.7 MW and 668 rack footprints per floor. It links back to the rest of the Docklands campus through 7,000 dark fibres on two diverse routes.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "2022",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Total power",
+      "value": "18 MW (2.7 MW per floor)",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Size",
+      "value": "31,000 m² gross; 668 rack footprints per floor",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "Dual diverse power feeds; N+1 generators; 2N UPS; N+1 cooling",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Campus connectivity",
+      "value": "7,000 dark fibres to the Docklands campus over two diverse routes",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 39 networks, 8 carriers and 4 internet exchanges at this facility (record \"Telehouse - London (Docklands South)\")",
+      "items": [
+        "European Edge IX",
+        "LONAP",
+        "NL-ix",
+        "nine"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "Colt Technology Services, EXA Infrastructure, NL-ix, Nextremum, RETN, Rocket Fibre, ZET.NET Backbone, euNetworks",
+      "items": [
+        "Colt Technology Services",
+        "EXA Infrastructure",
+        "NL-ix",
+        "Nextremum",
+        "RETN",
+        "Rocket Fibre",
+        "ZET.NET Backbone",
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}
