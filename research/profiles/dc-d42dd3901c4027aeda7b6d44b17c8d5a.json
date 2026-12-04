@@ -1,0 +1,75 @@
+{
+  "facilityId": "dc-d42dd3901c4027aeda7b6d44b17c8d5a",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); ARO's IaaS product schedule names the Arrow Data Centre at Kilby House, Liverpool Innovation Park.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); ARO's IaaS product schedule names the Arrow Data Centre at Kilby House, Liverpool Innovation Park."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://aro.tech/wp-content/uploads/2026/07/Arrow-IaaS-Product-Schedule-HT.pdf",
+      "title": "ARO — IaaS product schedule (Arrow Data Centre premises)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/1206",
+      "title": "PeeringDB — ARO DC2 Kilby House (AIMES)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "ARO's Liverpool data centre is at Kilby House on Liverpool Innovation Park, Edge Lane, named in ARO's infrastructure-as-a-service product schedule as the Arrow Data Centre from which its virtual machine services are delivered. PeeringDB lists the building as ARO DC2 Kilby House, with several networks and internet exchanges present.",
+      "sourceIds": [
+        "op",
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Infrastructure as a service (virtual machines) delivered from the Arrow Data Centre",
+      "items": [
+        "IaaS",
+        "Virtual machines"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 3 networks and 4 internet exchanges at this facility (record \"ARO DC2 Kilby House (AIMES)\")",
+      "items": [
+        "IX Liverpool - Baltic Bubble",
+        "IX Liverpool - MICT",
+        "IX Liverpool GRX Peering Exchange (5G)",
+        "IX Liverpool Internet of Things LAN"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

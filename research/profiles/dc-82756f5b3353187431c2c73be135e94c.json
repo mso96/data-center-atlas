@@ -1,0 +1,88 @@
+{
+  "facilityId": "dc-82756f5b3353187431c2c73be135e94c",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Global Switch's locations page lists London North at East India Dock House, 240 East India Dock Road.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Global Switch's locations page lists London North at East India Dock House, 240 East India Dock Road."
+  },
+  "website": {
+    "url": "https://www.globalswitch.com/data-centres/london/",
+    "label": "Global Switch London",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.globalswitch.com/data-centres/",
+      "title": "Global Switch — Data centre locations",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "ldn",
+      "url": "https://www.globalswitch.com/data-centres/london/",
+      "title": "Global Switch — London",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Global Switch London North occupies East India Dock House on East India Dock Road, part of Global Switch's London Docklands campus close to the City. Global Switch lists it at 18 MW, alongside the larger London East and London South buildings on Nutmeg Lane. The campus is in one of Europe's densest fibre clusters and offers a wide choice of connectivity partners.",
+      "sourceIds": [
+        "op",
+        "ldn"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power (Global Switch listing)",
+      "value": "18 MW",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Campus",
+      "value": "One of three Global Switch London buildings, with London East (87 MW) and London South (70 MW)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation from light-load to ultra-high-density AI and HPC deployments",
+      "items": [
+        "Colocation",
+        "High-density AI and HPC"
+      ],
+      "sourceIds": [
+        "ldn"
+      ],
+      "status": "verified"
+    }
+  ]
+}
