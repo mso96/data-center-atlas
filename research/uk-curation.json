@@ -1,6 +1,6 @@
 {
  "description": "Reviewed United Kingdom corrections, hides and official additions. Apply with: npm run curate -- --file research/uk-curation.json",
- "reviewedAt": "2026-12-03",
+ "reviewedAt": "2026-12-04",
  "country": "GB",
  "additionSource": "atlas-uk-official",
  "fixes": [
@@ -2476,6 +2476,182 @@
     "https://greenscaledc.com/data-centres/derry-campus/"
    ],
    "status": "planned"
+  },
+  {
+   "sourceId": "aws-didcot-north",
+   "name": "AWS Didcot North Campus",
+   "operator": "Amazon Web Services",
+   "city": "Didcot",
+   "address": "Former Didcot A Power Station, Didcot, OX11 7BF, United Kingdom",
+   "latitude": 51.622704,
+   "longitude": -1.259231,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3127LV"
+   },
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3127LV",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-GP3127LV",
+    "https://www.gov.uk/government/publications/ox11-7bf-amazon-data-services-uk-limited-environmental-permit-issued-eprgp3127lva001"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "aws-didcot-purchas-road",
+   "name": "AWS Didcot (Purchas Road)",
+   "operator": "Amazon Web Services",
+   "city": "Didcot",
+   "address": "Purchas Road, Didcot, OX11 7BF, United Kingdom",
+   "latitude": 51.619596,
+   "longitude": -1.256811,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-MP3620MR"
+   },
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-MP3620MR",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-MP3620MR"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "aws-linmere-island",
+   "name": "AWS Linmere Island (Luton)",
+   "operator": "Amazon Web Services",
+   "city": "Luton",
+   "address": "Linmere Island, Sundon Road, Luton, LU5 5GX, United Kingdom",
+   "latitude": 51.919506,
+   "longitude": -0.496422,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AP3427SQ"
+   },
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AP3427SQ",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AP3427SQ",
+    "https://www.gov.uk/government/publications/ec2a-2fa-amazon-data-services-uk-limited-environmental-permit-issued-eprap3427sqa001"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "aws-hemel-maylands-avenue",
+   "name": "AWS Hemel Hempstead (Maylands Avenue)",
+   "operator": "Amazon Web Services",
+   "city": "Hemel Hempstead",
+   "address": "Plot 3, Maylands Avenue, Hemel Hempstead, HP2 4FQ, United Kingdom",
+   "latitude": 51.754729,
+   "longitude": -0.438065,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3625MJ"
+   },
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3625MJ",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3625MJ",
+    "https://planning.dacorum.gov.uk/publicaccess/applicationDetails.do?activeTab=summary&keyVal=TA103VFOMQQ00"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "aws-hayes-silverdale-road",
+   "name": "AWS Hayes (Silverdale Road)",
+   "operator": "Amazon Web Services",
+   "city": "Hayes",
+   "address": "Unit 4, Silverdale Industrial Estate, Silverdale Road, Hayes, UB3 3BL, United Kingdom",
+   "latitude": 51.5032,
+   "longitude": -0.412287,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-UP3526LC"
+   },
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-UP3526LC",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-UP3526LC",
+    "https://planning.hillingdon.gov.uk/OcellaWeb/planningDetails?reference=49261/APP/2024/2904&from=planningSearch"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "virgin-media-langley",
+   "name": "Virgin Media Langley Data Centre",
+   "operator": "Virgin Media",
+   "city": "Slough",
+   "address": "Virgin Media Digital Media Centre, Heron Drive, Langley, Slough, SL3 8XP, United Kingdom",
+   "latitude": 51.49861,
+   "longitude": -0.535668,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FB3795YE"
+   },
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FB3795YE",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FB3795YE"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "kyndryl-north-harbour",
+   "name": "Kyndryl North Harbour Data Centre",
+   "operator": "Kyndryl",
+   "city": "Portsmouth",
+   "address": "IBM North Harbour, Cosham, Portsmouth, PO6 3AU, United Kingdom",
+   "latitude": 50.842887,
+   "longitude": -1.086207,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AP3522SE"
+   },
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AP3522SE",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AP3522SE"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "lloyds-peterborough-p4",
+   "name": "Lloyds Peterborough Computer Centre (P4)",
+   "operator": "Lloyds Banking Group",
+   "city": "Peterborough",
+   "address": "Stirling Way, Peterborough, PE3 8YD, United Kingdom",
+   "latitude": 52.610388,
+   "longitude": -0.28735,
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-UP3229LC"
+   },
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-UP3229LC",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-UP3229LC"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "natwest-melville-gate",
+   "name": "NatWest Melville Gate Data Centre",
+   "operator": "NatWest Group",
+   "city": "Dalkeith",
+   "address": "1 Melville Gate Road, Dalkeith, EH22 3NL, United Kingdom",
+   "latitude": 55.89431,
+   "longitude": -3.086543,
+   "sourceUrl": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations/export?authorisationNo=PPC/B/5007709",
+   "sources": [
+    "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations/export?authorisationNo=PPC/B/5007709"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "natwest-macmerry",
+   "name": "NatWest Macmerry Data Centre",
+   "operator": "NatWest Group",
+   "city": "Tranent",
+   "address": "Macmerry Industrial Estate, Tranent, EH33 1RD, United Kingdom",
+   "latitude": 55.945492,
+   "longitude": -2.891592,
+   "sourceUrl": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations/export?authorisationNo=PPC/B/SEPA2021-7025",
+   "sources": [
+    "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations/export?authorisationNo=PPC/B/SEPA2021-7025"
+   ],
+   "status": "operational"
   }
  ],
  "hidden": [
