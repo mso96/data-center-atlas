@@ -1,0 +1,119 @@
+{
+  "facilityId": "dc-ac38dd57a949806bf02d97468f996cf8",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the GTR London GB One page describes this campus.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the GTR London GB One page describes this campus."
+  },
+  "website": {
+    "url": "https://globaltechnicalrealty.com/locations/london-gb-one/",
+    "label": "GTR London GB One",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://globaltechnicalrealty.com/locations/london-gb-one/",
+      "title": "Global Technical Realty — London GB One",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "GTR London GB One is a 40.5 MW data centre campus on Ajax Avenue in Slough, London's main data centre hub. It comprises three independent buildings that can run separately or as one interlinked campus, each with 5,373 m² of net technical space and 13.5 MW of IT load. GTR states a PUE below 1.25 and power from 100% renewable sources.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT power",
+      "value": "40.5 MW campus; 13.5 MW IT load per building",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Net technical space",
+      "value": "3 buildings × 5,373 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "PUE",
+      "value": "Below 1.25 (operator-stated)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "Power sourced from 100% renewable energy providers",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "BREEAM, ISO 50001, ISO 14001",
+      "items": [
+        "BREEAM",
+        "ISO 50001",
+        "ISO 14001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Wholesale data centre space built to customer specification",
+      "items": [
+        "Wholesale / build-to-suit",
+        "Hyperscale"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

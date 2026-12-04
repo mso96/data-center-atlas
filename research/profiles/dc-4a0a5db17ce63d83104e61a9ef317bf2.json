@@ -1,0 +1,126 @@
+{
+  "facilityId": "dc-4a0a5db17ce63d83104e61a9ef317bf2",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Ark Cody Park location page describes this campus.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Ark Cody Park location page describes this campus."
+  },
+  "website": {
+    "url": "https://www.ark-d-c.com/locations/cody-park",
+    "label": "Ark Cody Park",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.ark-d-c.com/locations/cody-park",
+      "title": "Ark Data Centres — Cody Park",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Ark Cody Park is a data centre campus on 36 acres near Farnborough, Hampshire, close enough to London for synchronous replication. Ark builds it in phased, off-site modular compounds and describes Tier 3 resilience with a PUE below 1.3. It offers enterprise colocation, hyperscale and built-to-suit space, including liquid-cooled and AI-ready halls.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Campus size",
+      "value": "36 acres",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Resilience",
+      "value": "Tier 3 (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Efficiency",
+      "value": "PUE below 1.3 (operator-stated)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Direct air cooling with air optimisers; liquid cooling available",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "History",
+      "label": "Construction",
+      "value": "Off-site modular construction in phased, self-contained compounds",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Enterprise colocation, hyperscale and built-to-suit data centres, with liquid-cooled options",
+      "items": [
+        "Enterprise colocation",
+        "Hyperscale",
+        "Built-to-suit infrastructure",
+        "Liquid cooling"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Cloud and fibre",
+      "value": "Cross-connects to cloud providers on site and high-bandwidth links through Ark's fibre partners",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

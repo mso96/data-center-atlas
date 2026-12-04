@@ -1,0 +1,103 @@
+{
+  "facilityId": "dc-37e6b31f53a967205528754889580599",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Colt DCS London 4 page describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Colt DCS London 4 page describes this site."
+  },
+  "website": {
+    "url": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-4",
+    "label": "Colt DCS London 4",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-4",
+      "title": "Colt DCS — London 4",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Colt London 4 is the first hyperscale data centre on Colt DCS's London Hayes campus off Beaconsfield Road. Designed to a Colt tier 3 specification, it will provide 31 MW of IT power across five floors for cloud and AI customers. Colt says the building is already fully let and will run on renewable energy.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT power",
+      "value": "31 MW across five floors",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Colt tier 3 specification",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Stage",
+      "value": "Under construction; phase 1 was expected to complete in 2025; fully let",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Hyperscale capacity for cloud and AI service providers",
+      "items": [
+        "Hyperscale",
+        "Cloud and AI / HPC"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "Powered using renewable energy (operator claim)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -35,10 +35,17 @@ function FactValue({ fact, profile }: { fact: ResearchFact; profile: ResearchPro
   return <ul className="profile-tags">{fact.items.map(item => <li key={item}>{item}</li>)}<li className="profile-tags-source"><Citations fact={fact} profile={profile} /></li></ul>;
 }
 
+/** A row whose label only repeats its section heading shows the value alone, full width. */
+function FactRows({ rows, title, profile }: { rows: ResearchFact[]; title: string; profile: ResearchProfile }) {
+  return <dl className="profile-facts">{rows.map(f => f.label.toLowerCase() === title.toLowerCase() || title.toLowerCase().startsWith(f.label.toLowerCase() + " ")
+    ? <div key={f.id} className="profile-fact-wide"><dt className="sr-only">{f.label}</dt><dd><FactValue fact={f} profile={profile} /></dd></div>
+    : <div key={f.id}><dt>{f.label}</dt><dd><FactValue fact={f} profile={profile} /></dd></div>)}</dl>;
+}
+
 /** Overview groups in reading order: what is offered, how it connects, what is certified, energy, and background. */
 const groups: { category: ResearchFact["category"]; title: string; icon: ReactNode }[] = [
   { category: "Connectivity", title: "Connectivity", icon: <Cable size={16} aria-hidden="true" /> },
-  { category: "Compliance", title: "Certifications", icon: <ShieldCheck size={16} aria-hidden="true" /> },
+  { category: "Compliance", title: "Certifications & permits", icon: <ShieldCheck size={16} aria-hidden="true" /> },
   { category: "Sustainability", title: "Energy & sustainability", icon: <Zap size={16} aria-hidden="true" /> },
   { category: "History", title: "History & campus", icon: <Building2 size={16} aria-hidden="true" /> },
 ];
@@ -56,12 +63,12 @@ export function FacilityOverview({ facts, profile, fallbackDescription, aliases 
     {profile && services.length > 0 && <section className="profile-block"><h2><Check size={16} aria-hidden="true" />Services</h2>
       {services.every(f => !f.items) && services.length > 1
         ? <div className="profile-services">{services.map(f => <span key={f.id}><Check size={14} />{f.value}<Citations fact={f} profile={profile} /></span>)}</div>
-        : <dl className="profile-facts">{services.map(f => <div key={f.id}><dt>{f.label}</dt><dd><FactValue fact={f} profile={profile} /></dd></div>)}</dl>}
+        : <FactRows rows={services} title="Services" profile={profile} />}
     </section>}
     {profile && groups.map(group => {
       const rows = overview.filter(f => f.category === group.category && !shown.has(f.id));
       return rows.length > 0 && <section className="profile-block" key={group.category}><h2>{group.icon}{group.title}</h2>
-        <dl className="profile-facts">{rows.map(f => <div key={f.id}><dt>{f.label}</dt><dd><FactValue fact={f} profile={profile} /></dd></div>)}</dl>
+        <FactRows rows={rows} title={group.title} profile={profile} />
       </section>;
     })}
     {profile && overview.some(f => !shown.has(f.id) && !groups.some(g => g.category === f.category)) && <section className="profile-block"><h2>More about this site</h2>

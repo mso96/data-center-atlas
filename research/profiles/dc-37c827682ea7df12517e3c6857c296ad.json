@@ -1,0 +1,207 @@
+{
+  "facilityId": "dc-37c827682ea7df12517e3c6857c296ad",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the iomart Nottingham Data Centre (DC3) page describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the iomart Nottingham Data Centre (DC3) page describes this site."
+  },
+  "website": {
+    "url": "https://www.iomart.com/our-data-centres/nottingham-data-centre",
+    "label": "Iomart Nottingham data centre",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.iomart.com/our-data-centres/nottingham-data-centre",
+      "title": "Iomart — Nottingham Data Centre (DC3)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/676",
+      "title": "PeeringDB — iomart DC3 Nottingham",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Iomart's Nottingham Data Centre (DC3) is a purpose-built 400 m² colocation facility in Nottingham city centre, about ten minutes from the railway station. Iomart describes it as a Tier 2 facility, staffed around the clock and supported by its network operations centre in Glasgow. It has two diverse fibre entries, cross-connects to several Tier 1 carriers and direct peering to LINX, Telehouse and Equinix facilities in London.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Data centre space",
+      "value": "400 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Tier",
+      "value": "Tier 2 (operator-stated design)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Utility supply",
+      "value": "1 MVA at 11,000 V",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Backup power",
+      "value": "2 × 500 kVA UPS with batteries and an 800 kVA generator, rated for 24 hours at full occupancy",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "PUE",
+      "value": "1.2 (operator-stated)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 CRAC units; 9 kW/m² cooling density; 24 °C ± 2 °C room temperature",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security and fire",
+      "value": "Staffed 24/7; swipe card and PIN for data halls; CCTV with 90-day recording; FM200 gas suppression; under-floor leak detection",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers on site",
+      "value": "BT, CenturyLink, CityFibre, Virgin Media, Vodafone (Cable and Wireless), Zayo",
+      "items": [
+        "BT",
+        "CenturyLink",
+        "CityFibre",
+        "Virgin Media",
+        "Vodafone (Cable and Wireless)",
+        "Zayo"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Interconnection",
+      "value": "Two diverse fibre entry points; cross-connects to several Tier 1 carriers; direct peering to LINX, Telehouse and Equinix facilities",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-10",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 9001, ISO 27001, ISO 22301, ISO 50001, ISO/IEC 27017, ISO/IEC 27018, PCI DSS Level 1, Cyber Essentials Plus",
+      "items": [
+        "ISO 9001",
+        "ISO 27001",
+        "ISO 22301",
+        "ISO 50001",
+        "ISO/IEC 27017",
+        "ISO/IEC 27018",
+        "PCI DSS Level 1",
+        "Cyber Essentials Plus"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-11",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation with 24/7 on-site staff and NOC support",
+      "items": [
+        "Colocation",
+        "24/7 on-site NOC",
+        "Cloud connectivity to Azure and AWS"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-12",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 3 networks at this facility (record \"iomart DC3 Nottingham\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "facilityId": "dc-2626f0e3e99dc3c70b13c5c028a12570",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Colt DCS London 6, 7 and 8 page describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Colt DCS London 6, 7 and 8 page describes this site."
+  },
+  "website": {
+    "url": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-6-7-8",
+    "label": "Colt DCS London 6, 7 and 8",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-6-7-8",
+      "title": "Colt DCS — London 6, 7 and 8",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "London 6, 7 and 8 are three further data centres planned for Colt DCS's London Hayes campus, adding 98 MW of IT power and taking the campus to 160 MW. Colt expects construction to start in 2026 with first delivery in 2028. The buildings are designed for a 1.35 annualised PUE and 3–4.5 kW/m² average density.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT power",
+      "value": "98 MW across the three buildings (London 6: 27 MW, London 7: up to 48 MW, London 8: up to 23 MW)",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Campus IT power",
+      "value": "160 MW across the London Hayes campus on completion",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Data halls",
+      "value": "London 6: 9 × 1,000 m²; London 7: 15 × 1,000 m²; London 8: 4 × 1,000 m² and 4 × 680 m²",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Design density",
+      "value": "3–4.5 kW/m² average",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Design PUE",
+      "value": "1.35 annualised",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "History",
+      "label": "Timeline",
+      "value": "Construction expected to start in 2026, first phase in 2028",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

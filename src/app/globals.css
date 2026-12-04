@@ -281,6 +281,7 @@ input:disabled, select:disabled { cursor: not-allowed; opacity: .5; }
 .profile-facts>div { display:grid; grid-template-columns:minmax(120px,200px) minmax(0,1fr); gap:20px; padding:14px 0; border-bottom:1px solid var(--border); font-size:13px; line-height:1.65; }
 .profile-facts>div:first-child { border-top:1px solid var(--border); }
 .profile-facts dt { color:var(--secondary-text); }
+.profile-facts>div.profile-fact-wide { grid-template-columns:1fr; }
 .profile-facts dd { overflow-wrap:anywhere; }
 .profile-tags { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
 .profile-tags>li { padding:4px 9px; border:1px solid var(--border); border-radius:4px; font-size:12px; line-height:1.5; background:var(--sidebar); }

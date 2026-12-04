@@ -1,0 +1,126 @@
+{
+  "facilityId": "dc-3fd2ce41a215fb9fe9182c27f7c9463b",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Docklands Data Centre's building page describes City Reach.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Docklands Data Centre's building page describes City Reach."
+  },
+  "website": {
+    "url": "https://docklands-dc.com/building/",
+    "label": "Docklands Data Centre",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://docklands-dc.com/building/",
+      "title": "Docklands Data Centre — Our building",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/6750",
+      "title": "PeeringDB — Docklands Data Centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Docklands Data Centre occupies City Reach (Tutis Point) at Greenwich View Place in London Docklands, a short distance from Canary Wharf and close to other carrier hotels and internet exchanges. The building has room for 22,500 sq ft of colocation and disaster-recovery space, in shared data halls or private suites. Racks are Rittal as standard, and the halls are cooled by recently upgraded Schneider Electric chillers.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Colocation space",
+      "value": "22,500 sq ft",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Data hall build",
+      "value": "First-floor halls rated to 5,745 N/m² floor loading; 0.7 m floor void; 2.66 m floor to ceiling",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Schneider Electric chillers (recently upgraded)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation, private suites and disaster-recovery space",
+      "items": [
+        "Colocation",
+        "Private suites",
+        "Disaster recovery"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "PCI DSS, ISO 27001, ISO 9001",
+      "items": [
+        "PCI DSS",
+        "ISO 27001",
+        "ISO 9001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 16 networks at this facility (record \"Docklands Data Centre\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}
