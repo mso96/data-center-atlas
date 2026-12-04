@@ -74,7 +74,7 @@ export function locationNote({ locationPrecision, locationSource }: Pick<DataCen
   const register = source === "environment.data.gov.uk" ? "the Environment Agency permit for this site" : source;
   switch (locationPrecision) {
     case "building": return `The pin marks the building itself${register ? `, placed from ${register}` : ""}.`;
-    case "site": return `The pin marks the site location recorded in ${register ?? "an official register"}. Buildings on the same campus share this point.`;
+    case "site": return `The pin marks the site location recorded in ${register ?? "an official register"}. Where a site has several buildings, they share this point.`;
     case "postcode": return "The pin marks the postcode of the address published by the operator or in a government record, so it can sit a short distance from the building.";
     default: return null;
   }

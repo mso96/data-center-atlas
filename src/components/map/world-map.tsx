@@ -111,8 +111,19 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
     });
     const showList = (coordinates: [number, number], sites: MapFeature[]) => {
       popup?.remove(); listPopup?.remove();
-      listPopup = new Popup({ closeButton: true, closeOnClick: true, offset: 14, maxWidth: "300px", className: "atlas-tooltip atlas-list-popup" })
-        .setLngLat(coordinates).setDOMContent(siteList(sites)).addTo(map);
+      const { clientWidth: width, clientHeight: height } = map.getContainer();
+      const content = siteList(sites);
+      // The list scrolls inside the popup, so the popup always fits the map (small on phones).
+      content.querySelector<HTMLElement>(".atlas-site-list")!.style.maxHeight = `${Math.max(96, Math.min(260, height - 130))}px`;
+      listPopup = new Popup({ anchor: "bottom", closeButton: true, closeOnClick: true, offset: 14, maxWidth: "300px", className: "atlas-tooltip atlas-list-popup" })
+        .setLngLat(coordinates).setDOMContent(content).addTo(map);
+      // Pan just enough that the whole list is on screen above the marker.
+      const box = listPopup.getElement().getBoundingClientRect();
+      const point = map.project(coordinates);
+      const margin = 12;
+      const dy = Math.min(0, point.y - box.height - 14 - margin) || Math.max(0, point.y - (height - margin));
+      const dx = Math.min(0, point.x - box.width / 2 - margin) || Math.max(0, point.x + box.width / 2 - (width - margin));
+      if (dx || dy) map.panBy([dx, dy], { duration: motionDuration(), essential: false });
       listPopup.getElement().querySelector<HTMLAnchorElement>(".atlas-site-list a")?.focus({ preventScroll: true });
     };
     map.on("load", () => {
