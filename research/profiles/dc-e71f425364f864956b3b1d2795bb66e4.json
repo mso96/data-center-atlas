@@ -1,0 +1,89 @@
+{
+  "facilityId": "dc-e71f425364f864956b3b1d2795bb66e4",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); CyrusOne's LON4 datasheet gives this address and specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); CyrusOne's LON4 datasheet gives this address and specification."
+  },
+  "website": {
+    "url": "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON4_DataSheet_SD.pdf",
+    "label": "CyrusOne LON4",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON4_DataSheet_SD.pdf",
+      "title": "CyrusOne — LON4 data center datasheet",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "CyrusOne LON4 at 225 Bath Road, Slough, is a purpose-built data centre for cloud providers, systems integrators and multinationals. It will ultimately deliver 9,526 m² of technical space over two floors with an 18 MW IT load, fed by diversely routed 33 kV incomers with 27 MVA of capacity. Power is arranged as four independent 4.5 MW blocks in a distributed redundant topology.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT load",
+      "value": "18 MW (when complete)",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Technical space",
+      "value": "9,526 m² (102,537 sq ft) on two floors",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "Active/active A+B 33 kV incomers (27 MVA); 4 × 4.5 MW distributed redundant blocks",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; diverse fibre connectivity from multiple providers",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

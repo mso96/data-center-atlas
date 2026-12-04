@@ -1,0 +1,89 @@
+{
+  "facilityId": "dc-dc1a5467f2e95e04ffb59503295a8c81",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); CyrusOne's LON5 datasheet gives this address and specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); CyrusOne's LON5 datasheet gives this address and specification."
+  },
+  "website": {
+    "url": "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON5_DataSheet_SD.pdf",
+    "label": "CyrusOne LON5",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON5_DataSheet_SD.pdf",
+      "title": "CyrusOne — LON5 data center datasheet",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "CyrusOne LON5 is a purpose-built data centre on Site C at 225 Bath Road, Slough, next to LON4. It will ultimately deliver 6,452 m² of technical space over two floors with an 18 MW IT load, fed by diversely routed 33 kV incomers with 27 MVA of capacity and four 4.5 MW distributed redundant power blocks.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT load",
+      "value": "18 MW (when complete)",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Technical space",
+      "value": "6,452 m² (69,449 sq ft) on two floors",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "Active/active A+B 33 kV incomers (27 MVA); 4 × 4.5 MW distributed redundant blocks",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; diverse fibre connectivity from multiple providers",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}
