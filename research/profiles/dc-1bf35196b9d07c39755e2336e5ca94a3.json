@@ -1,0 +1,141 @@
+{
+  "facilityId": "dc-1bf35196b9d07c39755e2336e5ca94a3",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); aql's colocation page lists DC2 and DC3 at Salem Chapel, Leeds.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); aql's colocation page lists DC2 and DC3 at Salem Chapel, Leeds."
+  },
+  "website": {
+    "url": "https://aql.com/colocation/",
+    "label": "aql colocation",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://aql.com/colocation/",
+      "title": "aql — Colocation in Leeds",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/8825",
+      "title": "PeeringDB — aql DC3",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "aql's Salem Chapel site on Hunslet Road in Leeds South Bank houses two of its data centres: DC2, used mainly by carriers, and DC3, a carrier-neutral colocation hall. aql describes both as Tier 3+, owned and operated by aql, with free interconnects to IX Leeds, the not-for-profit exchange launched in 2010. Racks give access to aql's national network and points of presence in Leeds, Manchester, London and abroad.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "DC2: 130 m²; DC3: 230 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Tier 3+ (Tier 3, meeting many Tier 4 criteria; operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; customers can choose their own carrier",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Internet exchange",
+      "value": "Free interconnects to IX Leeds",
+      "items": [
+        "IX Leeds"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Shared, quarter, half and full racks and pods; real-time per-rack power data",
+      "items": [
+        "Shared racks",
+        "Quarter, half and full racks",
+        "Pods",
+        "Real-time power data"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 5 networks and 1 carrier at this facility (record \"aql DC3\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "aql",
+      "items": [
+        "aql"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

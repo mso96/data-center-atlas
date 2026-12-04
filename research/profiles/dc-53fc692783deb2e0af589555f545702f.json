@@ -1,0 +1,84 @@
+{
+  "facilityId": "dc-53fc692783deb2e0af589555f545702f",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the BBC report and Google's consultation site describe its North Weald data centre.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the BBC report and Google's consultation site describe its North Weald data centre."
+  },
+  "website": {
+    "url": "https://northwealddatacentre.co.uk/",
+    "label": "North Weald Data Centre (Google)",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "bbc",
+      "url": "https://www.bbc.co.uk/news/articles/cx2552z9p1lo",
+      "title": "BBC News — Google data centre at airfield gets go-ahead (14 December 2025)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": "2025-12-14"
+    },
+    {
+      "id": "op",
+      "url": "https://northwealddatacentre.co.uk/",
+      "title": "North Weald Data Centre — Google consultation website",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Google's planned North Weald data centre sits on land at North Weald Airfield near Epping in Essex, a former RAF fighter base. Google paid Epping Forest District Council £88.2m for 52 acres, and the council granted outline planning permission in December 2025 for two data centre buildings with separate offices. The council's report said the project could support up to 780 local jobs, including up to 200 direct jobs.",
+      "sourceIds": [
+        "bbc",
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Planning",
+      "value": "Outline planning permission approved by Epping Forest District Council in December 2025",
+      "sourceIds": [
+        "bbc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Site",
+      "value": "Two data centre buildings on 52 acres (21 ha)",
+      "sourceIds": [
+        "bbc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Site",
+      "value": "Land bought from the council for £88.2m (sale agreed January 2024); allocated for employment uses in the Epping Forest Local Plan",
+      "sourceIds": [
+        "bbc",
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "facilityId": "dc-2091fe1dc7c3efe260e643a8d0fac659",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Yondr's press releases describe its London campus in Slough on a former paint factory site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Yondr's press releases describe its London campus in Slough on a former paint factory site."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.yondrgroup.com/newsroom/press-release/yondr-groups-second-data-center-at-100mw-london-campus-goes-live/",
+      "title": "Yondr Group — Second data center at 100MW London campus goes live (10 April 2025)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": "2025-04-10"
+    },
+    {
+      "id": "pr2",
+      "url": "https://www.yondrgroup.com/newsroom/press-release/yondr-group-secures-planning-approval-for-third-data-center-at-london-campus/",
+      "title": "Yondr Group — Planning approval for third data center at London campus (15 August 2024)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": "2024-08-15"
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Yondr's London campus in Slough is a 100 MW hyperscale development on the site of a former paint factory beside the canal. The first building entered service in summer 2024, the second went live in April 2025 with 10 MW of its 30 MW operational, and work began on a third 40 MW building in early 2025. The buildings are rated BREEAM Very Good, with rooftop solar and green walls, and the second has an annualised PUE of 1.21.",
+      "sourceIds": [
+        "op",
+        "pr2"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Campus capacity",
+      "value": "100 MW across three buildings; the second building is 30 MW and the third 40 MW",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Timeline",
+      "value": "Building 1 in service summer 2024; building 2 first 10 MW live April 2025; building 3 under construction from early 2025",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "First building in service",
+      "value": "Summer 2024",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Efficiency",
+      "value": "Annualised PUE of 1.21 (second building)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Sustainability",
+      "value": "BREEAM Very Good; rooftop solar PV; green walls; remediated former paint factory site; net zero target for scope 1 and 2 by 2030",
+      "sourceIds": [
+        "op",
+        "pr2"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Hyperscale data centre capacity",
+      "items": [
+        "Hyperscale"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}
