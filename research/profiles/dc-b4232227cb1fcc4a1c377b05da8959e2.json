@@ -1,0 +1,137 @@
+{
+  "facilityId": "dc-b4232227cb1fcc4a1c377b05da8959e2",
+  "status": "reviewed",
+  "reviewNote": "Netwise's London East page gives Unit 6, Datapoint, London, E16 4TL, and publishes technical space, grid supply, cooling and on-site carriers for a facility it describes as in use (a measured annual PUE at partial capacity).",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Netwise's London East page gives Unit 6, Datapoint, London, E16 4TL, and publishes technical space, grid supply, cooling and on-site carriers for a facility it describes as in use (a measured annual PUE at partial capacity)."
+  },
+  "website": {
+    "url": "https://www.netwise.co.uk/data-centres/london-east/",
+    "label": "Netwise London East",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [
+    "NLE"
+  ],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.netwise.co.uk/data-centres/london-east/",
+      "title": "Netwise — London East data centre",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Netwise London East is a colocation facility at Unit 6, Datapoint, in Canning Town. Netwise describes 18,000 square feet of white technical space in a 26,000 square foot building, laid out as six data halls and 392 racks, with a dual 3.0 MVA grid supply designed to scale to 6.0 MVA. Cooling is refrigerant-free, and Netwise publishes a design PUE of 1.10 and a measured annual average of 1.14 at partial capacity. Customers can reach LINX, LONAP and Equinix internet exchanges, with Cogent and Zayo named on site.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Technical space",
+      "value": "18,000 ft² of white technical space in a 26,000 ft² facility (392 racks, six data halls)",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Grid supply",
+      "value": "Dual diverse 3.0 MVA grid supplies, designed to scale to 6.0 MVA",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS and generators",
+      "value": "N+N and N+1 UPS options with at least 10 minutes of autonomy; N+1 diesel generators with 8-hour day tanks and 48 hours of on-site fuel",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 refrigerant-free EcoCooling, with a supplementary N+1 CRAC system and enclosed cold aisles. Design PUE 1.10; Netwise reports a real-world annual average PUE of 1.14 at partial capacity",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Internet exchanges",
+      "value": "Access to LINX, LONAP and Equinix internet exchanges, plus cloud connections to AWS, Azure and Google Cloud",
+      "items": [
+        "LINX",
+        "LONAP",
+        "Equinix IX",
+        "AWS",
+        "Microsoft Azure",
+        "Google Cloud"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "On-site carriers",
+      "value": "Cogent and Zayo are named on site, with a meet-me room that also offers services from BT and Virgin Media",
+      "items": [
+        "Cogent",
+        "Zayo",
+        "BT",
+        "Virgin Media"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 9001 and ISO 27001 (BM TRADA). PCI DSS is listed as pending",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

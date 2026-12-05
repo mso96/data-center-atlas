@@ -1,0 +1,99 @@
+{
+  "facilityId": "dc-1e6e9f0e46831ddf54526825d0348df9",
+  "status": "reviewed",
+  "reviewNote": "Natural Resources Wales documents name MSFT MCIO Limited's Newport Campus as two data centre buildings, CWL01 and CWL02, on the former Quinn Radiator site at Imperial Park, Celtic Way, Duffryn, Newport, NP10 8BE. The site-condition report gives the site centre. A construction-stage surface water plan was filed in February 2025. The decision document still treats the environmental permit as not yet issued.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Natural Resources Wales documents name MSFT MCIO Limited's Newport Campus as two data centre buildings, CWL01 and CWL02, on the former Quinn Radiator site at Imperial Park, Celtic Way, Duffryn, Newport, NP10 8BE. The site-condition report gives the site centre. A construction-stage surface water plan was filed in February 2025. The decision document still treats the environmental permit as not yet issued."
+  },
+  "website": null,
+  "aliases": [
+    "CWL01",
+    "CWL02",
+    "Microsoft Newport Campus"
+  ],
+  "sources": [
+    {
+      "id": "nrw-app",
+      "url": "https://publicregister.naturalresources.wales/Search/Download?RecordId=178424",
+      "title": "Natural Resources Wales — MSFT MCIO permit application supporting document (CWL01 and CWL02)",
+      "accessedAt": "2026-12-05",
+      "publishedAt": "2024-07-17"
+    },
+    {
+      "id": "nrw-h5",
+      "url": "https://publicregister.naturalresources.wales/Search/Download?RecordId=178403",
+      "title": "Natural Resources Wales — H5 site condition report, Microsoft Newport Campus",
+      "accessedAt": "2026-12-05",
+      "publishedAt": "2024-04-24"
+    },
+    {
+      "id": "nrw-cswmp",
+      "url": "https://publicregister.naturalresources.wales/Search/Download?RecordId=181730",
+      "title": "Natural Resources Wales — construction-stage surface water management plan (Microsoft, Celtic Way)",
+      "accessedAt": "2026-12-05",
+      "publishedAt": "2025-02-20"
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Microsoft Newport is a campus of two data centre buildings, CWL01 and CWL02, on the former Quinn Radiators factory at Imperial Park, Celtic Way, Duffryn. The permit application, made by MSFT MCIO Limited, places the buildings about 200 metres south of the Vantage data centre on the same park. The application describes standby diesel generators for the data halls. Natural Resources Wales has a construction-stage surface water plan for the site, dated February 2025, and the published decision document still treats the environmental permit as not yet issued.",
+      "sourceIds": [
+        "nrw-app",
+        "nrw-cswmp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Stage",
+      "value": "Under construction. A construction-stage surface water management plan for the Microsoft site on Celtic Way was filed with Natural Resources Wales in February 2025. The environmental permit decision document still leaves the permit number unassigned",
+      "sourceIds": [
+        "nrw-cswmp",
+        "nrw-app"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit application",
+      "value": "Application PAN-026552 by MSFT MCIO Limited for a bespoke permit at the Newport Campus, former Quinn Radiator site, Imperial Park, Celtic Way, Duffryn, Newport, NP10 8BE. The published decision document discusses conditions for a permit that is not yet given a number",
+      "sourceIds": [
+        "nrw-app"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Backup generation in the application",
+      "value": "The application describes 20 standby generators at CWL01 and 8 at CWL02 for the data halls, plus one generator for each administration building and one for the water treatment plant. These figures are the proposed installation, not a measured IT load",
+      "sourceIds": [
+        "nrw-app"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "location",
+      "category": "Location",
+      "label": "Site centre",
+      "value": "The site-condition report gives the centre of the former Quinn Radiator site as National Grid reference 327895, 183968 (51.551208, -3.041407) and the nearest postcode as NP10 8BE",
+      "sourceIds": [
+        "nrw-h5"
+      ],
+      "status": "verified"
+    }
+  ]
+}
