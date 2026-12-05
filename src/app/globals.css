@@ -275,3 +275,22 @@ input:disabled, select:disabled { cursor: not-allowed; opacity: .5; }
 .about-contacts { display:flex; gap:20px; flex-wrap:wrap; }
 .about-cta { display:inline-flex; margin-top:40px; }
 @media (max-width:767px) { .about-stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .about-lead { font-size:15px; } }
+/* Researched Overview: grouped fact rows, tag lists, key facts in At a glance, sources first. */
+.profile-summary + .profile-summary { margin-top:14px; }
+.profile-content .profile-block h2 svg { color:var(--accent); }
+.profile-facts>div { display:grid; grid-template-columns:minmax(120px,200px) minmax(0,1fr); gap:20px; padding:14px 0; border-bottom:1px solid var(--border); font-size:13px; line-height:1.65; }
+.profile-facts>div:first-child { border-top:1px solid var(--border); }
+.profile-facts dt { color:var(--secondary-text); }
+.profile-facts>div.profile-fact-wide { grid-template-columns:1fr; }
+.profile-facts dd { overflow-wrap:anywhere; }
+.profile-tags { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+.profile-tags>li { padding:4px 9px; border:1px solid var(--border); border-radius:4px; font-size:12px; line-height:1.5; background:var(--sidebar); }
+.profile-tags>li.profile-tags-source { padding:0; border:0; background:none; }
+.profile-tags .fact-citations { margin-left:0; }
+.profile-glance-fact dt { display:flex; align-items:center; gap:6px; }
+.profile-glance-fact dt svg { color:var(--accent); }
+.profile-glance-fact dd { font-size:13px; }
+.profile-source-list { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); column-gap:24px; }
+.profile-source-list a { overflow-wrap:anywhere; }
+.profile-attribution { margin-top:6px; opacity:.85; }
+@media(max-width:767px) { .profile-facts>div { grid-template-columns:1fr; gap:6px; } .profile-source-list { grid-template-columns:1fr; } }

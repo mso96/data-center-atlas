@@ -1,0 +1,101 @@
+{
+  "facilityId": "dc-bac91c7d9da4a007f54aaf73294809cb",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Google's Waltham Cross location page describes this data centre.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Google's Waltham Cross location page describes this data centre."
+  },
+  "website": {
+    "url": "https://datacenters.google/locations/waltham-cross/",
+    "label": "Google Waltham Cross data centre",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://datacenters.google/locations/waltham-cross/",
+      "title": "Google data centres — Waltham Cross, United Kingdom",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Google's Waltham Cross data centre in Hertfordshire, north of London, opened in 2025 as part of a two-year £5 billion UK investment. It uses advanced air cooling so that water use is limited to domestic needs, and it is equipped to export heat for local homes, schools or businesses. Google says more than 250 companies, mostly local, worked on the build.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "2025, following a $1 billion investment announced in 2024",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Advanced air cooling; water use limited to domestic use",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Heat reuse",
+      "value": "Equipped for off-site heat recovery to local homes, schools or businesses",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Carbon-free energy",
+      "value": "Google projects its UK operations to run at or near 95% carbon-free energy in 2026",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Services",
+      "label": "Use",
+      "value": "Google's own cloud and services infrastructure (hyperscale, not colocation)",
+      "items": [
+        "Hyperscale (own use)"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

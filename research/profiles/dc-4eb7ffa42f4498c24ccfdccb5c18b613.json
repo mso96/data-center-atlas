@@ -1,0 +1,152 @@
+{
+  "facilityId": "dc-4eb7ffa42f4498c24ccfdccb5c18b613",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); iomart's Leicester page gives this Berkley Street site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); iomart's Leicester page gives this Berkley Street site."
+  },
+  "website": {
+    "url": "https://www.iomart.com/our-data-centres/leicester-data-centre",
+    "label": "iomart Leicester DC4",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.iomart.com/our-data-centres/leicester-data-centre",
+      "title": "iomart — Leicester Data Centre (DC4)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/677",
+      "title": "PeeringDB — iomart DC4 Leicester",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "iomart's Leicester Data Centre (DC4) is a 620 m² purpose-built Tier 2 facility less than two miles from Leicester city centre. It has a 1 MVA 11 kV supply, two 500 kVA UPS systems and a 1 MVA generator with 24 hours of fuel, and N+1 CRAC cooling. Staff are on site in business hours, with out-of-hours support from iomart's Nottingham data centre and its Glasgow NOC.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Size",
+      "value": "620 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Tier",
+      "value": "Tier 2 (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "1 MVA 11 kV supply; 2 × 500 kVA UPS; 1 MVA generator with 24 hours of fuel at full occupancy; PUE 1.8",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 CRAC; 1.5 kW/m² cooling density",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "Two diverse fibre entries; carriers BT, CenturyLink, Virgin Media, Vodafone and Zayo; peering into LINX, Telehouse and Equinix",
+      "items": [
+        "BT",
+        "CenturyLink",
+        "Virgin Media",
+        "Vodafone",
+        "Zayo",
+        "LINX"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "PCI DSS Level 1; Cyber Essentials Plus",
+      "items": [
+        "PCI DSS Level 1",
+        "Cyber Essentials Plus"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire protection",
+      "value": "Dual-zone detection with FM200 gas suppression (double knock); under-floor leak detection",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 3 networks at this facility (record \"iomart DC4 Leicester\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

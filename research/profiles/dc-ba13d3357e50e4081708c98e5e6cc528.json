@@ -1,0 +1,141 @@
+{
+  "facilityId": "dc-ba13d3357e50e4081708c98e5e6cc528",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); iomart's Glasgow page describes DC1 just south of the city centre.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); iomart's Glasgow page describes DC1 just south of the city centre."
+  },
+  "website": {
+    "url": "https://www.iomart.com/our-data-centres/glasgow-data-centre",
+    "label": "iomart Glasgow DC1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.iomart.com/our-data-centres/glasgow-data-centre",
+      "title": "iomart — Glasgow Data Centre (DC1)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/305",
+      "title": "PeeringDB — iomart DC1 Glasgow",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "iomart's Glasgow Data Centre (DC1) on Middlesex Street, just south of Glasgow city centre, is a 768 m² Tier 2 facility built for large-scale server hosting and colocation. It is staffed around the clock and houses iomart's 24-hour network operations centre, with an 11 kV supply, two 500 kVA UPS systems and four 1 MVA N+1 generators with 36 hours of fuel. Carriers include BT, CityFibre, Cogent, Level 3, Virgin Media and Zayo.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Size",
+      "value": "768 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Tier",
+      "value": "Tier 2 (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "1 MVA 11 kV supply from a resilient ring main; 2 × 500 kVA UPS; 4 × 1 MVA generators (N+1) with 36 hours at full occupancy; PUE 1.9",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 CRAC; 0.75 kW/m² cooling density",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "Two diverse fibre entries; carriers BT, CityFibre, Cogent, Level 3, Virgin Media and Zayo; peering into LINX, Telehouse and Equinix",
+      "items": [
+        "BT",
+        "CityFibre",
+        "Cogent",
+        "Level 3",
+        "Virgin Media",
+        "Zayo",
+        "LINX"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "PCI DSS Level 1; Cyber Essentials Plus",
+      "items": [
+        "PCI DSS Level 1",
+        "Cyber Essentials Plus"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 8 networks at this facility (record \"iomart DC1 Glasgow\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -26,15 +26,22 @@
       "title": "Equinix MA4 — official facility specifications",
       "accessedAt": "2026-11-30",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/2907",
+      "title": "PeeringDB — Equinix MA4 - Manchester, Synergy House",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
     }
   ],
   "facts": [
     {
-      "id": "fact-1",
+      "id": "summary",
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "Equinix MA4 is a colocation and interconnection facility in Manchester. The operator page lists 1,203 m² (12,949 ft²) of colocation space, which is not the total building area.",
+      "value": "Equinix MA4 at Synergy House on Manchester Science Park is a three-storey data centre with 1,203 m² (12,949 sq ft) of colocation space. It has N+1 UPS and cooling, at least 30 hours of generator autonomy, FM200 suppression and aspirated smoke detection. Customers can interconnect through the Equinix Internet Exchange, Metro Connect, cross connects and Fiber Connect.",
       "sourceIds": [
         "operator"
       ],
@@ -57,6 +64,7 @@
       "category": "Capacity",
       "label": "Colocation space",
       "value": "1,203 m² (12,949 ft²)",
+      "glance": "space",
       "sourceIds": [
         "operator"
       ],
@@ -202,6 +210,38 @@
       "value": "Equinix Internet Exchange, Equinix Internet Access, Metro Connect, Cross Connects, Fiber Connect",
       "sourceIds": [
         "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 33 networks, 5 carriers and 1 internet exchange at this facility (record \"Equinix MA4 - Manchester, Synergy House\")",
+      "items": [
+        "Equinix Manchester"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "EDGOO NETWORKS, EXA Infrastructure, RETN, Rocket Fibre, euNetworks",
+      "items": [
+        "EDGOO NETWORKS",
+        "EXA Infrastructure",
+        "RETN",
+        "Rocket Fibre",
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

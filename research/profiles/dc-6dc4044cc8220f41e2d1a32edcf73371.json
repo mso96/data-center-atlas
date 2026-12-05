@@ -1,0 +1,178 @@
+{
+  "facilityId": "dc-6dc4044cc8220f41e2d1a32edcf73371",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Telehouse's Telehouse North page describes this building on its Docklands campus.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Telehouse's Telehouse North page describes this building on its Docklands campus."
+  },
+  "website": {
+    "url": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-north/",
+    "label": "Telehouse North",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-north/",
+      "title": "Telehouse — Telehouse North data centre, London",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/34",
+      "title": "PeeringDB — Telehouse - London (Docklands North)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Telehouse North in London's Docklands opened in 1990 as the first purpose-built colocation data centre in Europe. It has been the primary home of the London Internet Exchange (LINX) since 1994 and remains one of the most heavily connected buildings in the world, with direct access to over 100 carriers. Power comes over three diverse incoming routes, backed by four N+1 generators and N+1 or N+N UPS.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "1990; primary home of LINX since 1994",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "Three diverse incoming power routes; 4 generators (N+1); 15 minutes of UPS autonomy at N+1 or N+N; 1–3 kW average per rack",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 closed-control air conditioning; glycol and condensed-water heat rejection via rooftop dry condensers",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; direct access to over 100 carriers, and the Interlink service connects to any carrier in any Telehouse data centre",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Internet exchange",
+      "value": "Hosts the London Internet Exchange (LINX)",
+      "items": [
+        "LINX"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire protection",
+      "value": "VESDA throughout; two-stage addressable detection; dry sprinklers; 90-minute fire-rated data halls",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 494 networks, 19 carriers and 13 internet exchanges at this facility (record \"Telehouse - London (Docklands North)\")",
+      "items": [
+        "Balcan-IX",
+        "EURASIA-IX.NET",
+        "European Edge IX",
+        "GNM-IX",
+        "Global Peer Exchange",
+        "Kent Internet Exchange Point",
+        "LINX LON1",
+        "LINX LON2",
+        "LONAP",
+        "LONIX UK",
+        "NL-ix",
+        "NetIX",
+        "nine"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "Arelion, Clouvider, Colt Technology Services, Core-Backbone, Exascale, Free Pro, Global Secure Layer, Inter.link, NL-ix, NetIX, Orange Wholesale International - EVPL, RETN, Rocket Fibre, SG.GS, VDX Networks, ZET.NET Backbone, euNetworks, i3D.net, nine",
+      "items": [
+        "Arelion",
+        "Clouvider",
+        "Colt Technology Services",
+        "Core-Backbone",
+        "Exascale",
+        "Free Pro",
+        "Global Secure Layer",
+        "Inter.link",
+        "NL-ix",
+        "NetIX",
+        "Orange Wholesale International - EVPL",
+        "RETN",
+        "Rocket Fibre",
+        "SG.GS",
+        "VDX Networks",
+        "ZET.NET Backbone",
+        "euNetworks",
+        "i3D.net",
+        "nine"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

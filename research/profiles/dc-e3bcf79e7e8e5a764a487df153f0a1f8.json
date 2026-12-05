@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-e3bcf79e7e8e5a764a487df153f0a1f8",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-VB3295YY",
+      "title": "Environment Agency public register — permit EPR/VB3295YY (Colt Technology Services)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Colt Williamsburg Plaza is a Colt data centre at Poplar Business Park in London's Docklands. The Environment Agency register lists the Colt Data Centre site under a permit held by Colt Technology Services, issued in October 2022.",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/VB3295YY, held by Colt Technology Services; issued 6 October 2022",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

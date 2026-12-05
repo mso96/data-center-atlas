@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-b611e7687e1387f0d571702484a5b0ce",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-UP3229LC",
+      "title": "Environment Agency public register — permit EPR/UP3229LC (Lloyds Banking Group plc)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Lloyds Banking Group's Peterborough Computer Centre (P4) on Stirling Way is one of the group's own data centres. It is regulated by the Environment Agency under a permit held by Lloyds Banking Group plc, issued in February 2025.",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/UP3229LC, held by Lloyds Banking Group plc; issued 11 February 2025",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

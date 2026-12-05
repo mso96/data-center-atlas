@@ -1,0 +1,139 @@
+{
+  "facilityId": "dc-f6cc73112ccbcecddc3c2575e523b03a",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Equinix's MA5 page describes this Agecroft site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Equinix's MA5 page describes this Agecroft site."
+  },
+  "website": {
+    "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma5",
+    "label": "Equinix MA5",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/manchester-data-centers/ma5",
+      "title": "Equinix — Manchester MA5",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/12309",
+      "title": "PeeringDB — Equinix MA5 - Manchester",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Equinix MA5 at Agecroft Commerce Park in Swinton is Equinix's flagship Manchester data centre, offering premium colocation and long-term capacity. It has direct connectivity to Equinix's London campuses for added resilience, N+1 UPS and cooling, and UK wind and solar REGO-backed electricity.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "N+1 UPS and cooling; minimum 5 kVA per cabinet",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Interconnection",
+      "value": "Direct connectivity to Equinix's London campuses; Equinix Internet Exchange, Fabric, Metro Connect and cross connects",
+      "items": [
+        "Equinix Internet Exchange",
+        "Equinix Fabric",
+        "Metro Connect"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 9001, 14001, 22301, 27001, 45001, 50001; PCI DSS; SOC 1 and SOC 2 Type II; Cyber Essentials",
+      "items": [
+        "ISO 9001",
+        "ISO 14001",
+        "ISO 22301",
+        "ISO 27001",
+        "ISO 45001",
+        "ISO 50001",
+        "PCI DSS",
+        "SOC 1 Type II",
+        "SOC 2 Type II",
+        "Cyber Essentials"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "2025: supplier-bundled UK wind and solar REGOs; free cooling; LED lighting; pollinator monitor; Climate Neutral Data Centre Pact",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 18 networks, 1 carrier and 2 internet exchanges at this facility (record \"Equinix MA5 - Manchester\")",
+      "items": [
+        "Equinix Manchester",
+        "LINX Manchester"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "euNetworks",
+      "items": [
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

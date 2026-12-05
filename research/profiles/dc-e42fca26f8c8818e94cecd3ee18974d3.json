@@ -1,0 +1,85 @@
+{
+  "facilityId": "dc-e42fca26f8c8818e94cecd3ee18974d3",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Digital Realty's LHR27 page gives this 631 Ajax Avenue address.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Digital Realty's LHR27 page gives this 631 Ajax Avenue address."
+  },
+  "website": {
+    "url": "https://www.digitalrealty.com/data-centers/emea/london/lhr27",
+    "label": "Digital Realty LHR27",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.digitalrealty.com/data-centers/emea/london/lhr27",
+      "title": "Digital Realty — London LHR27 (Slough)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Digital Realty LHR27 at 631 Ajax Avenue on the Slough Trading Estate is about 15 minutes from Heathrow. The 85,000 sq ft building has N+1 power and cooling and holds SOC 2 and ISO 27001 among its certifications.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building",
+      "value": "85,000 sq ft (7,900 m²)",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "N+1 UPS; N+1 cooling",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "PCI DSS, SOC 2, SOC 3, ISO 9001, ISO 14001, ISO 27001, ISO 50001",
+      "items": [
+        "PCI DSS",
+        "SOC 2",
+        "SOC 3",
+        "ISO 9001",
+        "ISO 14001",
+        "ISO 27001",
+        "ISO 50001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

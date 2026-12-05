@@ -1,0 +1,144 @@
+{
+  "facilityId": "dc-be15603b0aec64bf3edbcf4033ab8d53",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Wildcard's colocation page describes Reliance House, Skinnerburn Road.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Wildcard's colocation page describes Reliance House, Skinnerburn Road."
+  },
+  "website": {
+    "url": "https://www.wildcard.net.uk/colocation-newcastle/",
+    "label": "Wildcard Reliance House",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.wildcard.net.uk/colocation-newcastle/",
+      "title": "Wildcard Networks — Colocation in Newcastle (Reliance House)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/1702",
+      "title": "PeeringDB — Reliance House",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Reliance House on Skinnerburn Road is Wildcard Networks' own data centre, a short walk from Newcastle Central Station. It has a dedicated supply from the Northern Powergrid substation next door, N+1 UPS, generator and precision cooling, and IG-541 inert-gas fire suppression. The site is carrier-neutral, sits on Wildcard's 100 Gb core to Manchester and London, and serves around 400 customers.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "Dedicated supply from the adjacent substation; N+1 modular UPS; automatic standby diesel generator; A+B feeds up to 32 A",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 precision cooling with contained cold aisles",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire suppression",
+      "value": "IG-541 inert gas with double-knock detection",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; Openreach, Virgin Media, Zayo, Colt/Lumen and Vodafone on site",
+      "items": [
+        "Openreach",
+        "Virgin Media",
+        "Zayo",
+        "Colt/Lumen",
+        "Vodafone"
+      ],
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Network",
+      "value": "Wildcard 100 Gb core (AS34119); peering at LINX and IX Manchester; transit from NTT, Lumen and GTT",
+      "items": [
+        "LINX",
+        "IX Manchester"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "From 1U to multiple racks; remote hands; 24/7 access",
+      "items": [
+        "1U to multiple racks",
+        "Remote hands",
+        "24/7 access",
+        "Internet transit"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 10 networks at this facility (record \"Reliance House\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "facilityId": "dc-77fd75042a8e2f10c4e04d795c409475",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-UP3526LC",
+      "title": "Environment Agency public register — permit EPR/UP3526LC (Amazon Data Services UK Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "dcd",
+      "url": "https://www.datacenterdynamics.com/en/news/new-data-center-in-hayes-uk-to-host-aws-tape-storage/",
+      "title": "DCD — New data center in Hayes, UK, to host AWS tape storage? (14 March 2025)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": "2025-03-14"
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "AWS Hayes (Silverdale Road) is a two-storey data centre on the Silverdale Industrial Estate in Hayes, approved by Hillingdon Council in 2025. Planning documents link it to the AWS data centre supply chain and describe it as tape storage, with about 1,914 m² of floor space, a single 1.08 MW backup generator and negligible cooling water demand. The Environment Agency issued a medium combustion plant permit to Amazon Data Services UK Limited in October 2025.",
+      "sourceIds": [
+        "dcd",
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Floor area",
+      "value": "About 1,914 m² (20,602 sq ft) over two storeys",
+      "glance": "space",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Backup power",
+      "value": "One emergency generator of 1.08 MW",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Planning",
+      "value": "Approved by Hillingdon Council in March 2025; applicant Marvell Developments LLC",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Services",
+      "label": "Use",
+      "value": "Tape storage infrastructure",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/UP3526LC, held by Amazon Data Services UK Limited; issued 15 October 2025 for medium combustion plant (standby generation)",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

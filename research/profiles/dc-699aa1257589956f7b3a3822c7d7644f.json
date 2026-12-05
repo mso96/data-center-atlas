@@ -1,0 +1,158 @@
+{
+  "facilityId": "dc-699aa1257589956f7b3a3822c7d7644f",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Telehouse's Telehouse North Two page describes this building on its Docklands campus.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Telehouse's Telehouse North Two page describes this building on its Docklands campus."
+  },
+  "website": {
+    "url": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-north-two/",
+    "label": "Telehouse North Two",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-north-two/",
+      "title": "Telehouse — Telehouse North Two data centre, London",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/4360",
+      "title": "PeeringDB — Telehouse - London (Docklands North Two)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Telehouse North Two opened in summer 2016 on the London Docklands campus, the primary home of LINX with around 900 peering ports and more than 530 carriers and partners. It uses the world's first multi-storey indirect adiabatic cooling system, delivering a PUE of 1.16, and is rated BREEAM Excellent. The campus is the only one in the UK with its own 132 kV grid substation.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "Summer 2016",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "Campus-owned 132 kV substation; 8 generators (N+1) totalling 18.5 MW; 2(N+1) UPS with A+B feeds; 4.5 kW average per rack",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Multi-storey indirect adiabatic cooling, N+2, into hot-aisle containment; PUE 1.16",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; 530+ carriers and partners on campus; around 900 LINX peering ports",
+      "items": [
+        "LINX"
+      ],
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 9001, ISO 14001, ISO 50001, OHSAS 18001; BREEAM Excellent",
+      "items": [
+        "ISO 9001",
+        "ISO 14001",
+        "ISO 50001",
+        "OHSAS 18001",
+        "BREEAM Excellent"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 112 networks, 8 carriers and 8 internet exchanges at this facility (record \"Telehouse - London (Docklands North Two)\")",
+      "items": [
+        "BBIX London",
+        "European Edge IX",
+        "LINX LON1",
+        "LINX LON2",
+        "LONAP",
+        "LONIX UK",
+        "NL-ix",
+        "nine"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "Clouvider, Colt Technology Services, EXA Infrastructure, Macarne, NL-ix, RETN, ZET.NET Backbone, euNetworks",
+      "items": [
+        "Clouvider",
+        "Colt Technology Services",
+        "EXA Infrastructure",
+        "Macarne",
+        "NL-ix",
+        "RETN",
+        "ZET.NET Backbone",
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

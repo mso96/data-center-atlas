@@ -1,0 +1,115 @@
+{
+  "facilityId": "dc-a4d0182bb8c5f90bb92d46c837340a3d",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the CCS Leeds data centre pages describe its Leeds 14 data centre.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the CCS Leeds data centre pages describe its Leeds 14 data centre."
+  },
+  "website": {
+    "url": "https://www.ccsleeds.co.uk/hosting/data-hosting/uk-data-centres",
+    "label": "CCS Leeds data centres",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.ccsleeds.co.uk/hosting/data-hosting/uk-data-centres",
+      "title": "CCS Leeds — UK data centres",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "CCS Leeds runs its own data centre and network operations centre at Seacroft Trade Park in Leeds 14, offering colocation and dedicated server hosting. The site has a dedicated 0.5 MW allocation on the local 11 kV ring, N+1 Riello UPS and two 400 kVA generators with 48 hours of fuel. Cooling is N+1 roof-mounted evaporative units feeding hot-aisle contained bays, with waste heat reused to warm the offices.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Utility supply",
+      "value": "Dedicated 0.5 MW allocation on Northern Powergrid's 11 kV ring main",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Backup power",
+      "value": "Riello Multi Plus N+1 UPS; two 400 kVA FG Wilson generators, each able to carry the full load; 48 hours of fuel",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 roof-mounted evaporative cooling with hot-aisle containment; exhaust heat reused for the offices",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security",
+      "value": "Guardwire impact detection, crash barrier, dual-factor access control and CCTV; Chubb-monitored fire and intruder alarms",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Network",
+      "value": "Multiple ISP connections with a 99.995% network connectivity guarantee",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation, dedicated servers, web hosting, backup and disaster recovery",
+      "items": [
+        "Colocation",
+        "Dedicated servers",
+        "Web hosting",
+        "Backup and disaster recovery"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

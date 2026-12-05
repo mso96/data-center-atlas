@@ -1,0 +1,91 @@
+{
+  "facilityId": "dc-2bcc47c653da22ad009a2eac4c0be64b",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); AtlasEdge's press release announces its acquisition of Cornelius House, Leeds.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); AtlasEdge's press release announces its acquisition of Cornelius House, Leeds."
+  },
+  "website": {
+    "url": "https://atlasedge.com/atlasedge-expands-uk-coverage-with-acquisition-of-cornelius-house-leeds/",
+    "label": "AtlasEdge Leeds",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://atlasedge.com/atlasedge-expands-uk-coverage-with-acquisition-of-cornelius-house-leeds/",
+      "title": "AtlasEdge — Acquisition of Cornelius House, Leeds",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "AtlasEdge Leeds is Cornelius House on Gelderd Close, which AtlasEdge describes as the largest purpose-built data centre in Leeds. AtlasEdge bought it from Leeds Data Centre LLP and plans to develop it into a regional aggregation hub close to Virgin Media O2's backbone. The building was connected to seven networks at acquisition, with room to expand.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Ownership",
+      "value": "Acquired by AtlasEdge from Leeds Data Centre LLP",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks",
+      "value": "Connected to seven networks at acquisition; close to VMO2's backbone location",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; AtlasEdge provides carrier-neutral colocation",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Carrier-neutral colocation and regional aggregation",
+      "items": [
+        "Colocation",
+        "Regional aggregation hub"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

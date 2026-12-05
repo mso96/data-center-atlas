@@ -1,0 +1,74 @@
+{
+  "facilityId": "dc-a0e53ae2d2a59b59a7632067b3cb275e",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (hahosting.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (hahosting.com) describes this site."
+  },
+  "website": {
+    "url": "https://hahosting.com/",
+    "label": "HA Hosting",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://hahosting.com/",
+      "title": "HA Hosting — UK colocation, virtual servers and backup",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "High Availability Hosting runs its own ISO 27001-certified data centre at Holbrook in Sheffield. It sells colocation from single servers and Mac minis up to quarter and full racks, alongside virtual servers and backup. Customers include businesses and IT service providers, with engineers answering support calls during office hours.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Server, Mac mini and rack colocation; virtual servers; backup",
+      "items": [
+        "Server colocation",
+        "Rack colocation",
+        "Mac mini colocation",
+        "Virtual servers",
+        "Backup"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 27001",
+      "items": [
+        "ISO 27001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

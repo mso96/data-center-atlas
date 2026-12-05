@@ -1,0 +1,126 @@
+{
+  "facilityId": "dc-dad27b83ea15239caaf98bde621ef336",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (iracknet.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (iracknet.com) describes this site."
+  },
+  "website": {
+    "url": "https://iracknet.com/iRack_Belle_Vue_Manchester_Brochure.pdf",
+    "label": "iRack Belle Vue brochure",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://iracknet.com/iRack_Belle_Vue_Manchester_Brochure.pdf",
+      "title": "iRack Networks — Belle Vue Manchester brochure",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "iRack Networks' Belle Vue data centre on Hyde Road is about 2 miles from Manchester city centre. The 8,900 sq ft building has 5,340 sq ft of rack space and its own on-site substation delivering 2 MW, with up to 10 kW per rack. Power is backed by N+1 Riello UPS and two 660 kVA standby generators, with containment pods throughout.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "8,900 sq ft building; 5,340 sq ft rack space",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Utility supply",
+      "value": "2 MW from a dedicated on-site substation",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Backup power",
+      "value": "N+1 Riello UPS (2 × 600 kVA in parallel); 2 × 660 kVA SDMO generators; 48 hours' standby fuel",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Rack density",
+      "value": "Up to 10 kW per rack; dual A+B 32 A feeds",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Emerson pod-mounted N+1 units; Knurr Smart Aisle containment",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire suppression",
+      "value": "FM200 gas in all data suites; monitored 24/7 from the NOC",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Rack colocation with bespoke power pricing and on-site support",
+      "items": [
+        "Rack colocation",
+        "Containment pods",
+        "24/7 NOC"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

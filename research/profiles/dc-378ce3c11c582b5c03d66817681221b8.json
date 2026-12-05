@@ -1,0 +1,170 @@
+{
+  "facilityId": "dc-378ce3c11c582b5c03d66817681221b8",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); DataVita's DV1 page describes this Chapelhall, Lanarkshire site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); DataVita's DV1 page describes this Chapelhall, Lanarkshire site."
+  },
+  "website": {
+    "url": "https://www.datavita.co.uk/location/dv1-data-centre-lanarkshire",
+    "label": "DataVita DV1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.datavita.co.uk/location/dv1-data-centre-lanarkshire",
+      "title": "DataVita — DV1 data centre, Lanarkshire",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/2992",
+      "title": "PeeringDB — DataVita DV1 Lanarkshire",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "DataVita DV1 at Chapelhall near Airdrie in Lanarkshire opened in 2016 as a purpose-built colocation data centre in central Scotland. DataVita says it is Uptime Institute Tier III certified for both design and constructed facility, with 8,000 m² of space, 16 MW of power for up to 4,000 racks and a PUE from 1.15. It runs on 100% green power with N+N UPS and generators and indirect adiabatic cooling.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "2016",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power available",
+      "value": "16 MW",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "8,000 m²; up to 4,000 racks; private halls from 200 m² to 1,000 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Tier certification",
+      "value": "Uptime Institute Tier III certified (design and constructed facility, operator-reported)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "Dual feed from dedicated on-site substations; N+N UPS; N+N DCC-rated generators with 76 hours of fuel",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 indirect adiabatic evaporative cooling; PUE from 1.15; 2–30 kW per rack",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% green power",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 7 networks, 1 carrier and 1 internet exchange at this facility (record \"DataVita DV1 Lanarkshire\")",
+      "items": [
+        "LINX Scotland"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-10",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "EDGOO NETWORKS",
+      "items": [
+        "EDGOO NETWORKS"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

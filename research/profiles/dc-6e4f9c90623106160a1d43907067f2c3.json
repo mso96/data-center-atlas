@@ -1,0 +1,99 @@
+{
+  "facilityId": "dc-6e4f9c90623106160a1d43907067f2c3",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3625MJ",
+      "title": "Environment Agency public register — permit EPR/FP3625MJ (Amazon Data Services UK Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "dcd",
+      "url": "https://www.datacenterdynamics.com/en/news/amazon-files-to-develop-tape-library-data-center-outside-london-uk/",
+      "title": "DCD — Amazon files to develop tape library data center outside London, UK (16 February 2026)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": "2026-02-16"
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "AWS Hemel Hempstead (Maylands Avenue) is a planned two-storey data centre on Plot 3, Maylands Avenue, a former Post Office storage depot site. The application describes about 1,935 m² of space, chilled-water cooling with free cooling for most of the year, a small solar array and HVO-fuelled backup generators. The Environment Agency issued a medium combustion plant permit to Amazon Data Services UK Limited in March 2026.",
+      "sourceIds": [
+        "dcd",
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Floor area",
+      "value": "About 1,935 m² (20,840 sq ft) over two storeys",
+      "glance": "space",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Chilled water with free cooling for most of the year",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "HVO fuel for backup generators; 8.55 kW rooftop solar system",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "History",
+      "label": "Planning",
+      "value": "Application filed in February 2026 on a 0.6 ha former Post Office storage depot site",
+      "sourceIds": [
+        "dcd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/FP3625MJ, held by Amazon Data Services UK Limited; issued 3 March 2026 for medium combustion plant (standby generation)",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

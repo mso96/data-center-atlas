@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-12fe38530169ed61a64c7e848d0f180f",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency register names Vodafone Limited at its Gloucester data centre.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency register names Vodafone Limited at its Gloucester data centre."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-XP3624MN",
+      "title": "Environment Agency public register — permit EPR/XP3624MN (Vodafone Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Vodafone's Gloucester Data Centre is a Vodafone network facility on Falcon Close in Quedgeley, south of Gloucester. It is regulated by the Environment Agency under a permit held by Vodafone Limited, issued in May 2026.",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/XP3624MN, held by Vodafone Limited; issued 13 May 2026",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

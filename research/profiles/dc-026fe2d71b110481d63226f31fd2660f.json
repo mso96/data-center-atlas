@@ -1,0 +1,131 @@
+{
+  "facilityId": "dc-026fe2d71b110481d63226f31fd2660f",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Volta home page describes its London data centre.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Volta home page describes its London data centre."
+  },
+  "website": {
+    "url": "https://voltadatacentres.com/",
+    "label": "Volta Data Centres",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://voltadatacentres.com/",
+      "title": "Volta Data Centres — Colocation in London and Manchester",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/1547",
+      "title": "PeeringDB — Volta",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Volta Great Sutton Street is Volta Data Centres' carrier-neutral colocation and interconnection site in Clerkenwell, central London. Volta says it is built to Tier 3 standards and hosts a LINX point of presence. It offers colocation with responsive technical support, alongside Volta's Manchester sites.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Built to Tier 3 standards (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Internet exchange",
+      "value": "LINX point of presence",
+      "items": [
+        "LINX"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation, interconnection and technical support",
+      "items": [
+        "Colocation",
+        "Interconnection",
+        "Technical support"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 39 networks, 1 carrier and 1 internet exchange at this facility (record \"Volta\")",
+      "items": [
+        "Global Peer Exchange"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "euNetworks",
+      "items": [
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

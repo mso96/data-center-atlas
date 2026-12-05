@@ -1,0 +1,92 @@
+{
+  "facilityId": "dc-6fa3351b382371722ea1b5ad3a5b023e",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (greenscaledc.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (greenscaledc.com) describes this site."
+  },
+  "website": {
+    "url": "https://greenscaledc.com/data-centres/derry-campus/",
+    "label": "GreenScale Derry Campus",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://greenscaledc.com/data-centres/derry-campus/",
+      "title": "GreenScale — Derry Campus",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "GreenScale's Derry Campus is a planned carrier-neutral data centre campus at Maydown, Derry/Londonderry, on Northern Ireland's north-west coast near Foyle Port. GreenScale lists a 100 MW campus specification, with expansion to up to 300 MW feasible through an on-site energy hub and renewable sources. It markets dual UK and EU single-market access and a direct transatlantic link via EXA North.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Campus capacity",
+      "value": "100 MW listed; expansion to up to 300 MW feasible",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; access to global network operators including EXA North to North America",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "Renewable energy sources and flexible on-site generation planned; private-wire options to nearby renewable generation",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Scalable hyperscale and AI capacity",
+      "items": [
+        "Hyperscale",
+        "AI infrastructure"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

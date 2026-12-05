@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-eb2501ffcba67dac1c4d63d0abdf2adc",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-DP3442QV",
+      "title": "Environment Agency public register — permit EPR/DP3442QV (Amazon Data Services UK Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "AWS Hayes is an Amazon Web Services data centre on the Bulls Bridge Industrial Estate at North Hyde Gardens in Hayes, west London. The Environment Agency register lists the site as the Hayes Data Centre emergency back-up generation facility, permitted in October 2023 as a combustion installation of 50 MW thermal input or more.",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/DP3442QV, held by Amazon Data Services UK Limited; issued 2 October 2023 for a combustion installation of 50 MW thermal input or more",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

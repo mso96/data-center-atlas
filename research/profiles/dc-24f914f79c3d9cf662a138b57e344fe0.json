@@ -1,0 +1,130 @@
+{
+  "facilityId": "dc-24f914f79c3d9cf662a138b57e344fe0",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Stellanor's West Yorkshire page gives this address and specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Stellanor's West Yorkshire page gives this address and specification."
+  },
+  "website": {
+    "url": "https://www.stellanordatacenters.com/our-data-centers/west-yorkshire",
+    "label": "Stellanor West Yorkshire",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.stellanordatacenters.com/our-data-centers/west-yorkshire",
+      "title": "Stellanor — West Yorkshire data center",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Stellanor West Yorkshire at Lowfields Business Park in Elland sits between Leeds and Manchester and serves the north of England. It has 8,305 m² over two floors with 3,437 m² of fitted colocation space, a 9 MVA supply and two generators totalling 4 MVA. The site supports racks of up to 30 kW, private suites, data halls and on-site disaster-recovery offices.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "8,305 m² total; 3,437 m² fully fitted colocation",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Maximum site power",
+      "value": "9 MVA",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "Dual redundant 9 MVA supply; N+1 UPS (1,000 kW); 2 generators totalling 4 MVA with 72 hours of fuel; up to 30 kW per rack",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "DX cooling, 1.4 MW, N+1 with CCUs",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers",
+      "value": "BT, Vodafone, Virgin Media, Colt, aql, CityFibre",
+      "items": [
+        "BT",
+        "Vodafone",
+        "Virgin Media",
+        "Colt",
+        "aql",
+        "CityFibre"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy from solar, wind and hydro",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

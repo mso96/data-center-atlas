@@ -1,0 +1,128 @@
+{
+  "facilityId": "dc-1d70f62bea10c27231b16872ea7d5085",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the VIRTUS LONDON14 page describes this building.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the VIRTUS LONDON14 page describes this building."
+  },
+  "website": {
+    "url": "https://virtusdatacentres.com/locations/uk/london/stockley-park-london14",
+    "label": "VIRTUS LONDON14",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://virtusdatacentres.com/locations/uk/london/stockley-park-london14",
+      "title": "VIRTUS Data Centres — LONDON14 (Stockley Park campus)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "VIRTUS LONDON14 at Prologis Park Heathrow is part of VIRTUS's Stockley Park campus, with 8,400 m² of net technical space in a bespoke design. It is built for high-density computing with racks of up to 80 kW, using VIRTUS air cooling plus direct-to-chip, immersion or rear-door liquid cooling options.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Net technical space",
+      "value": "8,400 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Rack density",
+      "value": "Up to 80 kW per rack",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Air cooling; compatible with direct-to-chip, immersion and rear-door heat exchanger liquid cooling",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Designed and built to an Uptime Tier III standard (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; wide choice of Tier I and Tier II carriers and on-ramps to major cloud platforms",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "From single racks in shared colocation to private suites or whole data halls with dedicated power and cooling",
+      "items": [
+        "Rack colocation",
+        "Private suites",
+        "Dedicated data halls",
+        "Cloud on-ramps"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security",
+      "value": "Defence-in-depth approach with a dedicated 24/7 on-site security team",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

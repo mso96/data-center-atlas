@@ -1,0 +1,152 @@
+{
+  "facilityId": "dc-a46c896ad9ad7200d2ebc6e058b5f83b",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Echelon's LCY10 white paper places the facility at Greenwich View, Docklands.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Echelon's LCY10 white paper places the facility at Greenwich View, Docklands."
+  },
+  "website": {
+    "url": "https://echelon-dc.com/",
+    "label": "Echelon Data Centres",
+    "kind": "operator",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://echelon-dc.com/",
+      "title": "Echelon Data Centres — home page",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
+    },
+    {
+      "id": "wp",
+      "url": "https://img.datacenterfrontier.com/files/base/ebm/datacenterfrontier/document/2022/09/1663627662936-echelonwhitepaper01v1c.pdf?dl=1663627662936-echelonwhitepaper01v1c.pdf",
+      "title": "Echelon Data Centres — Bringing data centre capacity to a crowded European city (LCY10 white paper)",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
+    },
+    {
+      "id": "techerati",
+      "url": "https://www.techerati.com/news-hub/echelon-data-centres-london-docklands/",
+      "title": "Techerati — Echelon to squeeze 20MW facility into packed London Docklands",
+      "accessedAt": "2026-12-05",
+      "publishedAt": "2019-09-17"
+    },
+    {
+      "id": "pioneer",
+      "url": "https://pioneerpoint.com/pioneer-portfolio-company-echelon-data-centres-agrees-new-debt-deal-with-starwood-capital/",
+      "title": "Pioneer Point Partners — Echelon Data Centres agrees new debt deal with Starwood Capital",
+      "accessedAt": "2026-12-05",
+      "publishedAt": "2022-01-11"
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "LCY10 is Echelon Data Centres' 20 MW data centre at Greenwich View in London's Docklands, within sight of Canary Wharf and the City. Echelon announced a £150m investment in September 2019, describing it as the first new data centre in Docklands since the 1990s, and offers it as a 12,000 m² building that can be fitted out to tenant specification, with leases from 2 MW upwards. By January 2022 its investor reported the site ready for occupation.",
+      "sourceIds": [
+        "wp",
+        "techerati",
+        "pioneer"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Capacity for occupiers with large- and medium-scale, long-term requirements, from powered shell to full custom fit-out; leases from 2 MW",
+      "items": [
+        "Powered shell",
+        "Custom fit-out",
+        "Leases from 2 MW"
+      ],
+      "sourceIds": [
+        "wp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Announced",
+      "value": "September 2019, a £150m investment and Echelon's first site outside Ireland; ready for occupation by January 2022",
+      "sourceIds": [
+        "techerati",
+        "wp",
+        "pioneer"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Capacity",
+      "value": "20 MW",
+      "glance": "totalPower",
+      "sourceIds": [
+        "wp",
+        "techerati"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building",
+      "value": "12,000 m² powered shell, adaptable to tenant specification",
+      "glance": "space",
+      "sourceIds": [
+        "wp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Offices and parking",
+      "value": "1,200 m² of office space and on-site parking with EV charging",
+      "sourceIds": [
+        "wp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Echelon highlights the adjacent Millwall Outer Dock as a source of cold water for a dock cooling system",
+      "sourceIds": [
+        "wp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "Part of the Docklands Metropolitan Ring, close to a number of global network operators",
+      "sourceIds": [
+        "wp"
+      ],
+      "status": "verified"
+    }
+  ]
+}

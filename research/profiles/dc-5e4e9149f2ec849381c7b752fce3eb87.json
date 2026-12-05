@@ -1,0 +1,159 @@
+{
+  "facilityId": "dc-5e4e9149f2ec849381c7b752fce3eb87",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Six Degrees data centre comparison table has a Studley column.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Six Degrees data centre comparison table has a Studley column."
+  },
+  "website": {
+    "url": "https://www.6dg.co.uk/solution/data-centre/",
+    "label": "Six Degrees data centres",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.6dg.co.uk/solution/data-centre/",
+      "title": "Six Degrees — Data centres (comparison table)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Six Degrees' Studley data centre on Birmingham Road, Warwickshire, is a two-storey purpose-built facility of 1,700 m² constructed in 2008. It has three data halls with 930 m² of technical white space, fed by 2 MVA from diverse 11 kV feeders with 2N UPS and generators. Six Degrees uses it to underpin its colocation, hosting and managed cloud services.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Building and space",
+      "value": "1,700 m² building; three data halls with 930 m² of white space",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Built",
+      "value": "2008",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Utility supply",
+      "value": "2 MVA from separate diverse 11 kV feeders",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "2N power with A and B feeds per rack; 2N UPS; 2N continuously rated diesel generators with 72 hours of fuel",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling and PUE",
+      "value": "Water-cooled with DX backup, 2N; PUE 1.4",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Tier alignment",
+      "value": "Uptime Institute Tier III aligned (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "Two meet-me areas; diverse fibre entry; BT, Virgin Media and Neos Networks among the carriers",
+      "items": [
+        "BT",
+        "Virgin Media",
+        "Neos Networks"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "PCI DSS, ISO 27001, 22301, 14001, 9001, SOC 2, OFFICIAL (IL2/IL3)",
+      "items": [
+        "PCI DSS",
+        "ISO 27001",
+        "ISO 22301",
+        "ISO 14001",
+        "ISO 9001",
+        "SOC 2",
+        "OFFICIAL (IL2/IL3)"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security",
+      "value": "PAS 68 gates, anti-tailgating portals, PIN and biometric access, 40 CCTV cameras",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

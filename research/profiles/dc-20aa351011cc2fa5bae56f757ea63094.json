@@ -1,0 +1,161 @@
+{
+  "facilityId": "dc-20aa351011cc2fa5bae56f757ea63094",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the VIRTUS LONDON1 page describes this building.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the VIRTUS LONDON1 page describes this building."
+  },
+  "website": {
+    "url": "https://virtusdatacentres.com/locations/uk/london/enfield-campus",
+    "label": "VIRTUS LONDON1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://virtusdatacentres.com/locations/uk/london/enfield-campus",
+      "title": "VIRTUS Data Centres — LONDON1 (Enfield)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/1027",
+      "title": "PeeringDB — VIRTUS LONDON1 (Enfield)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "VIRTUS LONDON1 is a colocation data centre at Trade City in Enfield, north London. It has over 2,900 m² of net technical space and 4.2 MW of IT load, divisible from single racks to dedicated suites or halls. VIRTUS states the site is carrier-neutral, powered by 100% renewable resources and designed to BREEAM 'Good'.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT load",
+      "value": "4.2 MW",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Net technical space",
+      "value": "Over 2,900 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy and building",
+      "value": "Powered by 100% renewable resources; designed to BREEAM 'Good'",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Designed and built to an Uptime Tier III standard (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; wide choice of Tier I and Tier II carriers and on-ramps to major cloud platforms",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "From single racks in shared colocation to private suites or whole data halls with dedicated power and cooling",
+      "items": [
+        "Rack colocation",
+        "Private suites",
+        "Dedicated data halls",
+        "Cloud on-ramps"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security",
+      "value": "Defence-in-depth approach with a dedicated 24/7 on-site security team",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 13 networks and 1 carrier at this facility (record \"VIRTUS LONDON1 (Enfield)\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "euNetworks",
+      "items": [
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "facilityId": "dc-5585ba7b3452f31d5dd604b32196159d",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Telehouse's Telehouse West page describes this building on its Docklands campus.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Telehouse's Telehouse West page describes this building on its Docklands campus."
+  },
+  "website": {
+    "url": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-west/",
+    "label": "Telehouse West",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-west/",
+      "title": "Telehouse — Telehouse West data centre, London",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/835",
+      "title": "PeeringDB — Telehouse - London (Docklands West)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Telehouse West opened in April 2010 on the Docklands campus as an additional home of the London Internet Exchange, hosting a dedicated peering switch platform. It has about 5,000 m² of colocation space and supports high-density racks of up to 10 kW. The campus has its own 50 MVA primary substation fed by two 132 kV lines, and West is backed by eight 2.5 MVA generators with at least 24 hours of autonomy.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "April 2010",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Colocation space",
+      "value": "About 5,000 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "On-site 50 MVA primary substation on two 132 kV lines; 8 × 2.5 MVA 11 kV generators (N+1, 24 hours at full load); 2(N+1) UPS; A+B feeds",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "6 × 2.7 MW chillers (N+2); down-flow chilled-water room units; hot/cold aisles; free cooling in winter",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; connectivity to any telecom presence in the Telehouse data centres",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Internet exchange",
+      "value": "Hosts a LINX peering switch platform; two meet-me rooms reachable from every tenant floor",
+      "items": [
+        "LINX"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 199 networks, 13 carriers and 9 internet exchanges at this facility (record \"Telehouse - London (Docklands West)\")",
+      "items": [
+        "European Edge IX",
+        "Global Peer Exchange",
+        "LINX LON1",
+        "LINX LON2",
+        "LONAP",
+        "LONIX UK",
+        "NL-ix",
+        "NetIX",
+        "nine"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "Arelion, Clouvider, Colt Technology Services, Core-Backbone, Exascale, Global Secure Layer, Macarne, NL-ix, RETN, Rocket Fibre, ZET.NET Backbone, euNetworks, moji",
+      "items": [
+        "Arelion",
+        "Clouvider",
+        "Colt Technology Services",
+        "Core-Backbone",
+        "Exascale",
+        "Global Secure Layer",
+        "Macarne",
+        "NL-ix",
+        "RETN",
+        "Rocket Fibre",
+        "ZET.NET Backbone",
+        "euNetworks",
+        "moji"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

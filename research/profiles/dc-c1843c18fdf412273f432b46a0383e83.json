@@ -1,0 +1,199 @@
+{
+  "facilityId": "dc-c1843c18fdf412273f432b46a0383e83",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Pulsant's Edinburgh South Gyle SC-1 page gives this site's specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Pulsant's Edinburgh South Gyle SC-1 page gives this site's specification."
+  },
+  "website": {
+    "url": "https://www.pulsant.com/colocation/edinburgh/sc-1",
+    "label": "Pulsant Edinburgh South Gyle SC-1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.pulsant.com/colocation/edinburgh/sc-1",
+      "title": "Pulsant — Edinburgh South Gyle SC-1 colocation data centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/271",
+      "title": "PeeringDB — Pulsant Edinburgh SC-1 (South Gyle)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Pulsant's South Gyle SC-1, 6.5 miles west of central Edinburgh, is described by Pulsant as Scotland's most connected data centre, with 22 on-site networking and peering providers including LINX Scotland and Megaport. It offers private suites, cages and high-density racks, with a further 1.7 MW planned for Q2 2028. It has 2,628 m² of data hall space and 3.4 MW of IT power, with 2N UPS redundancy and 100% renewable energy procurement, and connects to Pulsant's other UK sites over the Edge Fabric network.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Total IT power",
+      "value": "3.4 MW",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Data hall space",
+      "value": "2,628 m² (building 4,648 m²)",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "UPS 2N; standby power N+1; cooling N+1",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; on the Pulsant Edge Fabric 100 Gb national network",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "On-site carriers",
+      "value": "Below Zero, Brightsolid, BT, Capita, Cogent, Colt, CityFibre, CommsWorld, Giganet, GTT, Highland Networks, High Speed Office, Janet, LINX, Lumen, Megaport, NEOS, Tampnet, Verizon, Virgin Media, Vodafone, Xtraordinary, Zayo",
+      "items": [
+        "Below Zero",
+        "Brightsolid",
+        "BT",
+        "Capita",
+        "Cogent",
+        "Colt",
+        "CityFibre",
+        "CommsWorld",
+        "Giganet",
+        "GTT",
+        "Highland Networks",
+        "High Speed Office",
+        "Janet",
+        "LINX",
+        "Lumen",
+        "Megaport",
+        "NEOS",
+        "Tampnet",
+        "Verizon",
+        "Virgin Media",
+        "Vodafone",
+        "Xtraordinary",
+        "Zayo"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy procurement",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Full, half and quarter racks, with remote hands",
+      "items": [
+        "Full, half and quarter racks",
+        "Remote hands",
+        "Edge Fabric connectivity"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Internet exchanges",
+      "value": "LINX Scotland on site; Megaport access on premises",
+      "items": [
+        "LINX Scotland",
+        "Megaport"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "History",
+      "label": "Expansion",
+      "value": "A further 1.7 MW planned for Q2 2028",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-10",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 36 networks and 1 internet exchange at this facility (record \"Pulsant Edinburgh SC-1 (South Gyle)\")",
+      "items": [
+        "LINX Scotland"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

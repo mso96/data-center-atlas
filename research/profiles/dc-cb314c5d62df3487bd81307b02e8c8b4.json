@@ -1,0 +1,157 @@
+{
+  "facilityId": "dc-cb314c5d62df3487bd81307b02e8c8b4",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Pulsant's Milton Keynes SE-1 page gives this site's specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Pulsant's Milton Keynes SE-1 page gives this site's specification."
+  },
+  "website": {
+    "url": "https://www.pulsant.com/colocation/milton-keynes/se-1",
+    "label": "Pulsant Milton Keynes SE-1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.pulsant.com/colocation/milton-keynes/se-1",
+      "title": "Pulsant — Milton Keynes SE-1 colocation data centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/734",
+      "title": "PeeringDB — Pulsant Milton Keynes SE-1",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Pulsant Milton Keynes SE-1 at St Neots House offers less than 2 ms latency to London Docklands and Slough, making it an out-of-London option for production and disaster recovery. It has 1,116 m² of data hall space and 2.2 MW of IT power, with 2N UPS redundancy and 100% renewable energy procurement, and connects to Pulsant's other UK sites over the Edge Fabric network.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Total IT power",
+      "value": "2.2 MW",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Data hall space",
+      "value": "1,116 m² (building 2,027 m²)",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "UPS 2N; standby power N+1",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; on the Pulsant Edge Fabric 100 Gb national network",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "On-site carriers",
+      "value": "BT, CityFibre, Colt, CommsWorld, Lumen, NEOS, Megaport, Virgin Media, Vodafone, Zayo",
+      "items": [
+        "BT",
+        "CityFibre",
+        "Colt",
+        "CommsWorld",
+        "Lumen",
+        "NEOS",
+        "Megaport",
+        "Virgin Media",
+        "Vodafone",
+        "Zayo"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy procurement",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Full, half and quarter racks, with remote hands",
+      "items": [
+        "Full, half and quarter racks",
+        "Remote hands",
+        "Edge Fabric connectivity"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 8 networks at this facility (record \"Pulsant Milton Keynes SE-1\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

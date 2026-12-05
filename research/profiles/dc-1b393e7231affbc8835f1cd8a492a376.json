@@ -1,0 +1,78 @@
+{
+  "facilityId": "dc-1b393e7231affbc8835f1cd8a492a376",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the SEPA authorisation names NatWest Group plc at RBS Melville Gate Data Centre, 1 Melville Gate Road, Dalkeith.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the SEPA authorisation names NatWest Group plc at RBS Melville Gate Data Centre, 1 Melville Gate Road, Dalkeith."
+  },
+  "website": null,
+  "aliases": [
+    "RBS Melville Gate Data Centre"
+  ],
+  "sources": [
+    {
+      "id": "sepa",
+      "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations/export?authorisationNo=PPC/B/5007709",
+      "title": "SEPA public register — authorisation PPC/B/5007709 (NatWest Group plc)",
+      "accessedAt": "2026-12-05",
+      "publishedAt": "2024-09-04"
+    },
+    {
+      "id": "ads",
+      "url": "https://archaeologydataservice.ac.uk/library/browse/issue.xhtml?recordId=1103130&recordType=GreyLitSeries",
+      "title": "Archaeology Data Service — Hatherley (2009), Melville Gate Data Centre, Dalkeith (Headland Archaeology)",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Melville Gate is a Royal Bank of Scotland data centre near Dalkeith in Midlothian, held by NatWest Group plc. SEPA's public register lists it under a Part B authorisation as a medium combustion plant (MCP). The site lies on the Roman fort of Elginhaugh; an archaeological excavation was carried out in March 2009 before an additional phase of building at the data centre.",
+      "sourceIds": [
+        "sepa",
+        "ads"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental authorisation",
+      "value": "SEPA PPC/B/5007709 (PPC Part B, industrial activities), held by NatWest Group plc for \"MCP RBS Melville Gate Data Centre\"; status granted, register last updated 4 September 2024",
+      "sourceIds": [
+        "sepa"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Expansion",
+      "value": "Archaeological excavation in March 2009 ahead of an additional phase of building at the data centre",
+      "sourceIds": [
+        "ads"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "location",
+      "category": "Location",
+      "label": "Site history",
+      "value": "Built on the site of Elginhaugh Roman fort, partly excavated in the 1980s",
+      "sourceIds": [
+        "ads"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "facilityId": "dc-81860e1f4712ca02a274d1e15917a61b",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Vantage's Cardiff site describes the CWL1 campus, formerly NGD.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Vantage's Cardiff site describes the CWL1 campus, formerly NGD."
+  },
+  "website": {
+    "url": "https://vantage-dc-cardiff.co.uk/",
+    "label": "Vantage Cardiff CWL1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://vantage-dc-cardiff.co.uk/",
+      "title": "Vantage Data Centers — Cardiff campus (CWL1)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "ngd",
+      "url": "https://vantage-dc-cardiff.co.uk/ngd-is-now-vantage/",
+      "title": "Vantage Data Centers — NGD is now part of Vantage",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Vantage CWL1, near Newport on the edge of Cardiff, is the former Next Generation Data (NGD) campus, now part of Vantage Data Centers. Vantage describes it as Europe's largest data centre campus, with 2 million sq ft of space on a 50-acre site connected directly to the 400 kV supergrid and powered by 100% renewable energy. It is built to Tier III standards and offers everything from a few racks to private halls and hyperscale.",
+      "sourceIds": [
+        "op",
+        "ngd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "2,000,000 sq ft available; 50-acre campus",
+      "glance": "space",
+      "sourceIds": [
+        "op",
+        "ngd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "148 MW+ of upgradeable power; direct connection to the 400 kV supergrid",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Built to Tier III standards (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; carrier-agnostic with cloud gateways, LINX Wales peering and private London links",
+      "items": [
+        "LINX Wales",
+        "Cloud gateways",
+        "Private London connections"
+      ],
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 9001, ISO 14001, ISO 27001, BS 10012, ISO 45001",
+      "items": [
+        "ISO 9001",
+        "ISO 14001",
+        "ISO 27001",
+        "BS 10012",
+        "ISO 45001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "History",
+      "label": "History",
+      "value": "Formerly Next Generation Data (NGD); now part of Vantage Data Centers",
+      "sourceIds": [
+        "ngd"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation from 1–10 racks to 1,000+, private data halls, HPC and hyperscale",
+      "items": [
+        "Colocation",
+        "Private data halls",
+        "HPC",
+        "Hyperscale"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

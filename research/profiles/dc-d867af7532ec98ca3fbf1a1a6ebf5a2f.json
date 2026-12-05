@@ -1,0 +1,170 @@
+{
+  "facilityId": "dc-d867af7532ec98ca3fbf1a1a6ebf5a2f",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the AtlasEdge Manchester page describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the AtlasEdge Manchester page describes this site."
+  },
+  "website": {
+    "url": "https://atlasedge.com/data-centres/manchester",
+    "label": "AtlasEdge Manchester data centre",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://atlasedge.com/data-centres/manchester",
+      "title": "AtlasEdge — Manchester data centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/14555",
+      "title": "PeeringDB — AtlasEdge DC Manchester MAN001",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "AtlasEdge MAN001 is a small carrier-neutral edge data centre at Metroplex Business Park in Salford, Greater Manchester. AtlasEdge lists over 200 m² of data centre space with alternative carrier routing and a total site utility capacity of 0.34 MVA. The operator says the site is built to a Tier 3 standard and runs on 100% green energy.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Data centre space",
+      "value": "Over 200 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Site utility capacity",
+      "value": "0.34 MVA",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Built to Tier 3 standard (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers on site",
+      "value": "BT, euNetworks, Vodafone, Virgin Media, Zayo",
+      "items": [
+        "BT",
+        "euNetworks",
+        "Vodafone",
+        "Virgin Media",
+        "Zayo"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 27001, ISO 14001",
+      "items": [
+        "ISO 27001",
+        "ISO 14001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% green energy (operator claim)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation with 24/7 security",
+      "items": [
+        "Colocation",
+        "24/7 security"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 internet exchange at this facility (record \"AtlasEdge DC Manchester MAN001\")",
+      "items": [
+        "LINX Manchester"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

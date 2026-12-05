@@ -1,0 +1,69 @@
+{
+  "facilityId": "dc-09409eb08cbff7f0e7158a390956bca1",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Keppel's GV7 page describes this Greenwich View Place data centre.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Keppel's GV7 page describes this Greenwich View Place data centre."
+  },
+  "website": {
+    "url": "https://www.keppeldatacentres.com/locations/europe/united-kingdom/gv7-data-centre/",
+    "label": "Keppel GV7",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.keppeldatacentres.com/locations/europe/united-kingdom/gv7-data-centre/",
+      "title": "Keppel Data Centres — GV7 Data Centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Keppel GV7 is a newly refurbished data centre on a secure estate at Greenwich View Place, close to Canary Wharf in London. It is owned by Keppel DC REIT and offers dedicated suites, smart hands, installation facilities and secure hosting, with customers including financial institutions and multinational companies.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Ownership",
+      "value": "Owned by Keppel DC REIT; newly refurbished",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Dedicated suites, smart hands, installation facilities and secure hosting",
+      "items": [
+        "Dedicated suites",
+        "Smart hands",
+        "Installation facilities"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

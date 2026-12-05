@@ -1,0 +1,123 @@
+{
+  "facilityId": "dc-4ecb6aa9cff136682f9ebe521b24728d",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Global Switch's locations page lists London East at Global Switch House, 3 Nutmeg Lane.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Global Switch's locations page lists London East at Global Switch House, 3 Nutmeg Lane."
+  },
+  "website": {
+    "url": "https://www.globalswitch.com/data-centres/london/",
+    "label": "Global Switch London",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.globalswitch.com/data-centres/",
+      "title": "Global Switch — Data centre locations",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "ldn",
+      "url": "https://www.globalswitch.com/data-centres/london/",
+      "title": "Global Switch — London",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/47",
+      "title": "PeeringDB — Global Switch London East",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Global Switch London East at Global Switch House on Nutmeg Lane is part of Global Switch's London Docklands campus, close to the City of London and at the heart of one of Europe's densest fibre clusters. Global Switch lists it at 87 MW. The campus offers scalable space from light-load deployments to ultra-high-density AI and HPC, supported by a major expansion programme.",
+      "sourceIds": [
+        "op",
+        "ldn"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power (Global Switch listing)",
+      "value": "87 MW",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "History",
+      "label": "Campus",
+      "value": "One of three Global Switch London buildings, with London North (18 MW) and London South (70 MW)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation from light-load to ultra-high-density AI and HPC deployments",
+      "items": [
+        "Colocation",
+        "High-density AI and HPC"
+      ],
+      "sourceIds": [
+        "ldn"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 31 networks, 1 carrier and 1 internet exchange at this facility (record \"Global Switch London East\")",
+      "items": [
+        "NetIX"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "euNetworks",
+      "items": [
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

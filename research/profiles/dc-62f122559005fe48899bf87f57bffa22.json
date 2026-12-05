@@ -1,0 +1,141 @@
+{
+  "facilityId": "dc-62f122559005fe48899bf87f57bffa22",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Asanti Farnborough page describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Asanti Farnborough page describes this site."
+  },
+  "website": {
+    "url": "https://asanti.com/farnborough-data-centre",
+    "label": "Asanti Farnborough data centre",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://asanti.com/farnborough-data-centre",
+      "title": "Asanti — Farnborough Data Centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Asanti Farnborough is a regional colocation data centre near the M3, west of London and outside the M25. Asanti offers 12,000 sq ft of space here for rack and cage colocation, with round-the-clock support and an uptime SLA. The operator pairs it with its Reading site for primary and disaster-recovery hosting.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Colocation space",
+      "value": "12,000 sq ft",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "PCI DSS",
+      "value": "Asanti states that each of its data centres is PCI DSS compliant",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Rack and cage colocation with 24/7 on-site support",
+      "items": [
+        "Colocation",
+        "Primary or disaster-recovery hosting",
+        "24/7 support"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "A and B power feeds to each rack, UPS-backed supply with generator support, rack power monitoring",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 cooling",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 27001, ISO 9001, ISO 14001",
+      "items": [
+        "ISO 27001",
+        "ISO 9001",
+        "ISO 14001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "Powered by 100% green energy (operator claim)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Services",
+      "label": "Service level",
+      "value": "99.99% uptime SLA",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

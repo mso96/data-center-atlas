@@ -7,6 +7,14 @@ export function knownText(value: string | null | undefined): string | null {
   if (!text || /^(?:unclaimed|to be added|t\.?b\.?[cd]\.?|n\/?a|unknown|not available|not specified|to be (?:confirmed|determined)|[-–—]+)$/i.test(text)) return null;
   return text;
 }
+/** The Ringmast4r adapter writes attribution and a location caveat into `description`: provenance, not a facility biography. */
+export function isDatasetProvenance(description: string | null | undefined): boolean {
+  return /^Data centers \(c\) Ringmast4r\b/.test(description?.trim() ?? "");
+}
+/** Facility description fit to show as an "About" text, or null. */
+export function facilityBiography(description: string | null | undefined): string | null {
+  return isDatasetProvenance(description) ? null : knownText(description);
+}
 /** Cities without letters are phone numbers or postcode fragments from the source. */
 export function knownCity(value: string | null | undefined): string | null {
   const city = knownText(value);

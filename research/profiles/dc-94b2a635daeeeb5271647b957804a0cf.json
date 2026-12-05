@@ -1,73 +1,94 @@
 {
   "facilityId": "dc-94b2a635daeeeb5271647b957804a0cf",
   "status": "reviewed",
-  "reviewNote": "The imported city 800-935-6966 is a telephone number. The record supplies only Slough and SL1 4PF. Iron Mountain publishes LON-1 at 724-729 Dundee Road, SL1 4JU, and also has LON-2 and LON-3; no official page read used SL1 4PF. LON-1 is the probable match, but the address check failed, so LON-1 figures are retained only as unpublished conflicting values. The operator's own LON-1 documents also disagree on size, power and halls.",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Iron Mountain's LON-3 link resolves to its London campus page, which names LON-3 as one of three Slough facilities.",
   "identity": {
-    "nameMatched": false,
+    "nameMatched": true,
     "operatorMatched": true,
-    "addressMatched": false,
-    "notes": "Operator confirmed in Slough. Name London is generic, no street is imported, and postcode SL1 4PF could not be matched on official pages. Telephone-number city is bad imported data."
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Iron Mountain's LON-3 link resolves to its London campus page, which names LON-3 as one of three Slough facilities."
   },
-  "website": null,
+  "website": {
+    "url": "https://www.ironmountain.com/data-centers/locations/emea/london/lon-3",
+    "label": "Iron Mountain London",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
   "aliases": [],
   "sources": [
     {
-      "id": "lon1",
-      "url": "https://www.ironmountain.com/data-centers/locations/emea/london/lon-1",
-      "title": "Iron Mountain — LON-1 facility page",
-      "accessedAt": "2026-11-30",
-      "publishedAt": null
-    },
-    {
-      "id": "guide",
-      "url": "https://resources.ironmountain.com/solution-guides/d/data-centers-london-lon-1",
-      "title": "Iron Mountain — London LON-1 solution guide",
-      "accessedAt": "2026-11-30",
-      "publishedAt": "2026-06-12"
-    },
-    {
-      "id": "campus",
-      "url": "https://datacenter.ironmountain.com/london-data-centers-information-contact",
-      "title": "Iron Mountain — London campus availability",
-      "accessedAt": "2026-11-30",
+      "id": "op",
+      "url": "https://www.ironmountain.com/data-centers/locations/emea/london/lon-3",
+      "title": "Iron Mountain Data Centers — London campus (LON-3 link)",
+      "accessedAt": "2026-12-04",
       "publishedAt": null
     }
   ],
   "facts": [
     {
-      "id": "fact-1",
-      "section": "location",
-      "category": "Location",
-      "label": "Address",
-      "value": "LON-1 is at 724-729 Dundee Road, Slough SL1 4JU; imported record gives only Slough SL1 4PF",
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Iron Mountain LON-3 on Buckingham Avenue is one of three Iron Mountain data centres on its London campus in Slough, alongside LON-1 and LON-2. Iron Mountain says the campus as a whole offers more than 40,200 m² (432,000 sq ft) and 61 MW of power, with LINX peering, fibre to more than 100 networks and clouds, and subsea cable access. Space ranges from cabinets and cages to whole data halls.",
       "sourceIds": [
-        "lon1"
+        "op"
       ],
-      "status": "conflicting"
+      "status": "verified"
     },
     {
-      "id": "fact-2",
-      "section": "specs",
-      "category": "Capacity",
-      "label": "LON-1 size and halls",
-      "value": "10,400 m² and four halls on the facility page; 17,000 m² and six halls in the guide",
-      "sourceIds": [
-        "lon1",
-        "guide"
-      ],
-      "status": "conflicting"
-    },
-    {
-      "id": "fact-3",
+      "id": "ov-1",
       "section": "specs",
       "category": "Power",
-      "label": "LON-1 power",
-      "value": "8.75 MW on the facility page; 8.7 MW in the guide",
+      "label": "Campus power",
+      "value": "61 MW across LON-1, LON-2 and LON-3",
       "sourceIds": [
-        "lon1",
-        "guide"
+        "op"
       ],
-      "status": "conflicting"
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Campus space",
+      "value": "40,200+ m² (432,000+ sq ft) across three facilities",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "LINX peering, fibre to 100+ networks and clouds, subsea cable access",
+      "items": [
+        "LINX"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Cabinets, cages and data halls",
+      "items": [
+        "Cabinets",
+        "Cages",
+        "Data halls"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
     }
   ]
 }

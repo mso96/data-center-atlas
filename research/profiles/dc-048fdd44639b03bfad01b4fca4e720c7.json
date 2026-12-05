@@ -1,0 +1,150 @@
+{
+  "facilityId": "dc-048fdd44639b03bfad01b4fca4e720c7",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); CyrusOne's LON1 datasheet gives this address and specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); CyrusOne's LON1 datasheet gives this address and specification."
+  },
+  "website": {
+    "url": "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON1_DataSheet_SD%20(2).pdf",
+    "label": "CyrusOne LON1",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.cyrusone.com/hubfs/CyrusOne/C1_LON1_DataSheet_SD%20(2).pdf",
+      "title": "CyrusOne — LON1 data center datasheet",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "CyrusOne LON1 at 12 Liverpool Road on the Slough Trading Estate delivers 8.72 MW of IT power to 4,309 m² of technical space over two floors. Power arrives on diversely routed 33 kV A and B incomers with 15 MVA of capacity, backed by N+N UPS per hall and N+1 MV generators with 48 hours of fuel. Indirect adiabatic cooling gives a very low PUE, and the site hosts a Megaport point of presence and an IBM Cloud on-ramp.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT power",
+      "value": "8.72 MW",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Technical space",
+      "value": "4,309 m² (46,382 sq ft) on two floors",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Concurrently maintainable to Tier III+ (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "Active/active A+B 33 kV incomers (15 MVA); N+N UPS per hall with 10 minutes' battery; N+1 MV generators with 48 hours of fuel",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 indirect adiabatic cooling per hall with hot-aisle containment; rainwater recovery",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "On-site carriers and platforms",
+      "value": "Zayo, Cogent, euNetworks and CenturyLink in diverse A+B meet-me rooms; Megaport PoP; IBM Cloud on-ramp",
+      "items": [
+        "Zayo",
+        "Cogent",
+        "euNetworks",
+        "CenturyLink",
+        "Megaport",
+        "IBM Cloud"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 9001, ISO 14001, ISO 45001, ISO 27001, SOC 2, PCI",
+      "items": [
+        "ISO 9001",
+        "ISO 14001",
+        "ISO 45001",
+        "ISO 27001",
+        "SOC 2",
+        "PCI DSS"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; diverse fibre connectivity from multiple providers",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "facilityId": "dc-f43a01acb1d0ef7000e4b7273c2a9b4f",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Ark Meridian Park location page describes this campus.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Ark Meridian Park location page describes this campus."
+  },
+  "website": {
+    "url": "https://www.ark-d-c.com/locations/meridian-park",
+    "label": "Ark Meridian Park",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.ark-d-c.com/locations/meridian-park",
+      "title": "Ark Data Centres — Meridian Park",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Ark Meridian Park is a glass-and-steel data centre on a business park in Edmonton, north London. Ark highlights energy-efficient cooling, on-site solar power, standby generators, access control and secure fencing. It is marketed for enterprise colocation, hyperscale and AI-ready deployments.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "On-site solar power and energy-efficient cooling (operator description)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security",
+      "value": "Access controls and secure perimeter fencing",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Backup power",
+      "value": "Standby generators",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Enterprise colocation, hyperscale and built-to-suit data centres, with liquid-cooled options",
+      "items": [
+        "Enterprise colocation",
+        "Hyperscale",
+        "Built-to-suit infrastructure",
+        "Liquid cooling"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Cloud and fibre",
+      "value": "Cross-connects to cloud providers on site and high-bandwidth links through Ark's fibre partners",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

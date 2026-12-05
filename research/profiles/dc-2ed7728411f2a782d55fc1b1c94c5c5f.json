@@ -1,0 +1,99 @@
+{
+  "facilityId": "dc-2ed7728411f2a782d55fc1b1c94c5c5f",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Colt DCS London 5 page describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Colt DCS London 5 page describes this site."
+  },
+  "website": {
+    "url": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-5",
+    "label": "Colt DCS London 5",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.coltdatacentres.net/en-GB/our-locations/data-centre-locations-europe/london-5",
+      "title": "Colt DCS — London 5",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Colt London 5 is the second hyperscale data centre planned for Colt DCS's London Hayes campus, about 15 minutes from Heathrow. With planning permission in place, it is designed for 31.5 MW of IT power across five 1,000 m² data halls, for standard and high-density AI workloads. Colt plans to use waste heat for local community heating.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT power",
+      "value": "31.5 MW (planned)",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Customer space",
+      "value": "5,000 m² in five 1,000 m² data halls",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Stage",
+      "value": "Planning permissions in place; construction to start",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "Renewable energy; waste heat available for community heating",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "Fibre from multiple providers with diverse low-latency routes to other London data centres",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

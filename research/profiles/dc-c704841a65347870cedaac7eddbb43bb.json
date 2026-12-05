@@ -1,0 +1,103 @@
+{
+  "facilityId": "dc-c704841a65347870cedaac7eddbb43bb",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (puredc.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (puredc.com) describes this site."
+  },
+  "website": {
+    "url": "https://puredc.com/london-brent-cross/",
+    "label": "Pure DC Brent Cross",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://puredc.com/london-brent-cross/",
+      "title": "Pure DC — Brent Cross data centre, London",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Pure DC's LON01 campus at Staples Corner, Brent Cross, is a 90 MW data centre development in north London, acquired in 2020 with full planning permission and power secured. Building 1 (20 MW, four data halls) is fully operational and Building 2 (70 MW) is under construction. The campus uses HVO instead of diesel in its backup generators, and Building 2 will be wrapped in one of the world's largest living walls.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Campus power",
+      "value": "90 MW secured: Building 1 20 MW (operational), Building 2 70 MW (under construction)",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Campus area",
+      "value": "86,527 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Timeline",
+      "value": "Acquired by Pure DC in 2020; Building 1 operational, Building 2 under construction",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Sustainability",
+      "value": "HVO fuel for backup generators; Platinum zero-waste-to-landfill certificate; planned living wall of over 750,000 plants",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Hyperscale and cloud capacity",
+      "items": [
+        "Hyperscale",
+        "Cloud / AI inference"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

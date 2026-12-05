@@ -1,0 +1,111 @@
+{
+  "facilityId": "dc-0a4faef0d0ed4c178671233049d08a40",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); NTT DATA's Hemel Hempstead 4 page gives this address and specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); NTT DATA's Hemel Hempstead 4 page gives this address and specification."
+  },
+  "website": {
+    "url": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-4-data-center",
+    "label": "NTT Hemel Hempstead 4",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-4-data-center",
+      "title": "NTT DATA — Hemel Hempstead 4 Data Center",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "NTT's Hemel Hempstead 4 data centre on Blossom Way is 35 km north-west of London. It will offer 4,800 m² of server space and up to 12 MW of IT load, with an on-site substation delivering 60 MVA and N+1 data suite cooling. NTT says it will connect to the major carrier hubs in Docklands and Slough.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT load",
+      "value": "Up to 12 MW",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Server space",
+      "value": "4,800 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "12 MW of critical IT load; dual dedicated 11 kV grid connections (2N); on-site substation delivering 60 MVA",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "BMS-managed primary cooling; data suite cooling with at least N+1 redundancy",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; carriers from global Tier 1 to regional suppliers, with redundant carrier meet-me rooms",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security",
+      "value": "24/7 on-site security, proximity cards with man-trap access, biometric identification and IP CCTV",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

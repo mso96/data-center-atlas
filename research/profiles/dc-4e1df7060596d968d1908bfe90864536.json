@@ -1,0 +1,104 @@
+{
+  "facilityId": "dc-4e1df7060596d968d1908bfe90864536",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (vantage-dc.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (vantage-dc.com) describes this site."
+  },
+  "website": {
+    "url": "https://vantage-dc.com/news/vantage-data-centers-announces-opening-of-second-london-campus-with-landmark-public-art-installation/",
+    "label": "Vantage Data Centers LHR2 announcement",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://vantage-dc.com/news/vantage-data-centers-announces-opening-of-second-london-campus-with-landmark-public-art-installation/",
+      "title": "Vantage Data Centers — Second London campus opens (11 September 2025)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": "2025-09-11"
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Vantage LHR2 on North Acton Road in Park Royal is Vantage Data Centers' second London campus, opened at the end of September 2025. The 18,000 m² (194,000 sq ft) facility delivers 20 MW of IT capacity for hyperscale and cloud customers. It is designed to BREEAM Excellent with air and water source heat pumps, and its six-storey façade carries the public artwork 11 Million Dots.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "IT capacity",
+      "value": "20 MW",
+      "glance": "itPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Size",
+      "value": "18,000 m² (194,000 sq ft)",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "September 2025",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Sustainability",
+      "value": "BREEAM Excellent design; air and water source heat pumps; low PUE; Urban Greening Factor compliant",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Hyperscale and cloud capacity",
+      "items": [
+        "Hyperscale",
+        "Cloud and AI"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

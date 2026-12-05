@@ -48,18 +48,26 @@
       "title": "Equinix — agreement to divest eight European assets to Digital Realty",
       "accessedAt": "2026-11-30",
       "publishedAt": "2016-05-16"
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/40",
+      "title": "PeeringDB — Digital Realty London LHR20",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
     }
   ],
   "facts": [
     {
-      "id": "fact-1",
+      "id": "summary",
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "Sovereign House (LHR20) is a carrier-neutral Digital Realty colocation building in London Docklands.",
+      "value": "Sovereign House (LHR20) on Marsh Wall is a carrier-neutral Digital Realty colocation building in London Docklands with 53,862 sq ft of customer space over six floors. A former TelecityGroup site, it came to Digital Realty from Equinix in 2016. It has N+1 UPS (N+2 on the fifth floor), chilled-water cooling, iris-scan biometrics and on-site cloud connections to AWS, Oracle and IBM.",
       "sourceIds": [
         "operator",
-        "sheet"
+        "sheet",
+        "divest"
       ],
       "status": "verified"
     },
@@ -92,6 +100,7 @@
       "category": "Capacity",
       "label": "Customer space",
       "value": "53,862 sq ft over six floors",
+      "glance": "space",
       "sourceIds": [
         "operator"
       ],
@@ -198,6 +207,44 @@
       "value": "SOC 2, SOC 3, PCI DSS, ISO 9001, 14001, 27001, 45001 and 50001 (operator facility page)",
       "sourceIds": [
         "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 94 networks, 6 carriers and 6 internet exchanges at this facility (record \"Digital Realty London LHR20\")",
+      "items": [
+        "Kent Internet Exchange Point",
+        "LINX LON1",
+        "LINX LON2",
+        "LONAP",
+        "NL-ix",
+        "NetIX"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "Arelion, EDGOO NETWORKS, NL-ix, RETN, Rocket Fibre, euNetworks",
+      "items": [
+        "Arelion",
+        "EDGOO NETWORKS",
+        "NL-ix",
+        "RETN",
+        "Rocket Fibre",
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

@@ -46,15 +46,14 @@
   ],
   "facts": [
     {
-      "id": "fact-1",
+      "id": "summary",
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "LGW15 is Unit 1 of Digital Realty's two-building Crawley campus; an earlier operator page calls it the North Building.",
+      "value": "Digital Realty LGW15 is Unit 1 on Power Avenue, one of two buildings on Digital Realty's Crawley campus at Manor Royal, which has its own 132 kV substation and 72 MVA of power available. The building has four 1,600 m² data halls on a solid floor, indirect adiabatic air cooling and N+1 UPS. Digital Realty lists ISO 9001, 14001, 27001 and 50001, SOC 2, SOC 3 and PCI DSS for the site.",
       "sourceIds": [
-        "operator",
         "sheet",
-        "archive"
+        "operator"
       ],
       "status": "verified"
     },
@@ -111,6 +110,7 @@
       "category": "Power",
       "label": "Campus power",
       "value": "72 MVA available across the Crawley campus (LGW15 and LGW16 together)",
+      "glance": "totalPower",
       "sourceIds": [
         "sheet"
       ],

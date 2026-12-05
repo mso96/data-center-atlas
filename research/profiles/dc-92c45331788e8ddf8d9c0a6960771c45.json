@@ -1,0 +1,154 @@
+{
+  "facilityId": "dc-92c45331788e8ddf8d9c0a6960771c45",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Telehouse's Telehouse East page describes this building on its Docklands campus.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Telehouse's Telehouse East page describes this building on its Docklands campus."
+  },
+  "website": {
+    "url": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-east/",
+    "label": "Telehouse East",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.telehouse.net/data-centre-services/uk/london/telehouse-east/",
+      "title": "Telehouse — Telehouse East data centre, London",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/39",
+      "title": "PeeringDB — Telehouse - London (Docklands East)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Telehouse East on Coriander Avenue is one of Telehouse's London Docklands data centres, offering highly connected, low-latency colocation for mission-critical infrastructure. As a home of the London Internet Exchange, with direct access to over 100 carriers, it is used heavily by financial trading exchanges and media and content providers. Power arrives over two diverse routes, backed by five N+1 generators and N+1 UPS.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "Two diverse incoming power routes; 5 generators (N+1); 15 minutes of UPS autonomy at N+1; 1–2 kW average per rack",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 closed-control air conditioning with rooftop dry condensers; N+N units and pumps on A or B pipework",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; direct access to over 100 carriers, and the Interlink service connects to any carrier in any Telehouse data centre",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Internet exchange",
+      "value": "Hosts the London Internet Exchange (LINX)",
+      "items": [
+        "LINX"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Shared and dedicated facilities management",
+      "items": [
+        "Shared facilities management",
+        "Dedicated facilities management"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 222 networks, 8 carriers and 8 internet exchanges at this facility (record \"Telehouse - London (Docklands East)\")",
+      "items": [
+        "European Edge IX",
+        "LINX LON1",
+        "LINX LON2",
+        "LONAP",
+        "LONIX UK",
+        "NL-ix",
+        "NetIX",
+        "nine"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "Arelion, Clouvider, Colt Technology Services, Core-Backbone, NL-ix, RETN, ZET.NET Backbone, euNetworks",
+      "items": [
+        "Arelion",
+        "Clouvider",
+        "Colt Technology Services",
+        "Core-Backbone",
+        "NL-ix",
+        "RETN",
+        "ZET.NET Backbone",
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

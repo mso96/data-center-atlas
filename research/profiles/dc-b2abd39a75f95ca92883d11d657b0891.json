@@ -1,0 +1,181 @@
+{
+  "facilityId": "dc-b2abd39a75f95ca92883d11d657b0891",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Stellanor's London City page gives this address and specification.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Stellanor's London City page gives this address and specification."
+  },
+  "website": {
+    "url": "https://www.stellanordatacenters.com/our-data-centers/london-city",
+    "label": "Stellanor London City",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.stellanordatacenters.com/our-data-centers/london-city",
+      "title": "Stellanor — London City data center",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/254",
+      "title": "PeeringDB — Redcentric London Data Centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Stellanor London City at Lifeline House on Clifton Street, Shoreditch, is a highly connected colocation site on the edge of the City of London, with eight IT zones over four floors. It has 2,400 m² in total and 1,500 m² of fitted colocation space, dual 2 MVA feeds with N+N UPS, and more than twenty carriers and partners on site, including LINX, AWS and Microsoft Azure.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "2,400 m² total; 1,500 m² fully fitted colocation",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Maximum site power",
+      "value": "2 MVA",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Resilience",
+      "value": "Dual 2 MVA feeds; N+N UPS (500 kW); 1.1 MVA generator with 48 hours of fuel",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "DX cooling with in-row and CRAC units, N+1",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers",
+      "value": "BT, GTT, Exainfra, Exponential-E, Neos, Virgin Media, Lumen, Vodafone, Colt, Verizon, Zayo, Cogent, Wavenet, Epsilon, EU Networks, Mythic Beasts, Gamma, BICS, M247, AWS, Microsoft Azure, LINX, Singtel, Six Degrees",
+      "items": [
+        "BT",
+        "GTT",
+        "Exainfra",
+        "Exponential-E",
+        "Neos",
+        "Virgin Media",
+        "Lumen",
+        "Vodafone",
+        "Colt",
+        "Verizon",
+        "Zayo",
+        "Cogent",
+        "Wavenet",
+        "Epsilon",
+        "EU Networks",
+        "Mythic Beasts",
+        "Gamma",
+        "BICS",
+        "M247",
+        "AWS",
+        "Microsoft Azure",
+        "LINX",
+        "Singtel",
+        "Six Degrees"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable energy from solar, wind and hydro",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 36 networks and 2 carriers at this facility (record \"Redcentric London Data Centre\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "Exascale, euNetworks",
+      "items": [
+        "Exascale",
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

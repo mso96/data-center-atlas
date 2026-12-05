@@ -1,0 +1,99 @@
+{
+  "facilityId": "dc-65cd4363bc18cccf6364c360711db581",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Environment Agency public register entry matches the operator and site."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-AP3522SE",
+      "title": "Environment Agency public register — permit EPR/AP3522SE (Kyndryl UK Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "fr",
+      "url": "https://foremanroberts.com/project/ibm-data-centre-north-harbour/",
+      "title": "Foreman Roberts — IBM data centre, North Harbour",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "iso",
+      "url": "https://www.kyndryl.com/content/dam/kyndrylprogram/certifications/iso27001/kyndryl_uki_iso_27001_2022_15_feb_2028.pdf",
+      "title": "Kyndryl UK — ISO/IEC 27001:2022 certificate",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Kyndryl's North Harbour data centre in Cosham, Portsmouth, was built as IBM's main UK data centre and covers about 100,000 sq ft. It is one of the Kyndryl data centres in the scope of the company's ISO/IEC 27001:2022 certificate, alongside Warwick and Dublin. The Environment Agency issued Kyndryl UK Limited a medium combustion plant permit for its standby generation in May 2024.",
+      "sourceIds": [
+        "fr",
+        "iso",
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Size",
+      "value": "About 100,000 sq ft",
+      "glance": "space",
+      "sourceIds": [
+        "fr"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO/IEC 27001:2022 (Bureau Veritas certificate US021141, valid to 15 February 2028)",
+      "items": [
+        "ISO/IEC 27001:2022"
+      ],
+      "sourceIds": [
+        "iso"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "History",
+      "value": "Originally IBM's main UK data centre facility",
+      "sourceIds": [
+        "fr"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/AP3522SE, held by Kyndryl UK Limited; issued 13 May 2024 for medium combustion plant (standby generation)",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}

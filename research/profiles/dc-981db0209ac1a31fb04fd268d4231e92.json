@@ -1,0 +1,104 @@
+{
+  "facilityId": "dc-981db0209ac1a31fb04fd268d4231e92",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Ark Union Park location page describes this campus.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Ark Union Park location page describes this campus."
+  },
+  "website": {
+    "url": "https://www.ark-d-c.com/locations/union-park",
+    "label": "Ark Union Park",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.ark-d-c.com/locations/union-park",
+      "title": "Ark Data Centres — Union Park",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Ark Union Park is a 56,000 m² data centre campus on the Bulls Bridge Industrial Estate in Hayes, west London. Ark runs it on 100% renewable grid power with on-site solar, rainwater harvesting, living roofs and walls, and HVO-fuelled backup generators. It offers AI-ready enterprise colocation, hyperscale and built-to-suit space.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Campus size",
+      "value": "56,000 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% renewable grid power, on-site solar and HVO-fuelled backup generators (operator states up to 90% lower generator emissions)",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Site design",
+      "value": "Rainwater harvesting, living roofs and living walls",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Enterprise colocation, hyperscale and built-to-suit data centres, with liquid-cooled options",
+      "items": [
+        "Enterprise colocation",
+        "Hyperscale",
+        "Built-to-suit infrastructure",
+        "Liquid cooling"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Cloud and fibre",
+      "value": "Cross-connects to cloud providers on site and high-bandwidth links through Ark's fibre partners",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

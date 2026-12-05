@@ -1,0 +1,57 @@
+{
+  "facilityId": "dc-49978e04e2939815f14ff6d5d3e705df",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); BHC's case study describes the Royal Bank of Scotland data centre at Macmerry.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); BHC's case study describes the Royal Bank of Scotland data centre at Macmerry."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "bhc",
+      "url": "https://bhc.ltd.uk/case-study/royal-bank-of-scotland-data-centre-macmerry/",
+      "title": "BHC — Royal Bank of Scotland Data Centre, Macmerry (case study)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "The Macmerry data centre on Macmerry Industrial Estate near Tranent, East Lothian, is a Royal Bank of Scotland facility within NatWest Group. Steelwork contractor BHC describes building a second data centre on the site to match the existing one, with a 39-metre clear-span curved portal roof, office levels and rooftop plant, under main contractor Mace.",
+      "sourceIds": [
+        "bhc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Construction",
+      "value": "A second data centre built to match the existing facility on site; main contractor Mace, architect Michael Laird",
+      "sourceIds": [
+        "bhc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Structure",
+      "value": "Braced steel frame with composite floor slabs and a 39 m clear-span curved portal roof",
+      "sourceIds": [
+        "bhc"
+      ],
+      "status": "verified"
+    }
+  ]
+}

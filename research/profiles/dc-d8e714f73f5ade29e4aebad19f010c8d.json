@@ -1,0 +1,178 @@
+{
+  "facilityId": "dc-d8e714f73f5ade29e4aebad19f010c8d",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (stelliumdc.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (stelliumdc.com) describes this site."
+  },
+  "website": {
+    "url": "https://stelliumdc.com/faqs/",
+    "label": "Stellium Newcastle",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://stelliumdc.com/faqs/",
+      "title": "Stellium — FAQs",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/8389",
+      "title": "PeeringDB — Stellium 1",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Stellium's data centre campus at Cobalt Business Park, North Tyneside, opened in 2016 and is fed directly from the 275 kV National Grid. It covers more than 4,264 m² in four 1,066 m² IT sectors, with 80 MW of renewable power available (designed to scale to 180 MW) and a PUE of 1.24. It is the UK landing point for the AquaComms and NO-UK subsea cables and hosts the NCL-IX internet exchange.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "IT space",
+      "value": "4 × 1,066 m² IT sectors (over 4,264 m²)",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power available",
+      "value": "80 MW of REGO-certified renewable power, designed to scale to 180 MW; dual 40 MVA feeds from the 275 kV grid",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "2016",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Tier",
+      "value": "Tier 3+ by independent audit (operator-reported)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "PUE and cooling",
+      "value": "PUE 1.24; racks from 4 kW to 50 kW, scalable to 100 kW",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; Stellium's own 40 km open metro fibre network",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Subsea cables and exchanges",
+      "value": "Landing station for AquaComms (North Atlantic Loop) and Altibox NO-UK; on-site NCL-IX with access to LINX",
+      "items": [
+        "AquaComms North Atlantic Loop",
+        "NO-UK",
+        "NCL-IX",
+        "LINX (via partnership)"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "BREEAM Outstanding; Cyber Essentials Plus; OCP Ready",
+      "items": [
+        "BREEAM Outstanding",
+        "Cyber Essentials Plus",
+        "OCP Ready"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Sustainability",
+      "label": "Energy",
+      "value": "100% REGO-certified renewable electricity since 2017; battery storage and solar PV on site",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-10",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 11 networks and 1 internet exchange at this facility (record \"Stellium 1\")",
+      "items": [
+        "NCL-IX"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

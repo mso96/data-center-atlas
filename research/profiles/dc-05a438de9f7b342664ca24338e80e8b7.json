@@ -1,0 +1,143 @@
+{
+  "facilityId": "dc-05a438de9f7b342664ca24338e80e8b7",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); ServerHouse's contact page gives the F2 address at 14 Brunel Way, and its Fareham 2 page describes the site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); ServerHouse's contact page gives the F2 address at 14 Brunel Way, and its Fareham 2 page describes the site."
+  },
+  "website": {
+    "url": "https://www.serverhouse.co.uk/datacentres/southampton-colocation/",
+    "label": "ServerHouse F2",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.serverhouse.co.uk/datacentres/southampton-colocation/",
+      "title": "ServerHouse — Fareham 2 (F2) data centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "addr",
+      "url": "https://www.serverhouse.co.uk/contact/",
+      "title": "ServerHouse — Contact (site addresses)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/4545",
+      "title": "PeeringDB — ServerHouse F2",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "ServerHouse F2 at 14 Brunel Way in Segensworth, Fareham, is the company's largest purpose-built data centre, two minutes from the M27. The 22,000 sq ft Tier III+ facility has dual grid supplies, 2(N+1) UPS and N+1 generators with five to ten days of fuel, and a design PUE of 1.18. It is carrier-neutral and diversely fed from two BT exchanges, with dark fibre to ServerHouse's Cams complex.",
+      "sourceIds": [
+        "op",
+        "addr"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "22,000 sq ft; phase one 372 × 47U racks",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Tier III+ (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "Dual grid supplies (8 MVA of diverse power); 2(N+1) UPS with 20 minutes' autonomy; N+1 generators with 5 (10) days of fuel; 3–20 kW per rack",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+1 air conditioning; cold-aisle containment; design PUE 1.18",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; 5 ISPs and 6 telco/fibre providers; fed from two BT exchanges; 3 ms to London Docklands",
+      "items": [
+        "BT",
+        "Vodafone",
+        "Cable & Wireless",
+        "Virgin Media"
+      ],
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security",
+      "value": "First-floor data hall with blast-proof windows and shutters; LPS 1175-rated ingress; biometric access; 18-month CCTV archive",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 3 networks at this facility (record \"ServerHouse F2\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

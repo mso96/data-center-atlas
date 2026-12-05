@@ -26,15 +26,22 @@
       "title": "Equinix LD10 — official facility specifications",
       "accessedAt": "2026-11-30",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/3152",
+      "title": "PeeringDB — Equinix LD10 - London, Slough",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
     }
   ],
   "facts": [
     {
-      "id": "fact-1",
+      "id": "summary",
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "Equinix LD10 is a colocation and interconnection facility in Slough. The operator page lists 4,688 m² (50,461 ft²) of colocation space, which is not the total building area.",
+      "value": "Equinix LD10 at 13 Liverpool Road on the Slough Trading Estate has 4,688 m² (50,461 sq ft) of colocation space in a steel-frame building. It has N+1 UPS, generators and cooling, at least 30 hours of generator autonomy, pre-action sprinklers and aspirated smoke detection. Customers can use private cages, Equinix Flex Space and Smart Hands, and interconnect through the Equinix Internet Exchange, Metro Connect and cross connects.",
       "sourceIds": [
         "operator"
       ],
@@ -57,6 +64,7 @@
       "category": "Capacity",
       "label": "Colocation space",
       "value": "4,688 m² (50,461 ft²)",
+      "glance": "space",
       "sourceIds": [
         "operator"
       ],
@@ -191,6 +199,39 @@
       "value": "Equinix Internet Exchange, Equinix Internet Access, Metro Connect, Cross Connects",
       "sourceIds": [
         "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 21 networks, 2 carriers and 5 internet exchanges at this facility (record \"Equinix LD10 - London, Slough\")",
+      "items": [
+        "Equinix London",
+        "LINX LON1",
+        "LINX LON2",
+        "LONAP",
+        "NetIX"
+      ],
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "Aristo Networks, euNetworks",
+      "items": [
+        "Aristo Networks",
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

@@ -1,0 +1,70 @@
+{
+  "facilityId": "dc-937d8d5ca63c6810aa0893619723e214",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Custodian home page names the Dartford DA2 site and its services.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the Custodian home page names the Dartford DA2 site and its services."
+  },
+  "website": {
+    "url": "https://www.custodiandc.com/",
+    "label": "Custodian Data Centres",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.custodiandc.com/",
+      "title": "Custodian Data Centres — Enterprise colocation",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Custodian DA2 is Custodian Data Centres' Dartford facility at Crossways Business Park, about 30 minutes south-east of London. Custodian is a pure colocation provider offering quarter racks to dedicated secure suites and custom data floors from 8 to 250 racks. Its own dark-fibre, multi-homed network links the Dartford and Maidstone sites.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Quarter, half and full racks, private cages, secure suites and custom data floors (8 to 250 racks)",
+      "items": [
+        "Rack colocation",
+        "Private cages",
+        "Secure suites",
+        "Built-to-suit floors"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Network",
+      "value": "Fully multi-homed network over Custodian's own dark fibre",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

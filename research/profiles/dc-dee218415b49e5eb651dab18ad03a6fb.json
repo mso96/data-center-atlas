@@ -1,0 +1,128 @@
+{
+  "facilityId": "dc-dee218415b49e5eb651dab18ad03a6fb",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Netwise's London Central page gives this Old Jamaica Road address and states the site is closed.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Netwise's London Central page gives this Old Jamaica Road address and states the site is closed."
+  },
+  "website": {
+    "url": "https://www.netwise.co.uk/data-centres/london-central/",
+    "label": "Netwise London Central",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.netwise.co.uk/data-centres/london-central/",
+      "title": "Netwise — London Central data centre",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Netwise London Central at Netwise House on Old Jamaica Road, Bermondsey, opened in 2016 and was permanently closed in 2024, according to Netwise. The 11,000 sq ft building had 6,000 sq ft of white space in two halls for 200 racks, fed by dual 250 kW supplies on a 100% renewable tariff. Its refrigerant-free EcoCooling design reported an annual average PUE of 1.09.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Status",
+      "value": "Opened 2016; permanently closed in 2024",
+      "glance": "opened",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "11,000 sq ft building; 6,000 sq ft of white space in two halls; 200 racks",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "Dual diverse 250 kW A+B grid supplies; N+N and N+1 UPS; N+1 220 kVA generators with 48 hours of fuel",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "N+2 EcoCooling units with N+1 CRAC backup; design PUE 1.12; annual average PUE 1.09",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Connectivity",
+      "value": "Access to LINX, LONAP and Equinix IX; carriers including BT, Virgin Media, Cogent, Level 3, Telia, NTT, GTT and Voxility",
+      "items": [
+        "LINX",
+        "LONAP",
+        "Equinix IX",
+        "BT",
+        "Virgin Media",
+        "Cogent",
+        "Level 3",
+        "Telia",
+        "NTT",
+        "GTT",
+        "Voxility"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "ISO 9001; ISO 27001 (BM TRADA)",
+      "items": [
+        "ISO 9001",
+        "ISO 27001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}

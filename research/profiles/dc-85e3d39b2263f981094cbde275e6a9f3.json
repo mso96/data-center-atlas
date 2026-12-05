@@ -1,0 +1,163 @@
+{
+  "facilityId": "dc-85e3d39b2263f981094cbde275e6a9f3",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (www.csquare.com) describes this site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); the operator page (www.csquare.com) describes this site."
+  },
+  "website": {
+    "url": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-LHR-SpecSheet.pdf",
+    "label": "Csquare LHR3 spec sheet",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-LHR-SpecSheet.pdf",
+      "title": "Csquare — London market spec sheet (LHR3)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/2631",
+      "title": "PeeringDB — Centersquare London (LHR3)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Csquare LHR3 is a colocation data centre at Winnersh Triangle near Reading, on the M4 corridor about 41 miles from central London. It has 2,071 m² of space and 15 MW of utility power, and houses Csquare's AI and liquid-cooling centre of excellence. The site is carrier-neutral with eight network providers and 24/7 remote hands.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "2,071 m²",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Power",
+      "label": "Utility power",
+      "value": "15 MW",
+      "glance": "totalPower",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "UPS and generators",
+      "value": "4.3 MW UPS capacity; 6.4 MW generator capacity",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Chilled water",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Security",
+      "label": "Fire protection",
+      "value": "VESDA early warning; pre-action dry-pipe sprinklers in data centre areas",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-6",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carrier-neutral",
+      "value": "Yes; 8 service providers and Csquare Digital Exchange",
+      "glance": "carrierNeutral",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Certifications",
+      "value": "SOC 1 Type II, SOC 2 Type II, PCI DSS, ISO 27001",
+      "items": [
+        "SOC 1 Type II",
+        "SOC 2 Type II",
+        "PCI DSS",
+        "ISO 27001"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-8",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation with 24/7 remote hands, structured cabling and planning assistance",
+      "items": [
+        "Colocation",
+        "24/7 remote hands",
+        "Structured cabling",
+        "AI and liquid-cooling centre of excellence"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-9",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 5 networks at this facility (record \"Centersquare London (LHR3)\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

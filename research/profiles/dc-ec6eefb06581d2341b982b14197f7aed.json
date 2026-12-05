@@ -1,0 +1,104 @@
+{
+  "facilityId": "dc-ec6eefb06581d2341b982b14197f7aed",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Thrive's colocation service description names its Luton data centre.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Thrive's colocation service description names its Luton data centre."
+  },
+  "website": {
+    "url": "https://thrivenextgen.com/wp-content/uploads/Colocation-Service-Description.pdf?lang=en-gb",
+    "label": "Thrive colocation service description",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://thrivenextgen.com/wp-content/uploads/Colocation-Service-Description.pdf?lang=en-gb",
+      "title": "Thrive — Colocation service description",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Thrive's Luton data centre on Crawley Green Road is a purpose-built facility that Thrive owns and operates. The building exceeds 16,000 sq ft, with over 6,000 sq ft of data centre space split across two halls holding 240 racks in cold-aisle containment. Each rack gets two power feeds from separate UPS systems and generators, and the halls are cooled by N+1 Stulz fresh-air units.",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Space",
+      "value": "Over 6,000 sq ft of data centre space in two halls (building over 16,000 sq ft); 240 racks",
+      "glance": "space",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Design standard",
+      "value": "Tier 3+ (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power",
+      "value": "Two separate feeds per rack from separate power boards, UPS systems and diesel generators",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "Four 100 kVA Stulz fresh-air CRAC units per hall, N+1; cold-aisle containment",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation with two basic remote-hands visits per rack each month",
+      "items": [
+        "Rack colocation",
+        "Remote hands",
+        "Managed services"
+      ],
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}
