@@ -61,11 +61,16 @@ export function publishedPowerMw(value: string): number | null {
   return sameFigure ? first : null;
 }
 
-/** A reviewed carrier-neutral fact. Silence is unknown, not a no. */
-export function publishedCarrierNeutral(value: string): boolean {
+/** A reviewed carrier-neutral fact. Silence, and any wording that is not a yes or a no, is unknown. */
+export function carrierNeutralAnswer(value: string): "yes" | "no" | null {
   const text = value.trim().toLowerCase();
-  if (/^(?:no|not)\b/.test(text)) return false;
-  return /^(?:yes|carrier-neutral|carrier-agnostic|carrier neutral)\b/.test(text);
+  if (/^(?:no|not)\b/.test(text)) return "no";
+  if (/^(?:yes|carrier-neutral|carrier-agnostic|carrier neutral)\b/.test(text)) return "yes";
+  return null;
+}
+
+export function publishedCarrierNeutral(value: string): boolean {
+  return carrierNeutralAnswer(value) === "yes";
 }
 
 export function megawattDigits(mw: number): number {

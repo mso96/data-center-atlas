@@ -48,6 +48,13 @@ export interface FacilityMetrics {
   powerCapacityMw: number | null;
   /** Verified At a glance facts from a reviewed profile. Empty when the site has none. */
   glances: { glance: string; value: string }[];
+  /** Displayed operator, after the same placeholder cleanup as the filters. */
+  operator: string | null;
+  /** Displayed town, including reviewed city corrections. */
+  city: string | null;
+  /** Displayed address, including reviewed address corrections. */
+  address: string | null;
+  status: FacilityStatus | null;
 }
 export interface DataCenterRepository {
   /** Source-verified profiles first, then stable internal ID within each group.
