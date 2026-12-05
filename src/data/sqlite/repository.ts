@@ -8,6 +8,7 @@ import { dataCenterSchema } from "../../domain/validation";
 import type { DataCenterFilters } from "../../domain/data-center";
 import type { DataCenterRepository, Pagination } from "../repository";
 import { DemoDataCenterRepository } from "../demo/repository";
+import { facilityMetricsQuery, groupFacilityMetrics } from "../facility-metrics";
 import { norm } from "./database";
 export class SqliteDataCenterRepository implements DataCenterRepository {
   constructor(private db: DatabaseSync, private isDemo = false) {}
@@ -55,5 +56,9 @@ export class SqliteDataCenterRepository implements DataCenterRepository {
   }
   async getMapFeatures(filters: DataCenterFilters = {}) {
     return new DemoDataCenterRepository(this.matching(filters)).getMapFeatures();
+  }
+  async listFacilityMetrics(filters: DataCenterFilters = {}) {
+    const { where, values } = this.query(filters);
+    return groupFacilityMetrics(this.db.prepare(facilityMetricsQuery(where)).all(...values) as Record<string, unknown>[]);
   }
 }

@@ -1,5 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { demoFacilities } from "../src/data/demo/facilities";
+import { loadHeaderStats } from "../src/data/header-stats";
+import { SqliteDataCenterRepository } from "../src/data/sqlite/repository";
+import { migrate, openDatabase, writeRecord } from "../src/data/sqlite/database";
+import { saveProfile } from "../src/data/research/profiles";
 import { buildHeaderStats, publishedPowerMw, summarizeItPower, type PowerSite } from "../src/domain/header-stats";
 
 const site = (glances: PowerSite["glances"], powerCapacityMw: number | null = null): PowerSite => ({ powerCapacityMw, glances });
@@ -67,6 +72,43 @@ test("header labels the power sum with its coverage and does not call a partial 
   assert.match(grid?.title ?? "", /Great Britain/);
   assert.match(grid?.title ?? "", /Northern Ireland/);
   assert.equal(grid?.animate, false);
+});
+
+test("stored research facts normalise kW and MW and report how many sites were summed", async () => {
+  const db = openDatabase(":memory:");
+  migrate(db);
+  try {
+    const base = demoFacilities[0];
+    const add = (id: string, extra: Record<string, unknown>) => writeRecord(db, "test", {
+      ...base, id, sourceId: id, isDemo: false, name: id, powerCapacityMw: null, ...extra,
+    });
+    add("kw", { operator: "Alpha", city: "London" });
+    add("mw", { operator: "Beta", city: "Manchester" });
+    add("rec", { operator: "Alpha", city: "London", powerCapacityMw: 10 });
+    add("none", { operator: "Gamma", city: "Leeds" });
+    add("rack", { operator: "Gamma", city: "Leeds", powerCapacityMw: 50 });
+    add("hide", { operator: "Hidden Op", city: "Bath", powerCapacityMw: 100 });
+    add("sg", { operator: "Sigma", city: "Singapore", countryCode: "SG", country: "Singapore", latitude: 1.3, longitude: 103.8, powerCapacityMw: 100 });
+    db.prepare("INSERT INTO facility_hidden (facility_id, reason) VALUES (?, ?)").run("hide", "test");
+    const profile = (facilityId: string, facts: { id: string; value: string; glance: "itPower" | "carrierNeutral" }[], status: "reviewed" | "pending" = "reviewed") => saveProfile(db, {
+      facilityId, status, reviewNote: "Fixture", identity: { nameMatched: true, operatorMatched: true, addressMatched: true, notes: "Fixture" },
+      aliases: [], sources: [{ id: "operator", url: "https://example.com/fixture", title: "Fixture", accessedAt: "2026-10-02", publishedAt: null }],
+      facts: facts.map(fact => ({ ...fact, section: "specs" as const, category: fact.glance === "itPower" ? "Power" as const : "Connectivity" as const, label: fact.glance, sourceIds: ["operator"], status: "verified" as const })),
+    });
+    profile("kw", [{ id: "power", value: "720 kW", glance: "itPower" }, { id: "neutral", value: "Yes", glance: "carrierNeutral" }]);
+    profile("mw", [{ id: "power", value: "4.2 MW", glance: "itPower" }]);
+    profile("rack", [{ id: "power", value: "40 kW per rack", glance: "itPower" }]);
+    profile("none", [{ id: "power", value: "1,000 MW", glance: "itPower" }], "pending");
+    const stats = await loadHeaderStats(new SqliteDataCenterRepository(db), "imported");
+    const power = stats.figures.find(figure => figure.id === "power");
+    assert.equal(stats.figures.find(figure => figure.id === "sites")?.value, 5);
+    assert.equal(power?.text, "14.9 MW");
+    assert.equal(power?.caption, "IT power · 3 of 5 sites");
+    assert.equal(stats.figures.find(figure => figure.id === "operators")?.value, 3);
+    assert.equal(stats.figures.find(figure => figure.id === "places")?.value, 3);
+    assert.equal(stats.figures.find(figure => figure.id === "carrier-neutral")?.value, 1);
+    assert.equal(stats.figures.find(figure => figure.id === "grid")?.text, "2%");
+  } finally { db.close(); }
 });
 
 test("an empty visible set does not invent a power total", () => {

@@ -42,6 +42,13 @@ export interface MapFeatures {
   matchingCount: number;
   missingCoordinatesCount: number;
 }
+export interface FacilityMetrics {
+  id: string;
+  /** Megawatts already, from the facility record. Null when that record has no figure. */
+  powerCapacityMw: number | null;
+  /** Verified At a glance facts from a reviewed profile. Empty when the site has none. */
+  glances: { glance: string; value: string }[];
+}
 export interface DataCenterRepository {
   /** Source-verified profiles first, then stable internal ID within each group.
    * Demo records have no research verification. Search is case-insensitive: the phrase, or every word in any order. */
@@ -52,4 +59,6 @@ export interface DataCenterRepository {
   getFilterOptions(filters?: DataCenterFilters): Promise<FilterOptions>;
   /** All matching geolocated records, independent of list pagination. */
   getMapFeatures(filters?: DataCenterFilters): Promise<MapFeatures>;
+  /** One row per matching facility, including reviewed glance facts used for header totals. */
+  listFacilityMetrics(filters?: DataCenterFilters): Promise<FacilityMetrics[]>;
 }

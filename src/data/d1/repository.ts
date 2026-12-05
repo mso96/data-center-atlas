@@ -6,6 +6,7 @@ import { notHidden } from "../visibility";
 import { dataCenterSchema } from "../../domain/validation";
 import { researchProfileSchema } from "../../domain/research/profile";
 import type { DataCenterFilters, FacilityStatus } from "../../domain/data-center";
+import { facilityMetricsQuery, groupFacilityMetrics } from "../facility-metrics";
 import type { DataCenterRepository, Pagination, PublicFacility, MapFeatures, MapFeature } from "../repository";
 
 const norm = (value: string | null | undefined) => value?.trim().toLowerCase() ?? "";
@@ -82,5 +83,10 @@ export class D1DataCenterRepository implements DataCenterRepository {
       properties:{id:r.id,name:r.name,operator:knownText(r.operator),status:r.status,isDemo:Boolean(r.is_demo),...(r.detail_path ? {detailPath:r.detail_path} : {})},
     }] : []);
     return {type:"FeatureCollection",features,matchingCount:results.length,missingCoordinatesCount:results.length-features.length};
+  }
+  async listFacilityMetrics(filters: DataCenterFilters = {}) {
+    const {where, values} = this.query(filters);
+    const {results} = await this.db.prepare(facilityMetricsQuery(where)).bind(...values).all<Row>();
+    return groupFacilityMetrics(results);
   }
 }
