@@ -53,7 +53,7 @@
       "section": "overview",
       "category": "Summary",
       "label": "Overview",
-      "value": "LCY10 is Echelon Data Centres' 20 MW wholesale facility at Greenwich View in London's Docklands, within sight of Canary Wharf and the City. Echelon announced a £150m investment in September 2019, describing it as the first new data centre in Docklands since the 1990s, and offers it as a 12,000 m² building that can be fitted out to tenant specification, with leases from 2 MW upwards. By January 2022 its investor reported the site ready for occupation.",
+      "value": "LCY10 is Echelon Data Centres' 20 MW data centre at Greenwich View in London's Docklands, within sight of Canary Wharf and the City. Echelon announced a £150m investment in September 2019, describing it as the first new data centre in Docklands since the 1990s, and offers it as a 12,000 m² building that can be fitted out to tenant specification, with leases from 2 MW upwards. By January 2022 its investor reported the site ready for occupation.",
       "sourceIds": [
         "wp",
         "techerati",
@@ -108,8 +108,19 @@
       "section": "specs",
       "category": "Capacity",
       "label": "Building",
-      "value": "12,000 m² powered shell, adaptable to tenant specification, plus 1,200 m² of office space and on-site parking with EV charging",
+      "value": "12,000 m² powered shell, adaptable to tenant specification",
       "glance": "space",
+      "sourceIds": [
+        "wp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-7",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Offices and parking",
+      "value": "1,200 m² of office space and on-site parking with EV charging",
       "sourceIds": [
         "wp"
       ],

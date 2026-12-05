@@ -6,7 +6,7 @@ D1 replaces the Node-only SQLite repository. Local Node development still uses S
 (or the explicit fictional demo repository).
 
 **Live:** https://data-center-atlas.sefa9620.workers.dev, the UK-only atlas (worker
-`data-center-atlas`, D1 `atlas-20261204b`, deployed from main `30c3cf2`). The `DB` binding in
+`data-center-atlas`, D1 `atlas-20261205`, deployed from main `3e83a82`). The `DB` binding in
 `wrangler.jsonc` names the database the next deploy will read. See
 [Production state and the next deploy](#production-state-and-the-next-deploy) for the
 current databases, the exact deploy and rollback commands, and which old databases can go.
@@ -73,12 +73,12 @@ with MapLibre's browser DOM types. Re-run `cf:types` after changing bindings.
    npx wrangler d1 execute DB --remote --command "SELECT count(*) AS facilities FROM facilities; SELECT count(*) AS mapped FROM facilities WHERE is_demo=0 AND latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180; SELECT count(*) AS profiles FROM research_profiles; SELECT count(*) AS facts FROM research_facts; SELECT count(*) AS routes FROM facility_routes; SELECT count(*) AS hidden FROM facility_hidden; SELECT count(*) AS redirects FROM facility_redirects;"
    ```
 
-   Prepared snapshot (4 December 2026, government registers, after
-   `npm run curate -- --file research/uk-curation.json`):
-   **17,915 stored / 6,187 mapped** (186 of them hidden), 258 profiles, 1,089 facts,
-   17,915 routes, 140 facility redirects, 1,000 queue entries, 357 sources;
-   sha256 `8734c029fca871ff9a3284028f0cff6b4d62543a953c84c50fd84eeb4487293b`.
-   (The live `atlas-20261204b` holds the map-pins snapshot, sha256 `562277f7…a68c`.)
+   Prepared snapshot (5 December 2026, researched Overviews for all 191 visible UK sites,
+   after applying every file in `research/profiles/` with `npm run research -- --action apply`):
+   **17,915 stored / 6,187 mapped** (186 of them hidden), 428 profiles, 2,356 facts,
+   17,915 routes, 140 facility redirects, 1,000 queue entries, 627 sources;
+   sha256 `c22fb26d188323873bc4ae92f986e9c7f5721b8b362ec48ccf0c54ba5ebd57d0`.
+   (The live `atlas-20261205` holds the government-registers snapshot, sha256 `8734c029…293b`.)
    Only mapped, non-hidden imported facilities are shown in discovery, and only in the
    countries opened in `src/domain/countries.ts` (currently the UK: 191 sites, 13 of them
    under construction or planned).
@@ -129,59 +129,60 @@ no custom domain. D1 databases on the account:
 
 | database | state |
 | --- | --- |
-| `atlas-20261204b` | **live** (map pins: 178 sites, 186 hidden, 140 redirects; main `30c3cf2`) |
-| `atlas-20261204` | previous live database (UK coverage sweep: 178 sites; old postcode pins) |
+| `atlas-20261205` | **live** (government registers: 191 sites, 186 hidden, 140 redirects; main `3e83a82`) |
+| `atlas-20261204b` | previous live database (map pins: 178 sites; main `30c3cf2`) |
+| `atlas-20261204` | older live database (UK coverage sweep: 178 sites; old postcode pins) |
 | `atlas-20261203` | older live database (UK launch: 174 sites, 187 hidden, 139 redirects) |
 | `atlas-20261202` | older live database (165 sites, old slugs, no `facility_redirects`) |
 | `atlas-20261201`, `atlas` | older snapshots |
 
-**Next deploy (government registers).** The `polish/uk-gov-registers` branch adds 13 sites
-named in Environment Agency permits and SEPA authorisations (5 planned AWS sites, Virgin
-Media Langley, Kyndryl North Harbour, Lloyds Peterborough P4, NatWest Melville Gate and
-Macmerry, CapitaLand Croydon, AtlasEdge Leeds, DataVita DV2). Hidden records and redirects
-do not change. There is no new migration. It needs a **new** database (suggested name
-`atlas-20261205`); never re-import into `atlas-20261204b`, which the live Worker reads.
-Steps, from the merged main:
+**Next deploy (researched Overviews).** The `polish/uk-overviews` branch gives every one of
+the 191 visible UK sites a researched, sourced Overview: a written description, key facts
+in the At a glance box (power, space, opened, tier, carrier-neutral where a source supports
+them), grouped sections and a source list at the bottom instead of the Ringmast4r
+boilerplate. Facilities, hidden records and redirects do not change, and there is no new
+migration (the existing `research_profiles` / `research_sources` / `research_facts` tables
+hold everything). It needs a **new** database (suggested name `atlas-20261205b`); never
+re-import into `atlas-20261205`, which the live Worker reads. Steps, from the merged main:
 
 ```sh
 npx wrangler whoami                                   # confirm the account
-npx wrangler d1 create atlas-20261205                 # note the database_id
+# The local data/atlas.sqlite must hold every profile on main (the snapshot is built from it):
+for f in research/profiles/*.json; do npm run -s research -- --action apply --file "$f"; done
+npm run cf:db:export                                  # expect sha256 c22fb26d…57d0 and the counts above
+npx wrangler d1 create atlas-20261205b                # note the database_id
 # Put database_name/database_id into the DB binding in wrangler.jsonc, commit
-# ("Point the D1 binding at atlas-20261205"), then:
+# ("Point the D1 binding at atlas-20261205b"), then:
 npm run cf:db:migrate:remote                          # 001–005
-npm run cf:db:export                                  # check sha256 and counts above
 npm run cf:db:import:remote > /tmp/atlas-d1-remote-import.log
-npx wrangler d1 execute DB --remote --command "SELECT count(*) FROM facilities; SELECT count(*) FROM facility_hidden; SELECT count(*) FROM facility_redirects; SELECT count(*) FROM facilities WHERE country_code='gb' AND is_demo=0 AND latitude IS NOT NULL AND id NOT IN (SELECT facility_id FROM facility_hidden); SELECT json_extract(record,'$.locationPrecision') AS precision, count(*) FROM facilities WHERE country_code='gb' AND is_demo=0 AND id NOT IN (SELECT facility_id FROM facility_hidden) GROUP BY 1;"
-# expect 17,915 / 186 / 140 / 191; precision building 1, site 24, postcode 166
+npx wrangler d1 execute DB --remote --command "SELECT count(*) FROM facilities; SELECT count(*) FROM facility_hidden; SELECT count(*) FROM facility_redirects; SELECT count(*) FROM research_profiles; SELECT count(*) FROM research_sources; SELECT count(*) FROM research_facts; SELECT count(*) FROM facilities WHERE country_code='gb' AND is_demo=0 AND latitude IS NOT NULL AND id NOT IN (SELECT facility_id FROM facility_hidden);"
+# expect 17,915 / 186 / 140 / 428 / 627 / 2,356 / 191
 ATLAS_SITE_URL=https://data-center-atlas.sefa9620.workers.dev npm run cf:deploy
 npx wrangler deployments list                         # note the new and previous version IDs
 ```
 
 Live checks after the deploy (B=https://data-center-atlas.sefa9620.workers.dev):
-`/` 200 with "191 sites mapped"; `/united-kingdom/capitaland-croydon-data-centre`,
-`/united-kingdom/atlasedge-leeds` and `/united-kingdom/datavita-dv2-glasgow` 200;
-`/united-kingdom/aws-didcot-north-campus` 200 with a "Planned" badge;
-`/united-kingdom/natwest-macmerry-data-centre` 200;
-`/united-kingdom/capitaland-croydon-data-centre?tab=location` says "site location recorded
-in the Environment Agency permit"; `/united-kingdom/oni` 301 →
-`/united-kingdom/thrive-luton-data-centre`; `/united-kingdom/london-8-2` 301 →
-`/united-kingdom/equinix-ld8`; `/data-centers/dc-90092ca858df8c37bafe0b23d642a414` 308 →
-`/united-kingdom/equinix-ld8`; `/sitemap.xml` has 13 more `<loc>` than before, all on `$B`
-(no localhost); `/robots.txt` names `$B/sitemap.xml`; the home canonical and `og:image` are
-on `$B` and the share image reads "191 sites from 64 operators"; POST `/api/explorer` 405;
-an unknown facility 404.
+`/` 200 with "191 sites mapped"; `/united-kingdom/iomart-nottingham-dc3` shows "About this
+facility" with the iomart description and no "Data centers (c) Ringmast4r" line at the top
+(attribution sits in "Sources & attribution" at the bottom); `/united-kingdom/equinix-ld8`,
+`/united-kingdom/datavita-dv1`, `/united-kingdom/echelon-lcy10` and
+`/united-kingdom/natwest-melville-gate-data-centre` 200 with a description and sources;
+`/united-kingdom/aws-didcot-north-campus` 200 with a "Planned" badge and a description;
+`/united-kingdom/london-8-2` 301 → `/united-kingdom/equinix-ld8`; POST `/api/explorer` 405;
+an unknown facility 404. Check one Overview on a phone-width viewport.
 
 **Rollback:** `npx wrangler rollback` (or `npx wrangler rollback <previous-version-id>`).
 A Worker version carries its own bindings, so the previous version comes back with
-its own database (`atlas-20261204b` for this deploy) and needs no data change.
+its own database (`atlas-20261205` for this deploy) and needs no data change.
 To roll back through Git instead, revert the binding commit on main and redeploy with
 `ATLAS_SITE_URL` set. Never re-import into a database that a live Worker is reading.
 
 **Old databases:** `atlas`, `atlas-20261201` and `atlas-20261202` can be deleted once
 `atlas-20261204` has been stable for about a week (`npx wrangler d1 delete <name>`);
 nothing deployed can roll back to them. Keep `atlas-20261203` and `atlas-20261204` until
-`atlas-20261204b` is stable, and keep `atlas-20261204b` until `atlas-20261205` is stable,
-because each is the rollback target for the next.
+`atlas-20261204b` is stable, keep `atlas-20261204b` until `atlas-20261205` is stable, and
+keep `atlas-20261205` until `atlas-20261205b` is stable, because each is the rollback
+target for the next.
 
 ## Verification and remaining requirements
 
