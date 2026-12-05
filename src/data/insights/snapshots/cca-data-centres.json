@@ -1,0 +1,48 @@
+{
+  "source": {
+    "publisher": "Environment Agency",
+    "title": "Climate Change Agreements",
+    "datasetUrl": "https://www.data.gov.uk/dataset/cd0b93c4-f785-482e-85a1-6a652f4b1864/climate-change-agreements",
+    "workbookUrl": "https://environment.data.gov.uk/api/file/download?fileDataSetId=e3525ee0-4725-4626-a21e-1687872602fc&fileName=Climate_Change_Agreements.xlsx",
+    "retrieved": "2026-12-05",
+    "sectorId": "DATC",
+    "sectorName": "Data Centres"
+  },
+  "scope": "Facility rows whose sector ID is DATC. Addresses are withheld for this sector. A facility counts as current when Currently in CCA scheme is Yes. Operator names are the site-name field, which the workbook says is the operator name for data centres. The count trims spaces and ignores capitalisation. It does not merge different legal names.",
+  "facilities": {
+    "records": 304,
+    "currentlyInScheme": 227
+  },
+  "operatorsCurrentlyInScheme": 81,
+  "target": {
+    "basis": "Energy",
+    "type": "Relative",
+    "unit": "MWh/IT energy (MWh)",
+    "improvement": [
+      {
+        "period": "TP1",
+        "proportion": 0.01
+      },
+      {
+        "period": "TP2",
+        "proportion": 0.08333
+      },
+      {
+        "period": "TP3",
+        "proportion": 0.1375
+      },
+      {
+        "period": "TP4",
+        "proportion": 0.15
+      },
+      {
+        "period": "TP5",
+        "proportion": 0.04539
+      },
+      {
+        "period": "TP6",
+        "proportion": 0.19021
+      }
+    ]
+  }
+}

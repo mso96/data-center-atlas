@@ -1,0 +1,109 @@
+{
+  "source": {
+    "publisher": "Department for Energy Security and Net Zero",
+    "title": "Data centre electricity consumption in Great Britain, 2020 to 2024",
+    "publicationUrl": "https://www.gov.uk/government/publications/energy-trends-june-2026-special-feature-article-data-centre-electricity-consumption-in-great-britain-2020-to-2024",
+    "workbookUrl": "https://assets.publishing.service.gov.uk/media/6a3e9f32eaee00074150f678/Data_centre_electricity_consumption_in_Great_Britain__2020_to_2024.xlsx",
+    "published": "2026-06-30",
+    "retrieved": "2026-12-05"
+  },
+  "scope": "Colocation, managed hosting and hyperscale data centres matched to electricity meters in Great Britain. Enterprise data centres are excluded. Northern Ireland is not covered. Some regions are combined so that a site cannot be identified.",
+  "articleHeadline": {
+    "twh": 4.5,
+    "gridPercent": 2,
+    "text": "The article states that in 2024 data centres used an estimated 4.5 TWh, 2% of the 249.2 TWh of electricity consumed from the grid in Great Britain."
+  },
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "greatBritain": [
+    {
+      "year": 2020,
+      "sites": 221,
+      "twh": 3.1589039201,
+      "gridShare": 0.012286682688649794
+    },
+    {
+      "year": 2021,
+      "sites": 224,
+      "twh": 3.4447971573999996,
+      "gridShare": 0.01331953168235402
+    },
+    {
+      "year": 2022,
+      "sites": 230,
+      "twh": 3.8432667735500003,
+      "gridShare": 0.015387689346981362
+    },
+    {
+      "year": 2023,
+      "sites": 238,
+      "twh": 4.126761406779999,
+      "gridShare": 0.016581306667884013
+    },
+    {
+      "year": 2024,
+      "sites": 239,
+      "twh": 4.459537582009999,
+      "gridShare": 0.017891992655392146
+    }
+  ],
+  "areas2024": [
+    {
+      "area": "The North",
+      "sites2024": 45,
+      "twh2024": 0.1659614465,
+      "gridShare2024": 0.002883982570187027
+    },
+    {
+      "area": "The Midlands",
+      "sites2024": 16,
+      "twh2024": 0.08720578608,
+      "gridShare2024": 0.00217305192717556
+    },
+    {
+      "area": "East",
+      "sites2024": 16,
+      "twh2024": 0.33936104710000004,
+      "gridShare2024": 0.014359061333224721
+    },
+    {
+      "area": "Outer London",
+      "sites2024": 29,
+      "twh2024": 1.1694257143999998,
+      "gridShare2024": 0.07067047964994115
+    },
+    {
+      "area": "Inner London",
+      "sites2024": 38,
+      "twh2024": 0.4891820591,
+      "gridShare2024": 0.026799898015627897
+    },
+    {
+      "area": "South East",
+      "sites2024": 68,
+      "twh2024": 1.7853198722299997,
+      "gridShare2024": 0.05122791714757489
+    },
+    {
+      "area": "South West and Wales",
+      "sites2024": 15,
+      "twh2024": 0.3722254174,
+      "gridShare2024": 0.010928943811433242
+    },
+    {
+      "area": "Scotland",
+      "sites2024": 12,
+      "twh2024": 0.0508562392,
+      "gridShare2024": 0.0023482310374035756
+    }
+  ],
+  "slough2024": {
+    "twh": 1.2934434192299995,
+    "gridShare": 0.6516418216391915
+  }
+}
