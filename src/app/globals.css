@@ -272,6 +272,7 @@ a.header-stat:hover strong, a.header-stat:hover span { color: var(--foreground);
 }
 @media (max-width: 767px) {
   .atlas-header.with-stats { height: auto; flex-basis: auto; }
+  .header-stats { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
   .header-stat { min-height: 40px; padding: 5px 12px; }
   .header-stat strong { font-size: 13px; }
 }
