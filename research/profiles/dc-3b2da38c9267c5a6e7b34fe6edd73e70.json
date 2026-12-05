@@ -24,6 +24,13 @@
       "title": "Sota — Our facilities",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/565",
+      "title": "PeeringDB — Kent Science Park",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -100,6 +107,17 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks and 1 internet exchange at this facility (record \"Kent Science Park\")",
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

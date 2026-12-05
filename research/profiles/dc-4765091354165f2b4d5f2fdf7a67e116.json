@@ -24,6 +24,13 @@
       "title": "NTT DATA — Slough 2 Data Center",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/9034",
+      "title": "PeeringDB — NTT Slough 2 Data Center (SL2)",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -92,6 +99,17 @@
       "value": "24/7 on-site security, proximity cards with man-trap access, biometric identification and IP CCTV",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"NTT Slough 2 Data Center (SL2)\")",
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

@@ -24,6 +24,20 @@
       "title": "HA Hosting — UK colocation, virtual servers and backup",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/3226",
+      "title": "PeeringDB — HA Hosting DC1",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb-2",
+      "url": "https://www.peeringdb.com/fac/11078",
+      "title": "PeeringDB — HA Hosting DC2",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -67,6 +81,18 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists \"HA Hosting DC1\" (1 network) and \"HA Hosting DC2\" (1 network) for this site",
+      "sourceIds": [
+        "pdb",
+        "pdb-2"
       ],
       "status": "verified"
     }

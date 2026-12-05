@@ -24,6 +24,13 @@
       "title": "nLighten — Bristol edge data center (BRS1)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/13075",
+      "title": "PeeringDB — nLighten Bristol BRS1",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -143,6 +150,17 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks at this facility (record \"nLighten Bristol BRS1\")",
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

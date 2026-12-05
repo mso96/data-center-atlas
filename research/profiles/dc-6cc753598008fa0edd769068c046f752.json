@@ -24,6 +24,13 @@
       "title": "Pulsant — Reading SE-4 colocation data centre",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/633",
+      "title": "PeeringDB — Pulsant Reading SE-4 (East)",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -129,6 +136,17 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks at this facility (record \"Pulsant Reading SE-4 (East)\")",
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }
