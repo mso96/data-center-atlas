@@ -34,7 +34,7 @@ async function loadStats() {
 export default async function AboutPage() {
   const stats = await loadStats();
   return <div className="profile-page">
-    <header className="atlas-header"><Link className="wordmark" href="/"><Globe2 size={20} /><span>Data Center <strong>Atlas</strong></span></Link><nav className="header-nav" aria-label="Site"><Link className="profile-back" href="/"><ArrowLeft size={14} />Back to map</Link></nav></header>
+    <header className="atlas-header"><Link className="wordmark" href="/"><Globe2 size={20} /><span>Data Center <strong>Atlas</strong></span></Link><nav className="header-nav" aria-label="Site"><Link href="/insights">Insights</Link><Link className="profile-back" href="/"><ArrowLeft size={14} />Back to map</Link></nav></header>
     <main className="profile-main about-main">
       <p className="eyebrow">ABOUT &amp; SOURCES</p>
       <h1>A UK data centre atlas, built from official sources</h1>

@@ -1,0 +1,76 @@
+{
+  "source": {
+    "publisher": "National Energy System Operator",
+    "title": "10 Year Outlook 2026 data workbook",
+    "workbookUrl": "https://www.neso.energy/document/386516/download",
+    "fesUrl": "https://www.neso.energy/publications/future-energy-scenarios-fes",
+    "version": 1,
+    "uploaded": "2026-09-09",
+    "retrieved": "2026-12-05",
+    "sheet": "ED1",
+    "row": "Data Centres"
+  },
+  "scope": "Modelled annual electricity demand for the Ten Year Outlook scenario, in financial years, as labelled on sheet ED1. Blank years in that row are omitted. Terawatt-hours are the published gigawatt-hours divided by 1,000. This is not measured consumption and is not on the same year basis as the DESNZ series.",
+  "demand": [
+    {
+      "financialYear": 2025,
+      "gwh": 4603,
+      "twh": 4.603
+    },
+    {
+      "financialYear": 2026,
+      "gwh": 5426,
+      "twh": 5.426
+    },
+    {
+      "financialYear": 2027,
+      "gwh": 6677,
+      "twh": 6.677
+    },
+    {
+      "financialYear": 2028,
+      "gwh": 8392,
+      "twh": 8.392
+    },
+    {
+      "financialYear": 2029,
+      "gwh": 10429,
+      "twh": 10.429
+    },
+    {
+      "financialYear": 2030,
+      "gwh": 12579,
+      "twh": 12.579
+    },
+    {
+      "financialYear": 2031,
+      "gwh": 14639,
+      "twh": 14.639
+    },
+    {
+      "financialYear": 2032,
+      "gwh": 16778,
+      "twh": 16.778
+    },
+    {
+      "financialYear": 2033,
+      "gwh": 18809,
+      "twh": 18.809
+    },
+    {
+      "financialYear": 2034,
+      "gwh": 20580,
+      "twh": 20.58
+    },
+    {
+      "financialYear": 2035,
+      "gwh": 22022,
+      "twh": 22.022
+    },
+    {
+      "financialYear": 2036,
+      "gwh": 23489,
+      "twh": 23.489
+    }
+  ]
+}

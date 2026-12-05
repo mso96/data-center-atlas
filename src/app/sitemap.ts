@@ -6,13 +6,14 @@ export const runtime = "nodejs";
 // Read from the database on request: the Cloudflare build has no data to prerender from.
 export const dynamic = "force-dynamic";
 
-/** Home, About and every public facility page. Hidden records, closed countries and
+/** Home, Insights, About and every public facility page. Hidden records, closed countries and
  * unmapped records are excluded by the same filters the explorer uses. */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const url = (path: string) => new URL(path, siteUrl).toString();
   const lastModified = coverage?.reviewedAt;
   const pages: MetadataRoute.Sitemap = [
     { url: url("/"), lastModified, changeFrequency: "weekly", priority: 1 },
+    { url: url("/insights"), lastModified, changeFrequency: "weekly", priority: 0.8 },
     { url: url("/about"), lastModified, changeFrequency: "monthly", priority: 0.5 },
   ];
   const context = openRepository();

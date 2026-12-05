@@ -43,7 +43,10 @@ export class DemoDataCenterRepository implements DataCenterRepository {
     };
   }
   async listFacilityMetrics(filters: DataCenterFilters = {}) {
-    return this.matching(filters).map(record => ({ id: record.id, powerCapacityMw: record.powerCapacityMw, glances: [] }));
+    return this.matching(filters).map(record => ({
+      id: record.id, powerCapacityMw: record.powerCapacityMw, glances: [],
+      operator: record.operator, city: record.city, address: record.address, status: record.status,
+    }));
   }
   async getMapFeatures(filters: DataCenterFilters = {}) {
     const records = this.matching(filters);
