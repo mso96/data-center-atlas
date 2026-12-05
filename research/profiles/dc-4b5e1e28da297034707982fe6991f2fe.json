@@ -24,6 +24,13 @@
       "title": "Kao Data — Harlow",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/7042",
+      "title": "PeeringDB — Kao Data Campus",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -120,6 +127,31 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks and 1 carrier at this facility (record \"Kao Data Campus\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-carriers",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "euNetworks",
+      "items": [
+        "euNetworks"
+      ],
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

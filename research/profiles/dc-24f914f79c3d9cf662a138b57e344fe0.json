@@ -24,6 +24,13 @@
       "title": "Stellanor — West Yorkshire data center",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/9888",
+      "title": "PeeringDB — Sungard AS Elland TC4",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -123,6 +130,17 @@
       "value": "100% renewable energy from solar, wind and hydro",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"Sungard AS Elland TC4\")",
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

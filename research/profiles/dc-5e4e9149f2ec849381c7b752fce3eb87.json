@@ -24,6 +24,20 @@
       "title": "Six Degrees — Data centres (comparison table)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/1311",
+      "title": "PeeringDB — Six Degrees Studley South",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb-2",
+      "url": "https://www.peeringdb.com/fac/1312",
+      "title": "PeeringDB — Six Degrees Studley North",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -152,6 +166,18 @@
       "value": "PAS 68 gates, anti-tailgating portals, PIN and biometric access, 40 CCTV cameras",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists \"Six Degrees Studley South\" (2 networks) and \"Six Degrees Studley North\" (2 networks) for this site",
+      "sourceIds": [
+        "pdb",
+        "pdb-2"
       ],
       "status": "verified"
     }

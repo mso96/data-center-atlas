@@ -24,6 +24,13 @@
       "title": "Pulsant — Birmingham WM-1 colocation data centre",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/16722",
+      "title": "PeeringDB — Pulsant Birmingham WM-1",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -138,6 +145,17 @@
       "value": "Photovoltaic panels generating more than 400,000 kWh per year",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"Pulsant Birmingham WM-1\")",
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

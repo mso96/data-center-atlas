@@ -24,6 +24,13 @@
       "title": "ANS — UK data centres",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/1684",
+      "title": "PeeringDB — ANS - MAN6",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -140,6 +147,31 @@
       "value": "ANS states its data centres and hosting are 100% carbon neutral",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 10 networks and 1 carrier at this facility (record \"ANS - MAN6\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-carriers",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "Telcom Infrastructure Ltd",
+      "items": [
+        "Telcom Infrastructure Ltd"
+      ],
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

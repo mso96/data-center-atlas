@@ -24,6 +24,13 @@
       "title": "Custodian Data Centres — Enterprise colocation",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/12997",
+      "title": "PeeringDB — Custodian CDC Dartford DA2",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -63,6 +70,31 @@
       "value": "Fully multi-homed network over Custodian's own dark fibre",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network and 1 carrier at this facility (record \"Custodian CDC Dartford DA2\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-carriers",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Carriers listed in PeeringDB",
+      "value": "EXA Infrastructure",
+      "items": [
+        "EXA Infrastructure"
+      ],
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

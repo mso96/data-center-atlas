@@ -1,6 +1,6 @@
 {
  "description": "Reviewed United Kingdom corrections, hides and official additions. Apply with: npm run curate -- --file research/uk-curation.json",
- "reviewedAt": "2026-12-04",
+ "reviewedAt": "2026-12-05",
  "country": "GB",
  "additionSource": "atlas-uk-official",
  "fixes": [
@@ -2706,6 +2706,58 @@
     "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations/export?authorisationNo=PPC/B/5006946"
    ],
    "status": "operational"
+  },
+  {
+   "sourceId": "aws-iver-thorney",
+   "name": "AWS Iver (Thorney Lane)",
+   "operator": "Amazon Web Services",
+   "city": "Iver",
+   "address": "Thorney Business Park, Thorney Lane North, Iver, SL0 9EE, United Kingdom",
+   "latitude": 51.509833,
+   "longitude": -0.513907,
+   "status": "planned",
+   "location": {
+    "precision": "site",
+    "source": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-MP3824MG"
+   },
+   "sourceUrl": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-MP3824MG",
+   "sources": [
+    "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-MP3824MG"
+   ]
+  },
+  {
+   "sourceId": "netwise-london-east",
+   "name": "Netwise London East",
+   "operator": "Netwise Hosting",
+   "city": "London",
+   "address": "Unit 6, Datapoint, London, E16 4TL, United Kingdom",
+   "latitude": 51.520526,
+   "longitude": -0.001104,
+   "sourceUrl": "https://www.netwise.co.uk/data-centres/london-east/",
+   "sources": [
+    "https://www.netwise.co.uk/data-centres/london-east/"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "microsoft-newport",
+   "name": "Microsoft Newport (CWL01 and CWL02)",
+   "operator": "Microsoft",
+   "city": "Newport",
+   "address": "Former Quinn Radiator site, Imperial Park, Celtic Way, Duffryn, Newport, NP10 8BE, United Kingdom",
+   "latitude": 51.551208,
+   "longitude": -3.041407,
+   "status": "under-construction",
+   "location": {
+    "precision": "site",
+    "source": "https://publicregister.naturalresources.wales/Search/Download?RecordId=178403"
+   },
+   "sourceUrl": "https://publicregister.naturalresources.wales/Search/Download?RecordId=178424",
+   "sources": [
+    "https://publicregister.naturalresources.wales/Search/Download?RecordId=178424",
+    "https://publicregister.naturalresources.wales/Search/Download?RecordId=178403",
+    "https://publicregister.naturalresources.wales/Search/Download?RecordId=181730"
+   ]
   }
  ],
  "hidden": [

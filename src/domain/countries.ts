@@ -12,5 +12,5 @@ export function isCountryEnabled(code: string | null | undefined): boolean {
  * Update it together with `enabledCountries`; null means the worldwide atlas. */
 export const coverage: { code: string; name: string; reviewedAt: string; view: { center: [number, number]; zoom: number } } | null =
   defaultCountry === "GB" && enabledCountries?.length === 1
-    ? { code: "GB", name: "United Kingdom", reviewedAt: "2026-12-04", view: { center: [-3.3, 54.6], zoom: 4.4 } }
+    ? { code: "GB", name: "United Kingdom", reviewedAt: "2026-12-05", view: { center: [-3.3, 54.6], zoom: 4.4 } }
     : null;

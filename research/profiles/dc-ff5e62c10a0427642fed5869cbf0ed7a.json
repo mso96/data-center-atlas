@@ -1,0 +1,59 @@
+{
+  "facilityId": "dc-ff5e62c10a0427642fed5869cbf0ed7a",
+  "status": "reviewed",
+  "reviewNote": "The Environment Agency industrial installations register names Amazon Data Services UK Limited at Thorney Business Park, Thorney Lane North, Iver, SL0 9EE, for a data centre emergency backup generation facility. Permit EPR/MP3824MG was issued on 3 December 2026. No operator page describes the building as open.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "The Environment Agency industrial installations register names Amazon Data Services UK Limited at Thorney Business Park, Thorney Lane North, Iver, SL0 9EE, for a data centre emergency backup generation facility. Permit EPR/MP3824MG was issued on 3 December 2026. No operator page describes the building as open."
+  },
+  "website": null,
+  "aliases": [
+    "Thorney Lane Data Centre"
+  ],
+  "sources": [
+    {
+      "id": "ea",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-MP3824MG",
+      "title": "Environment Agency public register — permit EPR/MP3824MG (Amazon Data Services UK Limited)",
+      "accessedAt": "2026-12-05",
+      "publishedAt": "2026-12-03"
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "AWS Iver (Thorney Lane) is a data centre the Environment Agency permitted on 3 December 2026 for emergency backup generation at Thorney Business Park, Thorney Lane North, Iver. The holder is Amazon Data Services UK Limited. The permitted activity is burning any fuel in plant with a rated thermal input of 50 MW or more. No operator page describes the building as open, so it is shown as planned.",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "History",
+      "label": "Stage",
+      "value": "Planned. Environmental permit EPR/MP3824MG was issued on 3 December 2026; no source describes the building as operating",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Environmental permit",
+      "value": "EPR/MP3824MG, held by Amazon Data Services UK Limited, issued 3 December 2026 for combustion of any fuel at 50 MW thermal input or more (data centre emergency backup generation)",
+      "sourceIds": [
+        "ea"
+      ],
+      "status": "verified"
+    }
+  ]
+}
