@@ -12,9 +12,11 @@ import { FacilityList,ResultCount } from "@/components/explorer/facility-list";
 import { FacilityDetails } from "@/components/explorer/facility-details";
 import { LoadingState,ErrorState } from "@/components/explorer/states";
 import { Button } from "@/components/ui/button";
+import { HeaderStats } from "@/components/layout/header-stats";
+import type { HeaderStatsModel } from "@/domain/header-stats";
 const WorldMap = dynamic(() => import("@/components/map/world-map"),{ssr:false,loading:() => <LoadingState message="Preparing the map…" />});
 
-export function AppShell({ initial }: { initial: ExplorerResult }) {
+export function AppShell({ initial, stats }: { initial: ExplorerResult; stats: HeaderStatsModel }) {
   const [result,setResult] = useState(initial);
   const [query,setQuery] = useState(initial.query);
   const [expanded,setExpanded] = useState(true);
@@ -69,7 +71,7 @@ export function AppShell({ initial }: { initial: ExplorerResult }) {
   const selected = result.selected;
   const detailsOpen = showDetails && selected !== null;
   return <div className="atlas-shell">
-    <header className="atlas-header"><Link className="wordmark" href="/" aria-label="Data Center Atlas home"><Globe2 size={20} strokeWidth={1.4} /><span>Data Center <strong>Atlas</strong></span></Link><nav className="header-nav" aria-label="Site">{result.mode === "demo" && <span className="demo-pill"><span />Demo data</span>}<Link href="/about">About &amp; sources</Link></nav></header>
+    <header className="atlas-header with-stats"><Link className="wordmark" href="/" aria-label="Data Center Atlas home"><Globe2 size={20} strokeWidth={1.4} /><span>Data Center <strong>Atlas</strong></span></Link><HeaderStats stats={stats} /><nav className="header-nav" aria-label="Site">{result.mode === "demo" && <span className="demo-pill"><span />Demo data</span>}<Link href="/about">About &amp; sources</Link></nav></header>
     <div className={`atlas-workspace ${expanded ? "sheet-expanded" : "sheet-collapsed"}`}>
       <aside className="explorer" aria-label="Facility explorer">
         <button className="sheet-toggle" aria-expanded={expanded} aria-controls="explorer-content" onClick={() => setExpanded(value => !value)}><span className="sheet-grip" /><span>{detailsOpen ? "Facility details" : `${result.page.total} ${result.page.total === 1 ? "facility" : "facilities"}`}</span>{expanded ? <ChevronDown size={16} /> : <ChevronUp size={16} />}</button>
