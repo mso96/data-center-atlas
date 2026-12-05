@@ -1,0 +1,114 @@
+{
+  "facilityId": "dc-a69f9b17ba7a5642d1f18cdd3ac2285d",
+  "status": "reviewed",
+  "reviewNote": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Datatech UK's website shows Bordesley Hall as its head office and describes colocation at its Redditch-area site.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Name, operator and address match the official source reviewed for research/uk-curation.json (2 December 2026); Datatech UK's website shows Bordesley Hall as its head office and describes colocation at its Redditch-area site."
+  },
+  "website": {
+    "url": "https://www.datatechuk.com/data_centre/",
+    "label": "Datatech UK data centre",
+    "kind": "facility",
+    "sourceIds": [
+      "op"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "op",
+      "url": "https://www.datatechuk.com/data_centre/",
+      "title": "Datatech UK — Data Centres, Rack Space, Dedicated and Shared Hosting",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
+    },
+    {
+      "id": "home",
+      "url": "https://www.datatechuk.com/",
+      "title": "Datatech UK — home page",
+      "accessedAt": "2026-12-05",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Overview",
+      "value": "Datatech UK, an IT, hosting and telecoms provider headquartered at Bordesley Hall near Alvechurch, runs a small colocation data centre on the M42 corridor south of Birmingham. It rents shared or dedicated 48U racks, from a single U up to multiple full cabinets, alongside dedicated server hosting, IT infrastructure and telecoms services.",
+      "sourceIds": [
+        "op",
+        "home"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-1",
+      "section": "overview",
+      "category": "Services",
+      "label": "Services",
+      "value": "Colocation by the U, quarter, half or full 48U rack; dedicated and shared server hosting; IT infrastructure and telecoms",
+      "items": [
+        "Colocation",
+        "Dedicated servers",
+        "Shared hosting",
+        "IT infrastructure",
+        "Telecoms"
+      ],
+      "sourceIds": [
+        "op",
+        "home"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-2",
+      "section": "specs",
+      "category": "Capacity",
+      "label": "Tier",
+      "value": "Tier 4 (operator-stated)",
+      "glance": "tier",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-3",
+      "section": "specs",
+      "category": "Power",
+      "label": "Power protection",
+      "value": "Static UPS backed by a diesel generator",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-4",
+      "section": "specs",
+      "category": "Cooling",
+      "label": "Cooling",
+      "value": "24/7 air-conditioned environment held at around 21°C or below",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ov-5",
+      "section": "specs",
+      "category": "Security",
+      "label": "Security and fire protection",
+      "value": "Internal and external recorded CCTV, security patrols, logged electronic door access and FM-200 gas fire suppression",
+      "sourceIds": [
+        "op"
+      ],
+      "status": "verified"
+    }
+  ]
+}
