@@ -42,6 +42,9 @@ export class DemoDataCenterRepository implements DataCenterRepository {
       statuses: [...new Set(records.flatMap(record => record.status ? [record.status] : []))].sort(),
     };
   }
+  async listFacilityMetrics(filters: DataCenterFilters = {}) {
+    return this.matching(filters).map(record => ({ id: record.id, powerCapacityMw: record.powerCapacityMw, glances: [] }));
+  }
   async getMapFeatures(filters: DataCenterFilters = {}) {
     const records = this.matching(filters);
     const features: MapFeature[] = records.filter(hasValidCoordinates).map(record => ({

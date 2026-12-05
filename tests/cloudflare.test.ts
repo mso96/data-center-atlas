@@ -42,6 +42,7 @@ test("D1 snapshot round-trip preserves repository results, research, routes and 
       assert.deepEqual(await remote.list(filters,{page:2,pageSize:1}),await local.list(filters,{page:2,pageSize:1}));
       assert.deepEqual(await remote.getMapFeatures(filters),await local.getMapFeatures(filters));
       assert.deepEqual(await remote.getFilterOptions(filters),await local.getFilterOptions(filters));
+      assert.deepEqual(await remote.listFacilityMetrics(filters),await local.listFacilityMetrics(filters));
     }
     assert.equal((await remote.list({city:"Slough"})).items[0].city,"Slough");
     assert.equal((await remote.list({city:"800-935-6966"})).total,0);
