@@ -12,7 +12,8 @@ export function facilityMetricsQuery(where: string): string {
     json_extract(facilities.record, '$.address') AS address,
     facilities.status AS status,
     json_extract(rf.fact, '$.glance') AS glance,
-    json_extract(rf.fact, '$.value') AS value
+    json_extract(rf.fact, '$.value') AS value,
+    json_extract(rf.fact, '$.label') AS label
     FROM facilities
     LEFT JOIN research_profiles rp ON rp.facility_id = facilities.id AND json_extract(rp.profile, '$.status') = 'reviewed'
     LEFT JOIN research_facts rf ON rf.facility_id = facilities.id
@@ -63,7 +64,7 @@ export function groupFacilityMetrics(rows: readonly Record<string, unknown>[]): 
       byId.set(id, metrics);
     }
     if (typeof row.glance === "string" && row.glance && typeof row.value === "string") {
-      metrics.glances.push({ glance: row.glance, value: row.value });
+      metrics.glances.push({ glance: row.glance, value: row.value, ...(typeof row.label === "string" && row.label ? { label: row.label } : {}) });
     }
   }
   return [...byId.values()];

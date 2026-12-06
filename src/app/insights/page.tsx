@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, Globe2 } from "lucide-react";
 import { BarList, ColumnList, SplitBar } from "@/components/insights/charts";
+import { AiPowerStory, HomesStory, OwnershipStory, storyPaths } from "@/components/insights/stories";
+import { loadStories } from "@/data/stories";
 import { openRepository } from "@/data";
 import { loadInsightsPage } from "@/data/insights";
 import cca from "@/data/insights/snapshots/cca-data-centres.json";
@@ -18,7 +20,7 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const title = "UK data centre insights";
-const description = "Charts of the UK data centres on the Atlas, official figures from DESNZ, NESO and the Environment Agency's Climate Change Agreements, UK Power Networks grid data and matched energy certificates.";
+const description = "Three data stories (the AI power queue, how many homes, who owns the UK's internet), charts of the UK data centres on the Atlas, official figures from DESNZ, NESO and the Environment Agency's Climate Change Agreements, UK Power Networks grid data and matched energy certificates.";
 export const metadata: Metadata = {
   title, description, alternates: { canonical: "/insights" },
   openGraph: { type: "website", siteName, locale: "en_GB", url: "/insights", title: `${title} | ${siteName}`, description, images: [ogImages.home] },
@@ -40,6 +42,7 @@ export default async function InsightsPage() {
   const context = openRepository();
   try {
     const { atlas, visibleIds } = await loadInsightsPage(context.repository);
+    const stories = await loadStories(context.repository);
     const profile = demandProfile, network = networkSnapshot, certs = certificateSnapshot;
     const swing = demandSwing(profile);
     const energy = energyCoverage(visibleIds, siteGridSnapshot, network, certs);
@@ -80,6 +83,15 @@ export default async function InsightsPage() {
             <p className="insight-takeaway">{desnz.articleHeadline.text} The table underneath that sentence reads {formatTwh(latest.twh)}, {formatGridShare(latest.gridShare)}.</p>
           </article>
         </div>
+
+        <nav className="story-index" aria-label="Stories">
+          <Link href={storyPaths.queue}>The AI power queue</Link>
+          <Link href={storyPaths.homes}>How many homes?</Link>
+          <Link href={storyPaths.ownership}>Who owns the UK’s internet?</Link>
+        </nav>
+        <AiPowerStory stories={stories} />
+        <HomesStory stories={stories} />
+        <OwnershipStory stories={stories} />
 
         <section className="insight-section" aria-labelledby="atlas-heading">
           <h2 id="atlas-heading">From the Atlas</h2>

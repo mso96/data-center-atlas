@@ -1,0 +1,36 @@
+{
+ "retrieved": "2026-12-06",
+ "home": {
+  "kwhPerYear": 2500,
+  "label": "Ofgem Typical Domestic Consumption Value, electricity, Profile Class 1 (standard single-rate meter), medium",
+  "quote": "Electricity — Profile Class 1 (Standard single-rate meters, kWh per year) … Medium 2,700 [2023 TDCV] 2,500 [2026 TDCV]",
+  "source": "Ofgem, Review of typical domestic consumption values: decision (Table 1)",
+  "url": "https://www.ofgem.gov.uk/sites/default/files/2026-05/Review%20of%20typical%20domestic%20consumption%20values%20decision.pdf",
+  "published": "2026-05-27",
+  "inForceFrom": "2026-07-01",
+  "licence": "Open Government Licence v3.0"
+ },
+ "ukPeak": {
+  "mw": 51500,
+  "year": 2025,
+  "label": "UK peak electricity demand in winter, 2025",
+  "quote": "Peak demand in winter increased to 51.5 GW, up by 8.8 per cent compared to the equivalent figure in 2024.",
+  "source": "DESNZ, Digest of UK Energy Statistics (DUKES) 2026, Chapter 5: Electricity",
+  "url": "https://assets.publishing.service.gov.uk/media/6aba96e8997a4b2950ccf02c/DUKES_2026_Chapter_5.pdf",
+  "page": "https://www.gov.uk/government/statistics/electricity-chapter-5-digest-of-united-kingdom-energy-statistics-dukes",
+  "published": "2026-07-30",
+  "licence": "Open Government Licence v3.0"
+ },
+ "powerStation": {
+  "name": "Hinkley Point C",
+  "mw": 3200,
+  "label": "Hinkley Point C nuclear power station, generating capacity",
+  "quote": "It will produce 3.2GW of clean and reliable electricity for 6 million homes.",
+  "source": "GOV.UK, Hinkley Point C: contractual documents",
+  "url": "https://www.gov.uk/government/publications/hinkley-point-c-documents",
+  "published": "2016-09-29",
+  "updated": "2022-11-29",
+  "licence": "Open Government Licence v3.0"
+ },
+ "hoursPerYear": 8760
+}

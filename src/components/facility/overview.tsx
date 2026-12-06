@@ -1,5 +1,6 @@
 import { ArrowUpRight, Check, Building2, Calendar, Cable, Gauge, Landmark, ShieldCheck, Zap, Ruler } from "lucide-react";
 import type { ReactNode } from "react";
+import Link from "next/link";
 import { glanceKeys, type ResearchFact, type ResearchProfile } from "@/domain/research/profile";
 import type { EnergyFact } from "@/domain/energy";
 
@@ -66,6 +67,27 @@ export function EnergyBlock({ grid, certificates }: { grid: EnergyFact[]; certif
       <p className="profile-note">{certificates.basis}{certificates.note ? ` ${certificates.note}` : ""} From the Energy Performance of Buildings Register, Open Government Licence v3.0.</p>
     </section>}
   </>;
+}
+
+/** The homes-equivalent of the site's one sourced power figure: the fact's own source and the Ofgem factor. */
+export function HomesBlock({ sentence, fact, profile, certificate, factor }: {
+  sentence: string;
+  fact: ResearchFact | null;
+  profile: ResearchProfile | null;
+  certificate: { url: string; title: string } | null;
+  factor: { url: string; title: string };
+}) {
+  return <section className="profile-block"><h2><Gauge size={16} aria-hidden="true" />How many homes?</h2>
+    <dl className="profile-facts"><div>
+      <dt>Homes-equivalent electricity</dt>
+      <dd>{sentence}
+        {fact && profile && <Citations fact={fact} profile={profile} />}
+        {certificate && <span className="fact-citations"><a href={certificate.url} target="_blank" rel="noreferrer" title={certificate.title} aria-label={`Source: ${certificate.title}`}><ArrowUpRight size={12} /></a></span>}
+        <span className="fact-citations"><a href={factor.url} target="_blank" rel="noreferrer" title={factor.title} aria-label={`Typical home: ${factor.title}`}><ArrowUpRight size={12} /></a></span>
+      </dd>
+    </div></dl>
+    <p className="profile-note">A ceiling for capacity figures: it assumes the site draws that power all year. The typical home is Ofgem’s medium electricity value. <Link href="/insights/homes">How we calculated this</Link>.</p>
+  </section>;
 }
 
 export function FacilityOverview({ facts, profile, fallbackDescription, aliases, energy }: { facts: ResearchFact[]; profile: ResearchProfile | null; fallbackDescription: string | null; aliases: string[]; energy?: ReactNode }) {
