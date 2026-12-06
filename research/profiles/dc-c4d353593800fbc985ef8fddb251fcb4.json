@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-c4d353593800fbc985ef8fddb251fcb4",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 2229 lists Nasstar GBTEL01 Datapoint House, operated by Nasstar Plc, at Datapoint House, 400 Queensway Business Park, Telford, TF1 7UL, with 2 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 2229 lists Nasstar GBTEL01 Datapoint House, operated by Nasstar Plc, at Datapoint House, 400 Queensway Business Park, Telford, TF1 7UL, with 2 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/2229",
+      "title": "PeeringDB — Nasstar GBTEL01 Datapoint House",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Nasstar GBTEL01 Datapoint House is a colocation facility in Telford listed in PeeringDB, the public interconnection database, under Nasstar Plc.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks at this facility (record \"Nasstar GBTEL01 Datapoint House\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

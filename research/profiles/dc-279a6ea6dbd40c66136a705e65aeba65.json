@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-279a6ea6dbd40c66136a705e65aeba65",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 13091 lists VeloxServ DC3 - Redditch, operated by VeloxServ Communications Ltd, at Prospect House, Fishing Line Road, Redditch, B97 6EW, with 7 networks present (record last updated 2026-06-22). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 13091 lists VeloxServ DC3 - Redditch, operated by VeloxServ Communications Ltd, at Prospect House, Fishing Line Road, Redditch, B97 6EW, with 7 networks present (record last updated 2026-06-22). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.veloxserv.co.uk",
+    "label": "veloxserv.co.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/13091",
+      "title": "PeeringDB — VeloxServ DC3 - Redditch",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "VeloxServ DC3 - Redditch is a colocation facility in Redditch listed in PeeringDB, the public interconnection database, under VeloxServ Communications Ltd.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 7 networks at this facility (record \"VeloxServ DC3 - Redditch\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

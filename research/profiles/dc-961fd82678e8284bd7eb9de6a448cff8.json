@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-961fd82678e8284bd7eb9de6a448cff8",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 4463 lists Bolton Customer Hosting Centre, operated by Imerja Ltd, at Hallmark House, Paragon Business Park, Chorley New Road, Bolton, BL6 6HG, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 4463 lists Bolton Customer Hosting Centre, operated by Imerja Ltd, at Hallmark House, Paragon Business Park, Chorley New Road, Bolton, BL6 6HG, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/4463",
+      "title": "PeeringDB — Bolton Customer Hosting Centre",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Bolton Customer Hosting Centre is a colocation facility in Bolton listed in PeeringDB, the public interconnection database, under Imerja Ltd.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"Bolton Customer Hosting Centre\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

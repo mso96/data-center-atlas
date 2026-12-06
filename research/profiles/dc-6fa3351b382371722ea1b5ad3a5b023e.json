@@ -24,6 +24,27 @@
       "title": "GreenScale — Derry Campus",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/15334216",
+      "title": "Companies House — GREENSCALE DATA CENTRES LTD (15334216)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/15334216/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of GREENSCALE DATA CENTRES LTD",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.greenscaledc.com/",
+      "title": "GreenScale Data Centres — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -85,6 +106,76 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Greenscale Data Centres Ltd, company number 15334216 (England and Wales), private limited company; active, incorporated 7 December 2023",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "GreenScale Data Centres's own website names Greenscale Data Centres Ltd (company 15334216) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "64 North Row, London, England, W1K 7DA",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "64209 - Activities of other holding companies not elsewhere classified",
+      "items": [
+        "64209 - Activities of other holding companies not elsewhere classified"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Greenscale Midco Ltd (United Kingdom (England And Wales)), registration 15333955",
+      "sourceIds": [
+        "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-renamed",
+      "section": "overview",
+      "category": "Company",
+      "label": "Previous company name",
+      "value": "Xcalibur Bidco Ltd(07 Dec 2023 - 11 Nov 2024)",
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

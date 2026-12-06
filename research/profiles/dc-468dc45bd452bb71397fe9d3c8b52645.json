@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-468dc45bd452bb71397fe9d3c8b52645",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 9234 lists Legend Data Centres, operated by Legend Communications Limited, at The Legend Building, 173 Sunbridge Road, Bradford, BD1 2HB, with 3 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 9234 lists Legend Data Centres, operated by Legend Communications Limited, at The Legend Building, 173 Sunbridge Road, Bradford, BD1 2HB, with 3 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.legend-communications.com/",
+    "label": "legend-communications.com",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/9234",
+      "title": "PeeringDB — Legend Data Centres",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Legend Data Centres is a colocation facility in Bradford listed in PeeringDB, the public interconnection database, under Legend Communications Limited.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 3 networks at this facility (record \"Legend Data Centres\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

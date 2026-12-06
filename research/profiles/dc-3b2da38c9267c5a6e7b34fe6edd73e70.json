@@ -31,6 +31,20 @@
       "title": "PeeringDB — Kent Science Park",
       "accessedAt": "2026-12-05",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02346249",
+      "title": "Companies House — SOTA SOLUTIONS LIMITED (02346249)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.sota.co.uk/privacy-policy",
+      "title": "Sota Solutions — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -118,6 +132,55 @@
       "value": "PeeringDB lists 2 networks and 1 internet exchange at this facility (record \"Kent Science Park\")",
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Sota Solutions Limited, company number 02346249 (England and Wales), private limited company; active, incorporated 10 February 1989",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Sota Solutions's own website names Sota Solutions Limited as the company behind it, at the same registered address.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Building 300 Cornforth Drive, Kent Science Park, Sittingbourne, Kent, ME9 8PX",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "61900 - Other telecommunications activities; 62090 - Other information technology service activities",
+      "items": [
+        "61900 - Other telecommunications activities",
+        "62090 - Other information technology service activities"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

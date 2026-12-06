@@ -31,6 +31,27 @@
       "title": "PeeringDB — Telehouse - London (Docklands West)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02138407",
+      "title": "Companies House — TELEHOUSE INTERNATIONAL CORPORATION OF EUROPE LTD (02138407)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02138407/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of TELEHOUSE INTERNATIONAL CORPORATION OF EUROPE LTD",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.telehouse.net/fintech-connect-competition-terms-and-conditions/",
+      "title": "Telehouse — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -162,6 +183,65 @@
       ],
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Telehouse International Corporation of Europe Ltd, company number 02138407 (England and Wales), private limited company; active, incorporated 8 June 1987",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Telehouse's own website names Telehouse International Corporation of Europe Ltd (company 02138407) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Coriander Avenue, London, E14 2AA",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62090 - Other information technology service activities",
+      "items": [
+        "62090 - Other information technology service activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Kddi Corporation (Tokyo Legal Affairs Bureau), registration 00165816",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

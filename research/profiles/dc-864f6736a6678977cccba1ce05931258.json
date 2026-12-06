@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-864f6736a6678977cccba1ce05931258",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 9362 lists ABStation, operated by Thames Network Limited, at Unit 50, New Lydenburg Commercial Estate, New Lydenburg Street, Greenwich, SE7 8NE, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 9362 lists ABStation, operated by Thames Network Limited, at Unit 50, New Lydenburg Commercial Estate, New Lydenburg Street, Greenwich, SE7 8NE, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.abstation.net/",
+    "label": "abstation.net",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/9362",
+      "title": "PeeringDB — ABStation",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "ABStation is a colocation facility in Greenwich listed in PeeringDB, the public interconnection database, under Thames Network Limited.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"ABStation\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-f52c4dd1ee9aef2d4876c5a6393a2d28",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 2168 lists Midlands Technology Centre, operated by Oosha Ltd, at Midlands Technology Centre, Broadlands, Wolverhampton, WV10 6TA, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 2168 lists Midlands Technology Centre, operated by Oosha Ltd, at Midlands Technology Centre, Broadlands, Wolverhampton, WV10 6TA, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.oosha.co.uk",
+    "label": "oosha.co.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/2168",
+      "title": "PeeringDB — Midlands Technology Centre",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Midlands Technology Centre is a colocation facility in Wolverhampton listed in PeeringDB, the public interconnection database, under Oosha Ltd.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"Midlands Technology Centre\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

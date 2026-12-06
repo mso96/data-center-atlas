@@ -31,6 +31,27 @@
       "title": "PeeringDB — Sungard AS London Technology Centre",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/16223822",
+      "title": "Companies House — STELLANOR DATACENTERS PROPERTIES UK LIMITED (16223822)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/16223822/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of STELLANOR DATACENTERS PROPERTIES UK LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.stellanordatacenters.com/privacy-policy",
+      "title": "Stellanor — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -163,6 +184,76 @@
       ],
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Stellanor Datacenters Properties UK Limited, company number 16223822 (England and Wales), private limited company; active, incorporated 3 February 2025",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Stellanor's own website names Stellanor Datacenters Properties UK Limited (company 16223822) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "260-266 Goswell Road, London, England, EC1V 7EB",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "63110 - Data processing, hosting and related activities",
+      "items": [
+        "63110 - Data processing, hosting and related activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Stellanor Datacenters Uk Limited (Companies Act 2006), registration 16344352",
+      "sourceIds": [
+        "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-renamed",
+      "section": "overview",
+      "category": "Company",
+      "label": "Previous company name",
+      "value": "Theo Colocation Services UK Limited(03 Feb 2025 - 15 Sep 2025)",
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

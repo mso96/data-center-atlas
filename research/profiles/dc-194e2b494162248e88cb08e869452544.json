@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-194e2b494162248e88cb08e869452544",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 9310 lists Prescient Data Centres Northern Ireland, operated by Prescient Data Centres Northern Ireland, at Atlantic Link Enterprise Campus, Portstewart Rd, Coleraine, BT52 1FA, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 9310 lists Prescient Data Centres Northern Ireland, operated by Prescient Data Centres Northern Ireland, at Atlantic Link Enterprise Campus, Portstewart Rd, Coleraine, BT52 1FA, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/9310",
+      "title": "PeeringDB — Prescient Data Centres Northern Ireland",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Prescient Data Centres Northern Ireland is a colocation facility in Coleraine listed in PeeringDB, the public interconnection database, under Prescient Data Centres Northern Ireland.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"Prescient Data Centres Northern Ireland\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

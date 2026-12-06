@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-f6c4f9504c4330e9e2254e6a41776d0b",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 1740 lists iomart DC9 Gosport, operated by iomart Hosting Limited, at 2 Frater Gate Business Park, Aerodrome Road, Gosport, PO13 0GW, with 2 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 1740 lists iomart DC9 Gosport, operated by iomart Hosting Limited, at 2 Frater Gate Business Park, Aerodrome Road, Gosport, PO13 0GW, with 2 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/1740",
+      "title": "PeeringDB — iomart DC9 Gosport",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "iomart DC9 Gosport is a colocation facility in Gosport listed in PeeringDB, the public interconnection database, under iomart Hosting Limited.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks at this facility (record \"iomart DC9 Gosport\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

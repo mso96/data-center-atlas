@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-d0516a65925197eaa57eeb9199781265",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 1959 lists Bytemark YO26 DC1, operated by Bytemark Limited, at 2 Opus Avenue, York, YO26 6BL, with 3 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 1959 lists Bytemark YO26 DC1, operated by Bytemark Limited, at 2 Opus Avenue, York, YO26 6BL, with 3 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.bytemark.co.uk",
+    "label": "bytemark.co.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/1959",
+      "title": "PeeringDB — Bytemark YO26 DC1",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Bytemark YO26 DC1 is a colocation facility in York listed in PeeringDB, the public interconnection database, under Bytemark Limited.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 3 networks at this facility (record \"Bytemark YO26 DC1\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

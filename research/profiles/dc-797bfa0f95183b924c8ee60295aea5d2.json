@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-797bfa0f95183b924c8ee60295aea5d2",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 335 lists The Bunker (Ash), operated by The Bunker Secure Hosting Ltd, at Ash Radar Station, Marshborough Road, Sandwich, CT13 0PL, with 4 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 335 lists The Bunker (Ash), operated by The Bunker Secure Hosting Ltd, at Ash Radar Station, Marshborough Road, Sandwich, CT13 0PL, with 4 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/335",
+      "title": "PeeringDB — The Bunker (Ash)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "The Bunker (Ash) is a colocation facility in Sandwich listed in PeeringDB, the public interconnection database, under The Bunker Secure Hosting Ltd.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 4 networks at this facility (record \"The Bunker (Ash)\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

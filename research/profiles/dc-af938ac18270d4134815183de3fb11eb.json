@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-af938ac18270d4134815183de3fb11eb",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 2384 lists aql DC5, operated by (aq) networks limited, at Canon House, Apex Way, Leeds, LS11 5LN, with 7 networks present (record last updated 2026-04-24). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 2384 lists aql DC5, operated by (aq) networks limited, at Canon House, Apex Way, Leeds, LS11 5LN, with 7 networks present (record last updated 2026-04-24). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.aql.com",
+    "label": "aql.com",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/2384",
+      "title": "PeeringDB — aql DC5",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "aql DC5 is a colocation facility in Leeds listed in PeeringDB, the public interconnection database, under (aq) networks limited.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 7 networks at this facility (record \"aql DC5\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

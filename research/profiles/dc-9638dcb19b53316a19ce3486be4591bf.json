@@ -1,0 +1,55 @@
+{
+  "facilityId": "dc-9638dcb19b53316a19ce3486be4591bf",
+  "status": "reviewed",
+  "reviewNote": "Charnwood Borough Council granted conditional permission on 18 March 2022 for an energy and data centre on the Loughborough University campus. No source checked confirms construction. Planning reference P/22/0023/2, found through PlanIt. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Charnwood Borough Council granted conditional permission on 18 March 2022 for an energy and data centre on the Loughborough University campus. No source checked confirms construction. Planning reference P/22/0023/2, found through PlanIt. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "lpa",
+      "url": "https://planningexplorer.charnwood.gov.uk/Assure/ES/Presentation/Planning/OnlinePlanning/OnlinePlanningOverview?applicationNumber=P%2F22%2F0023%2F2",
+      "title": "Charnwood planning application P/22/0023/2",
+      "accessedAt": "2026-12-06",
+      "publishedAt": "2022-01-07"
+    },
+    {
+      "id": "planit",
+      "url": "https://www.planit.org.uk/planapplic/Charnwood/P/22/0023/2/",
+      "title": "PlanIt — Charnwood/P/22/0023/2",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Charnwood Borough Council granted conditional permission on 18 March 2022 for an energy and data centre on the Loughborough University campus. No source checked confirms construction.",
+      "sourceIds": [
+        "lpa",
+        "planit"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "planning",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Planning application",
+      "value": "P/22/0023/2 (Charnwood): Erection of energy and data centre with associated landscaping and ancillary works. Status: GRANT CONDITIONALLY, decided 2022-03-18.",
+      "sourceIds": [
+        "lpa",
+        "planit"
+      ],
+      "status": "verified"
+    }
+  ]
+}

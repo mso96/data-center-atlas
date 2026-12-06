@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-7038f15f5d4b762fd2ccbbcef3cd1e7f",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 11899 lists Angel House, operated by IT Professional Services Limited, at Angel House, Chester Le Street, Durham, DH2 1AQ, with 2 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 11899 lists Angel House, operated by IT Professional Services Limited, at Angel House, Chester Le Street, Durham, DH2 1AQ, with 2 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/11899",
+      "title": "PeeringDB — Angel House",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Angel House is a colocation facility in Durham listed in PeeringDB, the public interconnection database, under IT Professional Services Limited.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks at this facility (record \"Angel House\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

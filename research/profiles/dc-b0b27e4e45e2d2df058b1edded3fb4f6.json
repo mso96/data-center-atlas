@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-b0b27e4e45e2d2df058b1edded3fb4f6",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 8447 lists Digital Space - Newport (NPT), operated by Digital Space Group Ltd, at Digital Space Group, Audley Avenue Industrial Estate, Newport, TF10 7BX, with 1 network present (record last updated 2026-06-01). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 8447 lists Digital Space - Newport (NPT), operated by Digital Space Group Ltd, at Digital Space Group, Audley Avenue Industrial Estate, Newport, TF10 7BX, with 1 network present (record last updated 2026-06-01). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.digitalspace.co.uk/infrastructure/colocation/",
+    "label": "digitalspace.co.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/8447",
+      "title": "PeeringDB — Digital Space - Newport (NPT)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Digital Space - Newport (NPT) is a colocation facility in Newport listed in PeeringDB, the public interconnection database, under Digital Space Group Ltd.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"Digital Space - Newport (NPT)\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

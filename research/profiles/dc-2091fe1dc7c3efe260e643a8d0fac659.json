@@ -24,6 +24,20 @@
       "title": "Yondr Group — Planning approval for third data center at London campus (15 August 2024)",
       "accessedAt": "2026-12-04",
       "publishedAt": "2024-08-15"
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/12000046",
+      "title": "Companies House — YONDR GROUP LIMITED (12000046)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/12000046/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of YONDR GROUP LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -108,6 +122,64 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Yondr Group Limited, company number 12000046 (England and Wales), private limited company; active, incorporated 16 May 2019",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Matched on the Companies House register by name. The operator's own pages were not checked for the legal name, so treat this as the likely company rather than a confirmed one.",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Typeworks 1st Floor, 25 Bowling Green Lane, London, United Kingdom, EC1R 0BF",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "68320 - Management of real estate on a fee or contract basis",
+      "items": [
+        "68320 - Management of real estate on a fee or contract basis"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Digitalbridge Group, Inc. (Maryland General Corporation Law), registration D17285487",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

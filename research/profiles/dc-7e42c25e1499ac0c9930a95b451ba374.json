@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-7e42c25e1499ac0c9930a95b451ba374",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 656 lists The Bunker (Newbury), operated by The Bunker Secure Hosting Ltd, at Venture West, Greenham Business Park, Thatcham, RG19 6HX, with 6 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 656 lists The Bunker (Newbury), operated by The Bunker Secure Hosting Ltd, at Venture West, Greenham Business Park, Thatcham, RG19 6HX, with 6 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/656",
+      "title": "PeeringDB — The Bunker (Newbury)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "The Bunker (Newbury) is a colocation facility in Thatcham listed in PeeringDB, the public interconnection database, under The Bunker Secure Hosting Ltd.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 6 networks at this facility (record \"The Bunker (Newbury)\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

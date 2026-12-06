@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-3c4e76e6655f69dfe57ea690937afca5",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 16997 lists Aptum Portsmouth, operated by Aptum Technologies, at Langstone Technology Park, Langstone Road, Building 5000, Havant, PO9 1SA, with 2 networks present (record last updated 2026-03-22). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 16997 lists Aptum Portsmouth, operated by Aptum Technologies, at Langstone Technology Park, Langstone Road, Building 5000, Havant, PO9 1SA, with 2 networks present (record last updated 2026-03-22). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://aptum.com/services/colocation/portsmouth-data-center/",
+    "label": "aptum.com",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/16997",
+      "title": "PeeringDB — Aptum Portsmouth",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Aptum Portsmouth is a colocation facility in Havant listed in PeeringDB, the public interconnection database, under Aptum Technologies.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks at this facility (record \"Aptum Portsmouth\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

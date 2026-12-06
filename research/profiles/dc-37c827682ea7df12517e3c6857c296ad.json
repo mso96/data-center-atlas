@@ -31,6 +31,27 @@
       "title": "PeeringDB — iomart DC3 Nottingham",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC204560",
+      "title": "Companies House — IOMART GROUP PLC (SC204560)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC204560/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of IOMART GROUP PLC",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.iomart.com/terms-and-conditions",
+      "title": "Iomart — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -200,6 +221,67 @@
       "value": "PeeringDB lists 3 networks at this facility (record \"iomart DC3 Nottingham\")",
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Iomart Group plc, company number SC204560 (Scotland), public limited company; active, incorporated 28 February 2000",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Iomart's own website names Iomart Group plc (company SC204560) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "6 Atlantic Quay, 55 Robertson Street, Glasgow, Scotland, G2 8JD",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62012 - Business and domestic software development; 62020 - Information technology consultancy activities; 63110 - Data processing, hosting and related activities",
+      "items": [
+        "62012 - Business and domestic software development",
+        "62020 - Information technology consultancy activities",
+        "63110 - Data processing, hosting and related activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Gresham House Asset Management Limited (Companies Act 2006), registration 09447087",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

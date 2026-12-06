@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-2eb2762926642933699c13daccc6e9e4",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 10409 lists Cogent London CDC, operated by Cogent Communications, Inc., at 20 Mastmaker Road, Isle of Dogs, London, E14 9UB, with 3 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 10409 lists Cogent London CDC, operated by Cogent Communications, Inc., at 20 Mastmaker Road, Isle of Dogs, London, E14 9UB, with 3 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.cogentco.com/en/network/service-locations?continent=Europe&country=United+Kingdom&state=&metro=London&site_type=CDC&action=search",
+    "label": "cogentco.com",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/10409",
+      "title": "PeeringDB — Cogent London CDC",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Cogent London CDC is a colocation facility in London listed in PeeringDB, the public interconnection database, under Cogent Communications, Inc..",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 3 networks at this facility (record \"Cogent London CDC\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-f8eef6cf49731ac25eb7d166ae91e119",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 6767 lists Exascale - Telford (TEL0), operated by Exascale, at Unit 26, Trench Lock 3, Telford, TF1 5ST, with 5 networks present (record last updated 2025-10-09). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 6767 lists Exascale - Telford (TEL0), operated by Exascale, at Unit 26, Trench Lock 3, Telford, TF1 5ST, with 5 networks present (record last updated 2025-10-09). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.exascale.co.uk",
+    "label": "exascale.co.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/6767",
+      "title": "PeeringDB — Exascale - Telford (TEL0)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Exascale - Telford (TEL0) is a colocation facility in Telford listed in PeeringDB, the public interconnection database, under Exascale.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 5 networks at this facility (record \"Exascale - Telford (TEL0)\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

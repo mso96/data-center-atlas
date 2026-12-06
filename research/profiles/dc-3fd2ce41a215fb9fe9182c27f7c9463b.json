@@ -31,6 +31,13 @@
       "title": "PeeringDB — Docklands Data Centre",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/07196855",
+      "title": "Companies House — DOCKLANDS DATA CENTRE LIMITED (07196855)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -119,6 +126,56 @@
       "value": "PeeringDB lists 16 networks at this facility (record \"Docklands Data Centre\")",
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Docklands Data Centre Limited, company number 07196855 (England and Wales), private limited company; active, incorporated 19 March 2010",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Matched on the Companies House register by name. The operator's own pages were not checked for the legal name, so treat this as the likely company rather than a confirmed one.",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "3rd Floor Walbrook Building, 195 Marsh Wall, London, E14 9SG",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "61900 - Other telecommunications activities; 62030 - Computer facilities management activities; 62090 - Other information technology service activities; 63110 - Data processing, hosting and related activities",
+      "items": [
+        "61900 - Other telecommunications activities",
+        "62030 - Computer facilities management activities",
+        "62090 - Other information technology service activities",
+        "63110 - Data processing, hosting and related activities"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

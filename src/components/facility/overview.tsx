@@ -1,4 +1,4 @@
-import { ArrowUpRight, Check, Building2, Calendar, Cable, Gauge, ShieldCheck, Zap, Ruler } from "lucide-react";
+import { ArrowUpRight, Check, Building2, Calendar, Cable, Gauge, Landmark, ShieldCheck, Zap, Ruler } from "lucide-react";
 import type { ReactNode } from "react";
 import { glanceKeys, type ResearchFact, type ResearchProfile } from "@/domain/research/profile";
 import type { EnergyFact } from "@/domain/energy";
@@ -49,6 +49,7 @@ const groups: { category: ResearchFact["category"]; title: string; icon: ReactNo
   { category: "Compliance", title: "Certifications & permits", icon: <ShieldCheck size={16} aria-hidden="true" /> },
   { category: "Sustainability", title: "Energy & sustainability", icon: <Zap size={16} aria-hidden="true" /> },
   { category: "History", title: "History & campus", icon: <Building2 size={16} aria-hidden="true" /> },
+  { category: "Company", title: "Operating company", icon: <Landmark size={16} aria-hidden="true" /> },
 ];
 
 /** UK Power Networks and EPC/DEC facts, each with its own source link. */
