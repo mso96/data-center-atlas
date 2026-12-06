@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 import { certificateSnapshot, demandProfile, networkSnapshot, siteGridSnapshot } from "../src/data/energy";
 import {
@@ -107,6 +108,16 @@ test("coverage and EPC bands only count sites that are visible now", () => {
   const data = network([gsp("C", { carbon: { name: "C", blendedMean: 150, blendedHalfHours: 10, halfHours: 20, nesoForecastMean: 200 } }), gsp("A")]);
   assert.deepEqual(energyCoverage(["dc-a", "dc-b", "dc-c"], grid, data, certs), { visible: 3, ukpn: 2, primary: 1, carbon: 1, certificates: 1, decs: 1, certificateCount: 2 });
   assert.deepEqual(epcBandRows(certs, new Set(["dc-a", "dc-b"])).map(row => [row.label, row.value]), [["Band C", 1]]);
+});
+
+test("every stored certificate comes from the hand-reviewed list, and nothing reviewed is missing", () => {
+  const review = JSON.parse(readFileSync(new URL("../scripts/insights/epc-dec-review.json", import.meta.url), "utf8")) as { matches: { site: string; basis: string; certificates: string[] }[] };
+  assert.equal(review.matches.length, certificateSnapshot.coverage.matched);
+  const reviewed = review.matches.flatMap(match => match.certificates.map(number => `${match.basis}:${number}`)).sort();
+  const stored = Object.values(certificateSnapshot.sites).flatMap(site => site.certificates.map(cert => `${site.basis}:${cert.number}`)).sort();
+  assert.deepEqual(stored, reviewed);
+  assert.ok(certificateSnapshot.coverage.matched <= certificateSnapshot.coverage.withCandidates);
+  assert.ok(certificateSnapshot.coverage.withCandidates <= certificateSnapshot.coverage.searched);
 });
 
 test("the stored snapshots are consistent with each other", () => {

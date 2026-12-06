@@ -87,6 +87,24 @@
     "newDemandApplications": null
    }
   },
+  "dc-21b442623ef095618a19ce9214da9d67": {
+   "gsps": [
+    "WALPOLE"
+   ],
+   "licenceArea": "EPN",
+   "primary": {
+    "name": "ORTON PRIMARY",
+    "gsp": "Walpole",
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 28.47,
+    "heatmap": {
+     "name": "Orton Primary 11kV",
+     "demandAvailableMw": 8.2,
+     "demandConstraint": "GREEN"
+    },
+    "newDemandApplications": 4
+   }
+  },
   "dc-27c266ef1ac248429a8d8843c11278e9": {
    "gsps": [
     "CITY ROAD"
@@ -153,6 +171,38 @@
      "demandConstraint": "GREEN"
     },
     "newDemandApplications": null
+   }
+  },
+  "dc-2eb2762926642933699c13daccc6e9e4": {
+   "gsps": [
+    "WEST HAM"
+   ],
+   "licenceArea": "LPN",
+   "primary": {
+    "name": "WESTFERRY CIRCUS",
+    "gsp": "West Ham",
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 53.56,
+    "heatmap": null,
+    "newDemandApplications": null
+   }
+  },
+  "dc-31e52e42b11f7514473e5431828bf499": {
+   "gsps": [
+    "RYE HOUSE"
+   ],
+   "licenceArea": "EPN",
+   "primary": {
+    "name": "WARE PRIMARY",
+    "gsp": "Rye House",
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 35.26,
+    "heatmap": {
+     "name": "Ware Primary 11kV",
+     "demandAvailableMw": 5.7,
+     "demandConstraint": "GREEN"
+    },
+    "newDemandApplications": 3
    }
   },
   "dc-361a684c4f068d534d814253bdac6bc6": {
@@ -254,6 +304,24 @@
     "unutilisedPercent": 53.56,
     "heatmap": null,
     "newDemandApplications": null
+   }
+  },
+  "dc-48bd9aa39ffae60088cfb03f413a2a2f": {
+   "gsps": [
+    "WEST HAM"
+   ],
+   "licenceArea": "LPN",
+   "primary": {
+    "name": "GLAUCUS ST",
+    "gsp": "West Ham",
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 26.74,
+    "heatmap": {
+     "name": "Glaucus St 11kV",
+     "demandAvailableMw": 10.4,
+     "demandConstraint": "GREEN"
+    },
+    "newDemandApplications": 11
    }
   },
   "dc-48e37415da012bc8adb3aeec2d20aeea": {
@@ -526,6 +594,24 @@
     "newDemandApplications": 2
    }
   },
+  "dc-76ebf429faf71aec6b16ac931e47a42d": {
+   "gsps": [
+    "BOLNEY"
+   ],
+   "licenceArea": "SPN",
+   "primary": {
+    "name": "BRIGHTON TOWN 33/11KV",
+    "gsp": "Bolney",
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 35.41,
+    "heatmap": {
+     "name": "Brighton Town 11kV",
+     "demandAvailableMw": 24.2,
+     "demandConstraint": "GREEN"
+    },
+    "newDemandApplications": null
+   }
+  },
   "dc-78ca81a2e20f436614650a9677590379": {
    "gsps": [
     "BURWELL"
@@ -544,6 +630,24 @@
     "newDemandApplications": 6
    }
   },
+  "dc-797bfa0f95183b924c8ee60295aea5d2": {
+   "gsps": [
+    "RICHBOROUGH"
+   ],
+   "licenceArea": "SPN",
+   "primary": {
+    "name": "RICHBOROUGH 33/11KV",
+    "gsp": "Richborough",
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 58.47,
+    "heatmap": {
+     "name": "Richborough 11kV",
+     "demandAvailableMw": 12.2,
+     "demandConstraint": "GREEN"
+    },
+    "newDemandApplications": 2
+   }
+  },
   "dc-82756f5b3353187431c2c73be135e94c": {
    "gsps": [
     "WEST HAM"
@@ -560,6 +664,42 @@
      "demandConstraint": "GREEN"
     },
     "newDemandApplications": 8
+   }
+  },
+  "dc-864f6736a6678977cccba1ce05931258": {
+   "gsps": [
+    "HURST (LPN)"
+   ],
+   "licenceArea": "LPN",
+   "primary": {
+    "name": "FARJEON RD",
+    "gsp": "Hurst",
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 41.01,
+    "heatmap": {
+     "name": "Farjeon Rd 11kV",
+     "demandAvailableMw": 20.1,
+     "demandConstraint": "GREEN"
+    },
+    "newDemandApplications": 7
+   }
+  },
+  "dc-898eb3d7cac5d849642366ade5f09871": {
+   "gsps": [
+    "RYE HOUSE"
+   ],
+   "licenceArea": "EPN",
+   "primary": {
+    "name": "CENTRAL WELWYN PRIMARY",
+    "gsp": "Rye House",
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 45.14,
+    "heatmap": {
+     "name": "Central Welwyn Primary 11kV",
+     "demandAvailableMw": 12.6,
+     "demandConstraint": "GREEN"
+    },
+    "newDemandApplications": null
    }
   },
   "dc-8b269d110898548ef1e9c8062edb0e19": {
@@ -634,6 +774,24 @@
     "newDemandApplications": 8
    }
   },
+  "dc-93352c0c7b9d7ff9b783a5732eda6ab1": {
+   "gsps": [
+    "HACKNEY 132"
+   ],
+   "licenceArea": "LPN",
+   "primary": {
+    "name": "WHISTON RD",
+    "gsp": "Barking West 33kV",
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 16.92,
+    "heatmap": {
+     "name": "Whiston Rd 11kV",
+     "demandAvailableMw": 7.8,
+     "demandConstraint": "GREEN"
+    },
+    "newDemandApplications": 1
+   }
+  },
   "dc-937d8d5ca63c6810aa0893619723e214": {
    "gsps": [
     "NORTHFLEET EAST"
@@ -670,6 +828,24 @@
     "newDemandApplications": 12
    }
   },
+  "dc-a13800f7d4516eeb11de830b392c03ba": {
+   "gsps": [
+    "SUNDON"
+   ],
+   "licenceArea": "EPN",
+   "primary": {
+    "name": "BUCKINGHAM RD PRIMARY",
+    "gsp": "Sundon",
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 22.46,
+    "heatmap": {
+     "name": "Buckingham Rd Primary 11kV",
+     "demandAvailableMw": 8.2,
+     "demandConstraint": "GREEN"
+    },
+    "newDemandApplications": 1
+   }
+  },
   "dc-a46c896ad9ad7200d2ebc6e058b5f83b": {
    "gsps": [
     "WEST HAM"
@@ -682,6 +858,24 @@
     "unutilisedPercent": 53.56,
     "heatmap": null,
     "newDemandApplications": null
+   }
+  },
+  "dc-a538505016e62321e1945311782bd160": {
+   "gsps": [
+    "RAYLEIGH"
+   ],
+   "licenceArea": "EPN",
+   "primary": {
+    "name": "THE LIMES",
+    "gsp": "Rayleigh",
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 38.8,
+    "heatmap": {
+     "name": "The Limes 11kV",
+     "demandAvailableMw": 7.4,
+     "demandConstraint": "GREEN"
+    },
+    "newDemandApplications": 3
    }
   },
   "dc-b2abd39a75f95ca92883d11d657b0891": {
@@ -901,6 +1095,24 @@
      "demandConstraint": "GREEN"
     },
     "newDemandApplications": null
+   }
+  },
+  "dc-e1f2fe936fa9490eac3fd3971792edfc": {
+   "gsps": [
+    "SUNDON"
+   ],
+   "licenceArea": "EPN",
+   "primary": {
+    "name": "MARSTON RD PRIMARY",
+    "gsp": "Sundon",
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 40,
+    "heatmap": {
+     "name": "Marston Rd Primary 11kV",
+     "demandAvailableMw": 2.7,
+     "demandConstraint": "GREEN"
+    },
+    "newDemandApplications": 8
    }
   },
   "dc-e3bcf79e7e8e5a764a487df153f0a1f8": {

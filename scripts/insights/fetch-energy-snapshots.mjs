@@ -7,6 +7,7 @@
 // built as described in docs/sources/RINGMAST4R.md. Keys are read from the environment and never written.
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import path from "node:path";
 
 const retrieved = new Date().toISOString().slice(0, 10);
@@ -59,7 +60,7 @@ const sites = db.prepare(`SELECT f.id, f.record FROM facilities f WHERE f.countr
   const record = JSON.parse(String(row.record));
   const postcodes = [...(record.address ?? "").toUpperCase().matchAll(/\b([A-Z]{1,2}\d[A-Z\d]?)\s*(\d[A-Z]{2})\b/g)];
   const last = postcodes.at(-1);
-  return { id: String(row.id), name: record.name, latitude: record.latitude, longitude: record.longitude, postcode: last ? `${last[1]} ${last[2]}` : null };
+  return { id: String(row.id), name: record.name, address: record.address ?? null, latitude: record.latitude, longitude: record.longitude, postcode: last ? `${last[1]} ${last[2]}` : null };
 });
 db.close();
 console.log(`${sites.length} visible UK sites`);
@@ -210,13 +211,21 @@ console.log("wrote ukpn-network.json and ukpn-site-grid.json");
 // ---- EPC and DEC certificates ----------------------------------------------------
 const review = JSON.parse(readFileSync(path.join(import.meta.dirname, "epc-dec-review.json"), "utf8"));
 const byName = new Map(sites.map(site => [site.name, site]));
+if (byName.size !== sites.length) throw new Error("Visible UK site names are not unique; the review file matches by name");
 let searched = 0, withCandidates = 0;
+const candidates = [];
 for (const site of sites) {
   if (!site.postcode) continue;
   searched++;
   const [nonDomestic, display] = [await epc("/api/non-domestic/search", { postcode: site.postcode, page_size: "5000" }), await epc("/api/display/search", { postcode: site.postcode, page_size: "5000" })];
-  if ((nonDomestic?.length ?? 0) + (display?.length ?? 0) > 0) withCandidates++;
+  const found = [...(nonDomestic ?? []), ...(display ?? [])];
+  if (found.length > 0) withCandidates++;
+  candidates.push({ site: site.name, address: site.address, postcode: site.postcode, reviewed: review.matches.some(match => match.site === site.name), certificates: found });
 }
+// Every candidate goes to a file outside the repository, for the hand review in epc-dec-review.json.
+const candidatesFile = process.env.EPC_CANDIDATES_OUT ?? path.join(tmpdir(), "epc-dec-candidates.json");
+writeFileSync(candidatesFile, JSON.stringify(candidates, null, 1));
+console.log(`EPC/DEC candidates for review: ${candidatesFile}`);
 const certificates = {};
 for (const match of review.matches) {
   const site = byName.get(match.site);

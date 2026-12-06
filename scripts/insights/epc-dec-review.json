@@ -1,5 +1,5 @@
 {
- "description": "Hand-reviewed EPC/DEC certificate matches for visible UK atlas sites, 6 December 2026. Every visible site with a postcode was searched by postcode in the non-domestic EPC and DEC registers. A certificate is listed only when its address names the data centre or its operator at the same street, or when it is the whole building at exactly the published site address. Floors, offices, other occupants, neighbouring unit numbers and campuses that cannot be split between atlas sites were rejected.",
+ "description": "Hand-reviewed EPC/DEC certificate matches for visible UK atlas sites, 6 December 2026 (194 sites), extended the same day to the 45 sites added in PR #8 (239). Every visible site with a postcode was searched by postcode in the non-domestic EPC and DEC registers. A certificate is listed only when its address names the data centre or its operator at the same street, or when it is the whole building at exactly the published site address. Floors, offices, other occupants, neighbouring unit numbers and campuses that cannot be split between atlas sites were rejected.",
  "reviewedAt": "2026-12-06",
  "basis": {
   "named": "The certificate address names the data centre or its operator at the site's street.",
@@ -94,6 +94,19 @@
   { "site": "Ark Meridian Park", "basis": "named", "certificates": ["0980-7214-0330-4771-4004"] },
   { "site": "Digital Realty LHR20 (Sovereign House)", "basis": "named", "certificates": ["8773-7431-3406-7671-3779"] },
   { "site": "Equinix MA5", "basis": "address", "certificates": ["0930-8934-0318-2810-1004", "0099-9033-2930-3100-7803"] },
-  { "site": "NTT Hemel Hempstead 2", "basis": "named", "certificates": ["8858-3569-1997-5870-1701"] }
+  { "site": "NTT Hemel Hempstead 2", "basis": "named", "certificates": ["8858-3569-1997-5870-1701"] },
+  { "site": "CWCS DCN3", "basis": "address", "certificates": ["7040-1492-6764-5686-1526", "3706-7289-2369-5948-6597", "9298-8996-1108-9672-3754"], "note": "Earlier certificates for the same building name Nottinghamshire County Council as occupier and are left out." },
+  { "site": "Cloud Innovation Poole Data Center", "basis": "address", "certificates": ["0260-4921-0303-0810-9010"] },
+  { "site": "Cogent London CDC", "basis": "address", "certificates": ["9440-3029-0507-0190-1705"], "note": "The certificate gives the address as 20 Mastmaker Court, Mastmaker Road." },
+  { "site": "Aptum Portsmouth", "basis": "address", "certificates": ["0990-0851-6930-4400-7803"] },
+  { "site": "Getronics, The Babbage Centre", "basis": "named", "certificates": ["3043-7788-2644-9284-0265"] },
+  { "site": "The Bunker (Ash)", "basis": "named", "certificates": ["9334-9534-6033-6103-0604"] },
+  { "site": "ABStation", "basis": "address", "certificates": ["1995-3986-7789-9827-9814", "9190-3055-0808-0500-3395"], "note": "A 2020 certificate for Unit 50 names another occupier and is left out." },
+  { "site": "Data Vault - Bournemouth (BCP01)", "basis": "address", "certificates": ["0060-4998-0364-2570-8060"] },
+  { "site": "Jaguar Land Rover Lode Lane Data Centre", "basis": "named", "certificates": ["0799-9063-3531-4400-7283", "9920-7947-0332-3852-0290"], "note": "Two certificates at the Lode Lane plant name a data centre: the Solihull Data Centre and a modular data centre. Both are listed." },
+  { "site": "Bytemark YO26 DC1", "basis": "address", "certificates": ["5870-5418-7017-4386-2114"] },
+  { "site": "Bournemouth Data Centre", "basis": "address", "certificates": ["1651-9816-7485-5442-3609"], "note": "The certificate covers all of County Gates House, not only the data centre floors." },
+  { "site": "Midlands Technology Centre", "basis": "named", "certificates": ["7441-6827-1158-8071-9697"] },
+  { "site": "Exascale - Telford (TEL0)", "basis": "address", "certificates": ["5068-5278-2508-3794-0445", "7093-1134-3190-9055-2499", "9996-3034-0918-0800-6191", "9996-3032-0978-0890-0191"] }
  ]
 }

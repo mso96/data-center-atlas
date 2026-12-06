@@ -76,11 +76,11 @@
  },
  "carbonWindow": {
   "first": "2026-11-06T00:00:00+00:00",
-  "last": "2026-12-06T01:00:00+00:00"
+  "last": "2026-12-06T18:30:00+00:00"
  },
  "licenceAreaCarbon": {
-  "EPN": 202.3,
-  "SPN": 308.8
+  "EPN": 203.3,
+  "SPN": 312
  },
  "gsps": [
   {
@@ -149,16 +149,16 @@
    },
    "carbon": {
     "name": "BEDDINGTON (SPN)",
-    "blendedMean": 290,
-    "blendedHalfHours": 1298,
-    "halfHours": 1368,
-    "nesoForecastMean": 207.1
+    "blendedMean": 293,
+    "blendedHalfHours": 1330,
+    "halfHours": 1400,
+    "nesoForecastMean": 210.4
    }
   },
   {
    "name": "BOLNEY",
    "floc": "SPN-S000000009905",
-   "atlasSites": 4,
+   "atlasSites": 5,
    "overview": {
     "name": "BOLNEY",
     "maxObservedMw": 636.07,
@@ -188,10 +188,10 @@
    },
    "carbon": {
     "name": "BOLNEY",
-    "blendedMean": 195,
-    "blendedHalfHours": 440,
-    "halfHours": 1265,
-    "nesoForecastMean": 201.4
+    "blendedMean": 197.4,
+    "blendedHalfHours": 447,
+    "halfHours": 1283,
+    "nesoForecastMean": 203.5
    }
   },
   {
@@ -229,8 +229,8 @@
     "name": "BRIMSDOWN (EPN)",
     "blendedMean": 651,
     "blendedHalfHours": 512,
-    "halfHours": 1259,
-    "nesoForecastMean": 201.4
+    "halfHours": 1293,
+    "nesoForecastMean": 203.1
    }
   },
   {
@@ -266,10 +266,10 @@
    },
    "carbon": {
     "name": "BURWELL",
-    "blendedMean": 185.9,
-    "blendedHalfHours": 1400,
-    "halfHours": 1442,
-    "nesoForecastMean": 203.7
+    "blendedMean": 187.2,
+    "blendedHalfHours": 1434,
+    "halfHours": 1477,
+    "nesoForecastMean": 205
    }
   },
   {
@@ -407,7 +407,7 @@
   {
    "name": "HACKNEY 132",
    "floc": "LPN-S000000003439",
-   "atlasSites": 4,
+   "atlasSites": 5,
    "overview": {
     "name": "HACKNEY 132",
     "maxObservedMw": 128.13,
@@ -433,6 +433,39 @@
     "last": {
      "year": "2033-2034",
      "mw": 333
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "HURST (LPN)",
+   "floc": "LPN-S000000003747",
+   "atlasSites": 1,
+   "overview": {
+    "name": "HURST (LPN)",
+    "maxObservedMw": 237.36,
+    "assetImportLimitMw": 480,
+    "importUtilisationPercent": 49.45,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 1,
+     "kva": 23000
+    },
+    "distributedEnergy": {
+     "projects": 0,
+     "kva": 0
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 348.9
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 431.4
     }
    },
    "carbon": null
@@ -470,10 +503,10 @@
    },
    "carbon": {
     "name": "KEMSLEY",
-    "blendedMean": 461.2,
-    "blendedHalfHours": 1418,
-    "halfHours": 1443,
-    "nesoForecastMean": 206.5
+    "blendedMean": 464.8,
+    "blendedHalfHours": 1453,
+    "halfHours": 1478,
+    "nesoForecastMean": 209.9
    }
   },
   {
@@ -577,14 +610,80 @@
     "name": "NORTHFLEET EAST",
     "blendedMean": 98.2,
     "blendedHalfHours": 146,
-    "halfHours": 1438,
-    "nesoForecastMean": 206.5
+    "halfHours": 1473,
+    "nesoForecastMean": 209.9
    }
+  },
+  {
+   "name": "RAYLEIGH",
+   "floc": "EPN-S0000000C7130",
+   "atlasSites": 1,
+   "overview": {
+    "name": "RAYLEIGH",
+    "maxObservedMw": 408.2,
+    "assetImportLimitMw": 720,
+    "importUtilisationPercent": 63.48,
+    "technicalLimitsAvailable": "GREEN"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 5,
+     "kva": 133970
+    },
+    "distributedEnergy": {
+     "projects": 13,
+     "kva": 399700
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 0
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 888.6
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "RICHBOROUGH",
+   "floc": "SPN-S000000009957",
+   "atlasSites": 1,
+   "overview": {
+    "name": "RICHBOROUGH",
+    "maxObservedMw": 84.06,
+    "assetImportLimitMw": 240,
+    "importUtilisationPercent": 35.03,
+    "technicalLimitsAvailable": "GREEN"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 0,
+     "kva": 0
+    },
+    "distributedEnergy": {
+     "projects": 7,
+     "kva": 286700
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 57.5
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 342.2
+    }
+   },
+   "carbon": null
   },
   {
    "name": "RYE HOUSE",
    "floc": "EPN-S0000000C7015",
-   "atlasSites": 5,
+   "atlasSites": 7,
    "overview": {
     "name": "RYE HOUSE",
     "maxObservedMw": 274.6,
@@ -617,7 +716,7 @@
   {
    "name": "SUNDON",
    "floc": "EPN-S0000000C8086",
-   "atlasSites": 2,
+   "atlasSites": 4,
    "overview": {
     "name": "SUNDON",
     "maxObservedMw": 413,
@@ -647,10 +746,10 @@
    },
    "carbon": {
     "name": "SUNDON",
-    "blendedMean": 191.5,
-    "blendedHalfHours": 751,
-    "halfHours": 1443,
-    "nesoForecastMean": 203.7
+    "blendedMean": 193.4,
+    "blendedHalfHours": 774,
+    "halfHours": 1478,
+    "nesoForecastMean": 205.1
    }
   },
   {
@@ -689,7 +788,7 @@
   {
    "name": "WALPOLE",
    "floc": "EPN-S0000000C6047",
-   "atlasSites": 1,
+   "atlasSites": 2,
    "overview": {
     "name": "WALPOLE",
     "maxObservedMw": 337.91,
@@ -719,10 +818,10 @@
    },
    "carbon": {
     "name": "WALPOLE",
-    "blendedMean": 172.7,
-    "blendedHalfHours": 807,
-    "halfHours": 1422,
-    "nesoForecastMean": 202.7
+    "blendedMean": 174.5,
+    "blendedHalfHours": 823,
+    "halfHours": 1454,
+    "nesoForecastMean": 204
    }
   },
   {
@@ -758,10 +857,10 @@
    },
    "carbon": {
     "name": "WARLEY",
-    "blendedMean": 175.5,
-    "blendedHalfHours": 1412,
-    "halfHours": 1439,
-    "nesoForecastMean": 203.7
+    "blendedMean": 176.9,
+    "blendedHalfHours": 1443,
+    "halfHours": 1473,
+    "nesoForecastMean": 205
    }
   },
   {
@@ -800,7 +899,7 @@
   {
    "name": "WEST HAM",
    "floc": "LPN-S000000003698",
-   "atlasSites": 16,
+   "atlasSites": 18,
    "overview": {
     "name": "WEST HAM",
     "maxObservedMw": 404.19,

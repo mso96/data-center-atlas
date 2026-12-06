@@ -8,10 +8,10 @@
   "attribution": "Ministry of Housing, Communities and Local Government"
  },
  "coverage": {
-  "visibleSites": 194,
-  "searched": 194,
-  "withCandidates": 171,
-  "matched": 89
+  "visibleSites": 239,
+  "searched": 239,
+  "withCandidates": 211,
+  "matched": 102
  },
  "sites": {
   "dc-026fe2d71b110481d63226f31fd2660f": {
@@ -1860,6 +1860,319 @@
      "floorAreaM2": 13291,
      "propertyType": "Others: Miscellaneous 24hr Activities",
      "assetRating": 10
+    }
+   ]
+  },
+  "dc-0657ef8f31441bcbce11663a25d7d512": {
+   "basis": "address",
+   "note": "Earlier certificates for the same building name Nottinghamshire County Council as occupier and are left out.",
+   "certificates": [
+    {
+     "number": "7040-1492-6764-5686-1526",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/7040-1492-6764-5686-1526",
+     "kind": "CEPC",
+     "address": "3 Padge Road, Boulevard Industrial Park, Beeston",
+     "band": "B",
+     "registered": "2025-10-20",
+     "validUntil": "2035-10-19",
+     "floorAreaM2": 1049,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 47
+    },
+    {
+     "number": "3706-7289-2369-5948-6597",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/3706-7289-2369-5948-6597",
+     "kind": "CEPC",
+     "address": "3 Padge Road, Boulevard Industrial Park, Beeston",
+     "band": "E",
+     "registered": "2023-02-20",
+     "validUntil": "2033-02-19",
+     "floorAreaM2": 1049,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 102
+    },
+    {
+     "number": "9298-8996-1108-9672-3754",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9298-8996-1108-9672-3754",
+     "kind": "DEC",
+     "address": "Prospect House, 3 Padge Road, Boulevard Industrial Park",
+     "band": "B",
+     "registered": "2021-11-25",
+     "validUntil": "2022-11-29",
+     "floorAreaM2": 1104,
+     "propertyType": "General Office",
+     "operationalRating": 46,
+     "electricityKwhPerM2": 39.75,
+     "heatingKwhPerM2": 71.34,
+     "electricityKwh": 43879
+    }
+   ]
+  },
+  "dc-10389c7472d85e8f3ffe85f1e8dea6d8": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "0260-4921-0303-0810-9010",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0260-4921-0303-0810-9010",
+     "kind": "CEPC",
+     "address": "Unit 6, The Concept Centre, Innovation Close",
+     "band": "C",
+     "registered": "2017-09-05",
+     "validUntil": "2027-09-04",
+     "floorAreaM2": 196,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 60
+    }
+   ]
+  },
+  "dc-2eb2762926642933699c13daccc6e9e4": {
+   "basis": "address",
+   "note": "The certificate gives the address as 20 Mastmaker Court, Mastmaker Road.",
+   "certificates": [
+    {
+     "number": "9440-3029-0507-0190-1705",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9440-3029-0507-0190-1705",
+     "kind": "CEPC",
+     "address": "20 Mastmaker Court, Mastmaker Road",
+     "band": "C",
+     "registered": "2010-11-18",
+     "validUntil": "2020-11-17",
+     "floorAreaM2": 1041,
+     "propertyType": "Office",
+     "assetRating": 58
+    }
+   ]
+  },
+  "dc-3c4e76e6655f69dfe57ea690937afca5": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "0990-0851-6930-4400-7803",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0990-0851-6930-4400-7803",
+     "kind": "CEPC",
+     "address": "Building 5000, Langstone Technology Park 2b, Langstone Road",
+     "band": "C",
+     "registered": "2018-05-23",
+     "validUntil": "2028-05-22",
+     "floorAreaM2": 10562,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 73
+    }
+   ]
+  },
+  "dc-5da2a2a0fecb7e3f586188b240f033e8": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "3043-7788-2644-9284-0265",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/3043-7788-2644-9284-0265",
+     "kind": "CEPC",
+     "address": "Data Centre & Office, The Heath Business & Technical Park",
+     "band": "C",
+     "registered": "2022-05-25",
+     "validUntil": "2032-05-24",
+     "floorAreaM2": 2771,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 54
+    }
+   ]
+  },
+  "dc-797bfa0f95183b924c8ee60295aea5d2": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "9334-9534-6033-6103-0604",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9334-9534-6033-6103-0604",
+     "kind": "CEPC",
+     "address": "Cyberfort Ltd, Ash Radar Station, Marshborough Road",
+     "band": "C",
+     "registered": "2021-07-13",
+     "validUntil": "2031-07-12",
+     "floorAreaM2": 450,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 53
+    }
+   ]
+  },
+  "dc-864f6736a6678977cccba1ce05931258": {
+   "basis": "address",
+   "note": "A 2020 certificate for Unit 50 names another occupier and is left out.",
+   "certificates": [
+    {
+     "number": "1995-3986-7789-9827-9814",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/1995-3986-7789-9827-9814",
+     "kind": "CEPC",
+     "address": "Unit 50, New Lydendurg Commercial Estate, New Lyndenburg Street",
+     "band": "D",
+     "registered": "2024-10-21",
+     "validUntil": "2034-10-20",
+     "floorAreaM2": 135,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 88
+    },
+    {
+     "number": "9190-3055-0808-0500-3395",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9190-3055-0808-0500-3395",
+     "kind": "CEPC",
+     "address": "Unit 50, New Lydendurg Commercial Estate, New Lyndenburg Street",
+     "band": "D",
+     "registered": "2010-05-28",
+     "validUntil": "2020-05-27",
+     "floorAreaM2": 126,
+     "propertyType": "Warehouse and storage",
+     "assetRating": 93
+    }
+   ]
+  },
+  "dc-8ae0328c7e7564cc74cb53a4190ea4da": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "0060-4998-0364-2570-8060",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0060-4998-0364-2570-8060",
+     "kind": "CEPC",
+     "address": "106 Old Christchurch Road",
+     "band": "D",
+     "registered": "2014-06-17",
+     "validUntil": "2024-06-16",
+     "floorAreaM2": 311,
+     "propertyType": "A1/A2 Retail and Financial/Professional services",
+     "assetRating": 79
+    }
+   ]
+  },
+  "dc-a246cb6e6baa246342d72cf1cd0cbf5e": {
+   "basis": "named",
+   "note": "Two certificates at the Lode Lane plant name a data centre: the Solihull Data Centre and a modular data centre. Both are listed.",
+   "certificates": [
+    {
+     "number": "9920-7947-0332-3852-0290",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9920-7947-0332-3852-0290",
+     "kind": "CEPC",
+     "address": "MODULAR DATA CENTRE, Land Rover, Lode Lane",
+     "band": "C",
+     "registered": "2012-12-21",
+     "validUntil": "2022-12-20",
+     "floorAreaM2": 100,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 54
+    },
+    {
+     "number": "0799-9063-3531-4400-7283",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0799-9063-3531-4400-7283",
+     "kind": "CEPC",
+     "address": "SOLIHULL DATA CENTRE, Land Rover, Lode Lane",
+     "band": "A",
+     "registered": "2012-07-09",
+     "validUntil": "2022-07-08",
+     "floorAreaM2": 320,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 22
+    }
+   ]
+  },
+  "dc-d0516a65925197eaa57eeb9199781265": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "5870-5418-7017-4386-2114",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5870-5418-7017-4386-2114",
+     "kind": "CEPC",
+     "address": "2 Opus Avenue, Nether Poppleton",
+     "band": "B",
+     "registered": "2026-08-27",
+     "validUntil": "2036-08-26",
+     "floorAreaM2": 516,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 34
+    }
+   ]
+  },
+  "dc-f3f0e3eb5fccef816cc4aa2f1d1bfe87": {
+   "basis": "address",
+   "note": "The certificate covers all of County Gates House, not only the data centre floors.",
+   "certificates": [
+    {
+     "number": "1651-9816-7485-5442-3609",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/1651-9816-7485-5442-3609",
+     "kind": "CEPC",
+     "address": "County Gates House, 300 Poole Road",
+     "band": "C",
+     "registered": "2024-02-09",
+     "validUntil": "2034-02-08",
+     "floorAreaM2": 4738,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 74
+    }
+   ]
+  },
+  "dc-f52c4dd1ee9aef2d4876c5a6393a2d28": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "7441-6827-1158-8071-9697",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/7441-6827-1158-8071-9697",
+     "kind": "CEPC",
+     "address": "Midlands Technology Centre, Broadlands",
+     "band": "B",
+     "registered": "2022-12-21",
+     "validUntil": "2032-12-20",
+     "floorAreaM2": 2586,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 27
+    }
+   ]
+  },
+  "dc-f8eef6cf49731ac25eb7d166ae91e119": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "5068-5278-2508-3794-0445",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5068-5278-2508-3794-0445",
+     "kind": "CEPC",
+     "address": "Unit 26, Trench Lock 3, Trench Lock",
+     "band": "B",
+     "registered": "2025-11-04",
+     "validUntil": "2035-11-03",
+     "floorAreaM2": 36,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 46
+    },
+    {
+     "number": "7093-1134-3190-9055-2499",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/7093-1134-3190-9055-2499",
+     "kind": "CEPC",
+     "address": "Unit 26, Trench Lock 3, Trench Lock",
+     "band": "C",
+     "registered": "2022-04-05",
+     "validUntil": "2032-04-04",
+     "floorAreaM2": 36,
+     "propertyType": "B2 to B7 General Industrial and Special Industrial Groups",
+     "assetRating": 75
+    },
+    {
+     "number": "9996-3034-0918-0800-6191",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9996-3034-0918-0800-6191",
+     "kind": "CEPC",
+     "address": "Unit 26, Trench Lock 3",
+     "band": "D",
+     "registered": "2019-04-16",
+     "validUntil": "2029-04-15",
+     "floorAreaM2": 35,
+     "propertyType": "B8 Storage or Distribution",
+     "assetRating": 94
+    },
+    {
+     "number": "9996-3032-0978-0890-0191",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9996-3032-0978-0890-0191",
+     "kind": "CEPC",
+     "address": "Unit 26, Trench Lock 3",
+     "band": "G",
+     "registered": "2013-12-24",
+     "validUntil": "2023-12-23",
+     "floorAreaM2": 35,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 158
     }
    ]
   }
