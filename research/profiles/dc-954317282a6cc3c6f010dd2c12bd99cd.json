@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-954317282a6cc3c6f010dd2c12bd99cd",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 15769 lists Exascale - Wolverhampton (WLV0), operated by Exascale, at Exascale, Wulfrun Trading Estate, Wolverhampton, WV10 6HH, with 4 networks present (record last updated 2025-10-09). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 15769 lists Exascale - Wolverhampton (WLV0), operated by Exascale, at Exascale, Wulfrun Trading Estate, Wolverhampton, WV10 6HH, with 4 networks present (record last updated 2025-10-09). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.exascale.co.uk",
+    "label": "exascale.co.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/15769",
+      "title": "PeeringDB — Exascale - Wolverhampton (WLV0)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Exascale - Wolverhampton (WLV0) is a colocation facility in Wolverhampton listed in PeeringDB, the public interconnection database, under Exascale.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 4 networks at this facility (record \"Exascale - Wolverhampton (WLV0)\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

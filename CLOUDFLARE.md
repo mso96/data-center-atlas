@@ -136,33 +136,42 @@ no custom domain. D1 databases on the account:
 | `atlas-20261202` | older live database (165 sites, old slugs, no `facility_redirects`) |
 | `atlas-20261201`, `atlas` | older snapshots |
 
-**Next deploy (researched Overviews).** The `polish/uk-overviews` branch gives every one of
-the 191 visible UK sites a researched, sourced Overview: a written description, key facts
-in the At a glance box (power, space, opened, tier, carrier-neutral where a source supports
-them), grouped sections and a source list at the bottom instead of the Ringmast4r
-boilerplate. Facilities, hidden records and redirects do not change, and there is no new
-migration (the existing `research_profiles` / `research_sources` / `research_facts` tables
-hold everything). It needs a **new** database (suggested name `atlas-20261205b`); never
-re-import into `atlas-20261205`, which the live Worker reads. Steps, from the merged main:
+**Next deploy (Companies House and public-data sweep).** The `data/companies-house-sweep`
+branch adds 45 visible UK sites (39 from public PeeringDB facility records, 6 from planning
+applications found through PlanIt), PeeringDB links on 9 more existing sites, and an
+"Operating company" section from the Companies House register on 182 sites. Visible sites go
+from 194 to **239** (219 operational, 4 under construction, 16 planned). Hidden records and
+redirects do not change. The only schema change is a new `Company` fact category in the
+research JSON; there is no new migration. It needs a **new** database (suggested name
+`atlas-20261207`); never re-import into the database the live Worker reads. Steps, from the
+merged main:
 
 ```sh
 npx wrangler whoami                                   # confirm the account
-# The local data/atlas.sqlite must hold every profile on main (the snapshot is built from it):
+# Rebuild data/atlas.sqlite as in docs/sources/RINGMAST4R.md, then curate and apply every profile:
+npm run curate -- --file research/uk-curation.json
 for f in research/profiles/*.json; do npm run -s research -- --action apply --file "$f"; done
-npm run cf:db:export                                  # expect sha256 c22fb26d…57d0 and the counts above
-npx wrangler d1 create atlas-20261205b                # note the database_id
+npm run cf:db:export                                  # expect sha256 098e944a…ca53 and the counts below
+npx wrangler d1 create atlas-20261207                 # note the database_id
 # Put database_name/database_id into the DB binding in wrangler.jsonc, commit
-# ("Point the D1 binding at atlas-20261205b"), then:
+# ("Point the D1 binding at atlas-20261207"), then:
 npm run cf:db:migrate:remote                          # 001–005
 npm run cf:db:import:remote > /tmp/atlas-d1-remote-import.log
 npx wrangler d1 execute DB --remote --command "SELECT count(*) FROM facilities; SELECT count(*) FROM facility_hidden; SELECT count(*) FROM facility_redirects; SELECT count(*) FROM research_profiles; SELECT count(*) FROM research_sources; SELECT count(*) FROM research_facts; SELECT count(*) FROM facilities WHERE country_code='gb' AND is_demo=0 AND latitude IS NOT NULL AND id NOT IN (SELECT facility_id FROM facility_hidden);"
-# expect 17,915 / 186 / 140 / 428 / 627 / 2,356 / 191
+# expect 17,963 / 186 / 140 / 476 / 1,150 / 3,406 / 239   (6,235 mapped; 1,000 queue entries)
 ATLAS_SITE_URL=https://data-center-atlas.sefa9620.workers.dev npm run cf:deploy
 npx wrangler deployments list                         # note the new and previous version IDs
 ```
 
-Live checks after the deploy (B=https://data-center-atlas.sefa9620.workers.dev):
-`/` 200 with "191 sites mapped"; `/united-kingdom/iomart-nottingham-dc3` shows "About this
+The full export sha256 is `098e944a2373c7abbed42f80df53eecf3b13f73a666fefb51d9dfcfce034ca53`.
+Extra live checks for this deploy: `/` shows "239 sites mapped";
+`/united-kingdom/equinix-ld8` has an "Operating company" section naming Equinix (UK) Limited
+(03672650) with a Companies House link; `/united-kingdom/uk-servers-coventry` 200 with a
+PeeringDB source; `/united-kingdom/microsoft-thames-valley-park-data-centre` 200 with a
+"Planned" badge; `/united-kingdom/aston-martin-f1-silverstone-data-centre` 200.
+
+Live checks after the previous (researched Overviews) deploy, still valid:
+`/` 200 with a sites-mapped count; `/united-kingdom/iomart-nottingham-dc3` shows "About this
 facility" with the iomart description and no "Data centers (c) Ringmast4r" line at the top
 (attribution sits in "Sources & attribution" at the bottom); `/united-kingdom/equinix-ld8`,
 `/united-kingdom/datavita-dv1`, `/united-kingdom/echelon-lcy10` and

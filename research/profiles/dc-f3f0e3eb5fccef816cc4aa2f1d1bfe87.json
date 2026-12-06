@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-f3f0e3eb5fccef816cc4aa2f1d1bfe87",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 1207 lists Bournemouth Data Centre, operated by MAINFRAME & CYBERNETIC SYSTEMS LIMITED, at County Gates House, 300 Poole Road, Bournemouth, BH12 1AZ, with 5 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 1207 lists Bournemouth Data Centre, operated by MAINFRAME & CYBERNETIC SYSTEMS LIMITED, at County Gates House, 300 Poole Road, Bournemouth, BH12 1AZ, with 5 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/1207",
+      "title": "PeeringDB — Bournemouth Data Centre",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Bournemouth Data Centre is a colocation facility in Bournemouth listed in PeeringDB, the public interconnection database, under MAINFRAME & CYBERNETIC SYSTEMS LIMITED.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 5 networks at this facility (record \"Bournemouth Data Centre\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-10389c7472d85e8f3ffe85f1e8dea6d8",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 12221 lists Cloud Innovation Poole Data Center, operated by Cloud Innovation Limited, at Unit 6, The Concept Center, Innovation Close, Poole, BH12 4QD, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 12221 lists Cloud Innovation Poole Data Center, operated by Cloud Innovation Limited, at Unit 6, The Concept Center, Innovation Close, Poole, BH12 4QD, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.cloud-innovation.co.uk/",
+    "label": "cloud-innovation.co.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/12221",
+      "title": "PeeringDB — Cloud Innovation Poole Data Center",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Cloud Innovation Poole Data Center is a colocation facility in Poole listed in PeeringDB, the public interconnection database, under Cloud Innovation Limited.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"Cloud Innovation Poole Data Center\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-48bd9aa39ffae60088cfb03f413a2a2f",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 4088 lists Templus DC London LON02, operated by TEMPLUS DATACENTERS, at Princes Court Wapping Lane, London, E1W 2DA, with 3 networks present (record last updated 2026-06-22). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 4088 lists Templus DC London LON02, operated by TEMPLUS DATACENTERS, at Princes Court Wapping Lane, London, E1W 2DA, with 3 networks present (record last updated 2026-06-22). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://templus.com/",
+    "label": "templus.com",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/4088",
+      "title": "PeeringDB — Templus DC London LON02",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Templus DC London LON02 is a colocation facility in London listed in PeeringDB, the public interconnection database, under TEMPLUS DATACENTERS.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 3 networks at this facility (record \"Templus DC London LON02\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

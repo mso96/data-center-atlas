@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-1bb785d0e121ed72426538724c6c7461",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 6462 lists VeloxServ DC2 - Wolverhampton, operated by VeloxServ Communications Ltd, at Merryhills Enterprise Park, Wolverhampton, WV10 9TJ, with 7 networks present (record last updated 2026-06-22). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 6462 lists VeloxServ DC2 - Wolverhampton, operated by VeloxServ Communications Ltd, at Merryhills Enterprise Park, Wolverhampton, WV10 9TJ, with 7 networks present (record last updated 2026-06-22). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/6462",
+      "title": "PeeringDB — VeloxServ DC2 - Wolverhampton",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "VeloxServ DC2 - Wolverhampton is a colocation facility in Wolverhampton listed in PeeringDB, the public interconnection database, under VeloxServ Communications Ltd.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 7 networks at this facility (record \"VeloxServ DC2 - Wolverhampton\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

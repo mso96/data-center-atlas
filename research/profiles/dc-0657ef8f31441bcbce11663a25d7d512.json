@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-0657ef8f31441bcbce11663a25d7d512",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 14902 lists CWCS DCN3, operated by CWCS Managed Hosting, at 3 Padge Road, Beeston, Nottingham, NG9 2JR, with 2 networks present (record last updated 2026-05-14). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 14902 lists CWCS DCN3, operated by CWCS Managed Hosting, at 3 Padge Road, Beeston, Nottingham, NG9 2JR, with 2 networks present (record last updated 2026-05-14). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.cwcs.co.uk/nottingham-data-centre",
+    "label": "cwcs.co.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/14902",
+      "title": "PeeringDB — CWCS DCN3",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "CWCS DCN3 is a colocation facility in Nottingham listed in PeeringDB, the public interconnection database, under CWCS Managed Hosting.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks at this facility (record \"CWCS DCN3\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

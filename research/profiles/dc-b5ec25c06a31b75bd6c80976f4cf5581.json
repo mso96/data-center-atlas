@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-b5ec25c06a31b75bd6c80976f4cf5581",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 11090 lists HA Hosting DC3, operated by High Availability Hosting Limited, at Merryhills Enterprise Park, Wolverhampton, WV10 9TJ, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 11090 lists HA Hosting DC3, operated by High Availability Hosting Limited, at Merryhills Enterprise Park, Wolverhampton, WV10 9TJ, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.hahosting.com",
+    "label": "hahosting.com",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/11090",
+      "title": "PeeringDB — HA Hosting DC3",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "HA Hosting DC3 is a colocation facility in Wolverhampton listed in PeeringDB, the public interconnection database, under High Availability Hosting Limited.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"HA Hosting DC3\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

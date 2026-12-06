@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-898eb3d7cac5d849642366ade5f09871",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 1331 lists ServerChoice SC-2, operated by ServerChoice Ltd, at BioPark, Broadwater Road, Welwyn Garden City, AL7 3AX, with 1 network present (record last updated 2026-07-22). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 1331 lists ServerChoice SC-2, operated by ServerChoice Ltd, at BioPark, Broadwater Road, Welwyn Garden City, AL7 3AX, with 1 network present (record last updated 2026-07-22). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/1331",
+      "title": "PeeringDB — ServerChoice SC-2",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "ServerChoice SC-2 is a colocation facility in Welwyn Garden City listed in PeeringDB, the public interconnection database, under ServerChoice Ltd.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"ServerChoice SC-2\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "facilityId": "dc-11055bef544401e287de6cbcec802eea",
+  "status": "reviewed",
+  "reviewNote": "An outline application, logged by Reading Borough Council as a consultation from Wokingham on 2 October 2026 and still under consultation, proposes demolishing buildings at Microsoft Ltd, Thames Valley Park Drive and building a data centre with fuel cells and backup generation. The record gives Microsoft's campus as the site address; it does not name the applicant. Planning reference PL/26/1317, found through PlanIt. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "An outline application, logged by Reading Borough Council as a consultation from Wokingham on 2 October 2026 and still under consultation, proposes demolishing buildings at Microsoft Ltd, Thames Valley Park Drive and building a data centre with fuel cells and backup generation. The record gives Microsoft's campus as the site address; it does not name the applicant. Planning reference PL/26/1317, found through PlanIt. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "lpa",
+      "url": "https://publicregister.reading.gov.uk/pr/s/detail/a0zP200000C7sMXIAZ",
+      "title": "Reading planning application PL/26/1317",
+      "accessedAt": "2026-12-06",
+      "publishedAt": "2026-10-02"
+    },
+    {
+      "id": "planit",
+      "url": "https://www.planit.org.uk/planapplic/Reading/PL/26/1317/",
+      "title": "PlanIt — Reading/PL/26/1317",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "An outline application, logged by Reading Borough Council as a consultation from Wokingham on 2 October 2026 and still under consultation, proposes demolishing buildings at Microsoft Ltd, Thames Valley Park Drive and building a data centre with fuel cells and backup generation. The record gives Microsoft's campus as the site address; it does not name the applicant.",
+      "sourceIds": [
+        "lpa",
+        "planit"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "planning",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Planning application",
+      "value": "PL/26/1317 (Reading): Outline planning application (all matters reserved except for Access) for demolition of existing buildings and the construction of a data centre (Use Class B8), fuel cells for energy generation, ancillary office space and associated plant, drainage, backup power generation, sub-station, car parking, landscaping, engineering works and formation of and alterations to access roads. Status: Under Consultation.",
+      "sourceIds": [
+        "lpa",
+        "planit"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-bbf3e8dc63121ea680e39dcdb9f25636",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 3150 lists VeloxServ DC1 - Wolverhampton, operated by VeloxServ Communications Ltd, at Merryhills Enterprise Park, Park Lane, Wolverhampton, WV10 9TJ, with 8 networks present (record last updated 2026-06-22). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 3150 lists VeloxServ DC1 - Wolverhampton, operated by VeloxServ Communications Ltd, at Merryhills Enterprise Park, Park Lane, Wolverhampton, WV10 9TJ, with 8 networks present (record last updated 2026-06-22). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/3150",
+      "title": "PeeringDB — VeloxServ DC1 - Wolverhampton",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "VeloxServ DC1 - Wolverhampton is a colocation facility in Wolverhampton listed in PeeringDB, the public interconnection database, under VeloxServ Communications Ltd.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 8 networks at this facility (record \"VeloxServ DC1 - Wolverhampton\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

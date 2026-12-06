@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-5da2a2a0fecb7e3f586188b240f033e8",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 13691 lists Getronics, The Babbage Centre, operated by Getronics N.V., at The Heath Business and Technical Park, Runcorn, WA7 4QX, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 13691 lists Getronics, The Babbage Centre, operated by Getronics N.V., at The Heath Business and Technical Park, Runcorn, WA7 4QX, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.getronics.com/",
+    "label": "getronics.com",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/13691",
+      "title": "PeeringDB — Getronics, The Babbage Centre",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Getronics, The Babbage Centre is a colocation facility in Runcorn listed in PeeringDB, the public interconnection database, under Getronics N.V..",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"Getronics, The Babbage Centre\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -12,9 +12,11 @@ report a correction.
 Live at https://data-center-atlas.sefa9620.workers.dev (Cloudflare Workers + D1). The atlas
 covers the UK only; there are no plans to open other countries or add a custom domain.
 
-**194 UK sites are shown** (last reviewed 5 December 2026) from 65 operators in England,
-Scotland, Wales and Northern Ireland: 179 operational, 4 under construction and 11 planned,
-each labelled with its status. Records that turned out to be offices, closed
+**239 UK sites are shown** (last reviewed 6 December 2026) from 103 operators in England,
+Scotland, Wales and Northern Ireland: 219 operational, 4 under construction and 16 planned,
+each labelled with its status. 39 of them come only from public PeeringDB facility records
+and six from planning applications (found through PlanIt); their Overview says so. 182 sites
+show the operator's UK company from the Companies House register, with how it was matched. Records that turned out to be offices, closed
 sites, duplicates or unverifiable are hidden, not deleted. The review, decision by decision,
 is in [`research/uk-audit-2026-12.csv`](research/uk-audit-2026-12.csv); it is applied from
 [`research/uk-curation.json`](research/uk-curation.json) with `npm run curate`, which also

@@ -1,0 +1,55 @@
+{
+  "facilityId": "dc-e1f2fe936fa9490eac3fd3971792edfc",
+  "status": "reviewed",
+  "reviewNote": "Central Bedfordshire Council granted permission on 17 October 2023 to change Building 49 from a bank to a university data centre, with a plant compound. No source checked confirms the conversion. Planning reference CB/23/01594/FULL, found through PlanIt. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "Central Bedfordshire Council granted permission on 17 October 2023 to change Building 49 from a bank to a university data centre, with a plant compound. No source checked confirms the conversion. Planning reference CB/23/01594/FULL, found through PlanIt. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "lpa",
+      "url": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/acolnetcgi.gov?ACTION=UNWRAP&RIPNAME=Root.PgeResultDetail&TheSystemkey=633783",
+      "title": "Central Bedfordshire planning application CB/23/01594/FULL",
+      "accessedAt": "2026-12-06",
+      "publishedAt": "2023-05-15"
+    },
+    {
+      "id": "planit",
+      "url": "https://www.planit.org.uk/planapplic/CentralBedfordshire/CB/23/01594/FULL/",
+      "title": "PlanIt — CentralBedfordshire/CB/23/01594/FULL",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Central Bedfordshire Council granted permission on 17 October 2023 to change Building 49 from a bank to a university data centre, with a plant compound. No source checked confirms the conversion.",
+      "sourceIds": [
+        "lpa",
+        "planit"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "planning",
+      "section": "overview",
+      "category": "Compliance",
+      "label": "Planning application",
+      "value": "CB/23/01594/FULL (Central Bedfordshire): Change of Use from Bank (class E) to University Data Centre (Class F1(a)). Erection of plant compound. Increase building height and ancillary works including underground cable. Status: Full Application - Granted, decided 2023-10-17.",
+      "sourceIds": [
+        "lpa",
+        "planit"
+      ],
+      "status": "verified"
+    }
+  ]
+}

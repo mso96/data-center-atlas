@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-8ae0328c7e7564cc74cb53a4190ea4da",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 16926 lists Data Vault - Bournemouth (BCP01), operated by Dark Nebulae, at 106 Old Christchurch Road, Bournemouth, BH1 1LR, with 2 networks present (record last updated 2026-10-27). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 16926 lists Data Vault - Bournemouth (BCP01), operated by Dark Nebulae, at 106 Old Christchurch Road, Bournemouth, BH1 1LR, with 2 networks present (record last updated 2026-10-27). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://thedatavault.uk/",
+    "label": "thedatavault.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/16926",
+      "title": "PeeringDB — Data Vault - Bournemouth (BCP01)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Data Vault - Bournemouth (BCP01) is a colocation facility in Bournemouth listed in PeeringDB, the public interconnection database, under Dark Nebulae.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks at this facility (record \"Data Vault - Bournemouth (BCP01)\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}
