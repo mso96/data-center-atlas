@@ -14,6 +14,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const pages: MetadataRoute.Sitemap = [
     { url: url("/"), lastModified, changeFrequency: "weekly", priority: 1 },
     { url: url("/insights"), lastModified, changeFrequency: "weekly", priority: 0.8 },
+    { url: url("/insights/ai-power"), lastModified, changeFrequency: "monthly", priority: 0.8 },
+    { url: url("/insights/homes"), lastModified, changeFrequency: "monthly", priority: 0.8 },
+    { url: url("/insights/who-owns-uk-internet"), lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: url("/about"), lastModified, changeFrequency: "monthly", priority: 0.5 },
   ];
   const context = openRepository();

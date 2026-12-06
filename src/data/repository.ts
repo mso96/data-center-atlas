@@ -47,7 +47,7 @@ export interface FacilityMetrics {
   /** Megawatts already, from the facility record. Null when that record has no figure. */
   powerCapacityMw: number | null;
   /** Verified At a glance facts from a reviewed profile. Empty when the site has none. */
-  glances: { glance: string; value: string }[];
+  glances: { glance: string; value: string; /** The fact's own label, e.g. "Campus power". */ label?: string }[];
   /** Displayed operator, after the same placeholder cleanup as the filters. */
   operator: string | null;
   /** Displayed town, including reviewed city corrections. */

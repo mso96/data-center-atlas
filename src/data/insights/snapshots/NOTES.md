@@ -60,6 +60,36 @@ Every visible site with a postcode (239) was searched in the non-domestic EPC (`
 
 102 sites matched, with 136 certificates (4 sites have a DEC). That is 102 of the 225 sites with an English or Welsh postcode, 45% (43% of all 239); 14 sites are in Scotland or Northern Ireland. The first review covered the 194 sites visible on the morning of 6 December (89 matched); the 45 sites added later that day added 13 matches. Rejected among those 45: business parks and estates with no unit number (for example Merryhills Enterprise Park, Wulfrun Trading Estate, King Edward Industrial Estate), single units or floors of a larger address (Reading Data Centre at 58 Portman Road, Legend at Sunbridge Road, Hallmark House in Bolton), campuses whose data hall is not named on any certificate (Microsoft Thames Valley Park, Aston Martin F1), and iomart Gosport, where the register places an iomart company (Redstation) at a different unit from the published address. Fields come from `/api/certificate`: `current_energy_efficiency_band`, `asset_rating` (EPC), `this_assessment.energy_rating` (DEC operational rating), `dec_annual_energy_summary.annual_energy_use_electrical` and `annual_energy_use_fuel_thermal` (kWh/m²/year), `or_energy_consumption.electricity.consumption` (kWh), `technical_information.floor_area` (m²), `registration_date`, `valid_until`. The public certificate page is `https://find-energy-certificate.service.gov.uk/energy-certificate/<number>`. Expired certificates are kept and labelled expired.
 
+## Stories: comparison factors, homes and ownership (6 December 2026)
+
+### `comparison-factors.json`
+
+Every conversion factor the three stories use. Each is a published figure, quoted in the file, read from the document itself on 6 December 2026.
+
+- **Typical home, 2,500 kWh a year.** Ofgem, [Review of typical domestic consumption values: decision](https://www.ofgem.gov.uk/sites/default/files/2026-05/Review%20of%20typical%20domestic%20consumption%20values%20decision.pdf), published 27 May 2026, Table 1: electricity, Profile Class 1 (standard single-rate meters), medium, 2026 TDCV 2,500 kWh (was 2,700 kWh in 2023). In use from 1 July 2026. Ofgem's "average gas and electricity use" web page still showed the old figure when checked; the decision letter is the source. Open Government Licence v3.0.
+- **UK winter peak demand, 51,500 MW (2025).** DESNZ, [DUKES 2026 Chapter 5: Electricity](https://assets.publishing.service.gov.uk/media/6aba96e8997a4b2950ccf02c/DUKES_2026_Chapter_5.pdf) (from the [DUKES electricity page](https://www.gov.uk/government/statistics/electricity-chapter-5-digest-of-united-kingdom-energy-statistics-dukes), updated 30 July 2026): "Peak demand in winter increased to 51.5 GW". OGL v3.0.
+- **Reference power station, Hinkley Point C, 3,200 MW.** GOV.UK, [Hinkley Point C: contractual documents](https://www.gov.uk/government/publications/hinkley-point-c-documents) (last updated 29 November 2022): "It will produce 3.2GW of clean and reliable electricity". A single named station is used instead of a "typical" power station, because no official source defines a typical one. OGL v3.0.
+- **Hours in a year, 8,760** (365 × 24).
+
+Not used: a household peak (after diversity maximum demand) figure, because no official current source was found; an MVA-to-MW power factor, because no official figure applies to these sites. MVA figures are instead read as *at most* that many MW (real power cannot exceed apparent power), and every result built on them says "up to".
+
+### Homes (computed at request time, no snapshot)
+
+Per visible site, from its own reviewed facts: the first of a single published IT power figure in MW, a single site power figure in MW, a single grid supply in MVA, or the metered electricity (`or_energy_consumption.electricity.consumption`) on its latest display energy certificate in `epc-dec-certificates.json`. The header's rules decide what is a single figure (ranges, two different numbers, per-rack densities and "across … buildings" are out); an open-ended figure ("148 MW+", "more than 20 MW") is out, because "up to" would contradict it; a fact whose label or value says "campus" is also out, because a campus total can be shared by several atlas sites (for example Digital Realty LGW15 and LGW16). Capacity × 8,760 h ÷ 2,500 kWh = homes, a ceiling that assumes full power all year. Metered kWh ÷ 2,500 is a measurement for that certificate's building and year.
+
+### Atlas pipeline sites (computed at request time)
+
+Planned and under-construction visible sites, and the ones with a single published IT or site power figure (MW only, campus figures out). Most publish a range, a campus total or nothing; the page lists the ones counted.
+
+### `ownership.json`
+
+Regenerate with `node scripts/insights/fetch-ownership.mjs` (needs `data/atlas.sqlite` for the visible site list). Retrieved 6 December 2026.
+
+- **Operating company per site**: the `ch-company` source on each reviewed profile (added in PR #8). `basis` is `name` where PR #8 recorded a register name match (the weaker basis), otherwise `named` (the operator's own legal notice or a government permit).
+- **Persons with significant control**: read from the public Companies House pages (`/company/<number>/persons-with-significant-control`), one request a second, because the Companies House API key returned 401 on 6 December. Only active PSCs and active statements are used. A corporate PSC registered in the UK with a usable company number is followed to its own PSC page, and so on up the chain. Individuals are stored as kind and place of residence only; their names are not stored or shown. Companies House data is Crown copyright, Open Government Licence v3.0.
+- **GLEIF**: for every company in a chain, the LEI (looked up by company number and GB legal address) and the Level 2 ultimate parent, or the reporting exception (for example `NATURAL_PERSONS`, `NON_CONSOLIDATING`, `NO_KNOWN_PERSON`), from `api.gleif.org`. GLEIF data is CC0. It is used only where a chain stops at a UK company with no controller.
+- **Owner country** (in `src/domain/ownership.ts`): the country where the first controller outside the UK is incorporated (from "Incorporated in", else the governing law or place registered, for example "Us Law" → United States, "Bvi Bc Act 2004" → British Virgin Islands); an individual's place of residence; or GLEIF's ultimate parent. When a chain stops at a UK company that names no controller and has no GLEIF parent, the site is put in its own bucket, "UK company, no controller named", not counted as UK-owned or foreign. Several active controllers that lead to different places are "Shared control". Luxembourg, Jersey or Dutch holding companies are counted as those places: the UK register does not show who owns them.
+
 ## Not used
 
 No chart counts permitted, under-construction or planned sites from the Environment Agency, SEPA, Natural Resources Wales or planning.data.gov.uk. Those registers publish individual records, not a data-centre pipeline total. The House of Commons Library briefing of 26 August 2025, *Data centres: planning policy, sustainability and resilience*, says there is no formal definition and operators do not have to register, so there is no official census to quote.
