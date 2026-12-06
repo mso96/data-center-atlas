@@ -1,6 +1,7 @@
 import { ArrowUpRight, Check, Building2, Calendar, Cable, Gauge, Landmark, ShieldCheck, Zap, Ruler } from "lucide-react";
 import type { ReactNode } from "react";
 import { glanceKeys, type ResearchFact, type ResearchProfile } from "@/domain/research/profile";
+import type { EnergyFact } from "@/domain/energy";
 
 type GlanceKey = (typeof glanceKeys)[number];
 export const glanceLabels: Record<GlanceKey, string> = {
@@ -51,7 +52,23 @@ const groups: { category: ResearchFact["category"]; title: string; icon: ReactNo
   { category: "Company", title: "Operating company", icon: <Landmark size={16} aria-hidden="true" /> },
 ];
 
-export function FacilityOverview({ facts, profile, fallbackDescription, aliases }: { facts: ResearchFact[]; profile: ResearchProfile | null; fallbackDescription: string | null; aliases: string[] }) {
+/** UK Power Networks and EPC/DEC facts, each with its own source link. */
+export function EnergyBlock({ grid, certificates }: { grid: EnergyFact[]; certificates: { basis: string; note?: string; facts: EnergyFact[] } | null }) {
+  if (!grid.length && !certificates) return null;
+  const row = (fact: EnergyFact) => <div key={`${fact.label}-${fact.sourceUrl}`}><dt>{fact.label}</dt><dd>{fact.value}<span className="fact-citations"><a href={fact.sourceUrl} target="_blank" rel="noreferrer" title={fact.sourceTitle} aria-label={`Source for ${fact.label}: ${fact.sourceTitle}`}><ArrowUpRight size={12} /></a></span></dd></div>;
+  return <>
+    {grid.length > 0 && <section className="profile-block"><h2><Gauge size={16} aria-hidden="true" />Grid connection</h2>
+      <dl className="profile-facts">{grid.map(row)}</dl>
+      <p className="profile-note">Where the map pin falls in UK Power Networks’ published supply areas. The site’s actual connection point is not published. Contains data from UK Power Networks, CC BY 4.0.</p>
+    </section>}
+    {certificates && <section className="profile-block"><h2><Zap size={16} aria-hidden="true" />Energy certificates</h2>
+      <dl className="profile-facts">{certificates.facts.map(row)}</dl>
+      <p className="profile-note">{certificates.basis}{certificates.note ? ` ${certificates.note}` : ""} From the Energy Performance of Buildings Register, Open Government Licence v3.0.</p>
+    </section>}
+  </>;
+}
+
+export function FacilityOverview({ facts, profile, fallbackDescription, aliases, energy }: { facts: ResearchFact[]; profile: ResearchProfile | null; fallbackDescription: string | null; aliases: string[]; energy?: ReactNode }) {
   const overview = facts.filter(f => f.section === "overview");
   const summaries = overview.filter(f => f.category === "Summary");
   const services = facts.filter(f => f.category === "Services");
@@ -75,6 +92,7 @@ export function FacilityOverview({ facts, profile, fallbackDescription, aliases 
     {profile && overview.some(f => !shown.has(f.id) && !groups.some(g => g.category === f.category)) && <section className="profile-block"><h2>More about this site</h2>
       <dl className="profile-facts">{overview.filter(f => !shown.has(f.id) && !groups.some(g => g.category === f.category)).map(f => <div key={f.id}><dt>{f.label}</dt><dd><FactValue fact={f} profile={profile} /></dd></div>)}</dl>
     </section>}
+    {energy}
     {profile && keySpecs.length > 0 && <section className="profile-block"><h2><Gauge size={16} aria-hidden="true" />Key specifications</h2><dl className="profile-specs">{keySpecs.map(f => <div key={f.id}><dt>{f.label}</dt><dd><FactValue fact={f} profile={profile} /></dd></div>)}</dl></section>}
     {aliases.length ? <p className="profile-note">Also known as: {aliases.join(", ")}</p> : null}
   </>;

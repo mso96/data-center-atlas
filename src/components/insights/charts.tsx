@@ -18,10 +18,14 @@ export function BarList({ rows, label }: { rows: readonly Row[]; label: string }
   </ul>;
 }
 
-export function ColumnList({ rows, label }: { rows: readonly Row[]; label: string }) {
-  return <div className="column-list" aria-label={label}>
-    {rows.map(row => <div key={row.label} className="column">
-      <span className="column-value">{row.valueLabel.replace(" TWh", "")}</span>
+/** `compact` is for long series such as 24 hours: every column keeps a hover title,
+ * but only the lowest and highest columns print their value. */
+export function ColumnList({ rows, label, compact = false }: { rows: readonly Row[]; label: string; compact?: boolean }) {
+  const shares = rows.map(row => row.share);
+  const extremes = new Set([shares.indexOf(Math.min(...shares)), shares.indexOf(Math.max(...shares))]);
+  return <div className={compact ? "column-list compact" : "column-list"} aria-label={label}>
+    {rows.map((row, index) => <div key={row.label} className="column" title={`${row.label}: ${row.valueLabel}`}>
+      <span className="column-value">{!compact || extremes.has(index) ? row.valueLabel.replace(" TWh", "") : ""}</span>
       <span className="column-track" aria-hidden="true"><span style={{ height: `${row.share * 100}%`, ...(row.share > 0 ? { minHeight: 2 } : {}) }} /></span>
       <span className="column-label">{row.label}</span>
       {row.note && <span className="column-sub">{row.note.split(" · ")[0]}</span>}

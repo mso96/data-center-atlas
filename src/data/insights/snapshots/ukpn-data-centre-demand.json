@@ -1,0 +1,208 @@
+{
+ "source": {
+  "dataset": "ukpn-data-centre-demand-profiles",
+  "title": "Data Centre Demand Profiles",
+  "url": "https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-data-centre-demand-profiles/",
+  "modified": "2026-12-01",
+  "licence": "CC BY 4.0",
+  "retrieved": "2026-12-06",
+  "attribution": "UK Power Networks"
+ },
+ "period": {
+  "first": "2023-01-01",
+  "last": "2026-10-26",
+  "timezone": "Europe/London"
+ },
+ "records": 6168270,
+ "sites": 96,
+ "sitesByType": {
+  "Co-located": 78,
+  "Enterprise": 18
+ },
+ "sitesByVoltage": {
+  "Extra-High Voltage Import": 12,
+  "High Voltage Import": 60,
+  "Low Voltage Import": 24
+ },
+ "meanUtilisation": 0.2129,
+ "aboveOne": {
+  "records": 51078,
+  "sites": 6
+ },
+ "byHour": [
+  {
+   "hour": 0,
+   "mean": 0.2088,
+   "colocated": 0.2111,
+   "enterprise": 0.1987
+  },
+  {
+   "hour": 1,
+   "mean": 0.2083,
+   "colocated": 0.2105,
+   "enterprise": 0.1984
+  },
+  {
+   "hour": 2,
+   "mean": 0.2079,
+   "colocated": 0.2102,
+   "enterprise": 0.1975
+  },
+  {
+   "hour": 3,
+   "mean": 0.2075,
+   "colocated": 0.2099,
+   "enterprise": 0.1967
+  },
+  {
+   "hour": 4,
+   "mean": 0.2072,
+   "colocated": 0.2097,
+   "enterprise": 0.1959
+  },
+  {
+   "hour": 5,
+   "mean": 0.2071,
+   "colocated": 0.2097,
+   "enterprise": 0.1959
+  },
+  {
+   "hour": 6,
+   "mean": 0.2089,
+   "colocated": 0.2116,
+   "enterprise": 0.197
+  },
+  {
+   "hour": 7,
+   "mean": 0.2108,
+   "colocated": 0.2136,
+   "enterprise": 0.1984
+  },
+  {
+   "hour": 8,
+   "mean": 0.2129,
+   "colocated": 0.2156,
+   "enterprise": 0.2004
+  },
+  {
+   "hour": 9,
+   "mean": 0.2149,
+   "colocated": 0.2176,
+   "enterprise": 0.2027
+  },
+  {
+   "hour": 10,
+   "mean": 0.2159,
+   "colocated": 0.2185,
+   "enterprise": 0.2046
+  },
+  {
+   "hour": 11,
+   "mean": 0.2169,
+   "colocated": 0.2193,
+   "enterprise": 0.2059
+  },
+  {
+   "hour": 12,
+   "mean": 0.2177,
+   "colocated": 0.2201,
+   "enterprise": 0.2066
+  },
+  {
+   "hour": 13,
+   "mean": 0.2182,
+   "colocated": 0.2207,
+   "enterprise": 0.2074
+  },
+  {
+   "hour": 14,
+   "mean": 0.2189,
+   "colocated": 0.2214,
+   "enterprise": 0.2081
+  },
+  {
+   "hour": 15,
+   "mean": 0.2191,
+   "colocated": 0.2216,
+   "enterprise": 0.2081
+  },
+  {
+   "hour": 16,
+   "mean": 0.2186,
+   "colocated": 0.2211,
+   "enterprise": 0.2074
+  },
+  {
+   "hour": 17,
+   "mean": 0.2171,
+   "colocated": 0.2195,
+   "enterprise": 0.2062
+  },
+  {
+   "hour": 18,
+   "mean": 0.215,
+   "colocated": 0.2172,
+   "enterprise": 0.2049
+  },
+  {
+   "hour": 19,
+   "mean": 0.2136,
+   "colocated": 0.2159,
+   "enterprise": 0.2033
+  },
+  {
+   "hour": 20,
+   "mean": 0.2126,
+   "colocated": 0.215,
+   "enterprise": 0.2022
+  },
+  {
+   "hour": 21,
+   "mean": 0.2117,
+   "colocated": 0.214,
+   "enterprise": 0.2012
+  },
+  {
+   "hour": 22,
+   "mean": 0.2106,
+   "colocated": 0.213,
+   "enterprise": 0.2002
+  },
+  {
+   "hour": 23,
+   "mean": 0.2096,
+   "colocated": 0.2119,
+   "enterprise": 0.1994
+  }
+ ],
+ "byYear": [
+  {
+   "year": 2023,
+   "records": 1592018,
+   "mean": 0.229,
+   "colocated": 0.23,
+   "enterprise": 0.224
+  },
+  {
+   "year": 2024,
+   "records": 1643620,
+   "mean": 0.2083,
+   "colocated": 0.2112,
+   "enterprise": 0.1952
+  },
+  {
+   "year": 2025,
+   "records": 1664636,
+   "mean": 0.2071,
+   "colocated": 0.2106,
+   "enterprise": 0.1917
+  },
+  {
+   "year": 2026,
+   "records": 1267996,
+   "mean": 0.2065,
+   "colocated": 0.2084,
+   "enterprise": 0.1975
+  }
+ ]
+}

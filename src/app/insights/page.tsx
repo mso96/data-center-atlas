@@ -3,11 +3,13 @@ import Link from "next/link";
 import { ArrowUpRight, Globe2 } from "lucide-react";
 import { BarList, ColumnList, SplitBar } from "@/components/insights/charts";
 import { openRepository } from "@/data";
-import { loadAtlasInsights } from "@/data/insights";
+import { loadInsightsPage } from "@/data/insights";
 import cca from "@/data/insights/snapshots/cca-data-centres.json";
 import desnz from "@/data/insights/snapshots/desnz-gb-electricity.json";
 import neso from "@/data/insights/snapshots/neso-data-centre-demand.json";
+import { certificateSnapshot, demandProfile, networkSnapshot, siteGridSnapshot } from "@/data/energy";
 import type { AtlasInsights } from "@/domain/insights";
+import { carbonRows, demandHourRows, demandSwing, demandYearRows, energyCoverage, epcBandRows, formatCarbon, formatMva, formatMw, formatPercent, gspUtilisationRows, largeDemandRows, largeDemandSummary, localAuthorityRows, localAuthorityTotals, ltdsRows, queueRows, windowLabel } from "@/domain/energy";
 import { ccaTargetRows, desnzAreaRows, desnzYearRows, formatGridShare, formatTwh, nesoDemandRows } from "@/domain/official-figures";
 import { formatCount, formatMegawatts, megawattDigits } from "@/domain/header-stats";
 import { ogImages, siteName } from "@/lib/site";
@@ -16,7 +18,7 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const title = "UK data centre insights";
-const description = "Charts of the UK data centres on the Atlas, and official figures from DESNZ, NESO and the Environment Agency's Climate Change Agreements.";
+const description = "Charts of the UK data centres on the Atlas, official figures from DESNZ, NESO and the Environment Agency's Climate Change Agreements, UK Power Networks grid data and matched energy certificates.";
 export const metadata: Metadata = {
   title, description, alternates: { canonical: "/insights" },
   openGraph: { type: "website", siteName, locale: "en_GB", url: "/insights", title: `${title} | ${siteName}`, description, images: [ogImages.home] },
@@ -37,7 +39,15 @@ function docklandsSentence(atlas: AtlasInsights): string | null {
 export default async function InsightsPage() {
   const context = openRepository();
   try {
-    const atlas = await loadAtlasInsights(context.repository);
+    const { atlas, visibleIds } = await loadInsightsPage(context.repository);
+    const profile = demandProfile, network = networkSnapshot, certs = certificateSnapshot;
+    const swing = demandSwing(profile);
+    const energy = energyCoverage(visibleIds, siteGridSnapshot, network, certs);
+    const demandTotals = largeDemandSummary(network);
+    const laTotals = localAuthorityTotals(network);
+    const bands = epcBandRows(certs, new Set(visibleIds));
+    const ukpnCredit = <>Contains data from {external("https://ukpowernetworks.opendatasoft.com/", "UK Power Networks")} Open Data Portal, licensed under CC BY 4.0. Retrieved {formatDate(network.retrieved)}.</>;
+    const hour = (h: number) => `${String(h).padStart(2, "0")}:00`;
     const demo = context.mode === "demo";
     const years = desnzYearRows(desnz.greatBritain);
     const areas = desnzAreaRows(desnz.areas2024);
@@ -153,8 +163,106 @@ export default async function InsightsPage() {
             </article>
             <article className="insight-card wide">
               <h3>Not charted</h3>
-              <p className="insight-deck">UK Power Networks publishes anonymised half-hourly utilisation for data centres in its licence areas, from 1 January 2023, and the Greater London Authority lists that dataset. On {formatDate(desnz.source.retrieved)} the catalogue could be read, the records API refused access, and the CSV export came back with a header and no rows. No load shape was calculated from an empty file.</p>
-              <p className="insight-source">A pipeline of permitted, under-construction and planned sites is not charted either. The Environment Agency, SEPA, Natural Resources Wales and planning.data.gov.uk publish individual records, not a data-centre total. The {external("https://commonslibrary.parliament.uk/research-briefings/cbp-10315/", "House of Commons Library briefing of 26 August 2025")} says there is no formal definition of a data centre and operators do not have to register. Contains public sector information licensed under the Open Government Licence v3.0. The NESO workbook is that organisation’s own publication.</p>
+              <p className="insight-deck">A national pipeline of permitted, under-construction and planned sites. The Environment Agency, SEPA, Natural Resources Wales and planning.data.gov.uk publish individual records, not a data-centre total. UK Power Networks publishes a pipeline for its own area only, charted below.</p>
+              <p className="insight-source">The {external("https://commonslibrary.parliament.uk/research-briefings/cbp-10315/", "House of Commons Library briefing of 26 August 2025")} says there is no formal definition of a data centre and operators do not have to register. Contains public sector information licensed under the Open Government Licence v3.0. The NESO workbook is that organisation’s own publication.</p>
+            </article>
+          </div>
+        </section>
+
+        <section className="insight-section" aria-labelledby="ukpn-heading">
+          <h2 id="ukpn-heading">The grid in London and the South East</h2>
+          <div className="insight-grid">
+            <article className="insight-card wide">
+              <h3>How hard data centres draw on their connection</h3>
+              <p className="insight-deck">Each half-hour, metered import divided by the site’s maximum import capacity, averaged by local hour. The line is almost flat: the busiest hour, {hour(swing.high.hour)}, is {new Intl.NumberFormat("en-GB", { maximumFractionDigits: 1 }).format(swing.points)} percentage points above the quietest, {hour(swing.low.hour)}.</p>
+              <div className="insight-stats">
+                <div><strong>{formatCount(profile.sites)}</strong><span>metered data centres, {formatCount(profile.sitesByType["Co-located"] ?? 0)} co-located and {formatCount(profile.sitesByType["Enterprise"] ?? 0)} enterprise</span></div>
+                <div><strong>{formatPercent(profile.meanUtilisation)}</strong><span>mean share of maximum import capacity in use</span></div>
+                <div><strong>{(profile.records / 1e6).toLocaleString("en-GB", { maximumFractionDigits: 2 })}m</strong><span>half-hours, {formatDate(profile.period.first)} to {formatDate(profile.period.last)}</span></div>
+              </div>
+              <ColumnList compact rows={demandHourRows(profile)} label="Mean data centre utilisation by hour of day" />
+              <p className="insight-source">{external(profile.source.url, `UK Power Networks, ${profile.source.title}`)}, updated {formatDate(profile.source.modified)}. Hours are Europe/London. Sites are anonymised and the type is UKPN’s own estimate. The dataset describes the ratio as 0 to 1, yet {formatCount(profile.aboveOne.records)} half-hours at {formatCount(profile.aboveOne.sites)} sites are above 1; they are kept in the mean as published. A low ratio means the connection is sized well above use, not that the halls are empty. {ukpnCredit}</p>
+            </article>
+            <article className="insight-card">
+              <h3>Year by year</h3>
+              <p className="insight-deck">The same ratio by calendar year. {profile.byYear.at(-1)?.year} runs to {formatDate(profile.period.last)}.</p>
+              <BarList rows={demandYearRows(profile)} label="Mean data centre utilisation by year" />
+              <p className="insight-source">Mean of every half-hour in the year, all sites together, so a year with more half-hours from one site weighs it more.</p>
+            </article>
+            <article className="insight-card">
+              <h3>Where UKPN is connecting data centres</h3>
+              <p className="insight-deck">{formatMva(laTotals.pipelineMva * 1000)} in the pipeline against {formatMva(laTotals.operationalMva * 1000)} operational, across {formatCount(laTotals.areas)} local authorities. Pipeline means the customer has accepted a connection offer.</p>
+              <BarList rows={localAuthorityRows(network, "pipelineMva")} label="Pipeline data centre capacity by local authority" />
+              <p className="insight-source">{external(network.sources.dataCentresByLocalAuthority.url, `UK Power Networks, ${network.sources.dataCentresByLocalAuthority.title}`)}, updated {formatDate(network.sources.dataCentresByLocalAuthority.modified)}. Capacities are in MVA, aggregated by UKPN so no single site can be identified.</p>
+            </article>
+            <article className="insight-card">
+              <h3>Import capacity used at the GSPs serving atlas sites</h3>
+              <p className="insight-deck">{formatCount(energy.ukpn)} of {formatCount(energy.visible)} mapped sites sit inside a UK Power Networks grid supply point area, under {formatCount(network.gsps.length)} GSPs. The rest are served by other network operators.</p>
+              <BarList rows={gspUtilisationRows(network)} label="Import capacity utilisation by grid supply point" />
+              <p className="insight-source">{external(network.sources.gspOverview.url, `UK Power Networks, ${network.sources.gspOverview.title}`)}, updated {formatDate(network.sources.gspOverview.modified)}. Utilisation is UKPN’s ratio of observed demand to the technical or asset limit. The asset limit is indicative only. Technical limits green means curtailable connections can be offered ahead of reinforcement. A site sits in the GSP whose published area contains its map pin.</p>
+            </article>
+            <article className="insight-card">
+              <h3>Committed large demand behind those GSPs</h3>
+              <p className="insight-deck">{formatCount(demandTotals.atlasProjects)} committed demand projects of 5 MVA or more, {formatMva(demandTotals.atlasKva)} in total, wait to connect under the GSPs that serve atlas sites. UKPN-wide: {formatCount(demandTotals.allProjects)} projects, {formatMva(demandTotals.allKva)}.</p>
+              <BarList rows={largeDemandRows(network)} label="Committed large demand by grid supply point" />
+              <p className="insight-source">{external(network.sources.largeDemand.url, `UK Power Networks, ${network.sources.largeDemand.title}`)}, updated {formatDate(network.sources.largeDemand.modified)}. Projects are anonymised and the list does not say which are data centres, so this is all large demand, not a data-centre count. Battery storage rows are excluded. Requested capacities are rounded by UKPN.</p>
+            </article>
+            <article className="insight-card">
+              <h3>Carbon intensity where it is published</h3>
+              <p className="insight-deck">Mean blended intensity, {windowLabel(network.carbonWindow)}. {formatCount(carbonRows(network).length)} of the {formatCount(network.gsps.length)} GSPs have values; London Power Networks GSPs are not in this beta dataset.</p>
+              <BarList rows={carbonRows(network)} label="Blended carbon intensity by grid supply point" />
+              <p className="insight-source">{external(network.sources.carbon.url, `UK Power Networks, ${network.sources.carbon.title}`)} (beta). Local generation weighted with NESO’s regional forecast for power imported from transmission. Licence-area averages over the same window: EPN {network.licenceAreaCarbon.EPN !== null && network.licenceAreaCarbon.EPN !== undefined ? formatCarbon(network.licenceAreaCarbon.EPN) : "not published"}, SPN {network.licenceAreaCarbon.SPN !== null && network.licenceAreaCarbon.SPN !== undefined ? formatCarbon(network.licenceAreaCarbon.SPN) : "not published"}. Half-hours without a blended value are left out, so a GSP with few values can swing.</p>
+            </article>
+            <article className="insight-card">
+              <h3>The connections queue after reform</h3>
+              <p className="insight-deck">Distributed energy capacity in UKPN’s May 2025 pipeline, by what has happened to it since. Generation and storage, not data centres.</p>
+              <BarList rows={queueRows(network)} label="UK Power Networks connections queue by status" />
+              <p className="insight-source">{external(network.sources.queue.url, `UK Power Networks, ${network.sources.queue.title}`)}, updated {formatDate(network.sources.queue.modified)}, row “UKPN”. Contracted MW as published.</p>
+            </article>
+            <article className="insight-card">
+              <h3>New demand connection interest</h3>
+              <p className="insight-deck">Demand applications at primary and grid substations, 16 September 2025 to 31 March 2026, by status. Any customer, not only data centres.</p>
+              <BarList rows={ltdsRows(network)} label="LTDS Table 6 demand applications by status" />
+              <p className="insight-source">{external(network.sources.ltds6.url, `UK Power Networks, ${network.sources.ltds6.title}`)}, updated {formatDate(network.sources.ltds6.modified)}. Counts of applications. The table also gives a capacity but no unit, so capacity is not charted.</p>
+            </article>
+            <article className="insight-card wide">
+              <h3>Every GSP serving an atlas site</h3>
+              <div className="insight-table-wrap"><table className="insight-table">
+                <thead><tr><th>Grid supply point</th><th className="num">Atlas sites</th><th className="num">Import used</th><th className="num">Peak / asset limit</th><th>Technical limits</th><th className="num">Large demand</th><th className="num">GB peak forecast</th><th className="num">Carbon</th></tr></thead>
+                <tbody>{network.gsps.map(gsp => <tr key={gsp.name}>
+                  <td>{gsp.name}</td>
+                  <td className="num">{formatCount(gsp.atlasSites)}</td>
+                  <td className="num">{gsp.overview?.importUtilisationPercent !== null && gsp.overview?.importUtilisationPercent !== undefined ? `${gsp.overview.importUtilisationPercent.toFixed(0)}%` : "–"}</td>
+                  <td className="num">{gsp.overview?.maxObservedMw !== null && gsp.overview?.maxObservedMw !== undefined && gsp.overview.assetImportLimitMw !== null ? `${formatMw(gsp.overview.maxObservedMw)} / ${formatMw(gsp.overview.assetImportLimitMw)}` : "–"}</td>
+                  <td>{gsp.overview?.technicalLimitsAvailable?.toLowerCase() ?? "–"}</td>
+                  <td className="num">{gsp.largeDemand.largeDemand.projects ? `${formatCount(gsp.largeDemand.largeDemand.projects)} · ${formatMva(gsp.largeDemand.largeDemand.kva)}` : "–"}</td>
+                  <td className="num">{gsp.gbPeakForecastMw && gsp.gbPeakForecastMw.first.mw !== null && gsp.gbPeakForecastMw.last.mw !== null ? `${formatMw(gsp.gbPeakForecastMw.first.mw)} → ${formatMw(gsp.gbPeakForecastMw.last.mw)}` : "–"}</td>
+                  <td className="num">{gsp.carbon?.blendedMean !== null && gsp.carbon?.blendedMean !== undefined ? formatCarbon(gsp.carbon.blendedMean) : "–"}</td>
+                </tr>)}</tbody>
+              </table></div>
+              <p className="insight-source">A dash means UKPN publishes no value for that GSP. GB peak forecast is UKPN’s distribution demand at the GB peak, active power, {network.gsps.find(g => g.gbPeakForecastMw)?.gbPeakForecastMw?.first.year} to {network.gsps.find(g => g.gbPeakForecastMw)?.gbPeakForecastMw?.last.year}, from {external(network.sources.gspInsights.url, network.sources.gspInsights.title)}; it excludes transmission-connected customers, so it can sit well below the observed peak. Large demand is committed projects of 5 MVA or more, any use. {ukpnCredit}</p>
+            </article>
+          </div>
+        </section>
+
+        <section className="insight-section" aria-labelledby="epc-heading">
+          <h2 id="epc-heading">Energy certificates</h2>
+          <div className="insight-grid">
+            <article className="insight-card">
+              <h3>Matched to a certificate</h3>
+              <p className="insight-deck">Every mapped site with a postcode was searched in the non-domestic EPC and display energy certificate registers, which cover England and Wales. A certificate is attached only when its address clearly is the data centre building.</p>
+              <div className="insight-stats">
+                <div><strong>{formatCount(energy.certificates)}</strong><span>of {formatCount(energy.visible)} mapped sites matched</span></div>
+                <div><strong>{formatCount(energy.certificateCount)}</strong><span>certificates attached</span></div>
+                <div><strong>{formatCount(energy.decs)}</strong><span>{energy.decs === 1 ? "site has" : "sites have"} a display energy certificate</span></div>
+              </div>
+              <p className="insight-source">{external(certs.source.url, certs.source.name)}, searched {formatDate(certs.retrieved)}. {formatCount(certs.coverage.withCandidates)} of {formatCount(certs.coverage.searched)} postcodes returned at least one certificate; most belonged to neighbours, other tenants or single floors and were not used. Each match was reviewed by hand. Contains public sector information licensed under the Open Government Licence v3.0.</p>
+            </article>
+            <article className="insight-card">
+              <h3>EPC band of the latest certificate</h3>
+              <p className="insight-deck">One certificate per matched site: the most recent non-domestic EPC. An EPC rates the building as modelled, not the IT load.</p>
+              <BarList rows={bands} label="Latest EPC band per matched site" />
+              <p className="insight-source">Asset ratings come from the building model (SBEM) and the band from that rating. Some certificates are expired and are shown as such on the facility page. Display energy certificates rate metered use and are listed separately on the facility page.</p>
             </article>
           </div>
         </section>

@@ -9,7 +9,9 @@ import { isCountryEnabled } from "@/domain/countries";
 import { facilityTabs, returnQuery } from "@/domain/detail-navigation";
 import { facilityBiography, isDatasetProvenance } from "@/domain/facility-presentation";
 import { LocationMap } from "@/components/facility/location-map";
-import { Citations, FacilityOverview, GlanceRows } from "@/components/facility/overview";
+import { Citations, EnergyBlock, FacilityOverview, GlanceRows } from "@/components/facility/overview";
+import { certificateSnapshot, networkSnapshot, siteGridSnapshot } from "@/data/energy";
+import { certificateFacts, siteGridFacts } from "@/domain/energy";
 import { ogImages, siteName } from "@/lib/site";
 export const runtime="nodejs";
 export const dynamic="force-dynamic";
@@ -58,7 +60,9 @@ export default async function FacilityPage({params,searchParams}:Props){
   ["PUE",facility.pue], ["Tier",facility.tier?.level], ["Certification",facility.tier?.certification], ["Operational since",facility.operationalYear],
  ].filter(([,value])=>value!==null && value!==undefined && value!=="");
  // Verified facts lead; sections with nothing to show are not offered as tabs.
- const tabs=facilityTabs({facts,hasSpecs:baseSpecs.length>0,hasOverview:aliases.length>0 || Boolean(biography)});
+ const gridFacts=siteGridFacts(id,siteGridSnapshot,networkSnapshot);
+ const certificates=certificateFacts(id,certificateSnapshot);
+ const tabs=facilityTabs({facts,hasSpecs:baseSpecs.length>0,hasOverview:aliases.length>0 || Boolean(biography) || gridFacts.length>0 || Boolean(certificates)});
  const tab=tabs.find(t=>t===search.tab) ?? tabs[0];
  const sectionFacts=facts.filter(f=>f.section===tab || (tab==="specs" && f.category==="Services"));
   const location=[facility.city,facility.country].filter(Boolean).join(", ");
@@ -74,7 +78,7 @@ export default async function FacilityPage({params,searchParams}:Props){
    </div> : <div className="profile-research-label"><BookOpen size={16} aria-hidden="true"/>{isRing ? "Dataset profile" : "Checked against an official source"}</div>}</section>
    <nav className="profile-tabs" aria-label="Facility sections">{tabs.map(t=><Link prefetch={false} key={t} href={href(t)} aria-current={tab===t?"page":undefined}>{t.charAt(0).toUpperCase()+t.slice(1)}</Link>)}</nav>
    <div className="profile-columns"><article className="profile-content">
-    {tab==="overview" && <FacilityOverview facts={facts} profile={profile} fallbackDescription={biography} aliases={aliases}/>}
+    {tab==="overview" && <FacilityOverview facts={facts} profile={profile} fallbackDescription={biography} aliases={aliases} energy={<EnergyBlock grid={gridFacts} certificates={certificates}/>}/>}
     {tab==="specs" && <>
      {sectionFacts.filter(f=>f.category==="Summary").map(f=><p className="profile-note" key={f.id}>{f.value}<Citations fact={f} profile={profile!}/></p>)}
      {sectionFacts.length>0 && [...new Set(sectionFacts.filter(f=>f.category!=="Summary").map(f=>f.category))].map(category=><section key={category} className="profile-block"><h2>{category}</h2><dl className="profile-specs">{sectionFacts.filter(f=>f.category===category).map(f=><div key={f.id}><dt>{f.label}</dt><dd>{f.value}<Citations fact={f} profile={profile!}/></dd></div>)}</dl></section>)}
