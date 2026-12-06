@@ -1,0 +1,1867 @@
+{
+ "retrieved": "2026-12-06",
+ "reviewedAt": "2026-12-06",
+ "source": {
+  "name": "Energy Performance of Buildings Register (non-domestic EPC and DEC)",
+  "url": "https://get-energy-performance-data.communities.gov.uk",
+  "licence": "Open Government Licence v3.0",
+  "attribution": "Ministry of Housing, Communities and Local Government"
+ },
+ "coverage": {
+  "visibleSites": 194,
+  "searched": 194,
+  "withCandidates": 171,
+  "matched": 89
+ },
+ "sites": {
+  "dc-026fe2d71b110481d63226f31fd2660f": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "8370-5271-8482-4206-1863",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8370-5271-8482-4206-1863",
+     "kind": "CEPC",
+     "address": "VOLTA DATA CENTRES, 36-43 Great Sutton Street",
+     "band": "C",
+     "registered": "2024-07-30",
+     "validUntil": "2034-07-29",
+     "floorAreaM2": 7982,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 71
+    }
+   ]
+  },
+  "dc-048fdd44639b03bfad01b4fca4e720c7": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "4144-8591-0476-5613-9979",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/4144-8591-0476-5613-9979",
+     "kind": "CEPC",
+     "address": "CyrusOne, LON 1, 12 Liverpool Road",
+     "band": "B",
+     "registered": "2025-07-10",
+     "validUntil": "2035-07-09",
+     "floorAreaM2": 10679,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 44
+    }
+   ]
+  },
+  "dc-05a438de9f7b342664ca24338e80e8b7": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "0950-0836-7869-0090-0092",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0950-0836-7869-0090-0092",
+     "kind": "CEPC",
+     "address": "14 Brunel Way",
+     "band": "D",
+     "registered": "2016-11-01",
+     "validUntil": "2026-10-31",
+     "floorAreaM2": 2040,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 96
+    }
+   ]
+  },
+  "dc-07ff1077cf38f6e367d8d7b37286bea8": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "3043-3840-5165-7203-6941",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/3043-3840-5165-7203-6941",
+     "kind": "CEPC",
+     "address": "iomart Group PLC, Spectrum House, Clivemont Road",
+     "band": "A",
+     "registered": "2026-10-28",
+     "validUntil": "2036-10-27",
+     "floorAreaM2": 3535,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 5
+    }
+   ]
+  },
+  "dc-0a4faef0d0ed4c178671233049d08a40": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "8027-4410-7817-5276-1197",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8027-4410-7817-5276-1197",
+     "kind": "CEPC",
+     "address": "1 Blossom Way",
+     "band": "A",
+     "registered": "2024-02-08",
+     "validUntil": "2034-02-07",
+     "floorAreaM2": 21308,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 14
+    }
+   ]
+  },
+  "dc-0be577790b7737c7b923c3d8a96bcb94": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "0220-6980-0381-3210-7084",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0220-6980-0381-3210-7084",
+     "kind": "CEPC",
+     "address": "Marlborough House, 3-5 Worton Drive, Worton Grange",
+     "band": "C",
+     "registered": "2019-02-24",
+     "validUntil": "2029-02-23",
+     "floorAreaM2": 1471,
+     "propertyType": "B2 to B7 General Industrial and Special Industrial Groups",
+     "assetRating": 74
+    }
+   ]
+  },
+  "dc-0ea55411047f479a3e4261babb42d096": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "9757-0370-9189-7330-0290",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9757-0370-9189-7330-0290",
+     "kind": "CEPC",
+     "address": "DATA CENTRE, 672 Galvin Road, Slough Trading Estate",
+     "band": "C",
+     "registered": "2023-05-04",
+     "validUntil": "2033-05-03",
+     "floorAreaM2": 43471,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 65
+    }
+   ]
+  },
+  "dc-121e6c1635e5e77bbeef3bee29353e64": {
+   "basis": "named",
+   "note": "One certificate covers MaNOC 5, 6 and 7.",
+   "certificates": [
+    {
+     "number": "2720-7634-8572-5395-0106",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2720-7634-8572-5395-0106",
+     "kind": "CEPC",
+     "address": "MaNOC 567, 19-20 Blackmore Road, Cobra Court, Trafford Park",
+     "band": "B",
+     "registered": "2024-06-11",
+     "validUntil": "2034-06-10",
+     "floorAreaM2": 1881,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 32
+    }
+   ]
+  },
+  "dc-c59e52ca8ffa02da0551dbcf2355dc58": {
+   "basis": "named",
+   "note": "One certificate covers MaNOC 5, 6 and 7.",
+   "certificates": [
+    {
+     "number": "2720-7634-8572-5395-0106",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2720-7634-8572-5395-0106",
+     "kind": "CEPC",
+     "address": "MaNOC 567, 19-20 Blackmore Road, Cobra Court, Trafford Park",
+     "band": "B",
+     "registered": "2024-06-11",
+     "validUntil": "2034-06-10",
+     "floorAreaM2": 1881,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 32
+    }
+   ]
+  },
+  "dc-1b08818dc8ec18fa15cb4cea35ef463c": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "1568-4139-8162-6301-2857",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/1568-4139-8162-6301-2857",
+     "kind": "CEPC",
+     "address": "Unit 2, Powergate Business Park, Volt Avenue",
+     "band": "C",
+     "registered": "2022-09-14",
+     "validUntil": "2032-09-13",
+     "floorAreaM2": 27987,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 52
+    }
+   ]
+  },
+  "dc-1e1ae78f098303cec284bdac15986f05": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "6929-5889-0834-5543-6422",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/6929-5889-0834-5543-6422",
+     "kind": "CEPC",
+     "address": "Node4 Ltd, Lower Farm Road, Moulton Park Industrial Estate",
+     "band": "B",
+     "registered": "2024-11-28",
+     "validUntil": "2034-11-27",
+     "floorAreaM2": 4413,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 47
+    }
+   ]
+  },
+  "dc-2091fe1dc7c3efe260e643a8d0fac659": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "9006-3243-3306-4124-1794",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9006-3243-3306-4124-1794",
+     "kind": "CEPC",
+     "address": "Yondr Group Limited, Wexham Road Datacentre Building C, Wexham Road",
+     "band": "A",
+     "registered": "2026-10-09",
+     "validUntil": "2036-10-08",
+     "floorAreaM2": 5775,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 18
+    },
+    {
+     "number": "0224-5258-0386-4613-4000",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0224-5258-0386-4613-4000",
+     "kind": "CEPC",
+     "address": "Phase 1, YONDR, Redkite Project, Slough site Wexham Road Slough",
+     "band": "A",
+     "registered": "2026-02-26",
+     "validUntil": "2036-02-25",
+     "floorAreaM2": 2297,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 18
+    },
+    {
+     "number": "2347-3432-9064-6300-6021",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2347-3432-9064-6300-6021",
+     "kind": "CEPC",
+     "address": "Phase 2, YONDR, Redkite Project, Slough site Wexham Road Slough",
+     "band": "B",
+     "registered": "2026-02-26",
+     "validUntil": "2036-02-25",
+     "floorAreaM2": 3471,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 30
+    },
+    {
+     "number": "4763-7836-9932-6622-1902",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/4763-7836-9932-6622-1902",
+     "kind": "CEPC",
+     "address": "Phase 3, YONDR, Redkite Project, Slough site Wexham Road Slough",
+     "band": "A",
+     "registered": "2026-02-26",
+     "validUntil": "2036-02-25",
+     "floorAreaM2": 3530,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 20
+    },
+    {
+     "number": "2684-3982-6064-6809-6725",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2684-3982-6064-6809-6725",
+     "kind": "CEPC",
+     "address": "Phase 4, YONDR, Redkite Project, Slough site Wexham Road Slough",
+     "band": "B",
+     "registered": "2026-02-26",
+     "validUntil": "2036-02-25",
+     "floorAreaM2": 3453,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 30
+    }
+   ]
+  },
+  "dc-282270f846f94fa463a100d7d868075c": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "2225-3232-1548-3044-4514",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2225-3232-1548-3044-4514",
+     "kind": "CEPC",
+     "address": "Cloud House West, 1 Muirfield Crescent",
+     "band": "D",
+     "registered": "2024-02-01",
+     "validUntil": "2034-01-31",
+     "floorAreaM2": 2968,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 82
+    }
+   ]
+  },
+  "dc-2b6f72e8e87cc68c32e4fb723d8b6ab0": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "6930-7482-6365-3597-0207",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/6930-7482-6365-3597-0207",
+     "kind": "CEPC",
+     "address": "122 Oyster Lane",
+     "band": "C",
+     "registered": "2025-06-20",
+     "validUntil": "2035-06-19",
+     "floorAreaM2": 2058,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 66
+    }
+   ]
+  },
+  "dc-361a684c4f068d534d814253bdac6bc6": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "0309-2985-8930-4200-3103",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0309-2985-8930-4200-3103",
+     "kind": "CEPC",
+     "address": "Camperdown House, 6 Braham Street",
+     "band": "E",
+     "registered": "2009-08-27",
+     "validUntil": "2019-08-26",
+     "floorAreaM2": 7916,
+     "propertyType": "Telephone exchanges",
+     "assetRating": 112
+    }
+   ]
+  },
+  "dc-37c827682ea7df12517e3c6857c296ad": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "5920-2420-9080-8672-0009",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5920-2420-9080-8672-0009",
+     "kind": "CEPC",
+     "address": "iomart Group PLC, 2-6 Fisher Gate",
+     "band": "A",
+     "registered": "2026-10-28",
+     "validUntil": "2036-10-27",
+     "floorAreaM2": 771,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 6
+    }
+   ]
+  },
+  "dc-3947639caf4d223ede0acb77a0b19389": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "9609-3019-0838-0990-9605",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9609-3019-0838-0990-9605",
+     "kind": "CEPC",
+     "address": "630 Ajax Avenue",
+     "band": "D",
+     "registered": "2017-12-02",
+     "validUntil": "2027-12-01",
+     "floorAreaM2": 10858,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 83
+    }
+   ]
+  },
+  "dc-3998f4dbaaf500f4e6683747710f7251": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "6479-9699-6445-0187-7481",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/6479-9699-6445-0187-7481",
+     "kind": "CEPC",
+     "address": "London 1 (Phase One), NTT Global Data Centers EMEA UK Ltd, Yew Tree Avenue",
+     "band": "A",
+     "registered": "2021-02-02",
+     "validUntil": "2031-02-01",
+     "floorAreaM2": 6821,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 16
+    }
+   ]
+  },
+  "dc-3ae36ed054f1aee65736766298666cca": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "0593-1622-4267-9681-6550",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0593-1622-4267-9681-6550",
+     "kind": "CEPC",
+     "address": "110 Buckingham Avenue",
+     "band": "C",
+     "registered": "2022-05-26",
+     "validUntil": "2032-05-25",
+     "floorAreaM2": 20980,
+     "propertyType": "B2 to B7 General Industrial and Special Industrial Groups",
+     "assetRating": 61
+    }
+   ]
+  },
+  "dc-3d097e03118e52c4d23e2a48412ddbbf": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "4081-9354-8721-0578-6228",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/4081-9354-8721-0578-6228",
+     "kind": "CEPC",
+     "address": "CyrusOne, DC2 (Unit F), Prologis Park, Stockley Road, West Drayton, Heathrow",
+     "band": "C",
+     "registered": "2025-02-27",
+     "validUntil": "2035-02-26",
+     "floorAreaM2": 16419,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 51
+    }
+   ]
+  },
+  "dc-3fd2ce41a215fb9fe9182c27f7c9463b": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "2808-3401-2847-4801-6025",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2808-3401-2847-4801-6025",
+     "kind": "CEPC",
+     "address": "City Reach, 5 Greenwich View Place",
+     "band": "C",
+     "registered": "2025-07-14",
+     "validUntil": "2035-07-13",
+     "floorAreaM2": 8824,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 56
+    }
+   ]
+  },
+  "dc-4018e6d4b714dad56205ba2b70007943": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "5279-0173-6576-1772-5587",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5279-0173-6576-1772-5587",
+     "kind": "CEPC",
+     "address": "LD7, 1 Banbury Avenue",
+     "band": "B",
+     "registered": "2024-09-24",
+     "validUntil": "2034-09-23",
+     "floorAreaM2": 16652,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 30
+    }
+   ]
+  },
+  "dc-42156ac1113b1284b4b82bbc10969ce4": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "0408-2433-9384-9202-3168",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0408-2433-9384-9202-3168",
+     "kind": "CEPC",
+     "address": "LD 4, 2 Buckingham Avenue, Slough Trading Estate",
+     "band": "B",
+     "registered": "2024-04-03",
+     "validUntil": "2034-04-02",
+     "floorAreaM2": 14280,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 31
+    }
+   ]
+  },
+  "dc-4765091354165f2b4d5f2fdf7a67e116": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "3619-9595-7750-5779-4355",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/3619-9595-7750-5779-4355",
+     "kind": "CEPC",
+     "address": "670 Ajax Avenue",
+     "band": "B",
+     "registered": "2021-11-03",
+     "validUntil": "2031-11-02",
+     "floorAreaM2": 2732,
+     "propertyType": "B8 Storage or Distribution",
+     "assetRating": 48
+    }
+   ]
+  },
+  "dc-4782a9878b39bc208a4b150e71c28866": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "5766-7986-1813-6991-4271",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5766-7986-1813-6991-4271",
+     "kind": "CEPC",
+     "address": "LD6, 352 Buckingham Avenue",
+     "band": "B",
+     "registered": "2024-09-24",
+     "validUntil": "2034-09-23",
+     "floorAreaM2": 19603,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 45
+    }
+   ]
+  },
+  "dc-48e37415da012bc8adb3aeec2d20aeea": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "1973-0411-1437-7942-9030",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/1973-0411-1437-7942-9030",
+     "kind": "CEPC",
+     "address": "Pulsant, Unit 1, 35 Imperial Way",
+     "band": "B",
+     "registered": "2024-03-26",
+     "validUntil": "2034-03-25",
+     "floorAreaM2": 2559,
+     "propertyType": "General Industrial and Special Industrial Groups",
+     "assetRating": 48
+    }
+   ]
+  },
+  "dc-491ff0450304100f1da4147ec4f86e5f": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "8466-3818-4415-3382-2607",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8466-3818-4415-3382-2607",
+     "kind": "CEPC",
+     "address": "MA4, Synergy House, Manchester Science Park",
+     "band": "C",
+     "registered": "2024-08-30",
+     "validUntil": "2034-08-29",
+     "floorAreaM2": 3377,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 53
+    }
+   ]
+  },
+  "dc-4a0a5db17ce63d83104e61a9ef317bf2": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "4951-6712-6081-7516-0655",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/4951-6712-6081-7516-0655",
+     "kind": "CEPC",
+     "address": "A104, Ark Data Centres, A57 Cody Park, Old Ively Road",
+     "band": "B",
+     "registered": "2023-09-29",
+     "validUntil": "2033-09-28",
+     "floorAreaM2": 9685,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 32
+    }
+   ]
+  },
+  "dc-4b5e1e28da297034707982fe6991f2fe": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "9424-3085-0780-0600-4625",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9424-3085-0780-0600-4625",
+     "kind": "CEPC",
+     "address": "Kao Data, London One, Kao Data Campus, London Road",
+     "band": "A",
+     "registered": "2018-06-12",
+     "validUntil": "2028-06-11",
+     "floorAreaM2": 3067,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 24
+    }
+   ]
+  },
+  "dc-4e0b067b82d8162587cc71911268afca": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "0646-3755-6352-4743-2069",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0646-3755-6352-4743-2069",
+     "kind": "CEPC",
+     "address": "Chessington Data Centre, Fountain Court, Cox Lane",
+     "band": "B",
+     "registered": "2024-01-24",
+     "validUntil": "2034-01-23",
+     "floorAreaM2": 12799,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 33
+    }
+   ]
+  },
+  "dc-4e1df7060596d968d1908bfe90864536": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "1229-2810-3132-2401-6503",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/1229-2810-3132-2401-6503",
+     "kind": "CEPC",
+     "address": "LHR21, 37-39 Acton Road, Park Royal",
+     "band": "A",
+     "registered": "2025-09-24",
+     "validUntil": "2035-09-23",
+     "floorAreaM2": 14793,
+     "propertyType": "General Industrial and Special Industrial Groups",
+     "assetRating": 23
+    }
+   ]
+  },
+  "dc-4eb7ffa42f4498c24ccfdccb5c18b613": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "6909-1536-6422-0098-6706",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/6909-1536-6422-0098-6706",
+     "kind": "CEPC",
+     "address": "16 Berkley Street",
+     "band": "D",
+     "registered": "2026-08-12",
+     "validUntil": "2036-08-11",
+     "floorAreaM2": 1006,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 78
+    }
+   ]
+  },
+  "dc-4ecb6aa9cff136682f9ebe521b24728d": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "2408-4285-1938-3440-7520",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2408-4285-1938-3440-7520",
+     "kind": "CEPC",
+     "address": "Global Switch, 3 Nutmeg Lane",
+     "band": "C",
+     "registered": "2023-03-31",
+     "validUntil": "2033-03-30",
+     "floorAreaM2": 68363,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 65
+    }
+   ]
+  },
+  "dc-50bc12e037a5411fb746b4bf6f1d6cff": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "7858-5402-1518-4512-7581",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/7858-5402-1518-4512-7581",
+     "kind": "CEPC",
+     "address": "Green Mountain Extension, 3 King George Close",
+     "band": "A",
+     "registered": "2026-04-21",
+     "validUntil": "2036-04-20",
+     "floorAreaM2": 14013,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 20
+    }
+   ]
+  },
+  "dc-54cc6fd7b5cdf63ba9bb67eac68d461b": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "3171-4674-3230-6083-3169",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/3171-4674-3230-6083-3169",
+     "kind": "CEPC",
+     "address": "MA1, Williams House, Manchester Science Park, Lloyd Street",
+     "band": "C",
+     "registered": "2024-08-30",
+     "validUntil": "2034-08-29",
+     "floorAreaM2": 1485,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 51
+    }
+   ]
+  },
+  "dc-5585ba7b3452f31d5dd604b32196159d": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "9100-0465-5677-0763-2576",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9100-0465-5677-0763-2576",
+     "kind": "CEPC",
+     "address": "Telehouse West Building, Coriander Avenue",
+     "band": "B",
+     "registered": "2023-04-18",
+     "validUntil": "2033-04-17",
+     "floorAreaM2": 18014,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 44
+    }
+   ]
+  },
+  "dc-569f9e761456bda982535e6007370b73": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "4938-9063-4556-0358-9372",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/4938-9063-4556-0358-9372",
+     "kind": "CEPC",
+     "address": "CyrusOne, Lon 3, 700 Stirling Road",
+     "band": "B",
+     "registered": "2025-06-12",
+     "validUntil": "2035-06-11",
+     "floorAreaM2": 8209,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 48
+    }
+   ]
+  },
+  "dc-57a76242629c2ee7724698a9ab5f1d40": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "7996-4437-9871-8436-0795",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/7996-4437-9871-8436-0795",
+     "kind": "CEPC",
+     "address": "Pulsant, Buildings 2-3, Priors Way",
+     "band": "B",
+     "registered": "2024-03-27",
+     "validUntil": "2034-03-26",
+     "floorAreaM2": 1689,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 48
+    },
+    {
+     "number": "0460-0934-9059-0104-4002",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0460-0934-9059-0104-4002",
+     "kind": "CEPC",
+     "address": "Pulsant, Bluesquare House, Building 1, Priors Way",
+     "band": "D",
+     "registered": "2014-04-15",
+     "validUntil": "2024-04-14",
+     "floorAreaM2": 765,
+     "propertyType": "B2 to B7 General Industrial and Special Industrial Groups",
+     "assetRating": 79
+    }
+   ]
+  },
+  "dc-59fad69c3560b5d2ce1a351c68a14861": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "9647-3099-0332-0890-0895",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9647-3099-0332-0890-0895",
+     "kind": "CEPC",
+     "address": "1120 Park Avenue, Aztec West, Almondsbury",
+     "band": "E",
+     "registered": "2017-12-21",
+     "validUntil": "2027-12-20",
+     "floorAreaM2": 8969,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 123
+    }
+   ]
+  },
+  "dc-5a754bf887d33fde18e2c0c33908d9dd": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "0150-0837-0289-3120-4096",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0150-0837-0289-3120-4096",
+     "kind": "CEPC",
+     "address": "Santander Data Centre 1, Carlton Park, Narborough",
+     "band": "A",
+     "registered": "2013-12-13",
+     "validUntil": "2023-12-12",
+     "floorAreaM2": 11187,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 12
+    },
+    {
+     "number": "9281-3030-0674-0990-1721",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9281-3030-0674-0990-1721",
+     "kind": "CEPC",
+     "address": "Santander Data Centre 2, Carlton Park, Narborough",
+     "band": "A",
+     "registered": "2013-12-13",
+     "validUntil": "2023-12-12",
+     "floorAreaM2": 11187,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 12
+    }
+   ]
+  },
+  "dc-5c51657e6c069a0e534d42504dd30dc7": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "6956-0980-1130-2559-4675",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/6956-0980-1130-2559-4675",
+     "kind": "CEPC",
+     "address": "1 Bennerley Road",
+     "band": "C",
+     "registered": "2023-08-29",
+     "validUntil": "2033-08-28",
+     "floorAreaM2": 7626,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 73
+    }
+   ]
+  },
+  "dc-5e4e9149f2ec849381c7b752fce3eb87": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "9929-6830-5645-1598-8331",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9929-6830-5645-1598-8331",
+     "kind": "CEPC",
+     "address": "Six Degrees Data Centre, Birmingham Road",
+     "band": "A",
+     "registered": "2021-12-08",
+     "validUntil": "2031-12-07",
+     "floorAreaM2": 2428,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 7
+    }
+   ]
+  },
+  "dc-5ed8f34ed1d3b7d7d664d20f6cf3c217": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "0658-1414-7122-9195-4006",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0658-1414-7122-9195-4006",
+     "kind": "DEC",
+     "address": "18 Brunel Way, Hampshire",
+     "band": "A",
+     "registered": "2024-07-25",
+     "validUntil": "2034-02-27",
+     "floorAreaM2": 26.2,
+     "propertyType": "General Office",
+     "operationalRating": 24,
+     "electricityKwhPerM2": 61.42,
+     "heatingKwhPerM2": 0,
+     "electricityKwh": 1604
+    },
+    {
+     "number": "0494-0986-2491-1352-3934",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0494-0986-2491-1352-3934",
+     "kind": "CEPC",
+     "address": "18 Brunel Way, Hampshire",
+     "band": "C",
+     "registered": "2022-05-09",
+     "validUntil": "2032-05-08",
+     "floorAreaM2": 8469,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 56
+    }
+   ]
+  },
+  "dc-6001b3d524833edd2504dcfa1376e138": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "0235-8428-3609-3114-2995",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0235-8428-3609-3114-2995",
+     "kind": "CEPC",
+     "address": "5 Bridge View, Stepney Lane",
+     "band": "C",
+     "registered": "2021-02-04",
+     "validUntil": "2031-02-03",
+     "floorAreaM2": 707,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 54
+    }
+   ]
+  },
+  "dc-66fd1183dace05796bd2c105179a6e98": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "5715-9474-0487-1789-4837",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5715-9474-0487-1789-4837",
+     "kind": "CEPC",
+     "address": "Data Centre, Unit 1, Power Avenue",
+     "band": "B",
+     "registered": "2026-08-04",
+     "validUntil": "2036-08-03",
+     "floorAreaM2": 11574,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 49
+    }
+   ]
+  },
+  "dc-699aa1257589956f7b3a3822c7d7644f": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "0380-0136-8249-5820-4092",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0380-0136-8249-5820-4092",
+     "kind": "CEPC",
+     "address": "Telehouse North 2, Coriander Avenue",
+     "band": "A",
+     "registered": "2016-11-22",
+     "validUntil": "2026-11-21",
+     "floorAreaM2": 19577,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 23
+    }
+   ]
+  },
+  "dc-6dc4044cc8220f41e2d1a32edcf73371": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "0692-0531-4729-1721-3006",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0692-0531-4729-1721-3006",
+     "kind": "CEPC",
+     "address": "NORTH BUILDING, Telehouse Europe Ltd, Telehouse, Coriander Avenue",
+     "band": "C",
+     "registered": "2019-10-16",
+     "validUntil": "2029-10-15",
+     "floorAreaM2": 16183,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 57
+    }
+   ]
+  },
+  "dc-92c45331788e8ddf8d9c0a6960771c45": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "0210-9973-0321-4673-5010",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0210-9973-0321-4673-5010",
+     "kind": "CEPC",
+     "address": "EAST BUILDING, Telehouse Europe Ltd, Telehouse, Coriander Avenue",
+     "band": "C",
+     "registered": "2019-10-16",
+     "validUntil": "2029-10-15",
+     "floorAreaM2": 8973,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 53
+    }
+   ]
+  },
+  "dc-69f58b890eaf1fce6a5a0bd4b532a9b7": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "8929-7277-2268-8707-0966",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8929-7277-2268-8707-0966",
+     "kind": "CEPC",
+     "address": "580 Ipswich Road",
+     "band": "C",
+     "registered": "2021-09-17",
+     "validUntil": "2031-09-16",
+     "floorAreaM2": 10906,
+     "propertyType": "B2 to B7 General Industrial and Special Industrial Groups",
+     "assetRating": 61
+    }
+   ]
+  },
+  "dc-6c355a228cf50b733d6f41cfd2000423": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "5374-5028-7075-4940-1841",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5374-5028-7075-4940-1841",
+     "kind": "CEPC",
+     "address": "472 Basingstoke Road",
+     "band": "B",
+     "registered": "2024-10-24",
+     "validUntil": "2034-10-23",
+     "floorAreaM2": 1066,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 49
+    }
+   ]
+  },
+  "dc-7244c28aedc2ffe4134e0427103bb6a3": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "0180-0211-6979-7199-4096",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0180-0211-6979-7199-4096",
+     "kind": "DEC",
+     "address": "Unit 21, Goldsworth Park Trading Estate, Kestrel Way",
+     "band": "G",
+     "registered": "2019-11-25",
+     "validUntil": "2020-02-27",
+     "floorAreaM2": 504.98,
+     "propertyType": "Laboratory Or Operating Theatre",
+     "operationalRating": 2961,
+     "electricityKwhPerM2": 6274,
+     "heatingKwhPerM2": 0,
+     "electricityKwh": 3154772
+    },
+    {
+     "number": "0180-0233-6979-7105-4002",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0180-0233-6979-7105-4002",
+     "kind": "CEPC",
+     "address": "Unit 21, Goldsworth Park Trading Estate, Kestrel Way",
+     "band": "D",
+     "registered": "2017-06-13",
+     "validUntil": "2027-06-12",
+     "floorAreaM2": 34360,
+     "propertyType": "B8 Storage or Distribution",
+     "assetRating": 81
+    }
+   ]
+  },
+  "dc-73f77283502624040396013857b94099": {
+   "basis": "address",
+   "note": "Same UPRN as the 2013 certificate for Unit 2, Hemel Park, Boundary Way.",
+   "certificates": [
+    {
+     "number": "5043-5891-5827-4570-8296",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5043-5891-5827-4570-8296",
+     "kind": "CEPC",
+     "address": "Unit 2, Hemel Hempstead Industrial Estate",
+     "band": "B",
+     "registered": "2025-03-21",
+     "validUntil": "2035-03-20",
+     "floorAreaM2": 2615,
+     "propertyType": "General Industrial and Special Industrial Groups",
+     "assetRating": 30
+    }
+   ]
+  },
+  "dc-81860e1f4712ca02a274d1e15917a61b": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "9786-8794-5059-8149-2087",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9786-8794-5059-8149-2087",
+     "kind": "CEPC",
+     "address": "Vantage Data Centre, Celtic Way",
+     "band": "D",
+     "registered": "2021-12-10",
+     "validUntil": "2031-12-09",
+     "floorAreaM2": 70968,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 80
+    }
+   ]
+  },
+  "dc-82756f5b3353187431c2c73be135e94c": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "5720-1547-2267-3069-9029",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5720-1547-2267-3069-9029",
+     "kind": "CEPC",
+     "address": "Global Switch, East India Dock House, 240 East India Dock Road",
+     "band": "C",
+     "registered": "2023-03-31",
+     "validUntil": "2033-03-30",
+     "floorAreaM2": 21271,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 68
+    }
+   ]
+  },
+  "dc-87d32713affdc228238351c5498b7120": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "0358-8179-0142-7578-6055",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0358-8179-0142-7578-6055",
+     "kind": "CEPC",
+     "address": "Gravity Edge LDN1, Stanhope Road",
+     "band": "B",
+     "registered": "2026-10-02",
+     "validUntil": "2036-10-01",
+     "floorAreaM2": 13405,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 29
+    }
+   ]
+  },
+  "dc-8c695669bafe2517036e47e1441b15b9": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "6141-5682-0694-1001-6642",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/6141-5682-0694-1001-6642",
+     "kind": "CEPC",
+     "address": "Pulsant, Cole Valley Business Park, 10 Westwood Avenue, Tyseley",
+     "band": "B",
+     "registered": "2026-08-03",
+     "validUntil": "2036-08-02",
+     "floorAreaM2": 6330,
+     "propertyType": "General Industrial and Special Industrial Groups",
+     "assetRating": 48
+    }
+   ]
+  },
+  "dc-90092ca858df8c37bafe0b23d642a414": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "7751-4628-7762-1847-2088",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/7751-4628-7762-1847-2088",
+     "kind": "CEPC",
+     "address": "6-7 Harbour Exchange",
+     "band": "A",
+     "registered": "2023-06-12",
+     "validUntil": "2033-06-11",
+     "floorAreaM2": 20727,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 7
+    },
+    {
+     "number": "5445-7837-0669-9268-4923",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5445-7837-0669-9268-4923",
+     "kind": "CEPC",
+     "address": "8-9 Harbour Exchange Square",
+     "band": "A",
+     "registered": "2023-06-12",
+     "validUntil": "2033-06-11",
+     "floorAreaM2": 20641,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 14
+    }
+   ]
+  },
+  "dc-92b77b29d001f74ed263df97edc7c845": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "8576-7393-7185-2020-0338",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8576-7393-7185-2020-0338",
+     "kind": "CEPC",
+     "address": "Admin Building, Colt Data Centre, 20 Black Fan Road",
+     "band": "B",
+     "registered": "2026-08-03",
+     "validUntil": "2036-08-02",
+     "floorAreaM2": 1319,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 30
+    },
+    {
+     "number": "8336-5335-1950-4522-6048",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8336-5335-1950-4522-6048",
+     "kind": "CEPC",
+     "address": "DATA HALL 15, Colt Data Centre, 20 Black Fan Road",
+     "band": "C",
+     "registered": "2026-07-24",
+     "validUntil": "2036-07-23",
+     "floorAreaM2": 736,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 65
+    },
+    {
+     "number": "8830-0018-9535-4780-2014",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8830-0018-9535-4780-2014",
+     "kind": "CEPC",
+     "address": "DATA HALL 16, Colt Data Centre, 20 Black Fan Road",
+     "band": "C",
+     "registered": "2026-07-24",
+     "validUntil": "2036-07-23",
+     "floorAreaM2": 744,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 65
+    },
+    {
+     "number": "8822-2636-0236-9976-1979",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8822-2636-0236-9976-1979",
+     "kind": "CEPC",
+     "address": "DATA HALL 17, Colt Data Centre, 20 Black Fan Road",
+     "band": "C",
+     "registered": "2026-07-24",
+     "validUntil": "2036-07-23",
+     "floorAreaM2": 744,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 65
+    },
+    {
+     "number": "6645-3274-4640-5521-9592",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/6645-3274-4640-5521-9592",
+     "kind": "CEPC",
+     "address": "DATA HALL 18, Colt Data Centre, 20 Black Fan Road",
+     "band": "C",
+     "registered": "2026-07-24",
+     "validUntil": "2036-07-23",
+     "floorAreaM2": 752,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 65
+    },
+    {
+     "number": "9402-4156-9317-4744-9363",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9402-4156-9317-4744-9363",
+     "kind": "CEPC",
+     "address": "DATA HALL 19, Colt Data Centre, 20 Black Fan Road",
+     "band": "C",
+     "registered": "2026-07-24",
+     "validUntil": "2036-07-23",
+     "floorAreaM2": 735,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 53
+    },
+    {
+     "number": "1896-7274-8626-7455-5048",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/1896-7274-8626-7455-5048",
+     "kind": "CEPC",
+     "address": "DATA HALL 20, Colt Data Centre, 20 Black Fan Road",
+     "band": "C",
+     "registered": "2026-07-24",
+     "validUntil": "2036-07-23",
+     "floorAreaM2": 748,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 53
+    },
+    {
+     "number": "5972-6258-6791-8097-3971",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5972-6258-6791-8097-3971",
+     "kind": "CEPC",
+     "address": "DATA HALL 13, Colt Data Centre, 20 Black Fan Road",
+     "band": "C",
+     "registered": "2026-07-20",
+     "validUntil": "2036-07-19",
+     "floorAreaM2": 742,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 65
+    },
+    {
+     "number": "1756-5925-7177-1667-5628",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/1756-5925-7177-1667-5628",
+     "kind": "CEPC",
+     "address": "DATA HALL 14, Colt Data Centre, 20 Black Fan Road",
+     "band": "C",
+     "registered": "2026-07-20",
+     "validUntil": "2036-07-19",
+     "floorAreaM2": 738,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 65
+    },
+    {
+     "number": "5738-0043-0821-5058-5512",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5738-0043-0821-5058-5512",
+     "kind": "CEPC",
+     "address": "DATA HALL 11, Colt Data Centre, 20 Black Fan Road",
+     "band": "C",
+     "registered": "2026-07-10",
+     "validUntil": "2036-07-09",
+     "floorAreaM2": 829,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 74
+    }
+   ]
+  },
+  "dc-94b2a635daeeeb5271647b957804a0cf": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "3767-3607-8948-4110-7402",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/3767-3607-8948-4110-7402",
+     "kind": "CEPC",
+     "address": "111 Buckingham Avenue",
+     "band": "A",
+     "registered": "2025-07-10",
+     "validUntil": "2035-07-09",
+     "floorAreaM2": 13499,
+     "propertyType": "Storage or Distribution",
+     "assetRating": 25
+    }
+   ]
+  },
+  "dc-9f6081850f320c033e6d8657b0497790": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "5120-2210-0038-9008-0923",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5120-2210-0038-9008-0923",
+     "kind": "CEPC",
+     "address": "Unit 11, Matrix Park, 900 Coronation Road",
+     "band": "C",
+     "registered": "2021-09-29",
+     "validUntil": "2031-09-28",
+     "floorAreaM2": 5091,
+     "propertyType": "B8 Storage or Distribution",
+     "assetRating": 75
+    }
+   ]
+  },
+  "dc-a1c9f7ca8aeb554c6fd448335aa9a992": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "4513-4997-5846-2799-7614",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/4513-4997-5846-2799-7614",
+     "kind": "CEPC",
+     "address": "665, Ajax Avenue",
+     "band": "B",
+     "registered": "2022-06-10",
+     "validUntil": "2032-06-09",
+     "floorAreaM2": 4925,
+     "propertyType": "B8 Storage or Distribution",
+     "assetRating": 48
+    }
+   ]
+  },
+  "dc-a46c896ad9ad7200d2ebc6e058b5f83b": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "2838-7009-0813-0651-6011",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2838-7009-0813-0651-6011",
+     "kind": "CEPC",
+     "address": "GV1, 2, 4, Greenwich View Place",
+     "band": "A",
+     "registered": "2025-07-23",
+     "validUntil": "2035-07-22",
+     "floorAreaM2": 13489,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 22
+    }
+   ]
+  },
+  "dc-a4b176e19ffdcdeab539c5abc2f6ecff": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "0110-9838-0066-6163-7296",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0110-9838-0066-6163-7296",
+     "kind": "CEPC",
+     "address": "Node4 Ltd, Unit 1a-1b, Millennium Way, Pride Park",
+     "band": "B",
+     "registered": "2024-11-28",
+     "validUntil": "2034-11-27",
+     "floorAreaM2": 2210,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 41
+    }
+   ]
+  },
+  "dc-ab011d27b0888c48a5163fb37cd91ce0": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "2447-4123-8493-2914-2675",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2447-4123-8493-2914-2675",
+     "kind": "CEPC",
+     "address": "UNIT 2, DUNKIRK TRADING ESTATE, CHESTER GATES",
+     "band": "E",
+     "registered": "2020-11-04",
+     "validUntil": "2030-11-03",
+     "floorAreaM2": 5219,
+     "propertyType": "B2 to B7 General Industrial and Special Industrial Groups",
+     "assetRating": 115
+    }
+   ]
+  },
+  "dc-b2abd39a75f95ca92883d11d657b0891": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "9743-3053-0710-0400-5825",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9743-3053-0710-0400-5825",
+     "kind": "CEPC",
+     "address": "80 Clifton Street",
+     "band": "D",
+     "registered": "2019-07-30",
+     "validUntil": "2029-07-29",
+     "floorAreaM2": 2900,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 86
+    }
+   ]
+  },
+  "dc-b3149d2c7585ebaccf923a592480770a": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "3197-5085-0591-0376-1264",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/3197-5085-0591-0376-1264",
+     "kind": "CEPC",
+     "address": "76 Trafford Wharf Road, Trafford Park",
+     "band": "A",
+     "registered": "2022-04-08",
+     "validUntil": "2032-04-07",
+     "floorAreaM2": 4447,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 21
+    }
+   ]
+  },
+  "dc-b4232227cb1fcc4a1c377b05da8959e2": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "0539-5927-8109-5290-6584",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0539-5927-8109-5290-6584",
+     "kind": "CEPC",
+     "address": "Unit 6, Datapoint Business Centre, 6 South Cresent, Canning Town",
+     "band": "B",
+     "registered": "2021-04-16",
+     "validUntil": "2031-04-15",
+     "floorAreaM2": 1346,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 50
+    }
+   ]
+  },
+  "dc-b964b4974e02dc152d8ff36b74e6d903": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "9822-3062-0332-0200-3725",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9822-3062-0332-0200-3725",
+     "kind": "CEPC",
+     "address": "9-17 Caxton Way",
+     "band": "C",
+     "registered": "2017-03-16",
+     "validUntil": "2027-03-15",
+     "floorAreaM2": 12938,
+     "propertyType": "Others - Miscellaneous 24hr activities",
+     "assetRating": 58
+    }
+   ]
+  },
+  "dc-bac91c7d9da4a007f54aaf73294809cb": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "5287-0974-9853-9961-9829",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5287-0974-9853-9961-9829",
+     "kind": "CEPC",
+     "address": "Data Centre Hall, Unit 2 Maxwells Farm, Great Cambridgeshire Road",
+     "band": "B",
+     "registered": "2025-08-13",
+     "validUntil": "2035-08-12",
+     "floorAreaM2": 22307,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 26
+    }
+   ]
+  },
+  "dc-be15603b0aec64bf3edbcf4033ab8d53": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "3047-7863-6342-3334-2862",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/3047-7863-6342-3334-2862",
+     "kind": "CEPC",
+     "address": "Reliance House, Skinnerburn Road",
+     "band": "D",
+     "registered": "2026-06-09",
+     "validUntil": "2036-06-08",
+     "floorAreaM2": 384,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 94
+    }
+   ]
+  },
+  "dc-c9fd8994ef65cde316d49a39040c99a2": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "9313-3089-0069-0490-0591",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9313-3089-0069-0490-0591",
+     "kind": "CEPC",
+     "address": "I P House, 20 Lanrick Road",
+     "band": "E",
+     "registered": "2016-11-11",
+     "validUntil": "2026-11-10",
+     "floorAreaM2": 1549,
+     "propertyType": "A1/A2 Retail and Financial/Professional services",
+     "assetRating": 120
+    }
+   ]
+  },
+  "dc-cb314c5d62df3487bd81307b02e8c8b4": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "5664-9243-4611-4025-1880",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5664-9243-4611-4025-1880",
+     "kind": "CEPC",
+     "address": "Pulsant Ltd, St. Neots House, Rockingham Drive, Linford Wood",
+     "band": "B",
+     "registered": "2024-11-25",
+     "validUntil": "2034-11-24",
+     "floorAreaM2": 2293,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 38
+    }
+   ]
+  },
+  "dc-cc4e9c89f239f277a511e55ae27bfd3c": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "1913-8658-5463-3215-7613",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/1913-8658-5463-3215-7613",
+     "kind": "CEPC",
+     "address": "LD 5, 8 Buckingham Avenue, Slough Trading Estate",
+     "band": "B",
+     "registered": "2024-04-03",
+     "validUntil": "2034-04-02",
+     "floorAreaM2": 28654,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 38
+    }
+   ]
+  },
+  "dc-cfb1a786c87df11b6d70e7a6f1fc62a1": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "7766-3617-6711-6402-0982",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/7766-3617-6711-6402-0982",
+     "kind": "CEPC",
+     "address": "ARK Data Centres, Longcross Park, Chobham Lane",
+     "band": "B",
+     "registered": "2025-11-07",
+     "validUntil": "2035-11-06",
+     "floorAreaM2": 12344,
+     "propertyType": "General Industrial and Special Industrial Groups",
+     "assetRating": 28
+    }
+   ]
+  },
+  "dc-d1aae7084612bb3a6bfaf1f4e989353a": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "1227-6279-8506-9295-7272",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/1227-6279-8506-9295-7272",
+     "kind": "CEPC",
+     "address": "Unit 2, Smallmead Road",
+     "band": "C",
+     "registered": "2023-07-20",
+     "validUntil": "2033-07-19",
+     "floorAreaM2": 4846,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 52
+    }
+   ]
+  },
+  "dc-d2dcb1d401ae6fff3a552a60817a9f9b": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "6486-7994-0535-9383-4081",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/6486-7994-0535-9383-4081",
+     "kind": "CEPC",
+     "address": "Unit, 1 Pioneer Close, Wath-Upon-Dearne",
+     "band": "C",
+     "registered": "2022-06-23",
+     "validUntil": "2032-06-22",
+     "floorAreaM2": 2792,
+     "propertyType": "General Industrial and Special Industrial Groups",
+     "assetRating": 70
+    }
+   ]
+  },
+  "dc-d42dd3901c4027aeda7b6d44b17c8d5a": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "9467-3027-0639-0800-7925",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9467-3027-0639-0800-7925",
+     "kind": "CEPC",
+     "address": "Kilby House, Liverpool Digital, 360 Edge Lane",
+     "band": "D",
+     "registered": "2017-04-14",
+     "validUntil": "2027-04-13",
+     "floorAreaM2": 3667,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 97
+    }
+   ]
+  },
+  "dc-d6e851c60298d575a487354d7b73b6f0": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "1905-4039-4002-1499-7096",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/1905-4039-4002-1499-7096",
+     "kind": "CEPC",
+     "address": "Unit 1, Ball Green",
+     "band": "B",
+     "registered": "2021-11-30",
+     "validUntil": "2031-11-29",
+     "floorAreaM2": 742,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 31
+    },
+    {
+     "number": "9991-0207-4309-4946-0010",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9991-0207-4309-4946-0010",
+     "kind": "CEPC",
+     "address": "Unit 2, Ball Green",
+     "band": "C",
+     "registered": "2021-11-30",
+     "validUntil": "2031-11-29",
+     "floorAreaM2": 806,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 60
+    }
+   ]
+  },
+  "dc-d867af7532ec98ca3fbf1a1a6ebf5a2f": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "6610-1807-2363-4228-1045",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/6610-1807-2363-4228-1045",
+     "kind": "CEPC",
+     "address": "UNIT 400, METROPLEX BUSINESS PARK, BROADWAY",
+     "band": "C",
+     "registered": "2020-10-21",
+     "validUntil": "2030-10-20",
+     "floorAreaM2": 2137,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 57
+    }
+   ]
+  },
+  "dc-d8e714f73f5ade29e4aebad19f010c8d": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "0910-0538-8439-3404-8006",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0910-0538-8439-3404-8006",
+     "kind": "CEPC",
+     "address": "Stellium Data Centres, 9, Cobalt Park Way, Cobalt Business Park",
+     "band": "C",
+     "registered": "2018-04-12",
+     "validUntil": "2028-04-11",
+     "floorAreaM2": 9685,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 54
+    }
+   ]
+  },
+  "dc-ec6eefb06581d2341b982b14197f7aed": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "7021-9492-0937-1093-0683",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/7021-9492-0937-1093-0683",
+     "kind": "CEPC",
+     "address": "16-22 Crawley Green Road",
+     "band": "C",
+     "registered": "2026-11-22",
+     "validUntil": "2036-11-21",
+     "floorAreaM2": 1740,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 64
+    }
+   ]
+  },
+  "dc-f12890274399d0f563333d9835e68d5a": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "8651-4244-4851-8249-9627",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8651-4244-4851-8249-9627",
+     "kind": "CEPC",
+     "address": "Iron Mountain, 724-729 Dundee Road",
+     "band": "A",
+     "registered": "2023-07-28",
+     "validUntil": "2033-07-27",
+     "floorAreaM2": 198,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 11
+    }
+   ]
+  },
+  "dc-f1775fd3e92cf3a4f173d5c6e84d7c46": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "3230-5635-0942-4695-8206",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/3230-5635-0942-4695-8206",
+     "kind": "CEPC",
+     "address": "Building P3, Ark Data Centre, Spring Park, Westwells Road",
+     "band": "B",
+     "registered": "2025-06-09",
+     "validUntil": "2035-06-08",
+     "floorAreaM2": 5525,
+     "propertyType": "General Industrial and Special Industrial Groups",
+     "assetRating": 44
+    },
+    {
+     "number": "2179-3485-1459-3109-2391",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2179-3485-1459-3109-2391",
+     "kind": "CEPC",
+     "address": "Building P3M1, Ark Data Centre, Spring Park, Westwells Road",
+     "band": "B",
+     "registered": "2025-06-09",
+     "validUntil": "2035-06-08",
+     "floorAreaM2": 1767,
+     "propertyType": "General Industrial and Special Industrial Groups",
+     "assetRating": 49
+    },
+    {
+     "number": "2650-3988-5443-5806-2225",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2650-3988-5443-5806-2225",
+     "kind": "CEPC",
+     "address": "Ark Data Centre, SQ17 Building, Spring Park",
+     "band": "B",
+     "registered": "2024-09-18",
+     "validUntil": "2034-09-17",
+     "floorAreaM2": 8160,
+     "propertyType": "Offices and Workshop Businesses",
+     "assetRating": 29
+    },
+    {
+     "number": "5162-0271-0834-4720-9546",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5162-0271-0834-4720-9546",
+     "kind": "CEPC",
+     "address": "Spring Park - P4 - Phase 2 M5-M8, Ark Data Centres, Spring Park, Westwells Road, Hawthorn",
+     "band": "A",
+     "registered": "2022-02-04",
+     "validUntil": "2032-02-03",
+     "floorAreaM2": 11464,
+     "propertyType": "B2 to B7 General Industrial and Special Industrial Groups",
+     "assetRating": 23
+    },
+    {
+     "number": "6705-2375-3979-7162-1176",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/6705-2375-3979-7162-1176",
+     "kind": "CEPC",
+     "address": "SQ16, Ark Data Centres, Spring Park, Westwells Road, Hawthorn",
+     "band": "D",
+     "registered": "2021-11-10",
+     "validUntil": "2031-11-09",
+     "floorAreaM2": 197,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 76
+    },
+    {
+     "number": "5529-1629-7335-8551-3163",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5529-1629-7335-8551-3163",
+     "kind": "CEPC",
+     "address": "Spring Park - P4 - Phase 1, Ark Data Centres, Spring Park, Westwells Road, Hawthorn",
+     "band": "A",
+     "registered": "2021-02-15",
+     "validUntil": "2031-02-14",
+     "floorAreaM2": 12813,
+     "propertyType": "B2 to B7 General Industrial and Special Industrial Groups",
+     "assetRating": 25
+    }
+   ]
+  },
+  "dc-f1cb8d264953872f6d670ab639da5d41": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "9833-9403-0091-1747-5023",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9833-9403-0091-1747-5023",
+     "kind": "CEPC",
+     "address": "3A Blossom Way",
+     "band": "A",
+     "registered": "2021-12-06",
+     "validUntil": "2031-12-05",
+     "floorAreaM2": 21803,
+     "propertyType": "B8 Storage or Distribution",
+     "assetRating": 8
+    }
+   ]
+  },
+  "dc-f3fcb3829cd102e81d940fbe057ba9a2": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "5548-5127-2943-1784-3132",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/5548-5127-2943-1784-3132",
+     "kind": "CEPC",
+     "address": "Unit 2, St Anne's Boulevard, Foxborough Business Park",
+     "band": "A",
+     "registered": "2024-01-29",
+     "validUntil": "2034-01-28",
+     "floorAreaM2": 3131,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 12
+    },
+    {
+     "number": "0450-0430-9282-4892-9006",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0450-0430-9282-4892-9006",
+     "kind": "CEPC",
+     "address": "Unit 3, St. Annes Boulevard",
+     "band": "C",
+     "registered": "2020-02-26",
+     "validUntil": "2030-02-25",
+     "floorAreaM2": 9346,
+     "propertyType": "B8 Storage or Distribution",
+     "assetRating": 66
+    },
+    {
+     "number": "0295-9925-1110-0300-7503",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0295-9925-1110-0300-7503",
+     "kind": "DEC",
+     "address": "Unit 2, St. Annes Boulevard",
+     "band": "G",
+     "registered": "2015-12-01",
+     "validUntil": "2016-02-29",
+     "floorAreaM2": 2623.369,
+     "propertyType": "General Office",
+     "operationalRating": 837,
+     "electricityKwhPerM2": 2128,
+     "heatingKwhPerM2": 0,
+     "electricityKwh": 5557999.6
+    }
+   ]
+  },
+  "dc-f43a01acb1d0ef7000e4b7273c2a9b4f": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "0980-7214-0330-4771-4004",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0980-7214-0330-4771-4004",
+     "kind": "CEPC",
+     "address": "MERIDIAN PARK, 10, Ardra Road",
+     "band": "B",
+     "registered": "2020-08-13",
+     "validUntil": "2030-08-12",
+     "floorAreaM2": 14835,
+     "propertyType": "B1 Offices and Workshop businesses",
+     "assetRating": 28
+    }
+   ]
+  },
+  "dc-f6a9ac8fd5a9a30d978401c54704c837": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "8773-7431-3406-7671-3779",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8773-7431-3406-7671-3779",
+     "kind": "CEPC",
+     "address": "Sovereign House, 227 Marsh Wall",
+     "band": "B",
+     "registered": "2024-01-09",
+     "validUntil": "2034-01-08",
+     "floorAreaM2": 8978,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 49
+    }
+   ]
+  },
+  "dc-f6cc73112ccbcecddc3c2575e523b03a": {
+   "basis": "address",
+   "certificates": [
+    {
+     "number": "0930-8934-0318-2810-1004",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0930-8934-0318-2810-1004",
+     "kind": "CEPC",
+     "address": "2, Firedamp Way, Swinton",
+     "band": "A",
+     "registered": "2018-07-18",
+     "validUntil": "2028-07-17",
+     "floorAreaM2": 11957,
+     "propertyType": "B8 Storage or Distribution",
+     "assetRating": 19
+    },
+    {
+     "number": "0099-9033-2930-3100-7803",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0099-9033-2930-3100-7803",
+     "kind": "CEPC",
+     "address": "4, Firedamp Way, Swinton",
+     "band": "A",
+     "registered": "2018-07-18",
+     "validUntil": "2028-07-17",
+     "floorAreaM2": 6428,
+     "propertyType": "B8 Storage or Distribution",
+     "assetRating": 20
+    }
+   ]
+  },
+  "dc-f8c09e06bc63fba696113266bad9f117": {
+   "basis": "named",
+   "certificates": [
+    {
+     "number": "8858-3569-1997-5870-1701",
+     "url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8858-3569-1997-5870-1701",
+     "kind": "CEPC",
+     "address": "NTT Global Data Centre, HH2, 150 Maylands Avenue, Hemel Hempstead Industrial Park",
+     "band": "A",
+     "registered": "2025-09-23",
+     "validUntil": "2035-09-22",
+     "floorAreaM2": 13291,
+     "propertyType": "Others: Miscellaneous 24hr Activities",
+     "assetRating": 10
+    }
+   ]
+  }
+ }
+}

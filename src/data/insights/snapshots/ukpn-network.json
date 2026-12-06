@@ -1,0 +1,1328 @@
+{
+ "retrieved": "2026-12-06",
+ "licence": "CC BY 4.0",
+ "attribution": "UK Power Networks",
+ "sources": {
+  "gspAreas": {
+   "dataset": "ukpn-grid-supply-points",
+   "title": "UK Power Networks Licence Area Grid Supply Points Areas",
+   "url": "https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-grid-supply-points/",
+   "modified": "2025-07-16",
+   "licence": "CC BY 4.0"
+  },
+  "primaryAreas": {
+   "dataset": "ukpn_primary_postcode_area",
+   "title": "UK Power Networks Primary Substation Distribution Areas",
+   "url": "https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn_primary_postcode_area/",
+   "modified": "2026-09-10",
+   "licence": "CC BY 4.0"
+  },
+  "gspOverview": {
+   "dataset": "ukpn-grid-supply-points-overview",
+   "title": "Grid Supply Points Overview",
+   "url": "https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-grid-supply-points-overview/",
+   "modified": "2026-09-10",
+   "licence": "CC BY 4.0"
+  },
+  "gspInsights": {
+   "dataset": "ukpn-gsp-insights",
+   "title": "Grid Supply Point Insights",
+   "url": "https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-gsp-insights/",
+   "modified": "2026-09-10",
+   "licence": "CC BY 4.0"
+  },
+  "largeDemand": {
+   "dataset": "ukpn-large-demand-list",
+   "title": "Large Demand List",
+   "url": "https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-large-demand-list/",
+   "modified": "2025-11-04",
+   "licence": "CC BY 4.0"
+  },
+  "ltds6": {
+   "dataset": "ukpn-ltds-table-6-interest-connections",
+   "title": "Long Term Development Statement (LTDS) Table 6 New Connection Interest",
+   "url": "https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-ltds-table-6-interest-connections/",
+   "modified": "2026-11-30",
+   "licence": "CC BY 4.0"
+  },
+  "heatmap": {
+   "dataset": "ukpn-capacity-heatmap",
+   "title": "Long Term Development Statement (LTDS) Capacity Heatmap",
+   "url": "https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-capacity-heatmap/",
+   "modified": "2026-11-30",
+   "licence": "CC BY 4.0"
+  },
+  "carbon": {
+   "dataset": "ukpn-carbon-intensity",
+   "title": "Carbon Intensity",
+   "url": "https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-carbon-intensity/",
+   "modified": "2026-12-06",
+   "licence": "CC BY 4.0"
+  },
+  "queue": {
+   "dataset": "ukpn-overall-queue-insights",
+   "title": "UK Power Networks Overall Queue Insights",
+   "url": "https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-overall-queue-insights/",
+   "modified": "2026-08-18",
+   "licence": "CC BY 4.0"
+  },
+  "dataCentresByLocalAuthority": {
+   "dataset": "ukpn-data-centres-by-local-authority",
+   "title": "Data Centres by Local Authority",
+   "url": "https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-data-centres-by-local-authority/",
+   "modified": "2026-04-24",
+   "licence": "CC BY 4.0"
+  }
+ },
+ "carbonWindow": {
+  "first": "2026-11-06T00:00:00+00:00",
+  "last": "2026-12-06T01:00:00+00:00"
+ },
+ "licenceAreaCarbon": {
+  "EPN": 202.3,
+  "SPN": 308.8
+ },
+ "gsps": [
+  {
+   "name": "BARKING WEST (EPN)",
+   "floc": "EPN-S0000000G7121",
+   "atlasSites": 1,
+   "overview": {
+    "name": "BARKING WEST (EPN)",
+    "maxObservedMw": 53.18,
+    "assetImportLimitMw": 400,
+    "importUtilisationPercent": 13.29,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 2,
+     "kva": 39000
+    },
+    "distributedEnergy": {
+     "projects": 1,
+     "kva": 22000
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 51.8
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 82.1
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "BEDDINGTON (SPN)",
+   "floc": "SPN-S000000009903",
+   "atlasSites": 2,
+   "overview": {
+    "name": "BEDDINGTON (SPN)",
+    "maxObservedMw": 403.34,
+    "assetImportLimitMw": 720,
+    "importUtilisationPercent": 56.02,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 3,
+     "kva": 54780
+    },
+    "distributedEnergy": {
+     "projects": 2,
+     "kva": 16000
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 397.6
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 502.8
+    }
+   },
+   "carbon": {
+    "name": "BEDDINGTON (SPN)",
+    "blendedMean": 290,
+    "blendedHalfHours": 1298,
+    "halfHours": 1368,
+    "nesoForecastMean": 207.1
+   }
+  },
+  {
+   "name": "BOLNEY",
+   "floc": "SPN-S000000009905",
+   "atlasSites": 4,
+   "overview": {
+    "name": "BOLNEY",
+    "maxObservedMw": 636.07,
+    "assetImportLimitMw": 1104,
+    "importUtilisationPercent": 57.62,
+    "technicalLimitsAvailable": "GREEN"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 8,
+     "kva": 97998
+    },
+    "distributedEnergy": {
+     "projects": 11,
+     "kva": 563300
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 221
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 654.8
+    }
+   },
+   "carbon": {
+    "name": "BOLNEY",
+    "blendedMean": 195,
+    "blendedHalfHours": 440,
+    "halfHours": 1265,
+    "nesoForecastMean": 201.4
+   }
+  },
+  {
+   "name": "BRIMSDOWN (EPN)",
+   "floc": "EPN-S0000000C7084",
+   "atlasSites": 2,
+   "overview": {
+    "name": "BRIMSDOWN (EPN)",
+    "maxObservedMw": 204.9,
+    "assetImportLimitMw": 720,
+    "importUtilisationPercent": 28.46,
+    "technicalLimitsAvailable": "GREEN"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 4,
+     "kva": 173978
+    },
+    "distributedEnergy": {
+     "projects": 1,
+     "kva": 99900
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 175.4
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 253.6
+    }
+   },
+   "carbon": {
+    "name": "BRIMSDOWN (EPN)",
+    "blendedMean": 651,
+    "blendedHalfHours": 512,
+    "halfHours": 1259,
+    "nesoForecastMean": 201.4
+   }
+  },
+  {
+   "name": "BURWELL",
+   "floc": "EPN-S0000000C4026",
+   "atlasSites": 1,
+   "overview": {
+    "name": "BURWELL",
+    "maxObservedMw": 303.71,
+    "assetImportLimitMw": 480,
+    "importUtilisationPercent": 100,
+    "technicalLimitsAvailable": "GREEN"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 15,
+     "kva": 369626
+    },
+    "distributedEnergy": {
+     "projects": 13,
+     "kva": 461300
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 253.3
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 606.5
+    }
+   },
+   "carbon": {
+    "name": "BURWELL",
+    "blendedMean": 185.9,
+    "blendedHalfHours": 1400,
+    "halfHours": 1442,
+    "nesoForecastMean": 203.7
+   }
+  },
+  {
+   "name": "CANTERBURY NORTH",
+   "floc": "SPN-S000000009961",
+   "atlasSites": 1,
+   "overview": {
+    "name": "CANTERBURY NORTH",
+    "maxObservedMw": 198.38,
+    "assetImportLimitMw": 240,
+    "importUtilisationPercent": 82.66,
+    "technicalLimitsAvailable": "GREEN"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 1,
+     "kva": 48000
+    },
+    "distributedEnergy": {
+     "projects": 6,
+     "kva": 255900
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 141.6
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 223.4
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "CHESSINGTON",
+   "floc": "SPN-S000000009912",
+   "atlasSites": 1,
+   "overview": {
+    "name": "CHESSINGTON",
+    "maxObservedMw": 218.44,
+    "assetImportLimitMw": 600,
+    "importUtilisationPercent": 36.41,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 1,
+     "kva": 50000
+    },
+    "distributedEnergy": {
+     "projects": 2,
+     "kva": 139600
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 103.7
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 252.1
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "CITY ROAD",
+   "floc": "LPN-S000000003413",
+   "atlasSites": 3,
+   "overview": {
+    "name": "CITY ROAD",
+    "maxObservedMw": 672.08,
+    "assetImportLimitMw": 1200,
+    "importUtilisationPercent": 56.01,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 18,
+     "kva": 145239
+    },
+    "distributedEnergy": {
+     "projects": 1,
+     "kva": 1500
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 601
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 541.2
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "ELSTREE",
+   "floc": "EPN-S0000000C8029",
+   "atlasSites": 6,
+   "overview": {
+    "name": "ELSTREE",
+    "maxObservedMw": 349.21,
+    "assetImportLimitMw": 960,
+    "importUtilisationPercent": 36.38,
+    "technicalLimitsAvailable": "GREEN"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 12,
+     "kva": 381074
+    },
+    "distributedEnergy": {
+     "projects": 4,
+     "kva": 206960
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 99.9
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 138.2
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "HACKNEY 132",
+   "floc": "LPN-S000000003439",
+   "atlasSites": 4,
+   "overview": {
+    "name": "HACKNEY 132",
+    "maxObservedMw": 128.13,
+    "assetImportLimitMw": 480,
+    "importUtilisationPercent": 26.69,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 4,
+     "kva": 336000
+    },
+    "distributedEnergy": {
+     "projects": 1,
+     "kva": 1300
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 141.4
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 333
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "KEMSLEY",
+   "floc": "SPN-S000000009927",
+   "atlasSites": 1,
+   "overview": {
+    "name": "KEMSLEY",
+    "maxObservedMw": 94.39,
+    "assetImportLimitMw": 480,
+    "importUtilisationPercent": 19.66,
+    "technicalLimitsAvailable": "GREEN"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 1,
+     "kva": 9950
+    },
+    "distributedEnergy": {
+     "projects": 6,
+     "kva": 272900
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 0
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 0
+    }
+   },
+   "carbon": {
+    "name": "KEMSLEY",
+    "blendedMean": 461.2,
+    "blendedHalfHours": 1418,
+    "halfHours": 1443,
+    "nesoForecastMean": 206.5
+   }
+  },
+  {
+   "name": "NEW CROSS 132",
+   "floc": "LPN-S000000003963",
+   "atlasSites": 2,
+   "overview": {
+    "name": "NEW CROSS 132",
+    "maxObservedMw": 57.06,
+    "assetImportLimitMw": 480,
+    "importUtilisationPercent": 11.89,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 3,
+     "kva": 32130
+    },
+    "distributedEnergy": {
+     "projects": 1,
+     "kva": 1500
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 309.3
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 416.5
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "NEW CROSS 66",
+   "floc": "LPN-S000000003963",
+   "atlasSites": 2,
+   "overview": {
+    "name": "NEW CROSS 66",
+    "maxObservedMw": 142.88,
+    "assetImportLimitMw": 540,
+    "importUtilisationPercent": 26.46,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 3,
+     "kva": 42515
+    },
+    "distributedEnergy": {
+     "projects": 0,
+     "kva": 0
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 137.6
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 221.8
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "NORTHFLEET EAST",
+   "floc": "SPN-S000000009937",
+   "atlasSites": 1,
+   "overview": {
+    "name": "NORTHFLEET EAST",
+    "maxObservedMw": 363.01,
+    "assetImportLimitMw": 720,
+    "importUtilisationPercent": 50.42,
+    "technicalLimitsAvailable": "GREEN"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 5,
+     "kva": 91000
+    },
+    "distributedEnergy": {
+     "projects": 8,
+     "kva": 461700
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 400.3
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 611
+    }
+   },
+   "carbon": {
+    "name": "NORTHFLEET EAST",
+    "blendedMean": 98.2,
+    "blendedHalfHours": 146,
+    "halfHours": 1438,
+    "nesoForecastMean": 206.5
+   }
+  },
+  {
+   "name": "RYE HOUSE",
+   "floc": "EPN-S0000000C7015",
+   "atlasSites": 5,
+   "overview": {
+    "name": "RYE HOUSE",
+    "maxObservedMw": 274.6,
+    "assetImportLimitMw": 480,
+    "importUtilisationPercent": 57.21,
+    "technicalLimitsAvailable": "GREEN"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 6,
+     "kva": 341640
+    },
+    "distributedEnergy": {
+     "projects": 9,
+     "kva": 304090
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 267.4
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 350.6
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "SUNDON",
+   "floc": "EPN-S0000000C8086",
+   "atlasSites": 2,
+   "overview": {
+    "name": "SUNDON",
+    "maxObservedMw": 413,
+    "assetImportLimitMw": 720,
+    "importUtilisationPercent": 57.36,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 11,
+     "kva": 496756
+    },
+    "distributedEnergy": {
+     "projects": 9,
+     "kva": 133270
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 376
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 583.5
+    }
+   },
+   "carbon": {
+    "name": "SUNDON",
+    "blendedMean": 191.5,
+    "blendedHalfHours": 751,
+    "halfHours": 1443,
+    "nesoForecastMean": 203.7
+   }
+  },
+  {
+   "name": "TOTTENHAM",
+   "floc": "EPN-S0000000C7118",
+   "atlasSites": 1,
+   "overview": {
+    "name": "TOTTENHAM",
+    "maxObservedMw": 290.88,
+    "assetImportLimitMw": 660,
+    "importUtilisationPercent": 44.07,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 4,
+     "kva": 79627
+    },
+    "distributedEnergy": {
+     "projects": 2,
+     "kva": 5120
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 269.2
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 362.1
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "WALPOLE",
+   "floc": "EPN-S0000000C6047",
+   "atlasSites": 1,
+   "overview": {
+    "name": "WALPOLE",
+    "maxObservedMw": 337.91,
+    "assetImportLimitMw": 960,
+    "importUtilisationPercent": 35.2,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 10,
+     "kva": 157000
+    },
+    "distributedEnergy": {
+     "projects": 24,
+     "kva": 1194350
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": -49.8
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 306.5
+    }
+   },
+   "carbon": {
+    "name": "WALPOLE",
+    "blendedMean": 172.7,
+    "blendedHalfHours": 807,
+    "halfHours": 1422,
+    "nesoForecastMean": 202.7
+   }
+  },
+  {
+   "name": "WARLEY",
+   "floc": "EPN-S0000000C7159",
+   "atlasSites": 1,
+   "overview": {
+    "name": "WARLEY",
+    "maxObservedMw": 192.65,
+    "assetImportLimitMw": 480,
+    "importUtilisationPercent": 40.14,
+    "technicalLimitsAvailable": "GREEN"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 5,
+     "kva": 609700
+    },
+    "distributedEnergy": {
+     "projects": 5,
+     "kva": 397800
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 126.6
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 510.3
+    }
+   },
+   "carbon": {
+    "name": "WARLEY",
+    "blendedMean": 175.5,
+    "blendedHalfHours": 1412,
+    "halfHours": 1439,
+    "nesoForecastMean": 203.7
+   }
+  },
+  {
+   "name": "WATFORD SOUTH",
+   "floc": "EPN-S0000000C8171",
+   "atlasSites": 1,
+   "overview": {
+    "name": "WATFORD SOUTH",
+    "maxObservedMw": 230.95,
+    "assetImportLimitMw": 660,
+    "importUtilisationPercent": 34.99,
+    "technicalLimitsAvailable": "GREEN"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 5,
+     "kva": 101500
+    },
+    "distributedEnergy": {
+     "projects": 1,
+     "kva": 10000
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 149.1
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 215.4
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "WEST HAM",
+   "floc": "LPN-S000000003698",
+   "atlasSites": 16,
+   "overview": {
+    "name": "WEST HAM",
+    "maxObservedMw": 404.19,
+    "assetImportLimitMw": 720,
+    "importUtilisationPercent": 56.14,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 16,
+     "kva": 613888
+    },
+    "distributedEnergy": {
+     "projects": 2,
+     "kva": 3000
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 364
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 521.6
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "WEST WEYBRIDGE",
+   "floc": "SPN-S000000009953",
+   "atlasSites": 3,
+   "overview": {
+    "name": "WEST WEYBRIDGE",
+    "maxObservedMw": 364.26,
+    "assetImportLimitMw": 660,
+    "importUtilisationPercent": 55.19,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 7,
+     "kva": 177201
+    },
+    "distributedEnergy": {
+     "projects": 0,
+     "kva": 0
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 372.8
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 556.5
+    }
+   },
+   "carbon": null
+  },
+  {
+   "name": "WILLESDEN 132",
+   "floc": "LPN-S000000003298",
+   "atlasSites": 2,
+   "overview": {
+    "name": "WILLESDEN 132",
+    "maxObservedMw": 176.9,
+    "assetImportLimitMw": 720,
+    "importUtilisationPercent": 24.57,
+    "technicalLimitsAvailable": "RED"
+   },
+   "largeDemand": {
+    "largeDemand": {
+     "projects": 13,
+     "kva": 186692
+    },
+    "distributedEnergy": {
+     "projects": 0,
+     "kva": 0
+    }
+   },
+   "gbPeakForecastMw": {
+    "first": {
+     "year": "2025-2026",
+     "mw": 173.3
+    },
+    "last": {
+     "year": "2033-2034",
+     "mw": 340.4
+    }
+   },
+   "carbon": null
+  }
+ ],
+ "largeDemandTotals": {
+  "projects": 496,
+  "byType": [
+   {
+    "type": "Large Demand",
+    "projects": 252,
+    "kva": 7249897
+   },
+   {
+    "type": "Distributed Energy Resource",
+    "projects": 244,
+    "kva": 9266630
+   }
+  ],
+  "byLicenceArea": [
+   {
+    "area": "EPN",
+    "projects": 125,
+    "kva": 4260045
+   },
+   {
+    "area": "LPN",
+    "projects": 95,
+    "kva": 2350063
+   },
+   {
+    "area": "SPN",
+    "projects": 32,
+    "kva": 639789
+   }
+  ]
+ },
+ "ltds6Totals": [
+  {
+   "status": "Budget Estimates Provided",
+   "substations": 258,
+   "applications": 364
+  },
+  {
+   "status": "Connection offers made (accepted by customer)",
+   "substations": 138,
+   "applications": 170
+  },
+  {
+   "status": "Connection offers made (cancelled, expired, superseded)",
+   "substations": 132,
+   "applications": 185
+  },
+  {
+   "status": "Connection offers made (not yet accepted by customer)",
+   "substations": 359,
+   "applications": 563
+  }
+ ],
+ "queue": [
+  {
+   "technology": "Solar",
+   "status": "Connected, cancelled, CMP446 or reduced capacity since the opening of the window",
+   "mw": 1637
+  },
+  {
+   "technology": "Battery",
+   "status": "Connected, cancelled, CMP446 or reduced capacity since the opening of the window",
+   "mw": 4067
+  },
+  {
+   "technology": "UKPN",
+   "status": "Connected, cancelled, CMP446 or reduced capacity since the opening of the window",
+   "mw": 6157
+  },
+  {
+   "technology": "Onshore Wind",
+   "status": "Connected, cancelled, CMP446 or reduced capacity since the opening of the window",
+   "mw": 298
+  },
+  {
+   "technology": "Solar",
+   "status": "Gate 1 - Failed Detailed Checks or Queue Formation",
+   "mw": 1802
+  },
+  {
+   "technology": "Battery",
+   "status": "Gate 1 - Failed Detailed Checks or Queue Formation",
+   "mw": 5571
+  },
+  {
+   "technology": "UKPN",
+   "status": "Gate 1 - Failed Detailed Checks or Queue Formation",
+   "mw": 7431
+  },
+  {
+   "technology": "Onshore Wind",
+   "status": "Gate 1 - Failed Detailed Checks or Queue Formation",
+   "mw": 0
+  },
+  {
+   "technology": "Onshore Wind",
+   "status": "Gate 1 - Self Elected, Failed to Submit or Failed Initial Checks",
+   "mw": 509
+  },
+  {
+   "technology": "UKPN",
+   "status": "Gate 1 - Self Elected, Failed to Submit or Failed Initial Checks",
+   "mw": 3779
+  },
+  {
+   "technology": "Solar",
+   "status": "Gate 1 - Self Elected, Failed to Submit or Failed Initial Checks",
+   "mw": 1431
+  },
+  {
+   "technology": "Battery",
+   "status": "Gate 1 - Self Elected, Failed to Submit or Failed Initial Checks",
+   "mw": 1706
+  },
+  {
+   "technology": "Onshore Wind",
+   "status": "Gate 2 to Whole Queue - Phase 2",
+   "mw": 130
+  },
+  {
+   "technology": "UKPN",
+   "status": "Gate 2 to Whole Queue - Phase 2",
+   "mw": 5015
+  },
+  {
+   "technology": "Battery",
+   "status": "Gate 2 to Whole Queue - Phase 2",
+   "mw": 2432
+  },
+  {
+   "technology": "Solar",
+   "status": "Gate 2 to Whole Queue - Phase 2",
+   "mw": 2442
+  },
+  {
+   "technology": "Solar",
+   "status": "Gate 2 to Whole Queue - Phase 1",
+   "mw": 2859
+  },
+  {
+   "technology": "UKPN",
+   "status": "Gate 2 to Whole Queue - Phase 1",
+   "mw": 4902
+  },
+  {
+   "technology": "Battery",
+   "status": "Gate 2 to Whole Queue - Phase 1",
+   "mw": 1563
+  },
+  {
+   "technology": "Onshore Wind",
+   "status": "Gate 2 to Whole Queue - Phase 1",
+   "mw": 6
+  }
+ ],
+ "dataCentresByLocalAuthority": [
+  {
+   "localAuthority": "Barking and Dagenham",
+   "county": "Barking and Dagenham",
+   "operationalMva": 81,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "Basildon",
+   "county": "Essex",
+   "operationalMva": null,
+   "pipelineMva": 120
+  },
+  {
+   "localAuthority": "Bedford",
+   "county": "Bedford",
+   "operationalMva": null,
+   "pipelineMva": 164.4
+  },
+  {
+   "localAuthority": "Bexley",
+   "county": "Bexley",
+   "operationalMva": 7.5,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "Brent",
+   "county": "Brent",
+   "operationalMva": 17.5,
+   "pipelineMva": 460
+  },
+  {
+   "localAuthority": "Bromley",
+   "county": "Bromley",
+   "operationalMva": null,
+   "pipelineMva": 50
+  },
+  {
+   "localAuthority": "Broxbourne",
+   "county": "Hertfordshire",
+   "operationalMva": 150,
+   "pipelineMva": 10.4
+  },
+  {
+   "localAuthority": "Buckinghamshire",
+   "county": "Buckinghamshire",
+   "operationalMva": 10,
+   "pipelineMva": 500
+  },
+  {
+   "localAuthority": "Camden",
+   "county": "Camden",
+   "operationalMva": 6.4,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "Central Bedfordshire",
+   "county": "Central Bedfordshire",
+   "operationalMva": null,
+   "pipelineMva": 670
+  },
+  {
+   "localAuthority": "Crawley",
+   "county": "West Sussex",
+   "operationalMva": 73,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "Dacorum",
+   "county": "Hertfordshire",
+   "operationalMva": 121.11,
+   "pipelineMva": 5
+  },
+  {
+   "localAuthority": "Dartford",
+   "county": "Kent",
+   "operationalMva": null,
+   "pipelineMva": 399
+  },
+  {
+   "localAuthority": "Ealing",
+   "county": "Ealing",
+   "operationalMva": 29.9,
+   "pipelineMva": 75
+  },
+  {
+   "localAuthority": "East Cambridgeshire",
+   "county": "Cambridgeshire",
+   "operationalMva": 5.033,
+   "pipelineMva": 544
+  },
+  {
+   "localAuthority": "East Hertfordshire",
+   "county": "Hertfordshire",
+   "operationalMva": null,
+   "pipelineMva": 50
+  },
+  {
+   "localAuthority": "Enfield",
+   "county": "Enfield",
+   "operationalMva": 33,
+   "pipelineMva": 510
+  },
+  {
+   "localAuthority": "Epping Forest",
+   "county": "Essex",
+   "operationalMva": null,
+   "pipelineMva": 315
+  },
+  {
+   "localAuthority": "Greenwich",
+   "county": "Greenwich",
+   "operationalMva": null,
+   "pipelineMva": 182
+  },
+  {
+   "localAuthority": "Hackney",
+   "county": "Hackney",
+   "operationalMva": 6.1,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "Harlow",
+   "county": "Essex",
+   "operationalMva": 43.5,
+   "pipelineMva": 168.2
+  },
+  {
+   "localAuthority": "Havering",
+   "county": "Havering",
+   "operationalMva": 28,
+   "pipelineMva": 900
+  },
+  {
+   "localAuthority": "Hertsmere",
+   "county": "Hertfordshire",
+   "operationalMva": null,
+   "pipelineMva": 10
+  },
+  {
+   "localAuthority": "Hillingdon",
+   "county": "Hillingdon",
+   "operationalMva": null,
+   "pipelineMva": 12
+  },
+  {
+   "localAuthority": "Hounslow",
+   "county": "Hounslow",
+   "operationalMva": 5,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "Islington",
+   "county": "Islington",
+   "operationalMva": 23.6,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "Kingston upon Thames",
+   "county": "Kingston upon Thames",
+   "operationalMva": null,
+   "pipelineMva": 50
+  },
+  {
+   "localAuthority": "Lewisham",
+   "county": "Lewisham",
+   "operationalMva": 12,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "Newham",
+   "county": "Newham",
+   "operationalMva": null,
+   "pipelineMva": 580
+  },
+  {
+   "localAuthority": "Peterborough",
+   "county": "Peterborough",
+   "operationalMva": 7.66,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "Reigate and Banstead",
+   "county": "Surrey",
+   "operationalMva": 21.5,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "Runnymede",
+   "county": "Surrey",
+   "operationalMva": 90,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "South Cambridgeshire",
+   "county": "Cambridgeshire",
+   "operationalMva": null,
+   "pipelineMva": 19
+  },
+  {
+   "localAuthority": "Spelthorne",
+   "county": "Surrey",
+   "operationalMva": null,
+   "pipelineMva": 150
+  },
+  {
+   "localAuthority": "St Albans",
+   "county": "Hertfordshire",
+   "operationalMva": null,
+   "pipelineMva": 200
+  },
+  {
+   "localAuthority": "Stevenage",
+   "county": "Hertfordshire",
+   "operationalMva": null,
+   "pipelineMva": 105
+  },
+  {
+   "localAuthority": "Sutton",
+   "county": "Sutton",
+   "operationalMva": 30.6,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "Three Rivers",
+   "county": "Hertfordshire",
+   "operationalMva": null,
+   "pipelineMva": 180
+  },
+  {
+   "localAuthority": "Thurrock",
+   "county": "Thurrock",
+   "operationalMva": 8,
+   "pipelineMva": 250
+  },
+  {
+   "localAuthority": "Tonbridge and Malling",
+   "county": "Kent",
+   "operationalMva": 5.6,
+   "pipelineMva": null
+  },
+  {
+   "localAuthority": "Tower Hamlets",
+   "county": "Tower Hamlets",
+   "operationalMva": 214.49,
+   "pipelineMva": 495
+  },
+  {
+   "localAuthority": "Uttlesford",
+   "county": "Essex",
+   "operationalMva": null,
+   "pipelineMva": 80
+  },
+  {
+   "localAuthority": "Watford",
+   "county": "Hertfordshire",
+   "operationalMva": null,
+   "pipelineMva": 9.8
+  },
+  {
+   "localAuthority": "Welwyn Hatfield",
+   "county": "Hertfordshire",
+   "operationalMva": 93,
+   "pipelineMva": 67.5
+  },
+  {
+   "localAuthority": "Woking",
+   "county": "Surrey",
+   "operationalMva": 60.8,
+   "pipelineMva": 55
+  }
+ ]
+}
