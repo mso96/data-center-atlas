@@ -24,6 +24,27 @@
       "title": "Node4 — Northampton data centre",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04759927",
+      "title": "Companies House — NODE 4 LIMITED (04759927)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04759927/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of NODE 4 LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-evidence",
+      "url": "https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-15/documents/700354/494623019156433-terms-and-conditions-2026-01-30-1055.pdf",
+      "title": "Node4 G-Cloud 15 terms and conditions (Digital Marketplace)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -119,6 +140,65 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Node 4 Limited, company number 04759927 (England and Wales), private limited company; active, incorporated 12 May 2003",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Node4's G-Cloud 15 terms on the government Digital Marketplace define Node4 as Node4 Limited, registered in England, company 04759927.",
+      "sourceIds": [
+        "ch-evidence",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Unit 1a-1b Millennium Way, Pride Park, Derby, Derbyshire, DE24 8HZ",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62090 - Other information technology service activities",
+      "items": [
+        "62090 - Other information technology service activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Node 4 Holdings Limited (Companies Act 2006), registration 08519735",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

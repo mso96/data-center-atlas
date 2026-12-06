@@ -24,6 +24,27 @@
       "title": "Delivering Didcot Data Campus — project website",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09959151",
+      "title": "Companies House — AMAZON DATA SERVICES UK LIMITED (09959151)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09959151/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of AMAZON DATA SERVICES UK LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-evidence",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-FP3900LE",
+      "title": "Environment Agency public register — permit EPR/FP3900LE (Amazon Data Services UK Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -92,6 +113,65 @@
       "value": "Amazon states it has matched 100% of the electricity used by its global operations with renewable energy since 2023",
       "sourceIds": [
         "camp"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Amazon Data Services UK Limited, company number 09959151 (England and Wales), private limited company; active, incorporated 19 January 2016",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Amazon Data Services UK Limited holds the government register permit for AWS Bracknell. It is shown here as Amazon Web Services's UK company; the register does not name the holder for this building.",
+      "sourceIds": [
+        "ch-evidence",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "1 Principal Place, Worship Street, London, EC2A 2FA",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "82990 - Other business support service activities not elsewhere classified",
+      "items": [
+        "82990 - Other business support service activities not elsewhere classified"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Amazon.Com, Inc. (Us Law)",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

@@ -31,6 +31,13 @@
       "title": "PeeringDB — DC14-Leeds",
       "accessedAt": "2026-12-05",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03507910",
+      "title": "Companies House — C.C.S. (LEEDS) LIMITED (03507910)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -126,6 +133,53 @@
       "value": "PeeringDB lists 1 network at this facility (record \"DC14-Leeds\")",
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "C.C.S. (Leeds) Limited, company number 03507910 (England and Wales), private limited company; active, incorporated 11 February 1998",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Matched on the Companies House register by name, with its registered office at this site's postcode. The operator's own pages were not checked for the legal name, so treat this as the likely company rather than a confirmed one.",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Unit A Seacroft Trade Park, Coal Road, Leeds, West Yorkshire, LS14 2AQ",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62020 - Information technology consultancy activities",
+      "items": [
+        "62020 - Information technology consultancy activities"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

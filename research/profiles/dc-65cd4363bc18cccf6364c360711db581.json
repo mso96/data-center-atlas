@@ -31,6 +31,20 @@
       "title": "Kyndryl UK — ISO/IEC 27001:2022 certificate",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/13141201",
+      "title": "Companies House — KYNDRYL UK LIMITED (13141201)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/13141201/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of KYNDRYL UK LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -92,6 +106,65 @@
       "value": "EPR/AP3522SE, held by Kyndryl UK Limited; issued 13 May 2024 for medium combustion plant (standby generation)",
       "sourceIds": [
         "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Kyndryl UK Limited, company number 13141201 (England and Wales), private limited company; active, incorporated 18 January 2021",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "The government register record for this site names Kyndryl UK Limited as the permit holder.",
+      "sourceIds": [
+        "ea",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "2nd Floor 100 Liverpool Street, London, United Kingdom, EC2M 2AT",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "63110 - Data processing, hosting and related activities",
+      "items": [
+        "63110 - Data processing, hosting and related activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Kyndryl Holdings, Inc. (The Delaware General Corporation Law), registration 4340692",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

@@ -17,6 +17,20 @@
       "title": "BHC — Royal Bank of Scotland Data Centre, Macmerry (case study)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC045551",
+      "title": "Companies House — NATWEST GROUP PLC (SC045551)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-evidence",
+      "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations/export?authorisationNo=PPC/B/5007709",
+      "title": "SEPA public register — authorisation PPC/B/5007709 (NatWest Group plc)",
+      "accessedAt": "2026-12-05",
+      "publishedAt": "2024-09-04"
     }
   ],
   "facts": [
@@ -50,6 +64,54 @@
       "value": "Braced steel frame with composite floor slabs and a 39 m clear-span curved portal roof",
       "sourceIds": [
         "bhc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Natwest Group plc, company number SC045551 (Scotland), public limited company; active, incorporated 25 March 1968",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Natwest Group plc holds the government register permit for NatWest Melville Gate Data Centre. It is shown here as NatWest Group's UK company; the register does not name the holder for this building.",
+      "sourceIds": [
+        "ch-evidence",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "36 St Andrew Square, Edinburgh, EH2 2YB",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "64205 - Activities of financial services holding companies",
+      "items": [
+        "64205 - Activities of financial services holding companies"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

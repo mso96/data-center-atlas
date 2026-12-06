@@ -24,6 +24,27 @@
       "title": "NTT DATA — Hemel Hempstead 3 Data Center",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04239332",
+      "title": "Companies House — NTT GLOBAL DATA CENTERS EMEA UK LTD. (04239332)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04239332/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of NTT GLOBAL DATA CENTERS EMEA UK LTD.",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/9033",
+      "title": "PeeringDB — NTT Hemel Hempstead 3 Data Center (HH3)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -104,6 +125,75 @@
       "value": "24/7 on-site security, proximity cards with man-trap access, biometric identification and IP CCTV",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "NTT Global Data Centers EMEA UK Ltd., company number 04239332 (England and Wales), private limited company; active, incorporated 22 June 2001",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Matched on the Companies House register by name. The operator's own pages were not checked for the legal name, so treat this as the likely company rather than a confirmed one.",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "1 King William Street, London, England, EC4N 7AR",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "63110 - Data processing, hosting and related activities",
+      "items": [
+        "63110 - Data processing, hosting and related activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Ntt Limited (England And Wales), registration 12035182",
+      "sourceIds": [
+        "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network and 0 carriers at this facility (record \"NTT Hemel Hempstead 3 Data Center (HH3)\")",
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

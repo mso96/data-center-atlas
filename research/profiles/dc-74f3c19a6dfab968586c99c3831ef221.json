@@ -24,6 +24,20 @@
       "title": "Asanti — Leeds Data Centre",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC418769",
+      "title": "Companies House — ASANTI DATACENTRES LIMITED (SC418769)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.asanti.com/",
+      "title": "Asanti — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -135,6 +149,54 @@
       "value": "99.99% uptime SLA",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Asanti Datacentres Limited, company number SC418769 (Scotland), private limited company; active, incorporated 7 March 2012",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Asanti's own website names Asanti Datacentres Limited (company SC418769) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "4 Lister Way, Hamilton International Technology Park, Blantyre, South Lanarkshire, United Kingdom, G72 0FT",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62030 - Computer facilities management activities",
+      "items": [
+        "62030 - Computer facilities management activities"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

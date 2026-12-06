@@ -31,6 +31,27 @@
       "title": "PeeringDB — Pulsant Croydon LN-1",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03625971",
+      "title": "Companies House — PULSANT LIMITED (03625971)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03625971/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of PULSANT LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.pulsant.com/privacy-policy",
+      "title": "Pulsant — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -158,6 +179,65 @@
       "value": "PeeringDB lists 4 networks at this facility (record \"Pulsant Croydon LN-1\")",
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Pulsant Limited, company number 03625971 (England and Wales), private limited company; active, incorporated 3 September 1998",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Pulsant's own website names Pulsant Limited (company 03625971) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "The Yard, 14-18 Bell Street, Maidenhead, Berkshire, England, SL6 1BR",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62090 - Other information technology service activities",
+      "items": [
+        "62090 - Other information technology service activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Monch Bidco Limited (English), registration 13470545",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

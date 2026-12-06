@@ -24,6 +24,20 @@
       "title": "GOV.UK — Barclays Execution Services Limited permit application advertisement EPR/LP3426SK/A001",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01767980",
+      "title": "Companies House — BARCLAYS EXECUTION SERVICES LIMITED (01767980)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01767980/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of BARCLAYS EXECUTION SERVICES LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -47,6 +61,65 @@
       "value": "EPR/LP3426SK, held by Barclays Execution Services Limited; issued 5 September 2025 for a combustion installation of 50 MW thermal input or more",
       "sourceIds": [
         "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Barclays Execution Services Limited, company number 01767980 (England and Wales), private limited company; active, incorporated 7 November 1983",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "The government register record for this site names Barclays Execution Services Limited as the permit holder.",
+      "sourceIds": [
+        "ea",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "1 Churchill Place, London, E14 5HP",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "82990 - Other business support service activities not elsewhere classified",
+      "items": [
+        "82990 - Other business support service activities not elsewhere classified"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Barclays Plc (England And Wales), registration 48839",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

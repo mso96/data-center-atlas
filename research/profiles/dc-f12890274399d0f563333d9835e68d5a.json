@@ -31,6 +31,20 @@
       "title": "PeeringDB — Iron Mountain Data Center - London (LON-1)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/10885528",
+      "title": "Companies House — IRON MOUNTAIN (UK) DATA CENTRE LIMITED (10885528)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/10885528/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of IRON MOUNTAIN (UK) DATA CENTRE LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -161,6 +175,66 @@
       ],
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Iron Mountain (UK) Data Centre Limited, company number 10885528 (England and Wales), private limited company; active, incorporated 26 July 2017",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Matched on the Companies House register by name. The operator's own pages were not checked for the legal name, so treat this as the likely company rather than a confirmed one.",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Mpn2 Magna Park North, Lutterworth, Leicestershire, England, LE17 4UE",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "52103 - Operation of warehousing and storage facilities for land transport activities; 62090 - Other information technology service activities; 82990 - Other business support service activities not elsewhere classified",
+      "items": [
+        "52103 - Operation of warehousing and storage facilities for land transport activities",
+        "62090 - Other information technology service activities",
+        "82990 - Other business support service activities not elsewhere classified"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Iron Mountain Incorporated (General Corporation Law), registration 5559325",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

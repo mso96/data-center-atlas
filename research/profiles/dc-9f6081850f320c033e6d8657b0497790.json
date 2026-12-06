@@ -33,6 +33,27 @@
       "title": "PeeringDB — Equinix LD3 - London, Park Royal",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03672650",
+      "title": "Companies House — EQUINIX (UK) LIMITED (03672650)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03672650/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of EQUINIX (UK) LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-evidence",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-CP3409BH",
+      "title": "Environment Agency public register — permit EPR/CP3409BH (Equinix (UK) Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -205,6 +226,65 @@
       ],
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Equinix (UK) Limited, company number 03672650 (England and Wales), private limited company; active, incorporated 18 November 1998",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Equinix (UK) Limited holds the government register permit for Equinix LD11x. It is shown here as Equinix's UK company; the register does not name the holder for this building.",
+      "sourceIds": [
+        "ch-evidence",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Computershare Governance Services The Pavilions, Bridgwater Road, Bristol, England, BS13 8FD",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "82990 - Other business support service activities not elsewhere classified",
+      "items": [
+        "82990 - Other business support service activities not elsewhere classified"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Equinix, Inc. (United States (Delaware)), registration 77-0487526",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

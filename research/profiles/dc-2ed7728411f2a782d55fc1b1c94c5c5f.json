@@ -24,6 +24,20 @@
       "title": "Colt DCS — London 5",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/07306352",
+      "title": "Companies House — COLT DATA CENTRE SERVICES UK LIMITED (07306352)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-evidence",
+      "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-DP3107LF",
+      "title": "Environment Agency public register — permit EPR/DP3107LF (Colt Data Centre Services UK Limited)",
+      "accessedAt": "2026-12-04",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -92,6 +106,54 @@
       "value": "Fibre from multiple providers with diverse low-latency routes to other London data centres",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Colt Data Centre Services UK Limited, company number 07306352 (England and Wales), private limited company; active, incorporated 6 July 2010",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Colt Data Centre Services UK Limited holds the government register permit for Colt Powergate. It is shown here as Colt Data Centre Services's UK company; the register does not name the holder for this building.",
+      "sourceIds": [
+        "ch-evidence",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Colt House, 20 Great Eastern Street, London, England, EC2A 3EH",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "63110 - Data processing, hosting and related activities",
+      "items": [
+        "63110 - Data processing, hosting and related activities"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

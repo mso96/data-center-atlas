@@ -31,6 +31,20 @@
       "title": "PeeringDB — nLighten Nottingham EMA1",
       "accessedAt": "2026-12-05",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/11665082",
+      "title": "Companies House — NLIGHTEN UK OPCO LIMITED (11665082)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/11665082/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of NLIGHTEN UK OPCO LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -161,6 +175,78 @@
       "value": "PeeringDB lists 2 networks at this facility (record \"nLighten Nottingham EMA1\")",
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Nlighten UK Opco Limited, company number 11665082 (England and Wales), private limited company; active, incorporated 7 November 2018",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Matched on the Companies House register by name (formerly Proximity Data Centres Limited). The operator's own pages were not checked for the legal name, so treat this as the likely company rather than a confirmed one.",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Proximity House Unit 2, Chester Gates, Dunkirk, Chester, England, CH1 6LT",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62030 - Computer facilities management activities; 68100 - Buying and selling of own real estate; 68209 - Other letting and operating of own or leased real estate; 68320 - Management of real estate on a fee or contract basis",
+      "items": [
+        "62030 - Computer facilities management activities",
+        "68100 - Buying and selling of own real estate",
+        "68209 - Other letting and operating of own or leased real estate",
+        "68320 - Management of real estate on a fee or contract basis"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Nlighten Uk Data Centres Limited (United Kingdom), registration 12406453",
+      "sourceIds": [
+        "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-renamed",
+      "section": "overview",
+      "category": "Company",
+      "label": "Previous company name",
+      "value": "Proximity Data Centres Limited(20 Mar 2020 - 02 Jan 2025)",
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

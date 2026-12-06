@@ -17,6 +17,20 @@
       "title": "Environment Agency public register — permit EPR/FB3795YE (Virgin Media Limited)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02591237",
+      "title": "Companies House — VIRGIN MEDIA LIMITED (02591237)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02591237/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of VIRGIN MEDIA LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -39,6 +53,66 @@
       "value": "EPR/FB3795YE, held by Virgin Media Limited; issued 6 April 2022 for medium combustion plant (standby generation)",
       "sourceIds": [
         "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Virgin Media Limited, company number 02591237 (England and Wales), private limited company; active, incorporated 13 March 1991",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "The government register record for this site names Virgin Media Limited as the permit holder.",
+      "sourceIds": [
+        "ea",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "500 Brook Drive, Reading, United Kingdom, RG2 6UU",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "42220 - Construction of utility projects for electricity and telecommunications; 61100 - Wired telecommunications activities",
+      "items": [
+        "42220 - Construction of utility projects for electricity and telecommunications",
+        "61100 - Wired telecommunications activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Virgin Media Operations Limited (United Kingdom (England And Wales)), registration 11118162",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

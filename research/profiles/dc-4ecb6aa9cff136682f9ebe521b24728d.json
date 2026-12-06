@@ -38,6 +38,27 @@
       "title": "PeeringDB — Global Switch London East",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06238341",
+      "title": "Companies House — GLOBAL SWITCH LIMITED (06238341)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06238341/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of GLOBAL SWITCH LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.globalswitch.com/legal",
+      "title": "Global Switch — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -116,6 +137,65 @@
       ],
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Global Switch Limited, company number 06238341 (England and Wales), private limited company; active, incorporated 4 May 2007",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Global Switch's own website names Global Switch Limited (company 06238341) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Nova North, Level 2, 11 Bressenden Place, London, United Kingdom, SW1E 5BY",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "82990 - Other business support service activities not elsewhere classified",
+      "items": [
+        "82990 - Other business support service activities not elsewhere classified"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Global Switch Holdings Ltd (Bvi Bc Act 2004)",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

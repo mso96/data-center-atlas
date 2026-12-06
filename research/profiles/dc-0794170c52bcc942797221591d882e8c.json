@@ -31,6 +31,20 @@
       "title": "Environment Agency public register — permit EPR/YP3329SB (VDC LHR11 Limited)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/OE003126",
+      "title": "Companies House — VDC LHR11 LIMITED (OE003126)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/OE003126/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of VDC LHR11 LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -89,6 +103,40 @@
       "value": "EPR/YP3329SB, held by VDC LHR11 Limited; issued 28 August 2024 for a combustion installation of 50 MW thermal input or more",
       "sourceIds": [
         "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "VDC LHR11 Limited, company number OE003126, overseas entity on the UK register since 4 November 2022",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "The government register record for this site names VDC LHR11 Limited as the permit holder.",
+      "sourceIds": [
+        "ea",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Digitalbridge Group, Inc. (State Of Maryland Law), registration D17285487",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

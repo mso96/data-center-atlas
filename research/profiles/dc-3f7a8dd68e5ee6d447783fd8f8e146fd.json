@@ -31,6 +31,20 @@
       "title": "DCD — Civo plans 8MW Edge data center for AI in Hertfordshire, UK (1 October 2026)",
       "accessedAt": "2026-12-04",
       "publishedAt": "2026-10-01"
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09568551",
+      "title": "Companies House — CIVO LIMITED (09568551)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.civo.com/legal/acceptable-use-policy",
+      "title": "Civo — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -104,6 +118,54 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Civo Limited, company number 09568551 (England and Wales), private limited company; active, incorporated 30 April 2015",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Civo's own website names Civo Limited (company 09568551) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "First Floor, 32-37 Cowper Street, London, England, EC2A 4AW",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62020 - Information technology consultancy activities",
+      "items": [
+        "62020 - Information technology consultancy activities"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

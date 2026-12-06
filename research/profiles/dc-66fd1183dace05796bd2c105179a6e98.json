@@ -42,6 +42,20 @@
       "title": "Digital Realty Power Avenue, Manor Royal — page archived 21 January 2022",
       "accessedAt": "2026-11-30",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05813740",
+      "title": "Companies House — DIGITAL REALTY (UK) LIMITED (05813740)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05813740/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of DIGITAL REALTY (UK) LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -205,6 +219,64 @@
       "value": "ISO 9001, 14001, 27001 and 50001; SOC 2, SOC 3 and PCI DSS (operator facility page)",
       "sourceIds": [
         "operator"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Digital Realty (UK) Limited, company number 05813740 (England and Wales), private limited company; active, incorporated 11 May 2006",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Matched on the Companies House register by name. The operator's own pages were not checked for the legal name, so treat this as the likely company rather than a confirmed one.",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "5th Floor 60 London Wall, London, United Kingdom, EC2M 5TQ",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "64209 - Activities of other holding companies not elsewhere classified",
+      "items": [
+        "64209 - Activities of other holding companies not elsewhere classified"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Digital Realty Trust Inc (Maryland), registration D07840788",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

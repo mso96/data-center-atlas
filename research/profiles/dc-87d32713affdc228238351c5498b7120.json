@@ -24,6 +24,20 @@
       "title": "Gravity Edge — LDN1 and LDN2 data centres",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/12769441",
+      "title": "Companies House — GRAVITY EDGE LDN 1 LIMITED (12769441)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/12769441/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of GRAVITY EDGE LDN 1 LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -154,6 +168,75 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Gravity Edge LDN 1 Limited, company number 12769441 (England and Wales), private limited company; active, incorporated 27 July 2020",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Matched on the Companies House register by name. The operator's own pages were not checked for the legal name, so treat this as the likely company rather than a confirmed one.",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "5 Churchill Place, 10th Floor, London, United Kingdom, E14 5HU",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "68100 - Buying and selling of own real estate",
+      "items": [
+        "68100 - Buying and selling of own real estate"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Gravity Edge Holdco (Uk) Limited (Companies Act 2006), registration 16303523",
+      "sourceIds": [
+        "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-renamed",
+      "section": "overview",
+      "category": "Company",
+      "label": "Previous company name",
+      "value": "Camberley Data Centre Venture Ltd(27 Jul 2020 - 02 Feb 2026)",
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

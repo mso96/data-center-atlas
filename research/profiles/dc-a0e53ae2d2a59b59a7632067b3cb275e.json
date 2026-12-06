@@ -38,6 +38,20 @@
       "title": "PeeringDB — HA Hosting DC2",
       "accessedAt": "2026-12-05",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06491361",
+      "title": "Companies House — HIGH AVAILABILITY HOSTING LIMITED (06491361)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.hahosting.com/",
+      "title": "High Availability Hosting — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -93,6 +107,55 @@
       "sourceIds": [
         "pdb",
         "pdb-2"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "High Availability Hosting Limited, company number 06491361 (England and Wales), private limited company; active, incorporated 1 February 2008",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "High Availability Hosting's own website names High Availability Hosting Limited (company 06491361) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Unit 7 Holbrook Commerce Park Holbrook Close, Off Holbrook Rise, Sheffield, South Yorkshire, S20 3FJ",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "46520 - Wholesale of electronic and telecommunications equipment and parts; 63110 - Data processing, hosting and related activities",
+      "items": [
+        "46520 - Wholesale of electronic and telecommunications equipment and parts",
+        "63110 - Data processing, hosting and related activities"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }
