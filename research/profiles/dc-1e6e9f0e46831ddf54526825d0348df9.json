@@ -35,6 +35,13 @@
       "title": "Natural Resources Wales — construction-stage surface water management plan (Microsoft, Celtic Way)",
       "accessedAt": "2026-12-05",
       "publishedAt": "2025-02-20"
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09616816",
+      "title": "Companies House — MSFT MCIO LIMITED (09616816)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -92,6 +99,54 @@
       "value": "The site-condition report gives the centre of the former Quinn Radiator site as National Grid reference 327895, 183968 (51.551208, -3.041407) and the nearest postcode as NP10 8BE",
       "sourceIds": [
         "nrw-h5"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "MSFT MCIO Limited, company number 09616816 (England and Wales), private limited company; active, incorporated 1 June 2015",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "The government register record for this site names MSFT MCIO Limited as the permit holder.",
+      "sourceIds": [
+        "nrw-app",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "1 Blossom Yard, Fourth Floor, London, United Kingdom, E1 6RS",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62090 - Other information technology service activities",
+      "items": [
+        "62090 - Other information technology service activities"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

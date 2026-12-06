@@ -31,6 +31,27 @@
       "title": "Vantage Data Centers — NGD is now part of Vantage",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06132144",
+      "title": "Companies House — VANTAGE DATA CENTERS UK LIMITED (06132144)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06132144/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of VANTAGE DATA CENTERS UK LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://vantage-dc-cardiff.co.uk/",
+      "title": "Vantage Data Centers — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -154,6 +175,65 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Vantage Data Centers UK Limited, company number 06132144 (England and Wales), private limited company; active, incorporated 1 March 2007",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Vantage Data Centers's own website names Vantage Data Centers UK Limited (company 06132144) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "2 Old Bath Road, Newbury, Berkshire, England, RG14 1QL",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62090 - Other information technology service activities",
+      "items": [
+        "62090 - Other information technology service activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Digitalbridge Group, Inc. (Nyse Regulation (Nyser))",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

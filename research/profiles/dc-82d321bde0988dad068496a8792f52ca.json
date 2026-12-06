@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-82d321bde0988dad068496a8792f52ca",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 8445 lists Digital Space - Telford (TEL), operated by Digital Space Group Ltd, at Digital Space Group, Hortonwood 37, Donnington, Telford, TF1 7GT, with 1 network present (record last updated 2026-06-01). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 8445 lists Digital Space - Telford (TEL), operated by Digital Space Group Ltd, at Digital Space Group, Hortonwood 37, Donnington, Telford, TF1 7GT, with 1 network present (record last updated 2026-06-01). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.digitalspace.co.uk/infrastructure/colocation/",
+    "label": "digitalspace.co.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/8445",
+      "title": "PeeringDB — Digital Space - Telford (TEL)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Digital Space - Telford (TEL) is a colocation facility in Telford listed in PeeringDB, the public interconnection database, under Digital Space Group Ltd.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"Digital Space - Telford (TEL)\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

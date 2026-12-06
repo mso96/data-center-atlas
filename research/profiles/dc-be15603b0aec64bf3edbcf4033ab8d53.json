@@ -31,6 +31,20 @@
       "title": "PeeringDB — Reliance House",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05256461",
+      "title": "Companies House — WILDCARD UK LIMITED (05256461)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://wildcard.net.uk/",
+      "title": "Wildcard Networks — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -137,6 +151,56 @@
       "value": "PeeringDB lists 10 networks at this facility (record \"Reliance House\")",
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Wildcard UK Limited, company number 05256461 (England and Wales), private limited company; active, incorporated 12 October 2004",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Wildcard Networks's own website names Wildcard UK Limited (company 05256461) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Reliance House, Skinnerburn Road, Newcastle Upon Tyne, NE4 7AN",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "61100 - Wired telecommunications activities; 61200 - Wireless telecommunications activities; 62030 - Computer facilities management activities",
+      "items": [
+        "61100 - Wired telecommunications activities",
+        "61200 - Wireless telecommunications activities",
+        "62030 - Computer facilities management activities"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

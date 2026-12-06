@@ -1,6 +1,6 @@
 {
  "description": "Reviewed United Kingdom corrections, hides and official additions. Apply with: npm run curate -- --file research/uk-curation.json",
- "reviewedAt": "2026-12-05",
+ "reviewedAt": "2026-12-06",
  "country": "GB",
  "additionSource": "atlas-uk-official",
  "fixes": [
@@ -2758,6 +2758,642 @@
     "https://publicregister.naturalresources.wales/Search/Download?RecordId=178403",
     "https://publicregister.naturalresources.wales/Search/Download?RecordId=181730"
    ]
+  },
+  {
+   "sourceId": "peeringdb-fac-335",
+   "name": "The Bunker (Ash)",
+   "operator": "The Bunker Secure Hosting Ltd",
+   "city": "Sandwich",
+   "address": "Ash Radar Station, Marshborough Road, Sandwich, CT13 0PL, United Kingdom",
+   "latitude": 51.270353,
+   "longitude": 1.299051,
+   "sourceUrl": "https://www.peeringdb.com/fac/335",
+   "sources": [
+    "https://www.peeringdb.com/fac/335"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-428",
+   "name": "iomart DC2 London",
+   "operator": "iomart Hosting Limited",
+   "city": "London",
+   "address": "Epworth Street, London, EC2A 4DN, United Kingdom",
+   "latitude": 51.522811,
+   "longitude": -0.085248,
+   "sourceUrl": "https://www.peeringdb.com/fac/428",
+   "sources": [
+    "https://www.peeringdb.com/fac/428"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-656",
+   "name": "The Bunker (Newbury)",
+   "operator": "The Bunker Secure Hosting Ltd",
+   "city": "Thatcham",
+   "address": "Venture West, Greenham Business Park, Thatcham, RG19 6HX, United Kingdom",
+   "latitude": 51.377028,
+   "longitude": -1.290761,
+   "sourceUrl": "https://www.peeringdb.com/fac/656",
+   "sources": [
+    "https://www.peeringdb.com/fac/656"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-840",
+   "name": "Reading Data Centre RDC",
+   "operator": "NXLayer Ltd",
+   "city": "Reading",
+   "address": "58 Portman Road, Reading, RG30 1EA, United Kingdom",
+   "latitude": 51.461514,
+   "longitude": -1.000369,
+   "sourceUrl": "https://www.peeringdb.com/fac/840",
+   "sources": [
+    "https://www.peeringdb.com/fac/840"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-1207",
+   "name": "Bournemouth Data Centre",
+   "operator": "MAINFRAME & CYBERNETIC SYSTEMS LIMITED",
+   "city": "Bournemouth",
+   "address": "County Gates House, 300 Poole Road, Bournemouth, BH12 1AZ, United Kingdom",
+   "latitude": 50.724037,
+   "longitude": -1.906536,
+   "sourceUrl": "https://www.peeringdb.com/fac/1207",
+   "sources": [
+    "https://www.peeringdb.com/fac/1207"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-1331",
+   "name": "ServerChoice SC-2",
+   "operator": "ServerChoice Ltd",
+   "city": "Welwyn Garden City",
+   "address": "BioPark, Broadwater Road, Welwyn Garden City, AL7 3AX, United Kingdom",
+   "latitude": 51.797837,
+   "longitude": -0.200128,
+   "sourceUrl": "https://www.peeringdb.com/fac/1331",
+   "sources": [
+    "https://www.peeringdb.com/fac/1331"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-1728",
+   "name": "Safehosts Cheltenham",
+   "operator": "SAFE HOSTS INTERNET LLP",
+   "city": "Cheltenham",
+   "address": "Saxon House, Saxon Way, Cheltenham, GL52 6QX, United Kingdom",
+   "latitude": 51.895003,
+   "longitude": -2.058597,
+   "sourceUrl": "https://www.peeringdb.com/fac/1728",
+   "sources": [
+    "https://www.peeringdb.com/fac/1728"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-1740",
+   "name": "iomart DC9 Gosport",
+   "operator": "iomart Hosting Limited",
+   "city": "Gosport",
+   "address": "2 Frater Gate Business Park, Aerodrome Road, Gosport, PO13 0GW, United Kingdom",
+   "latitude": 50.825489,
+   "longitude": -1.163068,
+   "sourceUrl": "https://www.peeringdb.com/fac/1740",
+   "sources": [
+    "https://www.peeringdb.com/fac/1740"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-1959",
+   "name": "Bytemark YO26 DC1",
+   "operator": "Bytemark Limited",
+   "city": "York",
+   "address": "2 Opus Avenue, York, YO26 6BL, United Kingdom",
+   "latitude": 53.979805,
+   "longitude": -1.129649,
+   "sourceUrl": "https://www.peeringdb.com/fac/1959",
+   "sources": [
+    "https://www.peeringdb.com/fac/1959"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-2168",
+   "name": "Midlands Technology Centre",
+   "operator": "Oosha Ltd",
+   "city": "Wolverhampton",
+   "address": "Midlands Technology Centre, Broadlands, Wolverhampton, WV10 6TA, United Kingdom",
+   "latitude": 52.636219,
+   "longitude": -2.124148,
+   "sourceUrl": "https://www.peeringdb.com/fac/2168",
+   "sources": [
+    "https://www.peeringdb.com/fac/2168"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-2229",
+   "name": "Nasstar GBTEL01 Datapoint House",
+   "operator": "Nasstar Plc",
+   "city": "Telford",
+   "address": "Datapoint House, 400 Queensway Business Park, Telford, TF1 7UL, United Kingdom",
+   "latitude": 52.718369,
+   "longitude": -2.483833,
+   "sourceUrl": "https://www.peeringdb.com/fac/2229",
+   "sources": [
+    "https://www.peeringdb.com/fac/2229"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-2384",
+   "name": "aql DC5",
+   "operator": "(aq) networks limited",
+   "city": "Leeds",
+   "address": "Canon House, Apex Way, Leeds, LS11 5LN, United Kingdom",
+   "latitude": 53.785665,
+   "longitude": -1.543402,
+   "sourceUrl": "https://www.peeringdb.com/fac/2384",
+   "sources": [
+    "https://www.peeringdb.com/fac/2384"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-3144",
+   "name": "Fastnet Brighton Datacentre",
+   "operator": "Fastnet",
+   "city": "Brighton",
+   "address": "Ditchling Road, Brighton, BN1 4ST, United Kingdom",
+   "latitude": 50.833232,
+   "longitude": -0.134438,
+   "sourceUrl": "https://www.peeringdb.com/fac/3144",
+   "sources": [
+    "https://www.peeringdb.com/fac/3144"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-3150",
+   "name": "VeloxServ DC1 - Wolverhampton",
+   "operator": "VeloxServ Communications Ltd",
+   "city": "Wolverhampton",
+   "address": "Merryhills Enterprise Park, Park Lane, Wolverhampton, WV10 9TJ, United Kingdom",
+   "latitude": 52.601694,
+   "longitude": -2.110023,
+   "sourceUrl": "https://www.peeringdb.com/fac/3150",
+   "sources": [
+    "https://www.peeringdb.com/fac/3150"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-4088",
+   "name": "Templus DC London LON02",
+   "operator": "TEMPLUS DATACENTERS",
+   "city": "London",
+   "address": "Princes Court Wapping Lane, London, E1W 2DA, United Kingdom",
+   "latitude": 51.508405,
+   "longitude": -0.057938,
+   "sourceUrl": "https://www.peeringdb.com/fac/4088",
+   "sources": [
+    "https://www.peeringdb.com/fac/4088"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-4351",
+   "name": "South West Communications Exeter",
+   "operator": "South West Communications Group Ltd",
+   "city": "Exeter",
+   "address": "Moor Lane, Sowton, Exeter, EX2 7JF, United Kingdom",
+   "latitude": 50.724528,
+   "longitude": -3.466297,
+   "sourceUrl": "https://www.peeringdb.com/fac/4351",
+   "sources": [
+    "https://www.peeringdb.com/fac/4351"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-4463",
+   "name": "Bolton Customer Hosting Centre",
+   "operator": "Imerja Ltd",
+   "city": "Bolton",
+   "address": "Hallmark House, Paragon Business Park, Chorley New Road, Bolton, BL6 6HG, United Kingdom",
+   "latitude": 53.585111,
+   "longitude": -2.526115,
+   "sourceUrl": "https://www.peeringdb.com/fac/4463",
+   "sources": [
+    "https://www.peeringdb.com/fac/4463"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-6462",
+   "name": "VeloxServ DC2 - Wolverhampton",
+   "operator": "VeloxServ Communications Ltd",
+   "city": "Wolverhampton",
+   "address": "Merryhills Enterprise Park, Wolverhampton, WV10 9TJ, United Kingdom",
+   "latitude": 52.601694,
+   "longitude": -2.110023,
+   "sourceUrl": "https://www.peeringdb.com/fac/6462",
+   "sources": [
+    "https://www.peeringdb.com/fac/6462"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-6767",
+   "name": "Exascale - Telford (TEL0)",
+   "operator": "Exascale",
+   "city": "Telford",
+   "address": "Unit 26, Trench Lock 3, Telford, TF1 5ST, United Kingdom",
+   "latitude": 52.707476,
+   "longitude": -2.467565,
+   "sourceUrl": "https://www.peeringdb.com/fac/6767",
+   "sources": [
+    "https://www.peeringdb.com/fac/6767"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-7216",
+   "name": "ChunkyChips Data Centre",
+   "operator": "ChunkyChips.net Limited",
+   "city": "Basildon",
+   "address": "Carnival Business Park, Basildon, SS14 3WN, United Kingdom",
+   "latitude": 51.583979,
+   "longitude": 0.467159,
+   "sourceUrl": "https://www.peeringdb.com/fac/7216",
+   "sources": [
+    "https://www.peeringdb.com/fac/7216"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-8035",
+   "name": "Creslow Park",
+   "operator": "Single Mode Networks",
+   "city": "Aylesbury",
+   "address": "Creslow Park, Whitchurch, Aylesbury, HP22 4EH, United Kingdom",
+   "latitude": 51.889476,
+   "longitude": -0.822882,
+   "sourceUrl": "https://www.peeringdb.com/fac/8035",
+   "sources": [
+    "https://www.peeringdb.com/fac/8035"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-8445",
+   "name": "Digital Space - Telford (TEL)",
+   "operator": "Digital Space Group Ltd",
+   "city": "Telford",
+   "address": "Digital Space Group, Hortonwood 37, Donnington, Telford, TF1 7GT, United Kingdom",
+   "latitude": 52.719531,
+   "longitude": -2.455998,
+   "sourceUrl": "https://www.peeringdb.com/fac/8445",
+   "sources": [
+    "https://www.peeringdb.com/fac/8445"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-8447",
+   "name": "Digital Space - Newport (NPT)",
+   "operator": "Digital Space Group Ltd",
+   "city": "Newport",
+   "address": "Digital Space Group, Audley Avenue Industrial Estate, Newport, TF10 7BX, United Kingdom",
+   "latitude": 52.762905,
+   "longitude": -2.362423,
+   "sourceUrl": "https://www.peeringdb.com/fac/8447",
+   "sources": [
+    "https://www.peeringdb.com/fac/8447"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-9234",
+   "name": "Legend Data Centres",
+   "operator": "Legend Communications Limited",
+   "city": "Bradford",
+   "address": "The Legend Building, 173 Sunbridge Road, Bradford, BD1 2HB, United Kingdom",
+   "latitude": 53.795213,
+   "longitude": -1.762585,
+   "sourceUrl": "https://www.peeringdb.com/fac/9234",
+   "sources": [
+    "https://www.peeringdb.com/fac/9234"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-9310",
+   "name": "Prescient Data Centres Northern Ireland",
+   "operator": "Prescient Data Centres Northern Ireland",
+   "city": "Coleraine",
+   "address": "Atlantic Link Enterprise Campus, Portstewart Rd, Coleraine, BT52 1FA, United Kingdom",
+   "latitude": 55.144695,
+   "longitude": -6.66713,
+   "sourceUrl": "https://www.peeringdb.com/fac/9310",
+   "sources": [
+    "https://www.peeringdb.com/fac/9310"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-9361",
+   "name": "UK Servers Coventry",
+   "operator": "UK Dedicated Servers Limited",
+   "city": "Coventry",
+   "address": "Continuity House, 205 Torrington Avenue, Coventry, CV4 9UT, United Kingdom",
+   "latitude": 52.39758,
+   "longitude": -1.578225,
+   "sourceUrl": "https://www.peeringdb.com/fac/9361",
+   "sources": [
+    "https://www.peeringdb.com/fac/9361"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-9362",
+   "name": "ABStation",
+   "operator": "Thames Network Limited",
+   "city": "Greenwich",
+   "address": "Unit 50, New Lydenburg Commercial Estate, New Lydenburg Street, Greenwich, SE7 8NE, United Kingdom",
+   "latitude": 51.491891,
+   "longitude": 0.035529,
+   "sourceUrl": "https://www.peeringdb.com/fac/9362",
+   "sources": [
+    "https://www.peeringdb.com/fac/9362"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-10409",
+   "name": "Cogent London CDC",
+   "operator": "Cogent Communications, Inc.",
+   "city": "London",
+   "address": "20 Mastmaker Road, Isle of Dogs, London, E14 9UB, United Kingdom",
+   "latitude": 51.499498,
+   "longitude": -0.021649,
+   "sourceUrl": "https://www.peeringdb.com/fac/10409",
+   "sources": [
+    "https://www.peeringdb.com/fac/10409"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-11090",
+   "name": "HA Hosting DC3",
+   "operator": "High Availability Hosting Limited",
+   "city": "Wolverhampton",
+   "address": "Merryhills Enterprise Park, Wolverhampton, WV10 9TJ, United Kingdom",
+   "latitude": 52.601694,
+   "longitude": -2.110023,
+   "sourceUrl": "https://www.peeringdb.com/fac/11090",
+   "sources": [
+    "https://www.peeringdb.com/fac/11090"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-11352",
+   "name": "MyHostingSpace - Peterborough",
+   "operator": "DSM (GB) Limited",
+   "city": "Peterborough",
+   "address": "DSM Group, Sibson Airfield, Peterborough, PE8 6NE, United Kingdom",
+   "latitude": 52.555237,
+   "longitude": -0.389695,
+   "sourceUrl": "https://www.peeringdb.com/fac/11352",
+   "sources": [
+    "https://www.peeringdb.com/fac/11352"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-11899",
+   "name": "Angel House",
+   "operator": "IT Professional Services Limited",
+   "city": "Durham",
+   "address": "Angel House, Chester Le Street, Durham, DH2 1AQ, United Kingdom",
+   "latitude": 54.875211,
+   "longitude": -1.592227,
+   "sourceUrl": "https://www.peeringdb.com/fac/11899",
+   "sources": [
+    "https://www.peeringdb.com/fac/11899"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-12221",
+   "name": "Cloud Innovation Poole Data Center",
+   "operator": "Cloud Innovation Limited",
+   "city": "Poole",
+   "address": "Unit 6, The Concept Center, Innovation Close, Poole, BH12 4QD, United Kingdom",
+   "latitude": 50.743247,
+   "longitude": -1.952122,
+   "sourceUrl": "https://www.peeringdb.com/fac/12221",
+   "sources": [
+    "https://www.peeringdb.com/fac/12221"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-12371",
+   "name": "LCRDC",
+   "operator": "Baltic Broadband Limited",
+   "city": "Liverpool",
+   "address": "Liverpool City Region Data Centres, King Edward Industrial Estate, Liverpool, L3 7HJ, United Kingdom",
+   "latitude": 53.411349,
+   "longitude": -2.997526,
+   "sourceUrl": "https://www.peeringdb.com/fac/12371",
+   "sources": [
+    "https://www.peeringdb.com/fac/12371"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-13091",
+   "name": "VeloxServ DC3 - Redditch",
+   "operator": "VeloxServ Communications Ltd",
+   "city": "Redditch",
+   "address": "Prospect House, Fishing Line Road, Redditch, B97 6EW, United Kingdom",
+   "latitude": 52.310785,
+   "longitude": -1.936758,
+   "sourceUrl": "https://www.peeringdb.com/fac/13091",
+   "sources": [
+    "https://www.peeringdb.com/fac/13091"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-13691",
+   "name": "Getronics, The Babbage Centre",
+   "operator": "Getronics N.V.",
+   "city": "Runcorn",
+   "address": "The Heath Business and Technical Park, Runcorn, WA7 4QX, United Kingdom",
+   "latitude": 53.324698,
+   "longitude": -2.732899,
+   "sourceUrl": "https://www.peeringdb.com/fac/13691",
+   "sources": [
+    "https://www.peeringdb.com/fac/13691"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-14902",
+   "name": "CWCS DCN3",
+   "operator": "CWCS Managed Hosting",
+   "city": "Nottingham",
+   "address": "3 Padge Road, Beeston, Nottingham, NG9 2JR, United Kingdom",
+   "latitude": 52.927098,
+   "longitude": -1.19906,
+   "sourceUrl": "https://www.peeringdb.com/fac/14902",
+   "sources": [
+    "https://www.peeringdb.com/fac/14902"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-15769",
+   "name": "Exascale - Wolverhampton (WLV0)",
+   "operator": "Exascale",
+   "city": "Wolverhampton",
+   "address": "Exascale, Wulfrun Trading Estate, Wolverhampton, WV10 6HH, United Kingdom",
+   "latitude": 52.598314,
+   "longitude": -2.127834,
+   "sourceUrl": "https://www.peeringdb.com/fac/15769",
+   "sources": [
+    "https://www.peeringdb.com/fac/15769"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-16926",
+   "name": "Data Vault - Bournemouth (BCP01)",
+   "operator": "Dark Nebulae",
+   "city": "Bournemouth",
+   "address": "106 Old Christchurch Road, Bournemouth, BH1 1LR, United Kingdom",
+   "latitude": 50.721625,
+   "longitude": -1.875518,
+   "sourceUrl": "https://www.peeringdb.com/fac/16926",
+   "sources": [
+    "https://www.peeringdb.com/fac/16926"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "peeringdb-fac-16997",
+   "name": "Aptum Portsmouth",
+   "operator": "Aptum Technologies",
+   "city": "Havant",
+   "address": "Langstone Technology Park, Langstone Road, Building 5000, Havant, PO9 1SA, United Kingdom",
+   "latitude": 50.846449,
+   "longitude": -0.9889,
+   "sourceUrl": "https://www.peeringdb.com/fac/16997",
+   "sources": [
+    "https://www.peeringdb.com/fac/16997"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "planit-westnorthamptonshire-2025-3287-maf",
+   "name": "Aston Martin F1 Silverstone Data Centre",
+   "operator": "Aston Martin Formula One Team",
+   "city": "Silverstone",
+   "address": "Aston Martin F1, Buckingham Road, Silverstone, NN12 8TJ, United Kingdom",
+   "latitude": 52.075897,
+   "longitude": -1.029609,
+   "sourceUrl": "https://wnc.planning-register.co.uk/Planning/Display/2025/3287/MAF",
+   "sources": [
+    "https://wnc.planning-register.co.uk/Planning/Display/2025/3287/MAF",
+    "https://www.planit.org.uk/planapplic/WestNorthamptonshire/2025/3287/MAF/"
+   ],
+   "status": "operational"
+  },
+  {
+   "sourceId": "planit-solihull-pl-2024-01272-ppfl",
+   "name": "Jaguar Land Rover Lode Lane Data Centre",
+   "operator": "Jaguar Land Rover",
+   "city": "Solihull",
+   "address": "Jaguar Land Rover, Lode Lane, Solihull, B92 8NW, United Kingdom",
+   "latitude": 52.435574,
+   "longitude": -1.777663,
+   "sourceUrl": "https://publicaccess.solihull.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=SG1QPVOEJ6F00",
+   "sources": [
+    "https://publicaccess.solihull.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=SG1QPVOEJ6F00",
+    "https://www.planit.org.uk/planapplic/Solihull/PL/2024/01272/PPFL/"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "planit-easthertfordshire-3-22-0670-ful",
+   "name": "GSK Ware Data Centre",
+   "operator": "GSK",
+   "city": "Ware",
+   "address": "GlaxoSmithKline Services Ltd, 45 Priory Street, Ware, SG12 0DJ, United Kingdom",
+   "latitude": 51.811682,
+   "longitude": -0.039689,
+   "sourceUrl": "https://publicaccess.eastherts.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=R9HVH8GLK5V00",
+   "sources": [
+    "https://publicaccess.eastherts.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=R9HVH8GLK5V00",
+    "https://www.planit.org.uk/planapplic/EastHertfordshire/3/22/0670/FUL/"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "planit-charnwood-p-22-0023-2",
+   "name": "Loughborough University Energy and Data Centre",
+   "operator": "Loughborough University",
+   "city": "Loughborough",
+   "address": "Whitworth Tower, Elvyn Way, Loughborough University, Loughborough, LE11 3UA, United Kingdom",
+   "latitude": 52.765664,
+   "longitude": -1.233426,
+   "sourceUrl": "https://planningexplorer.charnwood.gov.uk/Assure/ES/Presentation/Planning/OnlinePlanning/OnlinePlanningOverview?applicationNumber=P%2F22%2F0023%2F2",
+   "sources": [
+    "https://planningexplorer.charnwood.gov.uk/Assure/ES/Presentation/Planning/OnlinePlanning/OnlinePlanningOverview?applicationNumber=P%2F22%2F0023%2F2",
+    "https://www.planit.org.uk/planapplic/Charnwood/P/22/0023/2/"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "planit-centralbedfordshire-cb-23-01594-full",
+   "name": "Cranfield University Data Centre (Building 49)",
+   "operator": "Cranfield University",
+   "city": "Cranfield",
+   "address": "Building 49, Cranfield University, College Road, Cranfield, MK43 0ST, United Kingdom",
+   "latitude": 52.075224,
+   "longitude": -0.627193,
+   "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/acolnetcgi.gov?ACTION=UNWRAP&RIPNAME=Root.PgeResultDetail&TheSystemkey=633783",
+   "sources": [
+    "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/acolnetcgi.gov?ACTION=UNWRAP&RIPNAME=Root.PgeResultDetail&TheSystemkey=633783",
+    "https://www.planit.org.uk/planapplic/CentralBedfordshire/CB/23/01594/FULL/"
+   ],
+   "status": "planned"
+  },
+  {
+   "sourceId": "planit-reading-pl-26-1317",
+   "name": "Microsoft Thames Valley Park Data Centre",
+   "operator": "Microsoft",
+   "city": "Wokingham",
+   "address": "Thames Valley Park Drive, Earley, Wokingham, RG6 1WG, United Kingdom",
+   "latitude": 51.461225,
+   "longitude": -0.925986,
+   "sourceUrl": "https://publicregister.reading.gov.uk/pr/s/detail/a0zP200000C7sMXIAZ",
+   "sources": [
+    "https://publicregister.reading.gov.uk/pr/s/detail/a0zP200000C7sMXIAZ",
+    "https://www.planit.org.uk/planapplic/Reading/PL/26/1317/"
+   ],
+   "status": "planned"
   }
  ],
  "hidden": [

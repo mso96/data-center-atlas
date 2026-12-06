@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-f27a05e57f9c91edbfd62d8282dd1179",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 9361 lists UK Servers Coventry, operated by UK Dedicated Servers Limited, at Continuity House, 205 Torrington Avenue, Coventry, CV4 9UT, with 26 networks present (record last updated 2025-11-04). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 9361 lists UK Servers Coventry, operated by UK Dedicated Servers Limited, at Continuity House, 205 Torrington Avenue, Coventry, CV4 9UT, with 26 networks present (record last updated 2025-11-04). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.ukservers.com/",
+    "label": "ukservers.com",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/9361",
+      "title": "PeeringDB — UK Servers Coventry",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "UK Servers Coventry is a colocation facility in Coventry listed in PeeringDB, the public interconnection database, under UK Dedicated Servers Limited.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 26 networks at this facility (record \"UK Servers Coventry\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

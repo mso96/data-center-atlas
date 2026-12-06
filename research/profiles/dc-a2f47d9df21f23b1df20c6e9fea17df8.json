@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-a2f47d9df21f23b1df20c6e9fea17df8",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 12371 lists LCRDC, operated by Baltic Broadband Limited, at Liverpool City Region Data Centres, King Edward Industrial Estate, Liverpool, L3 7HJ, with 2 networks present (record last updated 2026-11-23). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 12371 lists LCRDC, operated by Baltic Broadband Limited, at Liverpool City Region Data Centres, King Edward Industrial Estate, Liverpool, L3 7HJ, with 2 networks present (record last updated 2026-11-23). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.balticbroadband.co.uk",
+    "label": "balticbroadband.co.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/12371",
+      "title": "PeeringDB — LCRDC",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "LCRDC is a colocation facility in Liverpool listed in PeeringDB, the public interconnection database, under Baltic Broadband Limited.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks at this facility (record \"LCRDC\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

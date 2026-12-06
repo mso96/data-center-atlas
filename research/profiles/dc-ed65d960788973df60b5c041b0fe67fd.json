@@ -24,6 +24,27 @@
       "title": "Kao Data — Manchester",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09227383",
+      "title": "Companies House — HARLOW OPERATIONS LIMITED (09227383)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09227383/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of HARLOW OPERATIONS LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.kaodata.com/",
+      "title": "Kao Data — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -96,6 +117,67 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Harlow Operations Limited, company number 09227383 (England and Wales), private limited company; active, incorporated 19 September 2014",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Kao Data's own website names Harlow Operations Limited (company 09227383) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Kao Data Campus, London Road, Harlow, England, CM17 9NA",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62090 - Other information technology service activities; 63110 - Data processing, hosting and related activities; 68209 - Other letting and operating of own or leased real estate",
+      "items": [
+        "62090 - Other information technology service activities",
+        "63110 - Data processing, hosting and related activities",
+        "68209 - Other letting and operating of own or leased real estate"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Kd Opco Limited (United Kingdom (England & Wales)), registration 15109506",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

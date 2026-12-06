@@ -26,6 +26,13 @@
       "title": "Archaeology Data Service — Hatherley (2009), Melville Gate Data Centre, Dalkeith (Headland Archaeology)",
       "accessedAt": "2026-12-05",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC045551",
+      "title": "Companies House — NATWEST GROUP PLC (SC045551)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -71,6 +78,54 @@
       "value": "Built on the site of Elginhaugh Roman fort, partly excavated in the 1980s",
       "sourceIds": [
         "ads"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Natwest Group plc, company number SC045551 (Scotland), public limited company; active, incorporated 25 March 1968",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "The government register record for this site names Natwest Group plc as the permit holder.",
+      "sourceIds": [
+        "sepa",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "36 St Andrew Square, Edinburgh, EH2 2YB",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "64205 - Activities of financial services holding companies",
+      "items": [
+        "64205 - Activities of financial services holding companies"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

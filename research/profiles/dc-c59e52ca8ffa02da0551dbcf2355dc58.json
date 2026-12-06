@@ -31,6 +31,27 @@
       "title": "PeeringDB — ANS - MAN6",
       "accessedAt": "2026-12-05",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03176761",
+      "title": "Companies House — ANS GROUP LIMITED (03176761)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03176761/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of ANS GROUP LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://ans.co.uk/",
+      "title": "ANS — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -172,6 +193,68 @@
       ],
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "ANS Group Limited, company number 03176761 (England and Wales), private limited company; active, incorporated 22 March 1996",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "ANS's own website names ANS Group Limited (company 03176761) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "1 Archway, Birley Fields, Manchester, England, M15 5QJ",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "61900 - Other telecommunications activities; 62020 - Information technology consultancy activities; 62030 - Computer facilities management activities; 62090 - Other information technology service activities",
+      "items": [
+        "61900 - Other telecommunications activities",
+        "62020 - Information technology consultancy activities",
+        "62030 - Computer facilities management activities",
+        "62090 - Other information technology service activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Project Daytona Bidco Limited (England And Wales), registration 10058919",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

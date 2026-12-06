@@ -17,6 +17,20 @@
       "title": "Environment Agency public register — permit EPR/VB3295YY (Colt Technology Services)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02452736",
+      "title": "Companies House — COLT TECHNOLOGY SERVICES (02452736)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02452736/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of COLT TECHNOLOGY SERVICES",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -39,6 +53,64 @@
       "value": "EPR/VB3295YY, held by Colt Technology Services; issued 6 October 2022",
       "sourceIds": [
         "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Colt Technology Services, company number 02452736 (England and Wales), private unlimited company; active, incorporated 15 December 1989",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Matched on the Companies House register by name. The operator's own pages were not checked for the legal name, so treat this as the likely company rather than a confirmed one.",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Colt House, 20 Great Eastern Street, London, England, EC2A 3EH",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "61900 - Other telecommunications activities",
+      "items": [
+        "61900 - Other telecommunications activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Colt Telecom Limited (Companies Act 2006), registration 03265299",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

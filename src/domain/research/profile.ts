@@ -3,7 +3,7 @@ const text=z.string().trim().min(1).max(3000);
 export const researchSourceSchema=z.object({id:text,url:z.url().refine(s=>new URL(s).protocol==="https:","Use an HTTPS primary source"),title:text,accessedAt:z.iso.date(),publishedAt:z.iso.date().nullable()}).strict();
 /** Key facts that also appear in the At a glance box; each key is used at most once per profile. */
 export const glanceKeys=["itPower","totalPower","space","opened","tier","carrierNeutral"] as const;
-export const researchFactSchema=z.object({id:text,section:z.enum(["overview","specs","location"]),category:z.enum(["Summary","Services","History","Capacity","Power","Cooling","Sustainability","Connectivity","Security","Compliance","Location"]),label:text,value:text,
+export const researchFactSchema=z.object({id:text,section:z.enum(["overview","specs","location"]),category:z.enum(["Summary","Services","History","Capacity","Power","Cooling","Sustainability","Connectivity","Security","Compliance","Location","Company"]),label:text,value:text,
  /** Optional list form of the value (carriers, certificates, services), rendered as tags. */
  items:z.array(z.string().trim().min(1).max(200)).min(1).max(80).optional(),
  glance:z.enum(glanceKeys).optional(),

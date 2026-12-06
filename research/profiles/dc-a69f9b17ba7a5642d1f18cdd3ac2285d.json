@@ -31,6 +31,13 @@
       "title": "Datatech UK — home page",
       "accessedAt": "2026-12-05",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05696509",
+      "title": "Companies House — DATATECH UK LTD (05696509)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -107,6 +114,56 @@
       "value": "Internal and external recorded CCTV, security patrols, logged electronic door access and FM-200 gas fire suppression",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Datatech UK Ltd, company number 05696509 (England and Wales), private limited company; in liquidation, incorporated 2 February 2006",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Matched on the Companies House register by name. The operator's own pages were not checked for the legal name, so treat this as the likely company rather than a confirmed one.",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "8th Floor One Temple Row, Birmingham, B2 5LG",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "61100 - Wired telecommunications activities; 61900 - Other telecommunications activities; 62020 - Information technology consultancy activities; 63110 - Data processing, hosting and related activities",
+      "items": [
+        "61100 - Wired telecommunications activities",
+        "61900 - Other telecommunications activities",
+        "62020 - Information technology consultancy activities",
+        "63110 - Data processing, hosting and related activities"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

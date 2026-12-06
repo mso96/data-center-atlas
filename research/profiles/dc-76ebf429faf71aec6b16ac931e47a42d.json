@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-76ebf429faf71aec6b16ac931e47a42d",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 3144 lists Fastnet Brighton Datacentre, operated by Fastnet, at Ditchling Road, Brighton, BN1 4ST, with 2 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 3144 lists Fastnet Brighton Datacentre, operated by Fastnet, at Ditchling Road, Brighton, BN1 4ST, with 2 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/3144",
+      "title": "PeeringDB — Fastnet Brighton Datacentre",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Fastnet Brighton Datacentre is a colocation facility in Brighton listed in PeeringDB, the public interconnection database, under Fastnet.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks at this facility (record \"Fastnet Brighton Datacentre\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-963af4bb98c11be41934bf944e6426df",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 840 lists Reading Data Centre RDC, operated by NXLayer Ltd, at 58 Portman Road, Reading, RG30 1EA, with 3 networks present (record last updated 2026-11-03). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 840 lists Reading Data Centre RDC, operated by NXLayer Ltd, at 58 Portman Road, Reading, RG30 1EA, with 3 networks present (record last updated 2026-11-03). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.nxlayer.net",
+    "label": "nxlayer.net",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/840",
+      "title": "PeeringDB — Reading Data Centre RDC",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Reading Data Centre RDC is a colocation facility in Reading listed in PeeringDB, the public interconnection database, under NXLayer Ltd.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 3 networks at this facility (record \"Reading Data Centre RDC\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

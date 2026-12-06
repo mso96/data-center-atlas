@@ -26,6 +26,27 @@
       "title": "Netwise — London East data centre",
       "accessedAt": "2026-12-05",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/07098838",
+      "title": "Companies House — NETWISE HOSTING LIMITED (07098838)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://netwise.co.uk/",
+      "title": "Netwise Hosting — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/8983",
+      "title": "PeeringDB — Netwise London East (NLE)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -130,6 +151,65 @@
       "value": "ISO 9001 and ISO 27001 (BM TRADA). PCI DSS is listed as pending",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Netwise Hosting Limited, company number 07098838 (England and Wales), private limited company; active, incorporated 8 December 2009",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Netwise Hosting's own website names Netwise Hosting Limited (company 07098838) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Unit 6 Datapoint Business Centre 6 South Crescent, Canning Town, London, United Kingdom, E16 4TL",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "63110 - Data processing, hosting and related activities",
+      "items": [
+        "63110 - Data processing, hosting and related activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 4 networks and 0 carriers at this facility (record \"Netwise London East (NLE)\")",
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

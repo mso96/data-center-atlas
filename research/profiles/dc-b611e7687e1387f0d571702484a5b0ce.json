@@ -17,6 +17,13 @@
       "title": "Environment Agency public register — permit EPR/UP3229LC (Lloyds Banking Group plc)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC095000",
+      "title": "Companies House — LLOYDS BANKING GROUP PLC (SC095000)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -39,6 +46,54 @@
       "value": "EPR/UP3229LC, held by Lloyds Banking Group plc; issued 11 February 2025",
       "sourceIds": [
         "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Lloyds Banking Group plc, company number SC095000 (Scotland), public limited company; active, incorporated 21 October 1985",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "The government register record for this site names Lloyds Banking Group plc as the permit holder.",
+      "sourceIds": [
+        "ea",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "The Mound, Edinburgh, EH1 1YZ",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "64205 - Activities of financial services holding companies",
+      "items": [
+        "64205 - Activities of financial services holding companies"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

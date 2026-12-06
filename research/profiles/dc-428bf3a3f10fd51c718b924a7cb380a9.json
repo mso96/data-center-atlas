@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-428bf3a3f10fd51c718b924a7cb380a9",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 1728 lists Safehosts Cheltenham, operated by SAFE HOSTS INTERNET LLP, at Saxon House, Saxon Way, Cheltenham, GL52 6QX, with 2 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 1728 lists Safehosts Cheltenham, operated by SAFE HOSTS INTERNET LLP, at Saxon House, Saxon Way, Cheltenham, GL52 6QX, with 2 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://www.safehosts.co.uk",
+    "label": "safehosts.co.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/1728",
+      "title": "PeeringDB — Safehosts Cheltenham",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "Safehosts Cheltenham is a colocation facility in Cheltenham listed in PeeringDB, the public interconnection database, under SAFE HOSTS INTERNET LLP.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 2 networks at this facility (record \"Safehosts Cheltenham\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "facilityId": "dc-21b442623ef095618a19ce9214da9d67",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 11352 lists MyHostingSpace - Peterborough, operated by DSM (GB) Limited, at DSM Group, Sibson Airfield, Peterborough, PE8 6NE, with 6 networks present (record last updated 2025-09-27). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 11352 lists MyHostingSpace - Peterborough, operated by DSM (GB) Limited, at DSM Group, Sibson Airfield, Peterborough, PE8 6NE, with 6 networks present (record last updated 2025-09-27). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": {
+    "url": "https://myhostingspace.co.uk",
+    "label": "myhostingspace.co.uk",
+    "kind": "operator",
+    "sourceIds": [
+      "pdb"
+    ]
+  },
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/11352",
+      "title": "PeeringDB — MyHostingSpace - Peterborough",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "MyHostingSpace - Peterborough is a colocation facility in Peterborough listed in PeeringDB, the public interconnection database, under DSM (GB) Limited.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 6 networks at this facility (record \"MyHostingSpace - Peterborough\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

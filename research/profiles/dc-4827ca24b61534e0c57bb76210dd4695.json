@@ -31,6 +31,27 @@
       "title": "Invest Manchester — Mike Kane MP visits Datum Datacentres' new Manchester data centre (29 July 2025)",
       "accessedAt": "2026-12-04",
       "publishedAt": "2025-07-29"
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/07954217",
+      "title": "Companies House — DATUM DATACENTRES LIMITED (07954217)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/07954217/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of DATUM DATACENTRES LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://datum.co.uk/legal",
+      "title": "Datum Datacentres — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -140,6 +161,67 @@
       "value": "Voluntary carbon impact assessment; heat exchange to support local community heating",
       "sourceIds": [
         "im"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Datum Datacentres Limited, company number 07954217 (England and Wales), private limited company; active, incorporated 17 February 2012",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Datum Datacentres's own website names Datum Datacentres Limited (company 07954217) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Datum Datacentres Ltd, Cody Technology Park, Old Ively Road, Farnborough, United Kingdom, GU14 0LX",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62030 - Computer facilities management activities; 62090 - Other information technology service activities; 63110 - Data processing, hosting and related activities",
+      "items": [
+        "62030 - Computer facilities management activities",
+        "62090 - Other information technology service activities",
+        "63110 - Data processing, hosting and related activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Amphora Topco Limited (United Kingdom (England)), registration 07703699",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

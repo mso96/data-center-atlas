@@ -31,6 +31,27 @@
       "title": "PeeringDB — Brightsolid Aberdeen Data Centre",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC161678",
+      "title": "Companies House — BRIGHTSOLID ONLINE TECHNOLOGY LIMITED (SC161678)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC161678/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of BRIGHTSOLID ONLINE TECHNOLOGY LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.brightsolid.com/privacy-policy",
+      "title": "Brightsolid — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -82,6 +103,65 @@
       "value": "PeeringDB lists 5 networks at this facility (record \"Brightsolid Aberdeen Data Centre\")",
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Brightsolid Online Technology Limited, company number SC161678 (Scotland), private limited company; active, incorporated 16 November 1995",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Brightsolid's own website names Brightsolid Online Technology Limited (company SC161678) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Gateway House, Luna Place, Dundee Technology Park, Dundee, DD2 1TP",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "63110 - Data processing, hosting and related activities",
+      "items": [
+        "63110 - Data processing, hosting and related activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Brightsolid Online Innovation Limited (Companies Act 2006), registration Sc274983",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

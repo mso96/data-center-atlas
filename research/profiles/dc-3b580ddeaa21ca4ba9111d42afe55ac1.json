@@ -24,6 +24,34 @@
       "title": "DataVita — DV2 data centre, Glasgow",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC467509",
+      "title": "Companies House — HFD DATAVITA LIMITED (SC467509)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC467509/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of HFD DATAVITA LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.datavita.co.uk/privacy-and-terms",
+      "title": "DataVita — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/15202",
+      "title": "PeeringDB — DataVita DV2 Glasgow",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -116,6 +144,76 @@
       "value": "100% green power",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "HFD Datavita Limited, company number SC467509 (Scotland), private limited company; active, incorporated 15 January 2014",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "DataVita's own website names HFD Datavita Limited (company SC467509) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "177 Bothwell Street, Glasgow, Scotland, G2 7ER",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "62030 - Computer facilities management activities",
+      "items": [
+        "62030 - Computer facilities management activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Hfd Technology Group Limited (Companies Act 2006), registration Sc806309",
+      "sourceIds": [
+        "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network and 0 carriers at this facility (record \"DataVita DV2 Glasgow\")",
+      "sourceIds": [
+        "pdb"
       ],
       "status": "verified"
     }

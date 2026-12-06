@@ -24,6 +24,27 @@
       "title": "Ark Data Centres — Meridian Park",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05656968",
+      "title": "Companies House — ARK DATA CENTRES LIMITED (05656968)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05656968/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of ARK DATA CENTRES LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-evidence",
+      "url": "https://consult.environment-agency.gov.uk/psc/kt16-0ee-ark-data-centres-limited/supporting_documents/Application%20Bespoke%20Director%20Details%20Redacted%20A001%2024062024.pdf",
+      "title": "Environment Agency consultation: Ark Data Centres Limited, KT16 0EE",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -96,6 +117,65 @@
       "value": "Cross-connects to cloud providers on site and high-bandwidth links through Ark's fibre partners",
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Ark Data Centres Limited, company number 05656968 (England and Wales), private limited company; active, incorporated 16 December 2005",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "An Environment Agency permit consultation for Ark's Longcross Park (KT16 0EE) is in the name of Ark Data Centres Limited.",
+      "sourceIds": [
+        "ch-evidence",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Spring Park Westwells Road, Hawthorn, Corsham, Wiltshire, SN13 9GB",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "68209 - Other letting and operating of own or leased real estate",
+      "items": [
+        "68209 - Other letting and operating of own or leased real estate"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Revcap Properties 25 Limited (Companies Act 2006), registration 05395063",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

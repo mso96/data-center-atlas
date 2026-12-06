@@ -31,6 +31,20 @@
       "title": "Green Mountain — LON-East data centre",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06501672",
+      "title": "Companies House — GREEN MOUNTAIN DC UK LIMITED (06501672)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/06501672/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of GREEN MOUNTAIN DC UK LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -152,6 +166,76 @@
       "value": "EPR/FP3630EU, held by Green Mountain DC UK Limited; issued 21 April 2015 for a combustion installation of 50 MW thermal input or more",
       "sourceIds": [
         "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Green Mountain DC UK Limited, company number 06501672 (England and Wales), private limited company; active, incorporated 12 February 2008",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "The government register record for this site names Green Mountain DC UK Limited as the permit holder.",
+      "sourceIds": [
+        "ea",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "1 Bow Churchyard, London, United Kingdom, EC4M 9DQ",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "82990 - Other business support service activities not elsewhere classified",
+      "items": [
+        "82990 - Other business support service activities not elsewhere classified"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Global Data Az Ltd (United Kingdom (England And Wales)), registration 14136559",
+      "sourceIds": [
+        "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-renamed",
+      "section": "overview",
+      "category": "Company",
+      "label": "Previous company name",
+      "value": "Isdc Developments(NO2) LIMITED (12 Feb 2008 - 25 Mar 2023)",
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

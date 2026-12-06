@@ -17,6 +17,20 @@
       "title": "Environment Agency public register — permit EPR/XP3624MN (Vodafone Limited)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01471587",
+      "title": "Companies House — VODAFONE LIMITED (01471587)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/01471587/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of VODAFONE LIMITED",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -39,6 +53,66 @@
       "value": "EPR/XP3624MN, held by Vodafone Limited; issued 13 May 2026",
       "sourceIds": [
         "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Vodafone Limited, company number 01471587 (England and Wales), private limited company; active, incorporated 7 January 1980",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "The government register record for this site names Vodafone Limited as the permit holder.",
+      "sourceIds": [
+        "ea",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "Vodafone House, The Connection, Newbury, Berkshire, RG14 2FN",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "33200 - Installation of industrial machinery and equipment; 61900 - Other telecommunications activities",
+      "items": [
+        "33200 - Installation of industrial machinery and equipment",
+        "61900 - Other telecommunications activities"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Vodafonethree Holdings Limited (United Kingdom), registration 14903490",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

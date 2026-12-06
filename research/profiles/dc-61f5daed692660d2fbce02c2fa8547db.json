@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-61f5daed692660d2fbce02c2fa8547db",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 4351 lists South West Communications Exeter, operated by South West Communications Group Ltd, at Moor Lane, Sowton, Exeter, EX2 7JF, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 4351 lists South West Communications Exeter, operated by South West Communications Group Ltd, at Moor Lane, Sowton, Exeter, EX2 7JF, with 1 network present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/4351",
+      "title": "PeeringDB — South West Communications Exeter",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "South West Communications Exeter is a colocation facility in Exeter listed in PeeringDB, the public interconnection database, under South West Communications Group Ltd.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 1 network at this facility (record \"South West Communications Exeter\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

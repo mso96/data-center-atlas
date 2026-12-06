@@ -17,6 +17,20 @@
       "title": "Environment Agency public register — permit EPR/QP3533ED (Santander UK plc)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02294747",
+      "title": "Companies House — SANTANDER UK PLC (02294747)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-psc",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02294747/persons-with-significant-control",
+      "title": "Companies House — persons with significant control of SANTANDER UK PLC",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -39,6 +53,66 @@
       "value": "EPR/QP3533ED, held by Santander UK plc; issued 15 March 2016 for a combustion installation of 50 MW thermal input or more",
       "sourceIds": [
         "ea"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Santander UK plc, company number 02294747 (England and Wales), public limited company; active, incorporated 12 September 1988",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "The government register record for this site names Santander UK plc as the permit holder.",
+      "sourceIds": [
+        "ea",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "2 Triton Square, Regent's Place, London, NW1 3AN",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "64191 - Banks; 82990 - Other business support service activities not elsewhere classified",
+      "items": [
+        "64191 - Banks",
+        "82990 - Other business support service activities not elsewhere classified"
+      ],
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-parent",
+      "section": "overview",
+      "category": "Company",
+      "label": "Controlled by (PSC)",
+      "value": "Santander Uk Group Holdings Plc (United Kingdom (England & Wales)), registration 08700698",
+      "sourceIds": [
+        "ch-psc"
       ],
       "status": "verified"
     }

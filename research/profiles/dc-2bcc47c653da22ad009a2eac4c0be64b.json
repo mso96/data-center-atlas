@@ -31,6 +31,20 @@
       "title": "PeeringDB — Templus DC Leeds LEE01",
       "accessedAt": "2026-12-05",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/11697243",
+      "title": "Companies House — AE CORP UK LIMITED (11697243)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.atlasedge.com/legal-notice",
+      "title": "AtlasEdge — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -116,6 +130,54 @@
       ],
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "AE Corp UK Limited, company number 11697243 (England and Wales), private limited company; active, incorporated 26 November 2018",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "AtlasEdge's own website names AE Corp UK Limited (company 11697243) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "First Floor Office Manning House, 22 Carlisle Place, London, United Kingdom, SW1P 1JA",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "70100 - Activities of head offices",
+      "items": [
+        "70100 - Activities of head offices"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }

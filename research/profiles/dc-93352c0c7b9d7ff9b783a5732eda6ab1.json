@@ -1,0 +1,46 @@
+{
+  "facilityId": "dc-93352c0c7b9d7ff9b783a5732eda6ab1",
+  "status": "reviewed",
+  "reviewNote": "PeeringDB facility record 428 lists iomart DC2 London, operated by iomart Hosting Limited, at Epworth Street, London, EC2A 4DN, with 5 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid.",
+  "identity": {
+    "nameMatched": true,
+    "operatorMatched": true,
+    "addressMatched": true,
+    "notes": "PeeringDB facility record 428 lists iomart DC2 London, operated by iomart Hosting Limited, at Epworth Street, London, EC2A 4DN, with 5 networks present (record last updated 2025-09-26). Added from that public record only; no operator page was checked, so the site is labelled operational on the strength of networks being listed there. The map pin is the postcode centroid."
+  },
+  "website": null,
+  "aliases": [],
+  "sources": [
+    {
+      "id": "pdb",
+      "url": "https://www.peeringdb.com/fac/428",
+      "title": "PeeringDB — iomart DC2 London",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "summary",
+      "section": "overview",
+      "category": "Summary",
+      "label": "Summary",
+      "value": "iomart DC2 London is a colocation facility in London listed in PeeringDB, the public interconnection database, under iomart Hosting Limited.",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pdb-nets",
+      "section": "overview",
+      "category": "Connectivity",
+      "label": "Networks and exchanges (PeeringDB)",
+      "value": "PeeringDB lists 5 networks at this facility (record \"iomart DC2 London\")",
+      "sourceIds": [
+        "pdb"
+      ],
+      "status": "verified"
+    }
+  ]
+}

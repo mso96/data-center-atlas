@@ -24,6 +24,20 @@
       "title": "Pure DC — Brent Cross data centre, London",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "ch-company",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/08413665",
+      "title": "Companies House — PURE DATA CENTRES GROUP LIMITED (08413665)",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
+    },
+    {
+      "id": "ch-operator-legal",
+      "url": "https://www.puredc.com/terms-and-conditions",
+      "title": "Pure Data Centres — website legal notice",
+      "accessedAt": "2026-12-06",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -96,6 +110,54 @@
       ],
       "sourceIds": [
         "op"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-company",
+      "section": "overview",
+      "category": "Company",
+      "label": "Operating company",
+      "value": "Pure Data Centres Group Limited, company number 08413665 (England and Wales), private limited company; active, incorporated 21 February 2013",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-match",
+      "section": "overview",
+      "category": "Company",
+      "label": "How the company was matched",
+      "value": "Pure Data Centres's own website names Pure Data Centres Group Limited (company 08413665) as the company behind it.",
+      "sourceIds": [
+        "ch-operator-legal",
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-office",
+      "section": "overview",
+      "category": "Company",
+      "label": "Registered office",
+      "value": "5 Fleet Place, London, England, EC4M 7RD",
+      "sourceIds": [
+        "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ch-sic",
+      "section": "overview",
+      "category": "Company",
+      "label": "Nature of business (SIC)",
+      "value": "63990 - Other information service activities not elsewhere classified",
+      "items": [
+        "63990 - Other information service activities not elsewhere classified"
+      ],
+      "sourceIds": [
+        "ch-company"
       ],
       "status": "verified"
     }
