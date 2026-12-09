@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: About & sources
+    url: https://datacenteratlas.sefaoruc.com/about
+    about: What the atlas covers and how each site is checked against an official source.
+  - name: Contributing guide
+    url: https://github.com/mso96/data-center-atlas/blob/main/CONTRIBUTING.md
+    about: How to open a pull request, run the site locally and source a data change.

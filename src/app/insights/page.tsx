@@ -100,12 +100,13 @@ export default async function InsightsPage() {
     return <div className="profile-page">
       <header className="atlas-header">
         <Link className="wordmark" href="/" aria-label="Data Center Atlas home"><Globe2 size={20} strokeWidth={1.4} /><span>Data Center <strong>Atlas</strong></span></Link>
-        <nav className="header-nav" aria-label="Site"><Link href="/">Map</Link><Link href="/about">About &amp; sources</Link><GithubLink /></nav>
+        <nav className="header-nav" aria-label="Site"><Link href="/">Map</Link><Link href="/timeline">Timeline</Link><Link href="/about">About &amp; sources</Link><GithubLink /></nav>
       </header>
       <main className="profile-main insights-main">
         <p className="eyebrow">UK DATA CENTRE INSIGHTS</p>
         <h1>What the map, and the official figures, actually say</h1>
         <p className="insights-lead">Three short stories, then the numbers behind them. Every figure has a source: open “How we calculated this” at the bottom of the page to see it, or <Link href="/data">download the data</Link>.</p>
+        <p className="insight-callout"><Link className="story-teaser-link" href="/timeline">Watch UK data centres open, year by year since 2000 <ArrowRight size={14} aria-hidden="true" /></Link></p>
         {demo && <p className="insight-demo">The Atlas charts on this page use the demo facilities, not the UK import. The government charts below are the published snapshots.</p>}
 
         <section className="story-teasers" aria-label="Stories">

@@ -1,0 +1,98 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import type { FacilityMetrics, MapFeature } from "../src/data/repository";
+import { buildTimeline, countsByYear, coverageNote, isOpenIn, openingYear, parseTimelineParams, sitesNewIn, sitesOpenIn, timelineFor, TIMELINE_START } from "../src/domain/timeline";
+
+const opened = (value: string, label = "Opened") => [{ glance: "opened", value, label }];
+const metrics = (id: string, glances: FacilityMetrics["glances"]): FacilityMetrics =>
+  ({ id, powerCapacityMw: null, glances, operator: null, city: null, address: null, status: null });
+const pin = (id: string, lon: number, lat: number): MapFeature => ({ type: "Feature", id, geometry: { type: "Point", coordinates: [lon, lat] },
+  properties: { id, name: id, operator: null, status: null, isDemo: false, detailPath: `/united-kingdom/${id}` } });
+
+test("the year comes only from the cited 'opened' fact, as published", () => {
+  assert.deepEqual(openingYear(opened("2013"), 2026), { opened: 2013, closed: null, fact: { label: "Opened", value: "2013" } });
+  assert.equal(openingYear(opened("Summer 2016"), 2026)?.opened, 2016);
+  assert.equal(openingYear(opened("April 2010"), 2026)?.opened, 2010);
+  // The first year is the opening year; later years in the same sentence are other events.
+  assert.equal(openingYear(opened("1990; primary home of LINX since 1994"), 2026)?.opened, 1990);
+  assert.equal(openingYear(opened("2025, following a $1 billion investment announced in 2024"), 2026)?.opened, 2025);
+  assert.equal(openingYear(opened("Summer 2024", "First building in service"), 2026)?.fact.label, "First building in service");
+});
+
+test("no fact, a plan or a future year gives no year: nothing is guessed", () => {
+  assert.equal(openingYear([], 2026), null);
+  assert.equal(openingYear([{ glance: "itPower", value: "2013 MW" }], 2026), null);
+  assert.equal(openingYear(opened("Planned for Q3 2027; £350 million investment", "Opening"), 2026), null);
+  assert.equal(openingYear(opened("Expected 2026"), 2026), null);
+  assert.equal(openingYear(opened("2028"), 2026), null);
+  assert.equal(openingYear(opened("Recently"), 2026), null);
+  // A label of "Opening" alone is not a plan; the value decides.
+  assert.equal(openingYear(opened("2019", "Opening"), 2026)?.opened, 2019);
+});
+
+test("a stated closure removes the site from that year on", () => {
+  const year = openingYear(opened("Opened 2016; permanently closed in 2024", "Status"), 2026)!;
+  assert.deepEqual([year.opened, year.closed], [2016, 2024]);
+  assert.equal(isOpenIn(year, 2015), false);
+  assert.equal(isOpenIn(year, 2016), true);
+  assert.equal(isOpenIn(year, 2023), true);
+  assert.equal(isOpenIn(year, 2024), false);
+});
+
+const timeline = buildTimeline([
+  metrics("telehouse-north", opened("1990")), metrics("london-north", opened("2000")), metrics("west", opened("April 2010")),
+  metrics("netwise", opened("Opened 2016; permanently closed in 2024", "Status")), metrics("manchester", opened("June 2025")),
+  metrics("planned", opened("Planned for Q3 2027", "Opening")), metrics("undated", []),
+], [
+  pin("telehouse-north", -0.002, 51.512), pin("london-north", -0.101, 51.528), pin("west", -0.002, 51.512), pin("netwise", -0.071, 51.497),
+  pin("manchester", -2.259, 53.379), pin("planned", -2.166, 53.452), pin("undated", -3.2, 55.95),
+  // A site with reviewed facts but no map pin is not on the map, so it is not counted either.
+], 2026);
+
+test("which sites appear by year Y", () => {
+  assert.equal(timeline.start, TIMELINE_START);
+  assert.equal(timeline.end, 2026);
+  assert.equal(timeline.total, 7);
+  assert.deepEqual(timeline.sites.map(site => site.id), ["telehouse-north", "london-north", "west", "netwise", "manchester"]);
+  assert.equal(timeline.undated.length, 2);
+  const ids = (year: number) => sitesOpenIn(timeline.sites, year).map(site => site.id);
+  assert.deepEqual(ids(1999), ["telehouse-north"]);
+  assert.deepEqual(ids(2000), ["telehouse-north", "london-north"]);
+  assert.deepEqual(ids(2009), ["telehouse-north", "london-north"]);
+  assert.deepEqual(ids(2010), ["telehouse-north", "london-north", "west"]);
+  assert.deepEqual(ids(2016), ["telehouse-north", "london-north", "west", "netwise"]);
+  assert.deepEqual(ids(2024), ["telehouse-north", "london-north", "west"]);
+  assert.deepEqual(ids(2026), ["telehouse-north", "london-north", "west", "manchester"]);
+});
+
+test("new sites: the first year also carries everything opened before it", () => {
+  assert.deepEqual(sitesNewIn(timeline.sites, 2000).map(site => site.id), ["telehouse-north", "london-north"]);
+  assert.deepEqual(sitesNewIn(timeline.sites, 2001), []);
+  assert.deepEqual(sitesNewIn(timeline.sites, 2010).map(site => site.id), ["west"]);
+  assert.deepEqual(sitesNewIn(timeline.sites, 2025).map(site => site.id), ["manchester"]);
+});
+
+test("counts run from 2000 to the current year and never count a closed site", () => {
+  const counts = countsByYear(timeline);
+  assert.equal(counts.length, 2026 - 2000 + 1);
+  assert.deepEqual(counts[0], { year: 2000, count: 2 });
+  assert.deepEqual(counts.find(row => row.year === 2023), { year: 2023, count: 4 });
+  assert.deepEqual(counts.find(row => row.year === 2024), { year: 2024, count: 3 });
+  assert.deepEqual(counts.at(-1), { year: 2026, count: 4 });
+});
+
+test("the London view counts only sites in its area, dated and undated", () => {
+  const london = timelineFor(timeline, "london");
+  assert.deepEqual(london.sites.map(site => site.id), ["telehouse-north", "london-north", "west", "netwise"]);
+  assert.equal(london.undated.length, 0);
+  assert.equal(london.total, 4);
+  assert.equal(timelineFor(timeline, "uk"), timeline);
+  assert.equal(coverageNote(timeline), "5 of 7 sites have a known opening year");
+});
+
+test("URL parameters: autoplay and view, defaulting to the UK", () => {
+  assert.deepEqual(parseTimelineParams({ autoplay: "1", view: "london" }), { view: "london", autoplay: true, year: null });
+  assert.deepEqual(parseTimelineParams({ view: "uk" }), { view: "uk", autoplay: false, year: null });
+  assert.deepEqual(parseTimelineParams({ view: "paris", autoplay: "0", year: "2016" }), { view: "uk", autoplay: false, year: 2016 });
+  assert.deepEqual(parseTimelineParams({ view: ["LONDON", "uk"], year: "abc" }), { view: "london", autoplay: false, year: null });
+});

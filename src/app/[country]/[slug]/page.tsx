@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, Globe2, MapPin, Server, Zap, BookOpen, BadgeCheck } from "lucide-react";
 import { GithubLink } from "@/components/layout/github-link";
+import { ReportErrorLink } from "@/components/layout/contribute-links";
 import { openRepository } from "@/data";
 import { hasValidCoordinates, locationNote } from "@/domain/data-center";
 import { isCountryEnabled } from "@/domain/countries";
@@ -104,6 +105,7 @@ export default async function FacilityPage({params,searchParams}:Props){
     {profile && profile.sources.length>0 && <ul className="profile-source-list">{profile.sources.map(s=><li key={s.id}><a href={s.url} target="_blank" rel="noreferrer">{s.title}<ArrowUpRight size={13}/></a><p>Accessed {s.accessedAt}{s.publishedAt ? ` · Published ${s.publishedAt}` : ""}</p></li>)}</ul>}
     {facility.sourceUrl && !isRing && <div><a href={facility.sourceUrl} target="_blank" rel="noreferrer">{`Official record: ${new URL(facility.sourceUrl).hostname.replace(/^www\./,"")}`}<ArrowUpRight size={13}/></a><p>Name, operator and address checked against this source. <Link href="/about">How this atlas is verified</Link>.</p></div>}
     {fromDataset && <div className="profile-attribution"><a href={isRing && facility.sourceUrl ? facility.sourceUrl : "https://github.com/Ringmast4r/Global-Data-Center-Map"} target="_blank" rel="noreferrer">Data centers © Ringmast4r — Global-Data-Center-Map<ArrowUpRight size={13}/></a><p>{isRing ? "Imported snapshot. Coordinates may be approximate." : "Original listing; corrected from the sources above."}</p></div>}
+    <p className="contribute-row">Something wrong or out of date? <ReportErrorLink facility={facility}/> with a link to an official source.</p>
    </footer>
   </main>
  </div>;

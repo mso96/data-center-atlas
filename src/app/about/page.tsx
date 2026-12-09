@@ -5,6 +5,7 @@ import { GithubLink } from "@/components/layout/github-link";
 import { openRepository } from "@/data";
 import { coverage } from "@/domain/countries";
 import { contributingUrl, correctionContacts, ogImages, repoUrl, siteName } from "@/lib/site";
+import { addSiteUrl, issueFormUrl, issueForms } from "@/lib/contribute";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
@@ -66,8 +67,9 @@ export default async function AboutPage() {
         <p>Facilities marked <em>Source-verified</em> also have researched specifications, each with its own citation. Other technical fields may be incomplete.</p>
       </section>
 
-      <section className="about-section"><h2>Report a correction</h2>
-        <p>Spotted a missing site, a closed one or a wrong address? Send the facility’s page link (or the site’s name and address) and a link to an official source: the operator’s page, a planning application or a permit record. Corrections are checked against that source before they go live.</p>
+      <section className="about-section" id="contribute"><h2>Corrections and additions welcome</h2>
+        <p>Spotted a missing site, a closed one or a wrong address? Corrections and new sites are welcome, and you don’t need to know Git: each facility page has a <strong>Report an error</strong> link, and you can {external(addSiteUrl, "add a data center")} or {external(issueFormUrl(issueForms.reportError), "report a data error")} through a short form on GitHub (a free GitHub account is needed).</p>
+        <p>Every report needs a link to an official source: the operator’s page or PDF, a planning application or a permit record. A maintainer checks each one against that source before anything changes on the map; reports without an official source, or based only on industry directories, are not applied. If you’d rather not use GitHub, send the facility’s page link and the source to:</p>
         <p className="about-contacts">{correctionContacts.map(c => <span key={c.url}>{external(c.url, c.label)}</span>)}</p>
         <p>The code and data are on {external(repoUrl, "GitHub")}, and pull requests are welcome: fix a facility with a source link, add a missing UK site or improve a chart. {external(contributingUrl, "How to contribute")}.</p>
       </section>
@@ -79,6 +81,7 @@ export default async function AboutPage() {
           <li>Insights and stories: contains data from the {external("https://ukpowernetworks.opendatasoft.com/", "UK Power Networks Open Data Portal")}, licensed under {external("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0")}. DESNZ, Environment Agency, Ofgem, energy-certificate and Companies House figures: public sector information licensed under the Open Government Licence v3.0. The NESO 10 Year Outlook workbook is NESO’s own publication. Ownership parents from the Global LEI Index (GLEIF, CC0). Every dataset is listed, with downloads, on <Link href="/data">the data page</Link>.</li>
           <li>Postcode locations: contains OS data © Crown copyright and database right; contains ONS data © Crown copyright and database right.</li>
           <li>Map: {external("https://openfreemap.org/", "OpenFreeMap")}, © OpenMapTiles, data © {external("https://www.openstreetmap.org/copyright", "OpenStreetMap contributors")}.</li>
+          <li>Tables on <Link href="/insights">/insights</Link> are built with {external("https://www.ag-grid.com", "AG Grid Community")} (MIT licence).</li>
         </ul>
         <p className="builder-note">Built by {external("https://twitter.com/msefaoruc", "Sefa Oruc")}. Not affiliated with any operator listed.</p>
       </section>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { detailHref } from "@/domain/detail-navigation";
 import { ArrowLeft, ExternalLink, MapPinOff } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { ReportErrorLink } from "@/components/layout/contribute-links";
 import { hasValidCoordinates, statusLabel } from "@/domain/data-center";
 import { facilityBiography } from "@/domain/facility-presentation";
 import { facilityName } from "./facility-list";
@@ -42,5 +43,6 @@ export function FacilityDetails({ facility, onBack, returnQuery }: { facility: P
       {facility.sourceUrl && <a className="source-link" href={facility.sourceUrl} target="_blank" rel="noreferrer">View source<ExternalLink size={12} /></a>}
       {facility.sourceUpdatedAt && <p>Source updated: {facility.sourceUpdatedAt}</p>}
     </section>}
+    <p className="contribute-row"><ReportErrorLink facility={facility} /></p>
   </div>;
 }

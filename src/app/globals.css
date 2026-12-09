@@ -283,6 +283,13 @@ a.header-stat:hover strong, a.header-stat:hover span { color: var(--foreground);
 .header-nav a.github-link:hover, .github-link:focus-visible { color:var(--foreground); border-color:var(--secondary-text); }
 .github-mark { flex:0 0 auto; }
 @media (max-width:767px) { .github-link { padding:5px; } .github-link-label { display:none; } }
+/* Community contribution links (GitHub issue forms): quiet, secondary text, like the footer credits. */
+.contribute-row { font-size:11px; line-height:1.6; color:var(--secondary-text); }
+.explorer-footer .contribute-row { font-size:10px; margin-top:4px; }
+.facility-details .contribute-row { margin-top:20px; padding-top:12px; border-top:1px solid var(--border); }
+.profile-sources .contribute-row { margin:18px 0 0; font-size:11px; }
+.contribute-link, .profile-sources a.contribute-link, .explorer-footer a.contribute-link { display:inline-flex; align-items:center; gap:4px; color:var(--secondary-text); text-decoration:underline; text-underline-offset:3px; white-space:nowrap; transition:color .15s; }
+.contribute-link:hover, .contribute-link:focus-visible, .explorer-footer a.contribute-link:hover { color:var(--foreground); }
 .about-main { max-width:760px; }
 .about-main h1 { font-size:clamp(28px,4vw,42px); font-weight:500; letter-spacing:-1.2px; line-height:1.15; margin:16px 0 20px; }
 .about-lead { font-size:16px; line-height:1.75; color:var(--secondary-text); }
@@ -424,6 +431,10 @@ a.bar-hit:hover .bar-name, button.bar-hit:hover .bar-name { color: var(--accent)
 .data-grid-fallback { max-height: min(520px, 70vh); overflow: auto; border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; }
 .data-grid-link, .data-grid-fallback a { color: var(--foreground); text-decoration: underline; text-decoration-color: #525252; text-underline-offset: 3px; }
 .data-grid-link:hover, .data-grid-fallback a:hover { color: var(--accent); text-decoration-color: currentColor; }
+/* One short credit under each table, including the plain-table fallback. Muted so it stays out of the way on a phone. */
+.data-grid-credit { margin: 6px 2px 0; text-align: right; font-size: 11px; line-height: 1.4; color: #737373; }
+.data-grid-credit a { color: inherit; text-decoration: underline; text-decoration-color: #404040; text-underline-offset: 2px; }
+.data-grid-credit a:hover, .data-grid-credit a:focus-visible { color: var(--secondary-text); text-decoration-color: currentColor; }
 /* /data: one card per dataset with its downloads. */
 .dataset-list { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 14px; }
 .dataset { display: flex; gap: 24px; justify-content: space-between; align-items: flex-start; padding: 20px 22px; background: var(--sidebar); border: 1px solid var(--border); border-radius: 8px; }
@@ -519,4 +530,33 @@ a.bar-hit:hover .bar-name, button.bar-hit:hover .bar-name { color: var(--accent)
   .owner-branches { grid-template-columns: 1fr; }
   .owner-node { padding: 9px 12px; }
   .owner-badge { white-space: normal; }
+}
+
+/* Timeline (/timeline): a map that fills dots year by year. ?autoplay=1 is the chrome-free recording mode. */
+.timeline-shell { height: 100dvh; display: flex; flex-direction: column; background: var(--background); }
+.timeline-main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.timeline-stage { position: relative; flex: 1; min-height: 0; overflow: hidden; }
+.timeline-map, .timeline-map .map-canvas { position: absolute; inset: 0; }
+.timeline-overlay { position: absolute; z-index: 2; top: 0; left: 0; right: 0; padding: clamp(14px, 3.5vmin, 48px) clamp(16px, 4vmin, 56px) 0; pointer-events: none; text-shadow: 0 2px 14px #000c; }
+.timeline-title { font-size: clamp(11px, 2.2vmin, 22px); font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
+.timeline-year { font-size: clamp(56px, 17vmin, 220px); font-weight: 600; line-height: .95; letter-spacing: -.04em; font-variant-numeric: tabular-nums; color: var(--foreground); }
+.timeline-count { margin-top: .4em; font-size: clamp(15px, 3.6vmin, 44px); color: var(--secondary-text); font-variant-numeric: tabular-nums; }
+.timeline-count strong { color: var(--foreground); font-weight: 600; }
+.timeline-new { margin-top: .5em; max-width: 46ch; font-size: clamp(11px, 2vmin, 22px); line-height: 1.4; color: var(--secondary-text); }
+.timeline-controls { flex: 0 0 auto; display: flex; flex-direction: column; gap: 10px; padding: 14px 24px 16px; border-top: 1px solid var(--border); background: var(--sidebar); }
+.timeline-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.timeline-views, .timeline-buttons { display: flex; align-items: center; gap: 8px; }
+.timeline-slider { display: flex; align-items: center; gap: 12px; font-size: 12px; color: var(--secondary-text); font-variant-numeric: tabular-nums; }
+.timeline-slider input { flex: 1; min-width: 0; height: 28px; accent-color: var(--accent); }
+.timeline-note, .timeline-toggle { font-size: 12px; line-height: 1.6; color: var(--secondary-text); max-width: 90ch; }
+.timeline-note strong { color: var(--foreground); font-weight: 600; }
+.timeline-note a { color: var(--foreground); text-decoration: underline; text-underline-offset: 3px; }
+.timeline-toggle { display: flex; align-items: center; gap: 8px; }
+.timeline-toggle input { accent-color: var(--accent); width: 16px; height: 16px; }
+.timeline-recording { height: 100vh; height: 100dvh; }
+.timeline-recording .maplibregl-ctrl-attrib { opacity: .6; }
+.timeline-recording-note { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; padding: 0 56px clamp(14px, 3vmin, 40px) clamp(16px, 4vmin, 56px); font-size: clamp(10px, 1.8vmin, 20px); color: var(--secondary-text); pointer-events: none; text-shadow: 0 2px 10px #000c; }
+@media (max-width: 767px) {
+  .timeline-controls { padding: 12px 16px calc(14px + env(safe-area-inset-bottom)); gap: 8px; }
+  .timeline-note, .timeline-toggle { font-size: 11px; }
 }
