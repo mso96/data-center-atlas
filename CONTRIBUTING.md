@@ -50,5 +50,5 @@ Say what you changed and why, and link the sources. Small, focused pull requests
 to review.
 
 Not sure about something? Open an issue first, or see the
-[About page](https://data-center-atlas.sefa9620.workers.dev/about) for how corrections are
+[About page](https://datacenteratlas.sefaoruc.com/about) for how corrections are
 checked.

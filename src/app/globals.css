@@ -194,7 +194,6 @@ input:disabled, select:disabled { cursor: not-allowed; opacity: .5; }
 @media (max-width:767px) { .filter-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 
 .dataset-credit p { margin-top: 4px; }
-.builder-credit { margin-top: 8px; padding: 8px 0 2px; border-top: 1px solid var(--border); white-space: nowrap; overflow-x: auto; scrollbar-width: thin; }
 
 .detail-badges { display: flex; flex-wrap: wrap; gap: 8px; }
 .detail-badges:empty { display: none; }
@@ -277,7 +276,6 @@ a.header-stat:hover strong, a.header-stat:hover span { color: var(--foreground);
   .header-stat strong { font-size: 13px; }
 }
 .explorer-intro p a { color:var(--foreground); text-decoration:underline; text-underline-offset:3px; white-space:nowrap; }
-.sources-credit { margin-bottom:8px; }
 .explorer-footer { font-size:10px; }
 @media (max-width:767px) { .header-nav { gap:14px; font-size:11px; } }
 /* GitHub "PRs welcome" link, shared by every page header. Icon only on narrow screens. */

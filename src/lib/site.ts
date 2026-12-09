@@ -1,6 +1,8 @@
-/** Public origin for canonical, Open Graph and sitemap URLs. ATLAS_SITE_URL is a build-time
- * setting: next.config.ts inlines it, because the Worker has no such variable at runtime. */
-export const siteUrl = new URL(process.env.ATLAS_SITE_URL || "http://localhost:3001");
+/** Production origin. ATLAS_SITE_URL overrides it at build time (next.config.ts inlines the
+ * variable, because the Worker has no such variable at runtime). */
+export const canonicalOrigin = "https://datacenteratlas.sefaoruc.com";
+/** Public origin for canonical, Open Graph, Twitter, sitemap and robots URLs. */
+export const siteUrl = new URL(process.env.ATLAS_SITE_URL || canonicalOrigin);
 export const siteName = "Data Center Atlas";
 export const homeTitle = `${siteName}: UK data centres on one map`;
 export const homeDescription = "A map of data centres across the United Kingdom, from London colocation campuses to regional sites in Scotland, Wales and the North. Each one is checked against the operator’s website or a UK government record.";
@@ -13,7 +15,7 @@ export const ogImages = {
   homes: { url: "/og/story-homes.png", width: 1200, height: 630, alt: "How many homes? UK data centres in household electricity" },
   ownership: { url: "/og/story-who-owns.png", width: 1200, height: 630, alt: "Who owns the UK's internet: data centres by owner's country" },
 };
-/** Where corrections are sent (the builder's public profiles, also linked in the footer). */
+/** Where corrections are sent. */
 export const correctionContacts = [
   { label: "@msefaoruc on X", url: "https://twitter.com/msefaoruc" },
   { label: "sefaoruc.com", url: "https://sefaoruc.com/" },

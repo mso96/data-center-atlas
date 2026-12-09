@@ -5,8 +5,9 @@ OpenFreeMap and all country/facility URLs. The OpenNext adapter packages server 
 D1 replaces the Node-only SQLite repository. Local Node development still uses SQLite
 (or the explicit fictional demo repository).
 
-**Live:** https://data-center-atlas.sefa9620.workers.dev, the UK-only atlas (worker
-`data-center-atlas`, D1 `atlas-20261207`, bound on main in `b9d17d5`). The `DB` binding in
+**Canonical site:** https://datacenteratlas.sefaoruc.com, the UK-only atlas (worker
+`data-center-atlas`, custom domain on the `sefaoruc.com` zone, D1 `atlas-20261207`, bound on main in `b9d17d5`).
+`workers_dev` stays enabled, so https://data-center-atlas.sefa9620.workers.dev 301-redirects to the same path on the custom domain. The `DB` binding in
 `wrangler.jsonc` names the database the next deploy will read. See
 [Production state and the next deploy](#production-state-and-the-next-deploy) for the
 current databases, the exact deploy and rollback commands, and which old databases can go.
@@ -84,21 +85,30 @@ with MapLibre's browser DOM types. Re-run `cf:types` after changing bindings.
    countries opened in `src/domain/countries.ts` (currently the UK: 191 sites, 13 of them
    under construction or planned).
    Not all research profiles contain verified facts. Attribution and location accuracy notes remain.
-5. Choose the public origin (your custom domain or actual `workers.dev` address), then:
+5. Deploy with the canonical origin. `wrangler.jsonc` attaches
+   `datacenteratlas.sefaoruc.com` as a custom domain and keeps `workers_dev` on, so the
+   old `*.workers.dev` host can 301 to it:
 
    ```sh
-   ATLAS_SITE_URL=https://YOUR-PUBLIC-HOST npm run cf:deploy
+   ATLAS_SITE_URL=https://datacenteratlas.sefaoruc.com npm run cf:deploy
    ```
 
-   The guard blocks the placeholder database ID or a missing/non-HTTPS site URL.
+   The `sefaoruc.com` zone is on this Cloudflare account, so that deploy creates the
+   proxied DNS record and certificate. No separate DNS edit is required unless
+   `datacenteratlas.sefaoruc.com` already has a conflicting record; remove that record
+   and deploy again if Wrangler reports a conflict. The certificate can take a few
+   minutes. Local dev (`localhost`) and Cloudflare version/preview hosts
+   (`prefix-data-center-atlas.account.workers.dev`) are not redirected.
+   The guard blocks the placeholder database ID, a missing `workers_dev` flag, or a
+   missing/non-HTTPS/`workers.dev` site URL.
    `ATLAS_SITE_URL` is a **build-time** setting for canonical/Open Graph URLs; changing
-   it requires rebuilding. Do not publish a localhost canonical origin.
+   it requires rebuilding. Do not publish a localhost or `workers.dev` canonical origin.
 6. Check `/`, `/api/explorer`, `/australia/canberra?tab=specs`, source/website links,
    combined filters, mobile map loading, and an old `/data-centers/[id]` redirect.
    Unknown detail URLs should return 404; POST `/api/explorer` should return 405.
 
 For Cloudflare Git builds use the repository's app directory as root, install dev
-packages, and set `ATLAS_SITE_URL` as a build variable. Build command: `npm run cf:build`.
+packages, and set `ATLAS_SITE_URL=https://datacenteratlas.sefaoruc.com` as a build variable. Build command: `npm run cf:build`.
 Deploy command: `node scripts/check-cloudflare-deploy.mjs && npx opennextjs-cloudflare deploy`.
 The D1 binding and initial data import must be completed first. No local database is
 available in Git builds and none is needed after D1 is populated. Review Workers CPU,
@@ -125,8 +135,9 @@ image service, API key for OpenFreeMap, or public administrative credentials are
 
 ## Production state and the next deploy
 
-The site is UK-only (`enabledCountries = ["GB"]`) and served from `workers.dev`; there is
-no custom domain. D1 databases on the account:
+The site is UK-only (`enabledCountries = ["GB"]`). The custom domain is
+`datacenteratlas.sefaoruc.com`; `workers_dev` stays on so
+`data-center-atlas.sefa9620.workers.dev` 301-redirects to the same path. D1 databases on the account:
 
 | database | state |
 | --- | --- |
@@ -163,7 +174,7 @@ npm run cf:db:migrate:remote                          # 001–005
 npm run cf:db:import:remote > /tmp/atlas-d1-remote-import.log
 npx wrangler d1 execute DB --remote --command "SELECT count(*) FROM facilities; SELECT count(*) FROM facility_hidden; SELECT count(*) FROM facility_redirects; SELECT count(*) FROM research_profiles; SELECT count(*) FROM research_sources; SELECT count(*) FROM research_facts; SELECT count(*) FROM facilities WHERE country_code='gb' AND is_demo=0 AND latitude IS NOT NULL AND id NOT IN (SELECT facility_id FROM facility_hidden);"
 # expect 17,963 / 186 / 140 / 476 / 1,150 / 3,406 / 239   (6,235 mapped; 1,000 queue entries)
-ATLAS_SITE_URL=https://data-center-atlas.sefa9620.workers.dev npm run cf:deploy
+ATLAS_SITE_URL=https://datacenteratlas.sefaoruc.com npm run cf:deploy
 npx wrangler deployments list                         # note the new and previous version IDs
 ```
 
