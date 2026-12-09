@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight, Globe2 } from "lucide-react";
+import { GithubLink } from "@/components/layout/github-link";
 import { openRepository } from "@/data";
 import { coverage } from "@/domain/countries";
-import { correctionContacts, ogImages, siteName } from "@/lib/site";
+import { contributingUrl, correctionContacts, ogImages, repoUrl, siteName } from "@/lib/site";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
@@ -34,7 +35,7 @@ async function loadStats() {
 export default async function AboutPage() {
   const stats = await loadStats();
   return <div className="profile-page">
-    <header className="atlas-header"><Link className="wordmark" href="/"><Globe2 size={20} /><span>Data Center <strong>Atlas</strong></span></Link><nav className="header-nav" aria-label="Site"><Link href="/insights">Insights</Link><Link className="profile-back" href="/"><ArrowLeft size={14} />Back to map</Link></nav></header>
+    <header className="atlas-header"><Link className="wordmark" href="/"><Globe2 size={20} /><span>Data Center <strong>Atlas</strong></span></Link><nav className="header-nav" aria-label="Site"><Link href="/insights">Insights</Link><Link className="profile-back" href="/"><ArrowLeft size={14} />Back to map</Link><GithubLink /></nav></header>
     <main className="profile-main about-main">
       <p className="eyebrow">ABOUT &amp; SOURCES</p>
       <h1>A UK data centre atlas, built from official sources</h1>
@@ -68,6 +69,7 @@ export default async function AboutPage() {
       <section className="about-section"><h2>Report a correction</h2>
         <p>Spotted a missing site, a closed one or a wrong address? Send the facility’s page link (or the site’s name and address) and a link to an official source: the operator’s page, a planning application or a permit record. Corrections are checked against that source before they go live.</p>
         <p className="about-contacts">{correctionContacts.map(c => <span key={c.url}>{external(c.url, c.label)}</span>)}</p>
+        <p>The code and data are on {external(repoUrl, "GitHub")}, and pull requests are welcome: fix a facility with a source link, add a missing UK site or improve a chart. {external(contributingUrl, "How to contribute")}.</p>
       </section>
 
       <section className="about-section"><h2>Credits</h2>
