@@ -16,7 +16,10 @@ import { certificateSnapshot, networkSnapshot, siteGridSnapshot } from "@/data/e
 import { comparisonFactors } from "@/data/comparison-factors";
 import { certificateFacts, siteGridFacts } from "@/domain/energy";
 import { homesSentence, sitePower } from "@/domain/homes";
-import { ogImages, siteName } from "@/lib/site";
+import { ogImages, siteName, siteUrl } from "@/lib/site";
+import { OwnerTreeSection } from "@/components/facility/owner-tree";
+import { ownershipSnapshot } from "@/data/stories";
+import { ownerTreeImagePath, ownerTreeSummary, siteOwnerTree } from "@/domain/owner-tree";
 export const runtime="nodejs";
 export const dynamic="force-dynamic";
 type Props={params:Promise<{country:string;slug:string}>;searchParams:Promise<Record<string,string|string[]|undefined>>};
@@ -36,9 +39,11 @@ export async function generateMetadata({params}:Props):Promise<Metadata> {
  const title=`${name}${facility.city ? `, ${facility.city}` : ""}: data centre`;
  const stage=facility.status==="planned" ? "a planned data centre" : facility.status==="under-construction" ? "a data centre under construction" : "a data centre";
  const description=`${name} is ${stage}${location ? ` in ${location}` : ""}${facility.operator ? `, operated by ${facility.operator}` : ""}.${facility.address ? ` Address: ${facility.address}.` : ""} See it on the map with its official source.`;
- const image=ogImages.facility;
+ const tree=siteOwnerTree(facility.id,ownershipSnapshot);
+ // A site traced to an operating company uses that company's ownership card (scripts/insights/owner-tree-og-images.mts).
+ const image=tree?.root.companyNumber ? {url:ownerTreeImagePath(tree.root.companyNumber),width:1200,height:630,alt:`Who owns ${name}: ${ownerTreeSummary(tree)}`} : {...ogImages.facility,alt:`${name} on ${siteName}`};
  return {title,description,alternates:{canonical:facility.detailPath},
-  openGraph:{type:"website",siteName,locale:"en_GB",title:`${title} | ${siteName}`,description,url:facility.detailPath,images:[{...image,alt:`${name} on ${siteName}`}]},
+  openGraph:{type:"website",siteName,locale:"en_GB",title:`${title} | ${siteName}`,description,url:facility.detailPath,images:[image]},
   twitter:{card:"summary_large_image",title:`${title} | ${siteName}`,description,images:[image.url]},
   // Unmapped imported records are not on the map or in the sitemap and are unreviewed: keep them out of search.
   ...(facility.isDemo || !hasValidCoordinates(facility) ? {robots:{index:false,follow:true}} : {})};
@@ -73,6 +78,8 @@ export default async function FacilityPage({params,searchParams}:Props){
  const tab=tabs.find(t=>t===search.tab) ?? tabs[0];
  const sectionFacts=facts.filter(f=>f.section===tab || (tab==="specs" && f.category==="Services"));
   const location=[facility.city,facility.country].filter(Boolean).join(", ");
+ const tree=siteOwnerTree(id,ownershipSnapshot);
+ const retrieved=new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(ownershipSnapshot.retrieved));
  return <div className="profile-page">
   <header className="atlas-header"><Link className="wordmark" href={backHref}><Globe2 size={20}/><span>Data Center <strong>Atlas</strong></span></Link><nav className="header-nav" aria-label="Site"><Link href="/about">About &amp; sources</Link><Link className="profile-back" href={backHref}><ArrowLeft size={14}/>Back to map</Link><GithubLink /></nav></header>
   <main className="profile-main">
@@ -93,6 +100,7 @@ export default async function FacilityPage({params,searchParams}:Props){
     </>}
     {tab==="location" && <><h2>Location</h2>{facility.address && <p className="profile-summary">{facility.address}</p>}{hasValidCoordinates(facility) ? <><p className="profile-note">{locationNote(facility) ?? (isRing ? "This map uses the imported location. It may identify a city or regional centre rather than the facility building." : "The pin marks the postcode of the address published by the operator or in a government record, so it can sit a short distance from the building.")}{facility.locationSource && facility.locationPrecision!=="postcode" && <> <a className="profile-location-source" href={facility.locationSource} target="_blank" rel="noreferrer">Location source<ArrowUpRight size={12} aria-hidden="true"/></a></>}</p><LocationMap facility={facility}/></> : <p className="profile-note">No map is shown because the imported coordinates are not in this facility’s country.</p>}{sectionFacts.map(f=><p className="profile-note" key={f.id}>{f.value}<Citations fact={f} profile={profile!}/></p>)}</>}
    </article><aside className="profile-aside" aria-label="Facility information"><h2>At a glance</h2><dl>{[["Operator",facility.operator],["Stage",facility.status ? facility.status.charAt(0).toUpperCase()+facility.status.slice(1).replaceAll("-"," ") : null]].filter(([,v])=>v).map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}{profile && <GlanceRows facts={facts} profile={profile}/>}{[["City",facility.city],["Address",facility.address]].filter(([,v])=>v).map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}{website && <div><dt>{website.kind==="host-facility" ? "Host facility website" : "Website"}</dt><dd><a className="profile-website" href={website.url} target="_blank" rel="noreferrer">{website.label}<ArrowUpRight size={13} aria-hidden="true"/></a></dd></div>}</dl><p className="profile-note">Only available information is shown. Source details may change over time.</p></aside></div>
+   <OwnerTreeSection tree={tree} basis={tree?.basis} siteName={facility.name.replace(/^Demo — /,"")} shareUrl={new URL(`${facility.detailPath}#ownership`,siteUrl).toString()} retrieved={retrieved}/>
    <footer className="profile-sources"><h2>Sources & attribution</h2>
     {profile && profile.sources.length>0 && <ul className="profile-source-list">{profile.sources.map(s=><li key={s.id}><a href={s.url} target="_blank" rel="noreferrer">{s.title}<ArrowUpRight size={13}/></a><p>Accessed {s.accessedAt}{s.publishedAt ? ` · Published ${s.publishedAt}` : ""}</p></li>)}</ul>}
     {facility.sourceUrl && !isRing && <div><a href={facility.sourceUrl} target="_blank" rel="noreferrer">{`Official record: ${new URL(facility.sourceUrl).hostname.replace(/^www\./,"")}`}<ArrowUpRight size={13}/></a><p>Name, operator and address checked against this source. <Link href="/about">How this atlas is verified</Link>.</p></div>}
