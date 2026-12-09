@@ -178,6 +178,8 @@ export interface OwnershipSummary {
   mwRows: ChartRow[];
   mwSites: number;
   mwTotal: number;
+  /** Every owner company (individuals excluded), most sites first. A shared-control site counts under each owner. */
+  owners: { name: string; country: string; sites: number; source: OwnerSource; url: string }[];
   topOwners: { name: string; country: string; sites: number; source: OwnerSource; url: string }[];
   ownerRows: ChartRow[];
   /** Share of covered sites whose owner is outside the UK (shared control counted separately). */
@@ -237,6 +239,7 @@ export function buildOwnership(sites: readonly OwnershipSite[], snapshot: Owners
     mwRows: withShare(mwList.map(row => ({ label: row.country, value: row.mw, valueLabel: `${new Intl.NumberFormat("en-GB", { maximumFractionDigits: 0 }).format(row.mw)} MW · ${pct(mwTotal ? row.mw / mwTotal : 0)}`, note: `${formatCount(row.mwSites)} ${row.mwSites === 1 ? "site" : "sites"} with a figure` }))),
     mwSites: mwList.reduce((sum, row) => sum + row.mwSites, 0),
     mwTotal,
+    owners,
     topOwners: owners.slice(0, limit),
     ownerRows: withShare(owners.slice(0, limit).map(owner => ({ label: owner.name, value: owner.sites, valueLabel: formatCount(owner.sites), note: owner.country }))),
     foreignShare: covered ? foreignSites / covered : 0,
@@ -247,5 +250,45 @@ export function buildOwnership(sites: readonly OwnershipSite[], snapshot: Owners
       owner: ownership.owners.map(owner => owner.name).join(" · "),
       country: ownership.country, mw: site.mw,
     })).sort((a, b) => a.name.localeCompare(b.name, "en-GB")),
+  };
+}
+
+/** The two ownership cards in "From the Atlas" on /insights: the same summary the story uses, with the long tail
+ * folded into one "All other" row so a card stays short. Every traced site is in exactly one country row. */
+export interface AtlasOwnershipCards {
+  ownerRows: ChartRow[];
+  /** Owner companies (individuals excluded). */
+  ownerCount: number;
+  /** Distinct operating companies the traced sites were matched to. */
+  operatingCompanies: number;
+  countryRows: ChartRow[];
+  countryCount: number;
+}
+
+/** The first `limit` items, then one row for the rest (only when the rest is more than one item). */
+function folded<T>(items: readonly T[], limit: number, row: (item: T) => Omit<ChartRow, "share">, rest: (items: T[]) => Omit<ChartRow, "share">): ChartRow[] {
+  const split = items.length > limit + 1;
+  return withShare([...(split ? items.slice(0, limit) : items).map(row), ...(split ? [rest(items.slice(limit))] : [])]);
+}
+
+const total = (values: number[]) => values.reduce((sum, value) => sum + value, 0);
+
+export function atlasOwnershipCards(summary: OwnershipSummary, limit = 8): AtlasOwnershipCards {
+  const ownerRows = folded(summary.owners, limit,
+    owner => ({ label: owner.name, value: owner.sites, valueLabel: formatCount(owner.sites), note: owner.country }),
+    rest => {
+      const sites = total(rest.map(owner => owner.sites));
+      return { label: "All other owners", value: sites, valueLabel: formatCount(sites), note: `${formatCount(rest.length)} owners` };
+    });
+  const countryRows = folded(summary.byCountry, limit,
+    row => ({ label: row.country, value: row.sites, valueLabel: `${formatCount(row.sites)} · ${pct(row.share)}` }),
+    rest => {
+      const sites = total(rest.map(row => row.sites));
+      return { label: "All other countries", value: sites, valueLabel: `${formatCount(sites)} · ${pct(summary.covered ? sites / summary.covered : 0)}`, note: rest.map(row => row.country).join(", ") };
+    });
+  return {
+    ownerRows, ownerCount: summary.owners.length,
+    operatingCompanies: new Set(summary.sites.map(site => site.operatingCompany)).size,
+    countryRows, countryCount: summary.byCountry.length,
   };
 }

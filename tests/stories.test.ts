@@ -6,7 +6,7 @@ import { networkSnapshot } from "../src/data/energy";
 import type { Certificate, NetworkSnapshot } from "../src/domain/energy";
 import { buildHomesLeaderboard, homesSentence, publishedSupplyMva, roundHomes, sitePower, type ComparisonFactors, type HomesSite } from "../src/domain/homes";
 import { buildPowerQueue, compare, pipelineMw } from "../src/domain/power-queue";
-import { buildOwnership, isForeign, normaliseCountry, NO_CONTROLLER, resolveOwners, siteOwnership, type OwnershipCompany, type OwnershipPsc, type OwnershipSnapshot } from "../src/domain/ownership";
+import { atlasOwnershipCards, buildOwnership, isForeign, normaliseCountry, NO_CONTROLLER, resolveOwners, siteOwnership, type OwnershipCompany, type OwnershipPsc, type OwnershipSnapshot } from "../src/domain/ownership";
 
 const factors: ComparisonFactors = {
   retrieved: "2026-12-06", hoursPerYear: 8760,
@@ -210,4 +210,39 @@ test("the ownership snapshot only covers sites with a recorded operating company
     assert.ok(profile.sources.some((s: { id: string; url: string }) => s.id === "ch-company" && s.url.endsWith(`/company/${site.companyNumber}`)), `${id} matches its profile`);
   }
   for (const c of Object.values(snapshot.companies)) for (const p of c.pscs) if (p.kind === "individual") assert.equal(p.name, null);
+});
+
+test("the From the Atlas owner and owner-country cards add up to the ownership story's totals", () => {
+  const snapshot = JSON.parse(readFileSync(new URL("../src/data/insights/snapshots/ownership.json", import.meta.url), "utf8")) as OwnershipSnapshot;
+  // The live story's inputs: every traced site, plus the untraced rest of the mapped set.
+  const traced = Object.keys(snapshot.sites).map(id => ({ id, operator: null, mw: null }));
+  const untraced = Array.from({ length: snapshot.coverage.visibleSites - traced.length }, (_, i) => ({ id: `untraced-${i}`, operator: null, mw: null }));
+  const story = buildOwnership([...traced, ...untraced], snapshot);
+  const cards = atlasOwnershipCards(story);
+  const sum = (values: number[]) => values.reduce((total, value) => total + value, 0);
+  assert.equal(story.visible, snapshot.coverage.visibleSites);
+  assert.equal(story.covered, snapshot.coverage.sitesWithCompany);
+
+  // Country card: the story's buckets, the tail folded into one row, each traced site in exactly one bar.
+  assert.equal(cards.countryCount, story.byCountry.length);
+  assert.equal(sum(cards.countryRows.map(row => row.value)), story.covered);
+  const shown = cards.countryRows.filter(row => row.label !== "All other countries");
+  assert.deepEqual(shown.map(row => [row.label, row.value]), story.byCountry.slice(0, shown.length).map(row => [row.country, row.sites]));
+  const rest = story.byCountry.slice(shown.length);
+  assert.equal(cards.countryRows.length - shown.length, rest.length > 0 ? 1 : 0);
+  assert.equal(sum(shown.filter(row => isForeign(row.label)).map(row => row.value)) + sum(rest.filter(row => isForeign(row.country)).map(row => row.sites)), story.foreignSites);
+
+  // Owners card: the story's owners in the same order with the same counts; the other bucket holds the rest.
+  assert.equal(cards.ownerCount, story.owners.length);
+  assert.equal(sum(cards.ownerRows.map(row => row.value)), sum(story.owners.map(owner => owner.sites)));
+  const named = cards.ownerRows.filter(row => row.label !== "All other owners");
+  assert.deepEqual(named.map(row => [row.label, row.value]), story.ownerRows.slice(0, named.length).map(row => [row.label, row.value]));
+  assert.ok(!cards.ownerRows.some(row => row.label === "Individuals"));
+  assert.ok(cards.ownerRows.length <= 9 && cards.countryRows.length <= 9);
+  assert.ok(cards.ownerCount < cards.operatingCompanies, "several operators share one parent");
+});
+
+test("the ownership cards are empty, not broken, when no site is traced", () => {
+  const cards = atlasOwnershipCards(buildOwnership([{ id: "not-in-the-snapshot", operator: null, mw: null }], ownership));
+  assert.deepEqual([cards.ownerRows, cards.countryRows, cards.ownerCount, cards.countryCount], [[], [], 0, 0]);
 });
