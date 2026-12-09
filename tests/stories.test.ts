@@ -6,6 +6,7 @@ import { networkSnapshot } from "../src/data/energy";
 import type { Certificate, NetworkSnapshot } from "../src/domain/energy";
 import { buildHomesLeaderboard, homesSentence, publishedSupplyMva, roundHomes, sitePower, type ComparisonFactors, type HomesSite } from "../src/domain/homes";
 import { buildPowerQueue, compare, pipelineMw } from "../src/domain/power-queue";
+import { LISTED_UK_COMPANIES } from "../src/domain/listed-uk-companies";
 import { atlasOwnershipCards, buildOwnership, isForeign, normaliseCountry, NO_CONTROLLER, resolveOwners, siteOwnership, type OwnershipCompany, type OwnershipPsc, type OwnershipSnapshot } from "../src/domain/ownership";
 
 const factors: ComparisonFactors = {
@@ -175,6 +176,40 @@ test("a company reached by two routes is followed on both, and a loop stops with
   } };
   assert.deepEqual(resolveOwners("A", diamond).map(o => [o.name, o.country]), [["Kddi Corporation", "Japan"]]);
   assert.deepEqual(resolveOwners("L1", diamond).map(o => [o.name, o.country]), [["Loop One Limited", NO_CONTROLLER]]);
+});
+
+test("a chain that stops at a UK company listed on a regulated market counts as UK-owned by that company", () => {
+  const listed = { "00000005": { ...LISTED_UK_COMPANIES.SC045551, name: "Widely Held plc" } };
+  // Listed, no PSC: the plc is the owner, in the United Kingdom.
+  assert.deepEqual(resolveOwners("00000005", ownership, [], listed).map(o => [o.name, o.country, o.source]), [["Widely Held plc", "United Kingdom", "listed"]]);
+  // The same company, not on the list, stays "no controller named".
+  assert.deepEqual(resolveOwners("00000005", ownership, [], {}).map(o => [o.name, o.country, o.source]), [["Widely Held plc", NO_CONTROLLER, "uk-top"]]);
+  // Reached through a subsidiary, the plc is still the owner, at the end of the chain.
+  const viaSub: OwnershipSnapshot = { ...ownership, companies: { ...ownership.companies, S: company("BANK SUBSIDIARY LIMITED", [psc({ name: "WIDELY HELD PLC", countryRegistered: "Scotland", ukCompanyNumber: "00000005" })]) } };
+  assert.deepEqual(resolveOwners("S", viaSub, [], listed).map(o => [o.name, o.country, o.chain]), [["Widely Held plc", "United Kingdom", ["S", "00000005"]]]);
+  // A listed company that does name an active PSC is followed as usual: the rule only applies where the chain stops.
+  const withPsc: OwnershipSnapshot = { ...ownership, companies: { ...ownership.companies, "00000005": company("WIDELY HELD PLC", [psc({ name: "Kddi Corporation", countryRegistered: "Japan" })]) } };
+  assert.deepEqual(resolveOwners("00000005", withPsc, [], listed).map(o => [o.name, o.country]), [["Kddi Corporation", "Japan"]]);
+  // Shared with a foreign controller, the site stays shared control (as Kao Data: Legal & General and Infratil).
+  const jv: OwnershipSnapshot = { ...ownership, sites: { s: { companyNumber: "J", basis: "named" } }, companies: { ...ownership.companies, J: company("JV LIMITED", [psc({ name: "WIDELY HELD PLC", countryRegistered: "England", ukCompanyNumber: "00000005" }), psc({ name: "Infratil", countryRegistered: "New Zealand" })]) } };
+  assert.deepEqual(resolveOwners("J", jv, [], listed).map(o => [o.name, o.country]), [["Widely Held plc", "United Kingdom"], ["Infratil", "New Zealand"]]);
+});
+
+test("every listed UK company is a plc in the ownership snapshot, with no PSC and a source", () => {
+  const snapshot = JSON.parse(readFileSync(new URL("../src/data/insights/snapshots/ownership.json", import.meta.url), "utf8")) as OwnershipSnapshot;
+  assert.deepEqual(Object.keys(LISTED_UK_COMPANIES).sort(), ["00048839", "01417162", "01833679", "SC045551", "SC095000"]);
+  for (const [number, plc] of Object.entries(LISTED_UK_COMPANIES)) {
+    const record = snapshot.companies[number];
+    assert.ok(record, `${plc.name} is in the snapshot`);
+    assert.equal(record.profile?.type, "plc", `${plc.name} is a public limited company`);
+    assert.equal(record.pscs.filter(p => p.active).length, 0, `${plc.name} names no PSC`);
+    assert.ok(plc.register.endsWith(`/company/${number}`));
+    assert.ok(plc.sources.length > 0 && plc.sources.every(s => s.url.startsWith("https://") && s.quote.length > 0));
+    assert.match(plc.isin, /^GB[0-9A-Z]{10}$/);
+  }
+  // Non-listed UK companies with no PSC (for example Monch Topco, Pulsant's parent) are still "no controller named".
+  assert.equal(resolveOwners("13469899", snapshot)[0].country, NO_CONTROLLER);
+  assert.deepEqual(resolveOwners("SC045551", snapshot).map(o => [o.name, o.country, o.source]), [["NatWest Group plc", "United Kingdom", "listed"]]);
 });
 
 test("register country text and governing laws become countries", () => {
