@@ -74,6 +74,7 @@ export default async function AboutPage() {
         <ul>
           <li>The starting list of sites came from {external("https://github.com/Ringmast4r/Global-Data-Center-Map", "Data centers © Ringmast4r — Global-Data-Center-Map")}. Each UK record from it was reviewed: names, operators and addresses were corrected from official sources, and its pins replaced with postcode locations.</li>
           <li>Permit records: contains public sector information licensed under the {external("https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", "Open Government Licence v3.0")}.</li>
+          <li>Insights and stories: contains data from the {external("https://ukpowernetworks.opendatasoft.com/", "UK Power Networks Open Data Portal")}, licensed under {external("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0")}. DESNZ, Environment Agency, Ofgem, energy-certificate and Companies House figures: public sector information licensed under the Open Government Licence v3.0. The NESO 10 Year Outlook workbook is NESO’s own publication. Ownership parents from the Global LEI Index (GLEIF, CC0).</li>
           <li>Postcode locations: contains OS data © Crown copyright and database right; contains ONS data © Crown copyright and database right.</li>
           <li>Map: {external("https://openfreemap.org/", "OpenFreeMap")}, © OpenMapTiles, data © {external("https://www.openstreetmap.org/copyright", "OpenStreetMap contributors")}.</li>
         </ul>

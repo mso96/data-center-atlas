@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronDown, ChevronUp, Globe2 } from "lucide-react";
 import type { DataCenterFilters } from "@/domain/data-center";
-import type { DatasetCredit, ExplorerResult } from "@/data/explorer";
+import type { ExplorerResult } from "@/data/explorer";
 import { parseQuery,serializeQuery,type ExplorerQuery } from "@/domain/explorer-query";
 import { FilterControls,ActiveFilterTags,countryLocked } from "@/components/explorer/filters";
 import { coverage } from "@/domain/countries";
@@ -86,9 +86,9 @@ export function AppShell({ initial, stats }: { initial: ExplorerResult; stats: H
             {!!result.features.missingCoordinatesCount && <p className="unmapped-count">{result.features.missingCoordinatesCount} {result.features.missingCoordinatesCount === 1 ? "facility has" : "facilities have"} no valid coordinates and {result.features.missingCoordinatesCount === 1 ? "is" : "are"} not mapped.</p>}
             <div className="results-scroll" inert={pending || !!error}>{pending && <LoadingState message="Updating results…" />}<FacilityList facilities={result.page.items} selectedId={query.selectedId} returnQuery={queryKey} /></div>
             {result.page.totalPages > 1 && <nav className="pagination" aria-label="Results pages"><Button variant="outline" size="sm" disabled={pending || result.page.page === 1} onClick={() => update(current => ({...current,page:current.page-1}))}>Previous</Button><span>Page {result.page.page} of {result.page.totalPages}</span><Button variant="outline" size="sm" disabled={pending || result.page.page >= result.page.totalPages} onClick={() => update(current => ({...current,page:current.page+1}))}>Next</Button></nav>}
-            <ExplorerFooter dataset={result.dataset} mode={result.mode} />
+            <ExplorerFooter mode={result.mode} />
           </div>
-          {detailsOpen && selected && <div className="details-scroll">{pending && <LoadingState message="Updating facility…" />}<FacilityDetails facility={selected} onBack={back} returnQuery={queryKey} /><ExplorerFooter dataset={result.dataset} mode={result.mode} /></div>}
+          {detailsOpen && selected && <div className="details-scroll">{pending && <LoadingState message="Updating facility…" />}<FacilityDetails facility={selected} onBack={back} returnQuery={queryKey} /><ExplorerFooter mode={result.mode} /></div>}
         </div>
       </aside>
       <main className="map-region" aria-label={coverage ? `Map of data centres in the ${coverage.name}` : "Data center world map"}><WorldMap features={result.features} selected={selected} onSelect={select} area={[result.query.filters.countryCode,result.query.filters.city].filter(Boolean).join("/")} />{(pending || error) && <div className="map-pending" aria-live="polite">{error ? "Map shows the last successful results" : "Updating list and map…"}</div>}</main>
@@ -97,10 +97,10 @@ export function AppShell({ initial, stats }: { initial: ExplorerResult; stats: H
   </div>;
 }
 
-function ExplorerFooter({ dataset, mode }: { dataset: DatasetCredit | null; mode: ExplorerResult["mode"] }) {
+/** The map stays uncluttered: the full credits and licences (OGL v3.0, CC BY 4.0, Ringmast4r) are on /about, linked here. */
+function ExplorerFooter({ mode }: { mode: ExplorerResult["mode"] }) {
   return <footer className="explorer-footer">
-    {coverage && mode === "imported" && <p className="sources-credit">Sources: operator websites and UK government records (Environment Agency permits, planning portals). Contains public sector information licensed under the Open Government Licence v3.0. <Link href="/about">About &amp; sources</Link></p>}
-    {dataset ? <div className="dataset-credit"><a href={dataset.url} target="_blank" rel="noreferrer">{dataset.label}</a><p>{dataset.notice}</p></div> : <p>{mode === "demo" ? "Illustrative locations. Fictional facilities." : "See each facility’s source."}</p>}
+    <p className="sources-credit">{mode === "demo" ? "Illustrative locations. Fictional facilities. " : null}Data credits and licences: <Link href="/about">About &amp; sources</Link></p>
     <p className="builder-credit">Built by <a href="https://twitter.com/msefaoruc" target="_blank" rel="noreferrer">Sefa Oruc</a><span aria-hidden="true"> · </span>marketing engineer &amp; indie app builder<span aria-hidden="true"> · </span><a href="https://sefaoruc.com/" target="_blank" rel="noreferrer">sefaoruc.com</a></p>
   </footer>;
 }
