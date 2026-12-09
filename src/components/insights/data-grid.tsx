@@ -46,5 +46,6 @@ export function DataGrid({ rows, columns, label, filter = null, onClearFilter }:
           return <td key={column.field} className={isNumeric(column) ? "num" : undefined}>{typeof href === "string" && href ? <Link href={href}>{text}</Link> : text}</td>;
         })}</tr>)}</tbody>
       </table></div>}
+    <p className="data-grid-credit">Table: <a href="https://www.ag-grid.com" target="_blank" rel="noreferrer">AG Grid</a></p>
   </div>;
 }
