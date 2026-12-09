@@ -43,8 +43,8 @@ and first tab, followed by Specs and Overview. Explorer results put source-verif
 profiles first before pagination, with stable ID ordering within each group; search
 and filters retain this ordering. Cards display the same verification badge.
 The header and map no longer repeat imported-data status/count boxes. Dataset
-attribution and coordinate-accuracy notes appear in the explorer footer, followed
-by a single-line builder credit. Built-in basemap attribution remains on the map.
+attribution and coordinate-accuracy notes appear in the explorer footer.
+Built-in basemap attribution remains on the map.
 `return` contains only the
 canonical explorer query, including selected facility; arbitrary redirect URLs are
 never accepted. Invalid/nonmapped IDs render the not-found view with `noindex`.

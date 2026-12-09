@@ -2,10 +2,9 @@
 
 ## Current state (4 December 2026)
 
-**The atlas is finished as a UK-only site.** Ireland, the rest of Europe and a custom
-domain are out of scope.
+**The atlas is finished as a UK-only site.** Ireland and the rest of Europe are out of scope.
 
-- **Live:** https://data-center-atlas.sefa9620.workers.dev, on Cloudflare Workers with D1
+- **Live:** https://datacenteratlas.sefaoruc.com, on Cloudflare Workers with D1
   `atlas-20261204b` (main `30c3cf2`): **178 sites** (170 operational, 3 under construction,
   5 planned) from 59 operators in 74 towns, 186 hidden records, 140 old-URL redirects.
   Sites that share one point share one marker, which lists every site.
@@ -234,8 +233,8 @@ application code has no map-specific React lint exemptions.
   section and map return state. All list links, panel links and section navigation
   use the country-based route.
 - Profiles have individual titles, descriptions, canonical URLs and Open Graph
-  metadata. Set `ATLAS_SITE_URL=https://your-production-domain` at deployment;
-  the local fallback is `http://localhost:3001`. Canonicals omit navigation queries.
+  metadata. Set `ATLAS_SITE_URL=https://datacenteratlas.sefaoruc.com` at deployment;
+  that origin is also the default when the variable is unset. Canonicals omit navigation queries.
 - Placeholder city/operator/address values such as TBC, TBD and N/A are hidden
   without altering original stored source records. The compact panel uses the
   existing footer attribution instead of repeating the Ringmast4r source block.

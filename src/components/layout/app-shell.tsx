@@ -101,7 +101,6 @@ export function AppShell({ initial, stats }: { initial: ExplorerResult; stats: H
 /** The map stays uncluttered: the full credits and licences (OGL v3.0, CC BY 4.0, Ringmast4r) are on /about, linked here. */
 function ExplorerFooter({ mode }: { mode: ExplorerResult["mode"] }) {
   return <footer className="explorer-footer">
-    <p className="sources-credit">{mode === "demo" ? "Illustrative locations. Fictional facilities. " : null}Data credits and licences: <Link href="/about">About &amp; sources</Link></p>
-    <p className="builder-credit">Built by <a href="https://twitter.com/msefaoruc" target="_blank" rel="noreferrer">Sefa Oruc</a><span aria-hidden="true"> · </span>marketing engineer &amp; indie app builder<span aria-hidden="true"> · </span><a href="https://sefaoruc.com/" target="_blank" rel="noreferrer">sefaoruc.com</a></p>
+    <p>{mode === "demo" ? "Illustrative locations. Fictional facilities. " : null}Data credits and licences: <Link href="/about">About &amp; sources</Link></p>
   </footer>;
 }

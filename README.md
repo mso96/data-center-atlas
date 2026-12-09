@@ -11,8 +11,8 @@ point share one marker, which lists them all. Each facility page links
 to its source. The public About page (`/about`) explains coverage, verification and how to
 report a correction.
 
-Live at https://data-center-atlas.sefa9620.workers.dev (Cloudflare Workers + D1). The atlas
-covers the UK only; there are no plans to open other countries or add a custom domain.
+Live at https://datacenteratlas.sefaoruc.com (Cloudflare Workers + D1). The atlas
+covers the UK only; there are no plans to open other countries.
 
 **239 UK sites are shown** (last reviewed 6 December 2026) from 103 operators in England,
 Scotland, Wales and Northern Ireland: 219 operational, 4 under construction and 16 planned,
