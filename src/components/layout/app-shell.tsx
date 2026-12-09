@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronDown, ChevronUp, Globe2 } from "lucide-react";
 import { GithubLink } from "@/components/layout/github-link";
+import { AddSiteLink } from "@/components/layout/contribute-links";
 import type { DataCenterFilters } from "@/domain/data-center";
 import type { ExplorerResult } from "@/data/explorer";
 import { parseQuery,serializeQuery,type ExplorerQuery } from "@/domain/explorer-query";
@@ -102,5 +103,6 @@ export function AppShell({ initial, stats }: { initial: ExplorerResult; stats: H
 function ExplorerFooter({ mode }: { mode: ExplorerResult["mode"] }) {
   return <footer className="explorer-footer">
     <p>{mode === "demo" ? "Illustrative locations. Fictional facilities. " : null}Data credits and licences: <Link href="/about">About &amp; sources</Link></p>
+    <p className="contribute-row">Know a site that’s missing? <AddSiteLink /></p>
   </footer>;
 }

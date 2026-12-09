@@ -16,6 +16,20 @@ built from published government and network-operator figures.
   published dataset (with its source and licence).
 - **Bug fixes.** Layout, accessibility, mobile, map or search issues.
 
+## No code? Use a form
+
+You don't need Git or a local setup to fix the data. With a free GitHub account, fill in
+one of the issue forms and a maintainer will apply the change:
+
+- [**Report a data error**](https://github.com/mso96/data-center-atlas/issues/new?template=report-data-error.yml):
+  a wrong name, operator, address, status or map location. The **Report an error** link on
+  each facility page opens this form with the site already filled in.
+- [**Add a data center**](https://github.com/mso96/data-center-atlas/issues/new?template=add-data-center.yml):
+  a missing UK site. Also linked as **Add a data center** at the bottom of the map panel.
+
+Both forms ask for an official source URL. Each report is checked against that source
+before anything changes on the map; reports without one are closed.
+
 ## Every data change needs an official source
 
 The atlas only shows what an official source confirms. In your pull request, link the
