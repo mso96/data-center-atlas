@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, Download, Globe2 } from "lucide-react";
+import { GithubLink } from "@/components/layout/github-link";
 import type { ReactNode } from "react";
 import { ogImages, siteName } from "@/lib/site";
 
@@ -31,7 +32,7 @@ export function StoryPage({ children, demo }: { children: ReactNode; demo: boole
   return <div className="profile-page">
     <header className="atlas-header">
       <Link className="wordmark" href="/" aria-label="Data Center Atlas home"><Globe2 size={20} strokeWidth={1.4} /><span>Data Center <strong>Atlas</strong></span></Link>
-      <nav className="header-nav" aria-label="Site"><Link href="/">Map</Link><Link href="/insights">Insights</Link><Link href="/about">About &amp; sources</Link></nav>
+      <nav className="header-nav" aria-label="Site"><Link href="/">Map</Link><Link href="/insights">Insights</Link><Link href="/about">About &amp; sources</Link><GithubLink /></nav>
     </header>
     <main className="profile-main insights-main">
       <p className="story-back"><Link href="/insights"><ArrowLeft size={14} aria-hidden="true" />All UK data centre insights</Link></p>

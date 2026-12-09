@@ -18,3 +18,6 @@ export const correctionContacts = [
   { label: "@msefaoruc on X", url: "https://twitter.com/msefaoruc" },
   { label: "sefaoruc.com", url: "https://sefaoruc.com/" },
 ];
+/** The public source repository; pull requests are welcome (see CONTRIBUTING.md). */
+export const repoUrl = "https://github.com/mso96/data-center-atlas";
+export const contributingUrl = `${repoUrl}/blob/main/CONTRIBUTING.md`;

@@ -1,5 +1,7 @@
 # Data Center Atlas
 
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 A map of the United Kingdom's data centres, built from official sources. Every site on the
 map has its name, operator and street address checked against the operator's own website
 or a UK government record (Environment Agency permits, council planning portals), and its
@@ -43,6 +45,7 @@ Open http://localhost:3000. Requires Node >=22.13. Map worker assets are generat
 before dev/build. Run `npm run validate` for lint, type checking, tests and the build.
 `node scripts/og-images.mjs` redraws the share images in `public/og` from the local data.
 
+- [Contributing: PRs welcome](CONTRIBUTING.md)
 - [Project plan and verification](PROJECT_PLAN.md)
 - [Cloudflare Workers + D1: live setup, next deploy and rollback](CLOUDFLARE.md)
 - [SQLite setup and deployment](docs/DEPLOYMENT.md)

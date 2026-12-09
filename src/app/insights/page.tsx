@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Globe2 } from "lucide-react";
+import { GithubLink } from "@/components/layout/github-link";
 import type { ReactNode } from "react";
 import { BarList, ColumnList, SplitBar } from "@/components/insights/charts";
 import { DataGrid } from "@/components/insights/data-grid";
@@ -90,7 +91,7 @@ export default async function InsightsPage() {
     return <div className="profile-page">
       <header className="atlas-header">
         <Link className="wordmark" href="/" aria-label="Data Center Atlas home"><Globe2 size={20} strokeWidth={1.4} /><span>Data Center <strong>Atlas</strong></span></Link>
-        <nav className="header-nav" aria-label="Site"><Link href="/">Map</Link><Link href="/about">About &amp; sources</Link></nav>
+        <nav className="header-nav" aria-label="Site"><Link href="/">Map</Link><Link href="/about">About &amp; sources</Link><GithubLink /></nav>
       </header>
       <main className="profile-main insights-main">
         <p className="eyebrow">UK DATA CENTRE INSIGHTS</p>

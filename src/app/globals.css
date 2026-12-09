@@ -280,6 +280,11 @@ a.header-stat:hover strong, a.header-stat:hover span { color: var(--foreground);
 .sources-credit { margin-bottom:8px; }
 .explorer-footer { font-size:10px; }
 @media (max-width:767px) { .header-nav { gap:14px; font-size:11px; } }
+/* GitHub "PRs welcome" link, shared by every page header. Icon only on narrow screens. */
+.github-link { display:inline-flex; align-items:center; gap:7px; flex:0 0 auto; padding:4px 9px 4px 7px; border:1px solid var(--border); border-radius:999px; background:var(--elevated); color:var(--secondary-text); font-size:11px; line-height:1; white-space:nowrap; text-decoration:none; transition:color .15s, border-color .15s; }
+.header-nav a.github-link:hover, .github-link:focus-visible { color:var(--foreground); border-color:var(--secondary-text); }
+.github-mark { flex:0 0 auto; }
+@media (max-width:767px) { .github-link { padding:5px; } .github-link-label { display:none; } }
 .about-main { max-width:760px; }
 .about-main h1 { font-size:clamp(28px,4vw,42px); font-weight:500; letter-spacing:-1.2px; line-height:1.15; margin:16px 0 20px; }
 .about-lead { font-size:16px; line-height:1.75; color:var(--secondary-text); }

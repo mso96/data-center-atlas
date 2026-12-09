@@ -3,6 +3,7 @@ import { cache } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, Globe2, MapPin, Server, Zap, BookOpen, BadgeCheck } from "lucide-react";
+import { GithubLink } from "@/components/layout/github-link";
 import { openRepository } from "@/data";
 import { hasValidCoordinates, locationNote } from "@/domain/data-center";
 import { isCountryEnabled } from "@/domain/countries";
@@ -72,7 +73,7 @@ export default async function FacilityPage({params,searchParams}:Props){
  const sectionFacts=facts.filter(f=>f.section===tab || (tab==="specs" && f.category==="Services"));
   const location=[facility.city,facility.country].filter(Boolean).join(", ");
  return <div className="profile-page">
-  <header className="atlas-header"><Link className="wordmark" href={backHref}><Globe2 size={20}/><span>Data Center <strong>Atlas</strong></span></Link><nav className="header-nav" aria-label="Site"><Link href="/about">About &amp; sources</Link><Link className="profile-back" href={backHref}><ArrowLeft size={14}/>Back to map</Link></nav></header>
+  <header className="atlas-header"><Link className="wordmark" href={backHref}><Globe2 size={20}/><span>Data Center <strong>Atlas</strong></span></Link><nav className="header-nav" aria-label="Site"><Link href="/about">About &amp; sources</Link><Link className="profile-back" href={backHref}><ArrowLeft size={14}/>Back to map</Link><GithubLink /></nav></header>
   <main className="profile-main">
    <div className="profile-breadcrumb"><Link href={backHref}>Explore</Link><span>/</span>{facility.country && facility.countryCode ? <Link href={`/?countryCode=${facility.countryCode}`}>{facility.country}</Link> : <span>Data center</span>}</div>
    <section className="profile-hero"><div><p className="eyebrow">{facility.countryCode === "GB" ? "DATA CENTRE" : "DATA CENTER"}</p><h1>{facility.name.replace(/^Demo — /,"")}</h1>{location && <p className="profile-location"><MapPin size={16}/>{location}</p>}
