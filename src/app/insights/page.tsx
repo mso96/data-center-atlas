@@ -95,7 +95,7 @@ export default async function InsightsPage() {
       <main className="profile-main insights-main">
         <p className="eyebrow">UK DATA CENTRE INSIGHTS</p>
         <h1>What the map, and the official figures, actually say</h1>
-        <p className="insights-lead">Three short stories, then the numbers behind them. Every figure has a source: open “How we calculated this” at the bottom of the page to see it.</p>
+        <p className="insights-lead">Three short stories, then the numbers behind them. Every figure has a source: open “How we calculated this” at the bottom of the page to see it, or <Link href="/data">download the data</Link>.</p>
         {demo && <p className="insight-demo">The Atlas charts on this page use the demo facilities, not the UK import. The government charts below are the published snapshots.</p>}
 
         <section className="story-teasers" aria-label="Stories">

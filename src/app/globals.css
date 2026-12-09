@@ -421,6 +421,21 @@ a.bar-hit:hover .bar-name, button.bar-hit:hover .bar-name { color: var(--accent)
 .data-grid-fallback { max-height: min(520px, 70vh); overflow: auto; border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; }
 .data-grid-link, .data-grid-fallback a { color: var(--foreground); text-decoration: underline; text-decoration-color: #525252; text-underline-offset: 3px; }
 .data-grid-link:hover, .data-grid-fallback a:hover { color: var(--accent); text-decoration-color: currentColor; }
+/* /data: one card per dataset with its downloads. */
+.dataset-list { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 14px; }
+.dataset { display: flex; gap: 24px; justify-content: space-between; align-items: flex-start; padding: 20px 22px; background: var(--sidebar); border: 1px solid var(--border); border-radius: 8px; }
+.dataset h2 { font-size: 18px; font-weight: 500; letter-spacing: -.3px; }
+.dataset-text > p { margin-top: 6px; max-width: 72ch; font-size: 14px; line-height: 1.6; color: var(--secondary-text); }
+.dataset-meta { display: grid; gap: 4px; margin-top: 12px; font-size: 12px; line-height: 1.5; }
+.dataset-meta > div { display: grid; grid-template-columns: 80px 1fr; gap: 10px; }
+.dataset-meta dt { color: #737373; }
+.dataset-meta dd { color: var(--secondary-text); overflow-wrap: anywhere; }
+.dataset-meta a { color: var(--foreground); text-decoration: underline; text-underline-offset: 3px; }
+.dataset-downloads { display: flex; gap: 8px; flex-shrink: 0; }
+.dataset-download { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border: 1px solid var(--accent); border-radius: 6px; color: var(--accent); font-size: 12px; font-weight: 600; text-decoration: none; transition: background .15s, color .15s; }
+.dataset-download:hover, .dataset-download:focus-visible { background: var(--accent); color: #050505; }
+@media (max-width: 767px) { .dataset { flex-direction: column; gap: 14px; padding: 16px; } }
+.methodology-data-link { display: inline-flex; align-items: center; gap: 6px; }
 /* "How we calculated this": closed by default, always the last thing on the page. */
 .methodology { margin-top: 48px; border: 1px solid var(--border); border-radius: 8px; background: var(--sidebar); font-size: 13px; line-height: 1.7; color: var(--secondary-text); }
 .methodology > summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; font-size: 14px; font-weight: 500; color: var(--foreground); }

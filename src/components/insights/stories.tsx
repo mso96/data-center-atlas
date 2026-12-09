@@ -167,7 +167,7 @@ export function AiPowerStory({ stories }: { stories: Stories }) {
       <AreasExplorer waitingRows={localAuthorityRows(networkSnapshot, "pipelineMva", 10)} connectedRows={localAuthorityRows(networkSnapshot, "operationalMva", 10)}
         rows={storyTables(stories).areas} columns={tableColumns.areas} />
     </Story>
-    <Methodology>
+    <Methodology dataset="ukpn-local-authorities">
       <Glossary terms={[terms.mva, terms.ukpn, ["Pipeline", "A connection the customer has accepted an offer for, but which is not connected yet."]]} />
       <p>The big number is UK Power Networks’ own data-centre table: every local authority’s pipeline capacity added up, and the same for operational capacity. It covers UKPN’s area only (London, the South East and the East of England), so it is not a UK total. UKPN aggregates it so no single site can be identified.</p>
       <p>UKPN’s Large Demand List is different: every committed project of 5 MVA or more, of any kind. It holds {formatCount(q.allLargeDemand.projects)} projects ({whole(q.allLargeDemand.mva)} MVA, up to {pct(q.allDemand.peakShare)} of the UK winter peak). It is anonymised and has no data-centre flag, so it is shown as “all large demand”, not as data centres. Some are data centres; the list does not say which.</p>
@@ -191,7 +191,7 @@ export function HomesStory({ stories }: { stories: Stories }) {
       <HomesExplorer homesRows={h.rows.map((row, index) => ({ ...row, href: h.top[index]?.path ?? null }))} mwRows={homesMwRows(stories)}
         rows={storyTables(stories).homes} columns={tableColumns.homes} />
     </Story>
-    <Methodology>
+    <Methodology dataset="facilities">
       <Glossary terms={[terms.mw, ["IT power", "The power for the computers alone. Site power adds cooling and lighting."], ["Display energy certificate", "A public certificate showing a building’s metered electricity use for a year."]]} />
       <p>Each site gets one figure, from its own reviewed facts, in this order: published IT power in MW; published site power in MW; a single grid-supply figure in MVA, read as at most that many MW; or metered electricity on a display energy certificate. A range, two different figures, a per-rack figure, an open-ended figure (“148 MW+”, “more than”), or a campus total shared with other Atlas sites is left out. Sites with no figure are not counted, so this is not a UK total.</p>
       <p>Capacity becomes yearly electricity as MW × 1,000 × {formatCount(factors.hoursPerYear)} hours, which assumes the site runs at that power all year: a ceiling. UK Power Networks’ metered data centres use far less than their connection on average, which is why the figures say “up to”. Homes = kWh ÷ {formatCount(factors.home.kwhPerYear)}. Metered certificates are a measurement for the certificate’s building and year, not a ceiling.</p>
@@ -214,7 +214,7 @@ export function OwnershipStory({ stories }: { stories: Stories }) {
       <h2 className="story-subhead">Who owns them</h2>
       <OwnershipExplorer countryRows={o.countryRows} mwRows={o.mwRows} ownerRows={o.ownerRows} rows={storyTables(stories).ownership} columns={tableColumns.ownership} />
     </Story>
-    <Methodology>
+    <Methodology dataset="ownership">
       <Glossary terms={[["Companies House", "The UK’s official register of companies."], ["Person with significant control", "Whoever the register says owns or controls more than 25% of a company. It can be another company."], ["Global LEI Index", "A public worldwide list of companies and their parent companies."], ["“" + NO_CONTROLLER + "”", "The register stops at a UK company that names no one above it. These are counted as neither UK-owned nor foreign."]]} />
       <p>Each site’s operating company was matched to Companies House in an earlier review ({formatCount(o.coveredNamed)} of {formatCount(o.covered)} from the operator’s own legal notice or a government permit; the rest by register name, a weaker match). From that company we follow the register of persons with significant control upwards: a UK company that controls it is followed in turn, until we reach a company registered outside the UK, an individual, or a UK company that names no controller.</p>
       <p>The country is where that controller is incorporated (for an individual, their stated country of residence; names of individuals are not shown). Holding companies in Luxembourg, Jersey or the Netherlands are counted as those places: the UK register does not show who owns them. Where a UK company names no controller, we use the ultimate parent it reports to the Global LEI Index, if any. {formatCount(o.ukTopNoController)} {o.ukTopNoController === 1 ? "site stops" : "sites stop"} at a UK company with neither (often a holding company owned by funds or listed shareholders, none above 25%). They are shown as “{NO_CONTROLLER}”, not as UK-owned and not as foreign, which is why the headline says “at least”. “Shared control” means two or more controllers that lead to different places. {formatCount(o.visible - o.covered)} of {formatCount(o.visible)} mapped sites have no matched operating company and are left out.</p>
