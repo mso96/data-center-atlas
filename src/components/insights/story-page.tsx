@@ -15,6 +15,15 @@ export function storyMetadata({ path, title, description, image }: { path: strin
   };
 }
 
+/** Sources, definitions and the arithmetic, closed by default at the very bottom of a page so the story reads first.
+ * Native <details> keeps it keyboard- and screen-reader-accessible with no script. */
+export function Methodology({ children, title = "How we calculated this", id = "how-we-calculated" }: { children: ReactNode; title?: string; id?: string }) {
+  return <details className="methodology" id={id}>
+    <summary>{title}</summary>
+    <div className="methodology-body">{children}</div>
+  </details>;
+}
+
 export function StoryPage({ children, demo }: { children: ReactNode; demo: boolean }) {
   return <div className="profile-page">
     <header className="atlas-header">
