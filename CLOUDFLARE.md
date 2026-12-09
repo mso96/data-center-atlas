@@ -6,7 +6,7 @@ D1 replaces the Node-only SQLite repository. Local Node development still uses S
 (or the explicit fictional demo repository).
 
 **Live:** https://data-center-atlas.sefa9620.workers.dev, the UK-only atlas (worker
-`data-center-atlas`, D1 `atlas-20261205`, deployed from main `3e83a82`). The `DB` binding in
+`data-center-atlas`, D1 `atlas-20261207`, bound on main in `b9d17d5`). The `DB` binding in
 `wrangler.jsonc` names the database the next deploy will read. See
 [Production state and the next deploy](#production-state-and-the-next-deploy) for the
 current databases, the exact deploy and rollback commands, and which old databases can go.
@@ -78,7 +78,8 @@ with MapLibre's browser DOM types. Re-run `cf:types` after changing bindings.
    **17,915 stored / 6,187 mapped** (186 of them hidden), 428 profiles, 2,356 facts,
    17,915 routes, 140 facility redirects, 1,000 queue entries, 627 sources;
    sha256 `c22fb26d188323873bc4ae92f986e9c7f5721b8b362ec48ccf0c54ba5ebd57d0`.
-   (The live `atlas-20261205` holds the government-registers snapshot, sha256 `8734c029…293b`.)
+   (`atlas-20261205` holds the government-registers snapshot, sha256 `8734c029…293b`; the live
+   `atlas-20261207` holds the Companies House sweep, sha256 `098e944a…ca53`, below.)
    Only mapped, non-hidden imported facilities are shown in discovery, and only in the
    countries opened in `src/domain/countries.ts` (currently the UK: 191 sites, 13 of them
    under construction or planned).
@@ -129,14 +130,17 @@ no custom domain. D1 databases on the account:
 
 | database | state |
 | --- | --- |
-| `atlas-20261205` | **live** (government registers: 191 sites, 186 hidden, 140 redirects; main `3e83a82`) |
-| `atlas-20261204b` | previous live database (map pins: 178 sites; main `30c3cf2`) |
+| `atlas-20261207` | **live**, id `347b1fec-8ee9-4523-9be5-da6c5b700ec9` (Companies House and public-data sweep: 239 sites, 186 hidden, 140 redirects; binding commit `b9d17d5`) |
+| `atlas-20261206` | previous live database (more UK sites and insights: 194 sites; binding commit `38e8d8a`) |
+| `atlas-20261205` | older live database (government registers: 191 sites, 186 hidden, 140 redirects; main `3e83a82`) |
+| `atlas-20261204b` | older live database (map pins: 178 sites; main `30c3cf2`) |
 | `atlas-20261204` | older live database (UK coverage sweep: 178 sites; old postcode pins) |
 | `atlas-20261203` | older live database (UK launch: 174 sites, 187 hidden, 139 redirects) |
 | `atlas-20261202` | older live database (165 sites, old slugs, no `facility_redirects`) |
 | `atlas-20261201`, `atlas` | older snapshots |
 
-**Next deploy (Companies House and public-data sweep).** The `data/companies-house-sweep`
+**Last deploy (Companies House and public-data sweep), now live on `atlas-20261207`.** Kept as
+the reference recipe for the next database. The `data/companies-house-sweep`
 branch adds 45 visible UK sites (39 from public PeeringDB facility records, 6 from planning
 applications found through PlanIt), PeeringDB links on 9 more existing sites, and an
 "Operating company" section from the Companies House register on 182 sites. Visible sites go
@@ -182,16 +186,16 @@ an unknown facility 404. Check one Overview on a phone-width viewport.
 
 **Rollback:** `npx wrangler rollback` (or `npx wrangler rollback <previous-version-id>`).
 A Worker version carries its own bindings, so the previous version comes back with
-its own database (`atlas-20261205` for this deploy) and needs no data change.
+its own database (`atlas-20261206` for the current deploy) and needs no data change.
 To roll back through Git instead, revert the binding commit on main and redeploy with
 `ATLAS_SITE_URL` set. Never re-import into a database that a live Worker is reading.
 
 **Old databases:** `atlas`, `atlas-20261201` and `atlas-20261202` can be deleted once
 `atlas-20261204` has been stable for about a week (`npx wrangler d1 delete <name>`);
 nothing deployed can roll back to them. Keep `atlas-20261203` and `atlas-20261204` until
-`atlas-20261204b` is stable, keep `atlas-20261204b` until `atlas-20261205` is stable, and
-keep `atlas-20261205` until `atlas-20261205b` is stable, because each is the rollback
-target for the next.
+`atlas-20261204b` is stable, keep `atlas-20261204b` until `atlas-20261205` is stable,
+keep `atlas-20261205` until `atlas-20261206` is stable, and keep `atlas-20261206` until
+the live `atlas-20261207` is stable, because each is the rollback target for the next.
 
 ## Verification and remaining requirements
 
