@@ -1,0 +1,79 @@
+name: Add a data center
+description: Suggest a UK data centre that is missing from the atlas.
+title: "[New site]: "
+labels: ["new site"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a site. You don't need to know Git or code: fill in this form and a maintainer will check it.
+
+        **Every site needs an official source** that publishes its street address: the operator's own website or PDF, or a UK government record (Environment Agency permit, council planning application). Sites listed only in industry directories are not added. Offices, network points of presence and sites with no published address are out of scope. See [About & sources](https://datacenteratlas.sefaoruc.com/about) for what the atlas covers.
+  - type: input
+    id: site_name
+    attributes:
+      label: Site name
+      description: The name the operator uses for the data centre.
+      placeholder: e.g. Example Manchester 2
+    validations:
+      required: true
+  - type: input
+    id: operator
+    attributes:
+      label: Operator
+      description: The company that runs the data centre.
+    validations:
+      required: true
+  - type: textarea
+    id: address
+    attributes:
+      label: Street address and postcode
+      description: As published by the operator or in the government record.
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Approximate location (optional)
+      description: A town, coordinates or a map link if the address is not precise. The atlas pins sites at the official address's postcode unless an official source places them more exactly.
+    validations:
+      required: false
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options:
+        - Operational
+        - Under construction
+        - Planned (planning application or announcement)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official source URL
+      description: A link to the operator's page or PDF, the planning application or the permit record that shows the name and address.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: Your relationship to the site (optional)
+      description: This only helps us understand the suggestion. It is not required.
+      options:
+        - I work for the operator or owner
+        - I work on or near the site
+        - Researcher or journalist
+        - Interested member of the public
+        - Prefer not to say
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Optional, such as other sources, capacity or opening date.
+    validations:
+      required: false

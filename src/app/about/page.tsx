@@ -5,6 +5,7 @@ import { GithubLink } from "@/components/layout/github-link";
 import { openRepository } from "@/data";
 import { coverage } from "@/domain/countries";
 import { contributingUrl, correctionContacts, ogImages, repoUrl, siteName } from "@/lib/site";
+import { addSiteUrl, issueFormUrl, issueForms } from "@/lib/contribute";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
@@ -66,8 +67,9 @@ export default async function AboutPage() {
         <p>Facilities marked <em>Source-verified</em> also have researched specifications, each with its own citation. Other technical fields may be incomplete.</p>
       </section>
 
-      <section className="about-section"><h2>Report a correction</h2>
-        <p>Spotted a missing site, a closed one or a wrong address? Send the facility’s page link (or the site’s name and address) and a link to an official source: the operator’s page, a planning application or a permit record. Corrections are checked against that source before they go live.</p>
+      <section className="about-section" id="contribute"><h2>Corrections and additions welcome</h2>
+        <p>Spotted a missing site, a closed one or a wrong address? Corrections and new sites are welcome, and you don’t need to know Git: each facility page has a <strong>Report an error</strong> link, and you can {external(addSiteUrl, "add a data center")} or {external(issueFormUrl(issueForms.reportError), "report a data error")} through a short form on GitHub (a free GitHub account is needed).</p>
+        <p>Every report needs a link to an official source: the operator’s page or PDF, a planning application or a permit record. A maintainer checks each one against that source before anything changes on the map; reports without an official source, or based only on industry directories, are not applied. If you’d rather not use GitHub, send the facility’s page link and the source to:</p>
         <p className="about-contacts">{correctionContacts.map(c => <span key={c.url}>{external(c.url, c.label)}</span>)}</p>
         <p>The code and data are on {external(repoUrl, "GitHub")}, and pull requests are welcome: fix a facility with a source link, add a missing UK site or improve a chart. {external(contributingUrl, "How to contribute")}.</p>
       </section>

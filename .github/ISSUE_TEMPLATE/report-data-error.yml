@@ -1,0 +1,85 @@
+name: Report a data error
+description: A data centre on the atlas has a wrong name, operator, address, status or map location.
+title: "[Data error]: "
+labels: ["data correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the atlas accurate. You don't need to know Git or code: fill in this form and a maintainer will check it.
+
+        **Every change needs an official source**: the operator's own website or PDF, or a UK government record (Environment Agency permit, council planning application). Industry directories, news articles and maps alone are not enough. Corrections are checked against the source before they go live.
+  - type: input
+    id: site_name
+    attributes:
+      label: Site name
+      description: The data centre's name as shown on the atlas.
+      placeholder: e.g. Example London 1
+    validations:
+      required: true
+  - type: input
+    id: site_id
+    attributes:
+      label: Site ID
+      description: Filled in automatically when you use "Report an error" on a facility page. Leave blank if you don't know it.
+    validations:
+      required: false
+  - type: input
+    id: page_url
+    attributes:
+      label: Atlas page
+      description: Link to the facility page on the atlas, if there is one.
+      placeholder: https://datacenteratlas.sefaoruc.com/gb/...
+    validations:
+      required: false
+  - type: dropdown
+    id: wrong_field
+    attributes:
+      label: What is wrong?
+      multiple: true
+      options:
+        - Name
+        - Operator
+        - Address or postcode
+        - Status (planned, under construction, operational, closed)
+        - Map location
+        - The site is closed or no longer a data centre
+        - The site is a duplicate of another listing
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: correct_value
+    attributes:
+      label: Correct value
+      description: What should it say instead? For a duplicate, link the other listing.
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official source URL
+      description: A link to the operator's page or PDF, the planning application or the permit record that shows the correct value.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: Your relationship to the site (optional)
+      description: This only helps us understand the report. It is not required.
+      options:
+        - I work for the operator or owner
+        - I work on or near the site
+        - Researcher or journalist
+        - Interested member of the public
+        - Prefer not to say
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Optional context, such as where on the source page the value appears.
+    validations:
+      required: false

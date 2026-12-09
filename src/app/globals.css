@@ -283,6 +283,13 @@ a.header-stat:hover strong, a.header-stat:hover span { color: var(--foreground);
 .header-nav a.github-link:hover, .github-link:focus-visible { color:var(--foreground); border-color:var(--secondary-text); }
 .github-mark { flex:0 0 auto; }
 @media (max-width:767px) { .github-link { padding:5px; } .github-link-label { display:none; } }
+/* Community contribution links (GitHub issue forms): quiet, secondary text, like the footer credits. */
+.contribute-row { font-size:11px; line-height:1.6; color:var(--secondary-text); }
+.explorer-footer .contribute-row { font-size:10px; margin-top:4px; }
+.facility-details .contribute-row { margin-top:20px; padding-top:12px; border-top:1px solid var(--border); }
+.profile-sources .contribute-row { margin:18px 0 0; font-size:11px; }
+.contribute-link, .profile-sources a.contribute-link, .explorer-footer a.contribute-link { display:inline-flex; align-items:center; gap:4px; color:var(--secondary-text); text-decoration:underline; text-underline-offset:3px; white-space:nowrap; transition:color .15s; }
+.contribute-link:hover, .contribute-link:focus-visible, .explorer-footer a.contribute-link:hover { color:var(--foreground); }
 .about-main { max-width:760px; }
 .about-main h1 { font-size:clamp(28px,4vw,42px); font-weight:500; letter-spacing:-1.2px; line-height:1.15; margin:16px 0 20px; }
 .about-lead { font-size:16px; line-height:1.75; color:var(--secondary-text); }
