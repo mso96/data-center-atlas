@@ -164,6 +164,19 @@ test("ownership follows UK companies up the PSC register to the first foreign co
   assert.equal(siteOwnership("s", shared)?.country, "Shared control");
 });
 
+test("a company reached by two routes is followed on both, and a loop stops without naming a false owner", () => {
+  // A → B → D and A → D directly (as Virgin Media Operations → General Cable → VMSI, and → VMSI): D leads to Japan both times.
+  const diamond: OwnershipSnapshot = { ...ownership, companies: {
+    A: company("A LIMITED", [psc({ name: "B LIMITED", countryRegistered: "England", ukCompanyNumber: "B" }), psc({ name: "D LIMITED", countryRegistered: "England", ukCompanyNumber: "D" })]),
+    B: company("B LIMITED", [psc({ name: "D LIMITED", countryRegistered: "England", ukCompanyNumber: "D" })]),
+    D: company("D LIMITED", [psc({ name: "Kddi Corporation", countryRegistered: "Japan" })]),
+    L1: company("LOOP ONE LIMITED", [psc({ name: "LOOP TWO LIMITED", countryRegistered: "England", ukCompanyNumber: "L2" })]),
+    L2: company("LOOP TWO LIMITED", [psc({ name: "LOOP ONE LIMITED", countryRegistered: "England", ukCompanyNumber: "L1" })]),
+  } };
+  assert.deepEqual(resolveOwners("A", diamond).map(o => [o.name, o.country]), [["Kddi Corporation", "Japan"]]);
+  assert.deepEqual(resolveOwners("L1", diamond).map(o => [o.name, o.country]), [["Loop One Limited", NO_CONTROLLER]]);
+});
+
 test("register country text and governing laws become countries", () => {
   assert.equal(normaliseCountry("England And Wales"), "United Kingdom");
   assert.equal(normaliseCountry("Delaware, Usa"), "United States");

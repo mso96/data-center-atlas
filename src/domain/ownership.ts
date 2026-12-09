@@ -22,19 +22,23 @@ export interface OwnershipPsc {
   countryOfResidence: string | null;
   natureOfControl: string[];
   ukCompanyNumber: string | null;
+  /** Set when the register gave no number and the company was found by its exact, unique name on the register. */
+  ukCompanyNumberFrom?: "register-name";
 }
 export interface OwnershipCompany {
   name: string | null;
   url: string;
   pscUrl: string;
   found: boolean;
+  /** Company profile from the Companies House API (absent in snapshots read from the public pages). */
+  profile?: { status: string | null; statusDetail: string | null; type: string | null; jurisdiction: string | null; created: string | null; ceased: string | null; previousNames: { name: string; from: string | null; to: string | null }[] } | null;
   pscs: OwnershipPsc[];
   statements: { text: string; active: boolean }[];
   gleif: { lei: string | null; ultimateParent: { lei: string; name: string; country: string; jurisdiction: string | null; url: string } | null; exception: string | null };
 }
 export interface OwnershipSnapshot {
   retrieved: string;
-  sources: { companiesHouse: { name: string; url: string; licence: string; attribution: string }; gleif: { name: string; url: string; api: string; licence: string } };
+  sources: { companiesHouse: { name: string; url: string; api?: string; licence: string; attribution: string }; gleif: { name: string; url: string; api: string; licence: string } };
   coverage: { visibleSites: number; sitesWithCompany: number; companies: number };
   sites: Record<string, { companyNumber: string; basis: "named" | "name" }>;
   companies: Record<string, OwnershipCompany>;
@@ -101,8 +105,9 @@ export function displayName(name: string): string {
   return name === name.toUpperCase() ? titleCase(name) : name;
 }
 
-/** Walk from a UK company to its controllers. Several active PSCs are each followed. */
-export function resolveOwners(number: string, snapshot: OwnershipSnapshot, chain: string[] = [], seen: Set<string> = new Set()): Owner[] {
+/** Walk from a UK company to its controllers. Several active PSCs are each followed. A company reached by two
+ * routes (A → B → D and A → C → D) is followed on both; only a loop back into the current chain stops the walk. */
+export function resolveOwners(number: string, snapshot: OwnershipSnapshot, chain: string[] = []): Owner[] {
   const company = snapshot.companies[number];
   const path = [...chain, number];
   const label = company?.name ? displayName(company.name) : number;
@@ -115,8 +120,7 @@ export function resolveOwners(number: string, snapshot: OwnershipSnapshot, chain
     }
     return [{ name: label, country: NO_CONTROLLER, source: "uk-top", chain: path, url: company?.pscUrl ?? `https://find-and-update.company-information.service.gov.uk/company/${number}/persons-with-significant-control` }];
   };
-  if (!company || seen.has(number)) return atTop();
-  seen.add(number);
+  if (!company || chain.includes(number)) return atTop();
   const active = company.pscs.filter(psc => psc.active);
   if (!active.length) return atTop();
   const owners: Owner[] = [];
@@ -126,7 +130,7 @@ export function resolveOwners(number: string, snapshot: OwnershipSnapshot, chain
       continue;
     }
     if (psc.ukCompanyNumber && snapshot.companies[psc.ukCompanyNumber]) {
-      owners.push(...resolveOwners(psc.ukCompanyNumber, snapshot, path, seen));
+      owners.push(...resolveOwners(psc.ukCompanyNumber, snapshot, path));
       continue;
     }
     const country = normaliseCountry(psc.countryRegistered) ?? normaliseCountry(psc.legalAuthority) ?? normaliseCountry(psc.placeRegistered) ?? "Not stated";
