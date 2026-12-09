@@ -65,8 +65,6 @@ export default function AgGridTable({ rows, columns, label, search }: { rows: re
       domLayout={short ? "autoHeight" : "normal"}
       animateRows
       enableCellTextSelection
-      suppressCellFocus={false}
-      overlayNoRowsTemplate="No rows match"
     />
   </div>;
 }

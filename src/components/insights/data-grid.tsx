@@ -9,6 +9,9 @@ import { formatCell, isNumeric, type GridColumn, type GridRow } from "./grid-typ
 // never in the Worker bundle. Until then (and without JavaScript) the same rows render as a plain table.
 const AgTable = dynamic(() => import("./ag-grid-table"), { ssr: false });
 
+/** A cell matches a chart filter when it equals the value, or lists it among several ("A · B", shared control). */
+const matches = (cell: GridRow[string], value: string) => cell === value || (typeof cell === "string" && cell.split(" · ").includes(value));
+
 export interface DataGridProps {
   rows: readonly GridRow[];
   columns: readonly GridColumn[];
@@ -24,7 +27,7 @@ export function DataGrid({ rows, columns, label, filter = null, onClearFilter }:
   const [search, setSearch] = useState("");
   // eslint-disable-next-line react-hooks/set-state-in-effect -- swap the server table for the grid once hydrated
   useEffect(() => setReady(true), []);
-  const shown = filter ? rows.filter(row => row[filter.field] === filter.value) : rows;
+  const shown = filter ? rows.filter(row => matches(row[filter.field], filter.value)) : rows;
   return <div className="data-grid">
     <div className="data-grid-bar">
       <label className="search-field data-grid-search">

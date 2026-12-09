@@ -7,8 +7,10 @@ import type { Stories } from "@/data/stories";
 import { comparisonFactors as factors, ownershipSnapshot } from "@/data/stories";
 import { networkSnapshot } from "@/data/energy";
 import { formatCount } from "@/domain/header-stats";
-import { DataGrid } from "@/components/insights/data-grid";
+import type { BarRow } from "@/components/insights/charts";
 import type { GridColumn, GridRow } from "@/components/insights/grid-types";
+import { AreasExplorer, HomesExplorer, OwnershipExplorer } from "@/components/insights/story-explorers";
+import { localAuthorityRows } from "@/domain/energy";
 import { basisLabel, roundHomes } from "@/domain/homes";
 import { isForeign, NO_CONTROLLER } from "@/domain/ownership";
 
@@ -54,6 +56,18 @@ export function storyTeasers(stories: Stories) {
     { path: storyPaths.ownership, eyebrow: "Who owns the UK’s internet?", figure: pct(o.foreignShare),
       sentence: "Share of the UK data centres we could trace that are controlled by an owner outside the UK. At least." },
   ];
+}
+
+/** The homes leaderboard's other view: the 20 largest published power figures, in MW (an MVA supply read as at most that many MW). */
+export function homesMwRows(stories: Stories, limit = 20): BarRow[] {
+  const sites = stories.homes.ranked.filter(site => site.power.mw !== null)
+    .sort((a, b) => b.power.mw! - a.power.mw! || a.name.localeCompare(b.name, "en-GB")).slice(0, limit);
+  const max = Math.max(0, ...sites.map(site => site.power.mw!));
+  return sites.map(site => ({
+    label: site.name, value: site.power.mw!, share: max > 0 ? site.power.mw! / max : 0,
+    valueLabel: `${new Intl.NumberFormat("en-GB", { maximumFractionDigits: 1 }).format(site.power.mw!)} MW`,
+    note: `${basisLabel[site.power.basis]}: ${site.power.published}`, href: site.path,
+  }));
 }
 
 /** Table rows and columns for each story, built on the server and handed to the client grid. */
@@ -149,8 +163,9 @@ export function AiPowerStory({ stories }: { stories: Stories }) {
       <p className="insight-callout">On our map, {formatCount(q.atlas.planned)} sites are planned and {formatCount(q.atlas.building)} are being built. {q.atlas.withFigure.length > 0
         ? <>{formatCount(q.atlas.withFigure.length)} of them say how much power they will use, {whole(q.atlas.mw)} MW in total: {q.atlas.withFigure.map((site, index) => <span key={site.id}>{index > 0 ? ", " : ""}{site.path ? <Link href={site.path}>{site.name}</Link> : site.name} ({site.published})</span>)}.</>
         : "None of them says how much power it will use."}</p>
-      <h2 className="story-subhead">Every council area, connected and waiting</h2>
-      <DataGrid rows={storyTables(stories).areas} columns={tableColumns.areas} label="Council areas" />
+      <h2 className="story-subhead">Where the queue is</h2>
+      <AreasExplorer waitingRows={localAuthorityRows(networkSnapshot, "pipelineMva", 10)} connectedRows={localAuthorityRows(networkSnapshot, "operationalMva", 10)}
+        rows={storyTables(stories).areas} columns={tableColumns.areas} />
     </Story>
     <Methodology>
       <Glossary terms={[terms.mva, terms.ukpn, ["Pipeline", "A connection the customer has accepted an offer for, but which is not connected yet."]]} />
@@ -172,10 +187,9 @@ export function HomesStory({ stories }: { stories: Stories }) {
       headline={`The ${formatCount(h.covered)} UK data centres that publish their power could use as much electricity as up to ${homesWords(h.totalHomes)} homes`}
       figure={homesWords(h.totalHomes)}
       figureNote={<>homes at most, if every one of these sites ran flat out all year. Only {formatCount(h.covered)} of the {formatCount(h.visible)} sites on the map publish a figure, so this is not a UK total.{leader ? <> The biggest, {leader.name}, matches up to {homesWords(leader.power.homes)} homes on its own.</> : null}</>}>
-      <h2 className="story-subhead">The {formatCount(h.top.length)} biggest, in homes</h2>
-      <BarList rows={h.rows} label="Top 20 data centres by homes-equivalent electricity" />
-      <h2 className="story-subhead">All {formatCount(h.covered)} sites with a figure</h2>
-      <DataGrid rows={storyTables(stories).homes} columns={tableColumns.homes} label="Data centres" />
+      <h2 className="story-subhead">The {formatCount(h.top.length)} biggest</h2>
+      <HomesExplorer homesRows={h.rows.map((row, index) => ({ ...row, href: h.top[index]?.path ?? null }))} mwRows={homesMwRows(stories)}
+        rows={storyTables(stories).homes} columns={tableColumns.homes} />
     </Story>
     <Methodology>
       <Glossary terms={[terms.mw, ["IT power", "The power for the computers alone. Site power adds cooling and lighting."], ["Display energy certificate", "A public certificate showing a building’s metered electricity use for a year."]]} />
@@ -197,14 +211,8 @@ export function OwnershipStory({ stories }: { stories: Stories }) {
       headline={`At least ${pct(o.foreignShare)} of the UK data centres we could trace are controlled from outside the UK`}
       figure={pct(o.foreignShare)}
       figureNote={<>{formatCount(o.foreignSites)} of {formatCount(o.covered)} sites lead to an owner abroad{leader ? <>, most often in {leader.country} ({formatCount(leader.sites)})</> : null}. Only {formatCount(uk?.sites ?? 0)} lead to a named owner in the UK.</>}>
-      <div className="story-columns">
-        <div><h2 className="story-subhead">Sites by owner’s country</h2><BarList rows={o.countryRows} label="Sites by country of the controlling owner" /></div>
-        <div><h2 className="story-subhead">Power by owner’s country</h2><BarList rows={o.mwRows} label="Published power by country of the controlling owner" /></div>
-      </div>
-      <h2 className="story-subhead">Biggest owners, by number of sites</h2>
-      <BarList rows={o.ownerRows} label="Top owners by number of sites" />
-      <h2 className="story-subhead">Every traced site and its owner</h2>
-      <DataGrid rows={storyTables(stories).ownership} columns={tableColumns.ownership} label="Data centres" />
+      <h2 className="story-subhead">Who owns them</h2>
+      <OwnershipExplorer countryRows={o.countryRows} mwRows={o.mwRows} ownerRows={o.ownerRows} rows={storyTables(stories).ownership} columns={tableColumns.ownership} />
     </Story>
     <Methodology>
       <Glossary terms={[["Companies House", "The UK’s official register of companies."], ["Person with significant control", "Whoever the register says owns or controls more than 25% of a company. It can be another company."], ["Global LEI Index", "A public worldwide list of companies and their parent companies."], ["“" + NO_CONTROLLER + "”", "The register stops at a UK company that names no one above it. These are counted as neither UK-owned nor foreign."]]} />

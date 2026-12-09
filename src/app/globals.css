@@ -342,8 +342,31 @@ a.header-stat:hover strong, a.header-stat:hover span { color: var(--foreground);
 .insight-callout { margin-top: 12px; }
 .insight-source { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 11px; line-height: 1.6; color: var(--secondary-text); }
 .insight-source a { color: var(--foreground); text-decoration: underline; text-underline-offset: 3px; display: inline-flex; align-items: center; gap: 2px; }
-.bar-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 11px; }
-.bar-list li { display: grid; grid-template-columns: minmax(88px, 150px) minmax(0, 1fr) auto; column-gap: 10px; row-gap: 3px; align-items: center; }
+.bar-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.bar-hit { width: 100%; display: grid; grid-template-columns: minmax(88px, 150px) minmax(0, 1fr) auto; column-gap: 10px; row-gap: 3px; align-items: center; padding: 4px 6px; margin: 0 -6px; border-radius: 6px; text-align: left; color: inherit; text-decoration: none; transition: background .15s, opacity .2s; box-sizing: content-box; }
+.bar-hit:hover, .bar-hit:focus-visible { background: #161616; }
+a.bar-hit:hover .bar-name, button.bar-hit:hover .bar-name { color: var(--accent); }
+.bar-list.has-selection li:not(.is-selected) .bar-hit { opacity: .45; }
+.bar-list li.is-selected .bar-hit { background: #1a1a1a; box-shadow: inset 2px 0 var(--accent); }
+.bar-track > span { transform-origin: left center; animation: bar-grow .7s cubic-bezier(.2,.7,.2,1) both; }
+.column-track > span { transform-origin: bottom center; animation: column-grow .7s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes bar-grow { from { transform: scaleX(0); } }
+@keyframes column-grow { from { transform: scaleY(0); } }
+.chart-box { position: relative; }
+.chart-tooltip { position: absolute; z-index: 6; transform: translate(-50%, calc(-100% - 12px)); pointer-events: none; display: grid; gap: 3px; min-width: 160px; max-width: 280px; padding: 10px 12px; background: var(--elevated); border: 1px solid var(--border); border-radius: 6px; box-shadow: 0 6px 24px #000a; font-size: 12px; line-height: 1.4; color: var(--secondary-text); animation: tip-in .12s ease-out; }
+.chart-tooltip strong { color: var(--foreground); font-weight: 500; }
+.chart-tooltip-value { color: var(--accent); font-size: 15px; font-variant-numeric: tabular-nums; }
+.chart-tooltip em { font-style: normal; font-size: 11px; color: var(--foreground); opacity: .7; }
+@keyframes tip-in { from { opacity: 0; transform: translate(-50%, calc(-100% - 6px)); } }
+.chart-controls { display: flex; flex-wrap: wrap; gap: 8px 12px; }
+.chart-toggle { display: inline-flex; margin: 0 0 14px; padding: 3px; border: 1px solid var(--border); border-radius: 99px; background: var(--background); }
+.chart-toggle button { padding: 6px 14px; border-radius: 99px; font-size: 12px; color: var(--secondary-text); transition: background .15s, color .15s; }
+.chart-toggle button:hover { color: var(--foreground); }
+.chart-toggle button[aria-pressed="true"] { background: var(--accent); color: #050505; font-weight: 600; }
+.column:hover .column-track > span, .column:focus-visible .column-track > span { filter: brightness(1.25); }
+.split-bar > span { transform-origin: left center; animation: bar-grow .7s cubic-bezier(.2,.7,.2,1) both; }
+.split-bar > span:hover { filter: brightness(1.25); }
+.split-percent { color: #737373; }
 .bar-name, .bar-value { font-size: 12px; line-height: 1.3; }
 .bar-value { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
 .bar-track { height: 8px; background: #1c1c1c; border-radius: 99px; overflow: hidden; }
@@ -435,7 +458,7 @@ a.header-stat:hover strong, a.header-stat:hover span { color: var(--foreground);
   .insight-heroes, .insight-grid { grid-template-columns: 1fr; }
   .insight-card.wide { grid-column: auto; }
   .insights-lead { font-size: 15px; }
-  .bar-list li { grid-template-columns: minmax(0, 1fr) auto; }
+  .bar-hit { grid-template-columns: minmax(0, 1fr) auto; }
   .bar-track { grid-column: 1 / -1; grid-row: 2; }
   .bar-note { grid-column: 1 / -1; grid-row: 3; }
   .column-list { gap: 4px; }
