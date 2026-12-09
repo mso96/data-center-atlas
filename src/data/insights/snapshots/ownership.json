@@ -1,9 +1,10 @@
 {
- "retrieved": "2026-12-06",
+ "retrieved": "2026-12-09",
  "sources": {
   "companiesHouse": {
-   "name": "Companies House, Find and update company information (persons with significant control)",
+   "name": "Companies House register of persons with significant control, read through the Companies House API",
    "url": "https://find-and-update.company-information.service.gov.uk",
+   "api": "https://api.company-information.service.gov.uk",
    "licence": "Open Government Licence v3.0",
    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0."
   },
@@ -17,7 +18,7 @@
  "coverage": {
   "visibleSites": 239,
   "sitesWithCompany": 182,
-  "companies": 156
+  "companies": 164
  },
  "sites": {
   "dc-026fe2d71b110481d63226f31fd2660f": {
@@ -755,6 +756,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/10028824",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/10028824/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2016-02-26",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -804,6 +814,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/10058919",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/10058919/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2016-03-11",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -830,11 +849,91 @@
     "exception": "NO_LEI"
    }
   },
+  "10332374": {
+   "name": "DATUM TOPCO LIMITED",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/10332374",
+   "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/10332374/persons-with-significant-control",
+   "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2016-08-16",
+    "ceased": null,
+    "previousNames": []
+   },
+   "pscs": [
+    {
+     "kind": "corporate",
+     "name": "Datum Bidco Limited",
+     "active": true,
+     "countryRegistered": "England",
+     "placeRegistered": "Companies House",
+     "legalAuthority": "Companies Act 2006",
+     "legalForm": "Limited Liability Company",
+     "registrationNumber": "13549619",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – 75% or more",
+      "Ownership of voting rights - 75% or more",
+      "Right to appoint or remove directors"
+     ],
+     "ukCompanyNumber": "13549619"
+    },
+    {
+     "kind": "corporate",
+     "name": "Darwin General Partner 1 Limited",
+     "active": false,
+     "countryRegistered": "United Kingdom",
+     "placeRegistered": "Companies House",
+     "legalAuthority": "Limited Liability Company",
+     "legalForm": "Companies Act 2006",
+     "registrationNumber": "Sc313894",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Has significant influence or control as a member of a firm"
+     ],
+     "ukCompanyNumber": "SC313894"
+    },
+    {
+     "kind": "corporate",
+     "name": "Darwin Private Equity Llp",
+     "active": false,
+     "countryRegistered": "United Kingdom",
+     "placeRegistered": "Companies House",
+     "legalAuthority": "Limited Partnership",
+     "legalForm": "Limited Liability Partnerships Act 2000",
+     "registrationNumber": "Oc322970",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of voting rights - 75% or more as a member of a firm",
+      "Right to appoint or remove directors"
+     ],
+     "ukCompanyNumber": "OC322970"
+    }
+   ],
+   "statements": [],
+   "gleif": {
+    "lei": null,
+    "ultimateParent": null,
+    "exception": null
+   }
+  },
   "10362628": {
    "name": "VIRGIN MEDIA SENIOR INVESTMENTS LIMITED",
    "url": "https://find-and-update.company-information.service.gov.uk/company/10362628",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/10362628/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2016-09-07",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -866,6 +965,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/10397142",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/10397142/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2016-09-27",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -941,22 +1049,16 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/10397327",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/10397327/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2016-09-27",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
-    {
-     "kind": "corporate",
-     "name": "Chiron Midco Limited",
-     "active": true,
-     "countryRegistered": "United Kingdom",
-     "placeRegistered": "Companies House",
-     "legalAuthority": "United Kingdom",
-     "legalForm": "Limited Company",
-     "registrationNumber": "10397142",
-     "countryOfResidence": null,
-     "natureOfControl": [
-      "Ownership of shares – 75% or more"
-     ],
-     "ukCompanyNumber": "10397142"
-    },
     {
      "kind": "corporate",
      "name": "Bowmark Capital Llp",
@@ -987,6 +1089,21 @@
       "Has significant influence or control over the trustees of a trust"
      ],
      "ukCompanyNumber": null
+    },
+    {
+     "kind": "corporate",
+     "name": "Chiron Midco Limited",
+     "active": true,
+     "countryRegistered": "United Kingdom",
+     "placeRegistered": "Companies House",
+     "legalAuthority": "United Kingdom",
+     "legalForm": "Limited Company",
+     "registrationNumber": "10397142",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – 75% or more"
+     ],
+     "ukCompanyNumber": "10397142"
     }
    ],
    "statements": [],
@@ -1001,6 +1118,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/10885528",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/10885528/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2017-07-26",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1049,6 +1175,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/11118162",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/11118162/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2017-12-19",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "VIRGIN MEDIA BROADBAND LIMITED",
+      "from": "2018-10-22",
+      "to": "2018-11-02"
+     },
+     {
+      "name": "NTL MIDLANDS HOLDINGS LIMITED",
+      "from": "2017-12-19",
+      "to": "2018-10-22"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1113,6 +1259,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/11530966",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/11530966/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2018-08-22",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "COLT INTERIM HOLDINGS LIMITED",
+      "from": "2018-08-22",
+      "to": "2018-10-01"
+     }
+    ]
+   },
    "pscs": [],
    "statements": [
     {
@@ -1131,6 +1292,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/11556829",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/11556829/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2018-09-06",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1167,6 +1337,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/11564672",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/11564672/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2018-09-12",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "UKFAST GROUP LIMITED",
+      "from": "2019-04-10",
+      "to": "2022-05-25"
+     },
+     {
+      "name": "PROJECT 131 TOPCO LIMITED",
+      "from": "2018-12-06",
+      "to": "2019-04-10"
+     },
+     {
+      "name": "AGHOCO 1773 LIMITED",
+      "from": "2018-09-12",
+      "to": "2018-12-06"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1252,6 +1447,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/11647415",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/11647415/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2018-10-29",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "PROJECT 131 MIDCO 1 LIMITED",
+      "from": "2018-12-06",
+      "to": "2022-05-25"
+     },
+     {
+      "name": "AGHOCO 1791 LIMITED",
+      "from": "2018-10-29",
+      "to": "2018-12-06"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1300,6 +1515,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/11647460",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/11647460/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2018-10-29",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "PROJECT 131 MIDCO 2 LIMITED",
+      "from": "2018-12-06",
+      "to": "2022-05-25"
+     },
+     {
+      "name": "AGHOCO 1792 LIMITED",
+      "from": "2018-10-29",
+      "to": "2018-12-06"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1365,6 +1600,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/11647553",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/11647553/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2018-10-29",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "UKFAST LEADERS LIMITED",
+      "from": "2020-01-28",
+      "to": "2022-06-01"
+     },
+     {
+      "name": "PROJECT 131 BIDCO LIMITED",
+      "from": "2018-12-06",
+      "to": "2020-01-28"
+     },
+     {
+      "name": "AGHOCO 1793 LIMITED",
+      "from": "2018-10-29",
+      "to": "2018-12-06"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1413,6 +1673,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/11665082",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/11665082/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2018-11-07",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "PROXIMITY DATA CENTRES LIMITED",
+      "from": "2020-03-20",
+      "to": "2025-01-02"
+     },
+     {
+      "name": "EDGE UK DATA CENTRES LIMITED",
+      "from": "2018-11-07",
+      "to": "2020-03-20"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1474,6 +1754,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/11697243",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/11697243/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2018-11-26",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "LIBERTY PROPERTY HOLDCO III LIMITED",
+      "from": "2018-11-26",
+      "to": "2021-09-07"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1533,6 +1828,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/11756346",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/11756346/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2019-01-08",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1611,6 +1915,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/12000046",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12000046/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2019-05-16",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1688,7 +2001,38 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/12035182",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12035182/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2019-06-05",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "HACKREMCO (NO. 2659) LIMITED",
+      "from": "2019-06-05",
+      "to": "2019-06-21"
+     }
+    ]
+   },
    "pscs": [
+    {
+     "kind": "corporate",
+     "name": "Ntt Data Group Corporation",
+     "active": false,
+     "countryRegistered": "Japan",
+     "placeRegistered": "Japan",
+     "legalAuthority": "Companies Act (Act No. 86 Of 26 July 2005)",
+     "legalForm": "Public Limited Liability Company",
+     "registrationNumber": "0106-01-021385",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – More than 50% but less than 75%",
+      "Ownership of voting rights - More than 50% but less than 75%"
+     ],
+     "ukCompanyNumber": null
+    },
     {
      "kind": "corporate",
      "name": "Ntt, Inc.",
@@ -1703,22 +2047,6 @@
       "Ownership of shares – 75% or more",
       "Ownership of voting rights - 75% or more",
       "Right to appoint or remove directors"
-     ],
-     "ukCompanyNumber": null
-    },
-    {
-     "kind": "corporate",
-     "name": "Ntt Data Group Corporation",
-     "active": false,
-     "countryRegistered": "Japan",
-     "placeRegistered": "Japan",
-     "legalAuthority": "Companies Act (Act No. 86 Of 26 July 2005)",
-     "legalForm": "Public Limited Liability Company",
-     "registrationNumber": "0106-01-021385",
-     "countryOfResidence": null,
-     "natureOfControl": [
-      "Ownership of shares – More than 50% but less than 75%",
-      "Ownership of voting rights - More than 50% but less than 75%"
      ],
      "ukCompanyNumber": null
     },
@@ -1758,6 +2086,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/12130247",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12130247/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2019-07-30",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [],
    "statements": [
     {
@@ -1771,11 +2108,64 @@
     "exception": null
    }
   },
+  "12249859": {
+   "name": "ARCHMORE INFRASTRUCTURE HOLDINGS LTD",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/12249859",
+   "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12249859/persons-with-significant-control",
+   "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2019-10-08",
+    "ceased": null,
+    "previousNames": []
+   },
+   "pscs": [
+    {
+     "kind": "corporate",
+     "name": "Ubs Asset Management (Uk) Ltd",
+     "active": true,
+     "countryRegistered": "United Kingdom",
+     "placeRegistered": "United Kingdom",
+     "legalAuthority": "England And Wales",
+     "legalForm": "Private Limited",
+     "registrationNumber": "01546400",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Has significant influence or control"
+     ],
+     "ukCompanyNumber": "01546400"
+    }
+   ],
+   "statements": [],
+   "gleif": {
+    "lei": null,
+    "ultimateParent": null,
+    "exception": null
+   }
+  },
   "12374045": {
    "name": "ARROW COMMUNICATIONS HOLDINGS LIMITED",
    "url": "https://find-and-update.company-information.service.gov.uk/company/12374045",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12374045/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2019-12-20",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "WAVE TOPCO LIMITED",
+      "from": "2019-12-20",
+      "to": "2020-02-13"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1811,6 +2201,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/12374175",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12374175/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2019-12-20",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "WAVE MIDCO 1 LIMITED",
+      "from": "2019-12-20",
+      "to": "2020-02-13"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1842,6 +2247,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/12374220",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12374220/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2019-12-20",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "WAVE MIDCO 2 LIMITED",
+      "from": "2019-12-20",
+      "to": "2020-02-17"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1873,6 +2293,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/12374280",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12374280/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2019-12-20",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "WAVE BIDCO LIMITED",
+      "from": "2019-12-20",
+      "to": "2020-02-13"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1904,6 +2339,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/12406453",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12406453/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2020-01-15",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "EDGE DATA CENTRES HOLDINGS LIMITED",
+      "from": "2020-01-15",
+      "to": "2025-01-02"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -1999,6 +2449,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/12534032",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12534032/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2020-03-25",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "PROJECT MOUNTAIN HOLDCO LIMITED",
+      "from": "2020-03-25",
+      "to": "2022-05-25"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2050,6 +2515,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/12534786",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12534786/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2020-03-25",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "PROJECT MOUNTAIN BIDCO LIMITED",
+      "from": "2020-03-25",
+      "to": "2022-05-13"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2081,6 +2561,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/12580944",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12580944/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2020-04-30",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "LIBERTY GLOBAL HOLDCO LIMITED",
+      "from": "2020-04-30",
+      "to": "2020-08-20"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2127,6 +2622,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/12769441",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12769441/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2020-07-27",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "CAMBERLEY DATA CENTRE VENTURE LTD",
+      "from": "2020-07-27",
+      "to": "2026-02-02"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2216,11 +2726,66 @@
     "exception": "NO_KNOWN_PERSON"
    }
   },
+  "12776871": {
+   "name": "GVC HOLDING EUROPE LIMITED",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/12776871",
+   "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/12776871/persons-with-significant-control",
+   "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2020-07-29",
+    "ceased": null,
+    "previousNames": []
+   },
+   "pscs": [
+    {
+     "kind": "corporate",
+     "name": "Golden Zuul, Llc",
+     "active": true,
+     "countryRegistered": "Usa",
+     "placeRegistered": "State Of Delaware",
+     "legalAuthority": "Delaware",
+     "legalForm": "Limited Liability Company",
+     "registrationNumber": "7501080",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – 75% or more",
+      "Ownership of voting rights - 75% or more",
+      "Right to appoint or remove directors"
+     ],
+     "ukCompanyNumber": null
+    }
+   ],
+   "statements": [],
+   "gleif": {
+    "lei": null,
+    "ultimateParent": null,
+    "exception": null
+   }
+  },
   "13047827": {
    "name": "VMED O2 UK HOLDINGS LIMITED",
    "url": "https://find-and-update.company-information.service.gov.uk/company/13047827",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13047827/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2020-11-27",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "NEWCO HOLDCO 5 LIMITED",
+      "from": "2020-11-27",
+      "to": "2021-08-04"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2252,16 +2817,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/13141201",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13141201/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2021-01-18",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "IBM OCEAN UK LIMITED",
+      "from": "2021-01-18",
+      "to": "2021-05-06"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
-     "name": "Kyndryl Holdings, Inc.",
-     "active": true,
-     "countryRegistered": "United States",
-     "placeRegistered": "Delaware (Division Of Corporations)",
-     "legalAuthority": "The Delaware General Corporation Law",
-     "legalForm": "Corporation",
-     "registrationNumber": "4340692",
+     "name": "Kyndryl, Inc",
+     "active": false,
+     "countryRegistered": "Delaware",
+     "placeRegistered": "The Delaware Division Of Corporations",
+     "legalAuthority": "United States (Delaware)",
+     "legalForm": "Corporate",
+     "registrationNumber": "4340346",
      "countryOfResidence": null,
      "natureOfControl": [
       "Ownership of shares – 75% or more",
@@ -2272,13 +2852,13 @@
     },
     {
      "kind": "corporate",
-     "name": "Kyndryl, Inc",
-     "active": false,
-     "countryRegistered": "Delaware",
-     "placeRegistered": "The Delaware Division Of Corporations",
-     "legalAuthority": "United States (Delaware)",
-     "legalForm": "Corporate",
-     "registrationNumber": "4340346",
+     "name": "Kyndryl Holdings, Inc.",
+     "active": true,
+     "countryRegistered": "United States",
+     "placeRegistered": "Delaware (Division Of Corporations)",
+     "legalAuthority": "The Delaware General Corporation Law",
+     "legalForm": "Corporation",
+     "registrationNumber": "4340692",
      "countryOfResidence": null,
      "natureOfControl": [
       "Ownership of shares – 75% or more",
@@ -2374,6 +2954,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/13214114",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13214114/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2021-02-19",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [],
    "statements": [
     {
@@ -2392,6 +2981,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/13216244",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13216244/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2021-02-22",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2423,6 +3021,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/13219813",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13219813/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2021-02-23",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2454,6 +3061,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/13224647",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13224647/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2021-02-25",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2485,6 +3101,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/13227062",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13227062/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2021-02-25",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "PROJECT MOUNTAIN PIKCO 2 LIMITED",
+      "from": "2021-06-16",
+      "to": "2022-05-18"
+     },
+     {
+      "name": "DE FACTO 2323 LIMITED",
+      "from": "2021-02-25",
+      "to": "2021-06-16"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2533,6 +3169,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/13227104",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13227104/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2021-02-25",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "PROJECT MOUNTAIN PIKCO 1 LIMITED",
+      "from": "2021-06-17",
+      "to": "2022-05-18"
+     },
+     {
+      "name": "DE FACTO 2322 LIMITED",
+      "from": "2021-02-25",
+      "to": "2021-06-17"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2581,6 +3237,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/13469899",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13469899/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2021-06-22",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [],
    "statements": [
     {
@@ -2599,6 +3264,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/13470496",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13470496/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2021-06-22",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2630,6 +3304,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/13470545",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13470545/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2021-06-22",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2656,11 +3339,115 @@
     "exception": "NON_CONSOLIDATING"
    }
   },
+  "13549340": {
+   "name": "FRANKLIN TOPCO LIMITED",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/13549340",
+   "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13549340/persons-with-significant-control",
+   "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2021-08-05",
+    "ceased": null,
+    "previousNames": []
+   },
+   "pscs": [
+    {
+     "kind": "corporate",
+     "name": "Gvc Holding Europe Limited",
+     "active": true,
+     "countryRegistered": "England And Wales",
+     "placeRegistered": "Companies House",
+     "legalAuthority": "United Kingdom (England And Wales)",
+     "legalForm": "Limited By Shares",
+     "registrationNumber": "12776871",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – More than 25% but not more than 50%",
+      "Ownership of voting rights - More than 25% but not more than 50%"
+     ],
+     "ukCompanyNumber": "12776871"
+    },
+    {
+     "kind": "corporate",
+     "name": "Archmore Infrastructure Holdings Ltd",
+     "active": true,
+     "countryRegistered": "England And Wales",
+     "placeRegistered": "Companies House",
+     "legalAuthority": "United Kingdom (England And Wales)",
+     "legalForm": "Limited By Shares",
+     "registrationNumber": "12249859",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – More than 25% but not more than 50%",
+      "Ownership of voting rights - More than 25% but not more than 50%"
+     ],
+     "ukCompanyNumber": "12249859"
+    }
+   ],
+   "statements": [],
+   "gleif": {
+    "lei": null,
+    "ultimateParent": null,
+    "exception": null
+   }
+  },
+  "13549619": {
+   "name": "DATUM BIDCO LIMITED",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/13549619",
+   "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13549619/persons-with-significant-control",
+   "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2021-08-05",
+    "ceased": null,
+    "previousNames": []
+   },
+   "pscs": [
+    {
+     "kind": "corporate",
+     "name": "Franklin Topco Limited",
+     "active": true,
+     "countryRegistered": "England And Wales",
+     "placeRegistered": "Companies House",
+     "legalAuthority": "United Kingdom (England And Wales)",
+     "legalForm": "Limited By Shares",
+     "registrationNumber": "13549340",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – 75% or more",
+      "Ownership of voting rights - 75% or more",
+      "Right to appoint or remove directors"
+     ],
+     "ukCompanyNumber": "13549340"
+    }
+   ],
+   "statements": [],
+   "gleif": {
+    "lei": "2138008CDCLJPYTL2336",
+    "ultimateParent": null,
+    "exception": "NO_LEI"
+   }
+  },
   "13856087": {
    "name": "LUMLEY PROPERTIES HOLDINGS LIMITED",
    "url": "https://find-and-update.company-information.service.gov.uk/company/13856087",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/13856087/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2022-01-18",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2692,6 +3479,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/14136559",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/14136559/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2022-05-27",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2738,6 +3534,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/14219520",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/14219520/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2022-07-06",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [],
    "statements": [
     {
@@ -2756,6 +3561,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/14551471",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/14551471/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2022-12-20",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2786,6 +3600,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/14903490",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/14903490/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2023-05-30",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "VODAFONE UK TRADING HOLDINGS LIMITED",
+      "from": "2023-05-30",
+      "to": "2025-05-28"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2822,6 +3651,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/15016818",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/15016818/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2023-07-20",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2859,6 +3697,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/15109506",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/15109506/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2023-09-01",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -2907,24 +3754,16 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/15259032",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/15259032/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2023-11-03",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
-    {
-     "kind": "corporate",
-     "name": "Kd Holdco Limited",
-     "active": true,
-     "countryRegistered": "United Kingdom",
-     "placeRegistered": "Companies House",
-     "legalAuthority": "Companies Act 2006",
-     "legalForm": "Private Limited Company",
-     "registrationNumber": "16914674",
-     "countryOfResidence": null,
-     "natureOfControl": [
-      "Ownership of shares – 75% or more",
-      "Ownership of voting rights - 75% or more",
-      "Right to appoint or remove directors"
-     ],
-     "ukCompanyNumber": "16914674"
-    },
     {
      "kind": "corporate",
      "name": "Kd Topco Limited",
@@ -2941,6 +3780,23 @@
       "Right to appoint or remove directors"
      ],
      "ukCompanyNumber": "16911579"
+    },
+    {
+     "kind": "corporate",
+     "name": "Kd Holdco Limited",
+     "active": true,
+     "countryRegistered": "United Kingdom",
+     "placeRegistered": "Companies House",
+     "legalAuthority": "Companies Act 2006",
+     "legalForm": "Private Limited Company",
+     "registrationNumber": "16914674",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – 75% or more",
+      "Ownership of voting rights - 75% or more",
+      "Right to appoint or remove directors"
+     ],
+     "ukCompanyNumber": "16914674"
     },
     {
      "kind": "corporate",
@@ -2972,6 +3828,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/15332611",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/15332611/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2023-12-06",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "XCALIBUR TOPCO LTD",
+      "from": "2023-12-06",
+      "to": "2024-11-11"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -3003,6 +3874,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/15333955",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/15333955/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2023-12-07",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "XCALIBUR MIDCO LTD",
+      "from": "2023-12-07",
+      "to": "2024-11-11"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3034,6 +3920,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/15334216",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/15334216/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2023-12-07",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "XCALIBUR BIDCO LTD",
+      "from": "2023-12-07",
+      "to": "2024-11-11"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3065,6 +3966,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/15836476",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/15836476/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2024-07-12",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "ISRANOR HOLDINGS LIMITED",
+      "from": "2024-07-12",
+      "to": "2024-08-14"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3096,6 +4012,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/16118315",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/16118315/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2024-12-04",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3127,6 +4052,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/16186125",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/16186125/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2025-01-15",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3158,6 +4092,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/16223822",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/16223822/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2025-02-03",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "THEO COLOCATION SERVICES UK LIMITED",
+      "from": "2025-02-03",
+      "to": "2025-09-15"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3194,6 +4143,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/16303523",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/16303523/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2025-03-10",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "CAMBERLEY HOLDCO LIMITED",
+      "from": "2025-07-23",
+      "to": "2026-02-02"
+     },
+     {
+      "name": "GORTON STREET PROPCO LIMITED",
+      "from": "2025-03-10",
+      "to": "2025-07-23"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3241,24 +4210,22 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/16344352",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/16344352/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2025-03-26",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "NORTHERN LIGHT DATACENTERS UK BIDCO A LIMITED",
+      "from": "2025-03-26",
+      "to": "2025-09-04"
+     }
+    ]
+   },
    "pscs": [
-    {
-     "kind": "corporate",
-     "name": "Stellanor Datacenters Group Limited",
-     "active": true,
-     "countryRegistered": "United Kingdom",
-     "placeRegistered": "Companies House",
-     "legalAuthority": "Companies Act 2006",
-     "legalForm": "Private Limited Company",
-     "registrationNumber": "16534947",
-     "countryOfResidence": null,
-     "natureOfControl": [
-      "Ownership of shares – 75% or more",
-      "Ownership of voting rights - 75% or more",
-      "Right to appoint or remove directors"
-     ],
-     "ukCompanyNumber": "16534947"
-    },
     {
      "kind": "corporate",
      "name": "Stellanor Datacenters Group Holdings Limited",
@@ -3275,6 +4242,23 @@
       "Right to appoint or remove directors"
      ],
      "ukCompanyNumber": "16534420"
+    },
+    {
+     "kind": "corporate",
+     "name": "Stellanor Datacenters Group Limited",
+     "active": true,
+     "countryRegistered": "United Kingdom",
+     "placeRegistered": "Companies House",
+     "legalAuthority": "Companies Act 2006",
+     "legalForm": "Private Limited Company",
+     "registrationNumber": "16534947",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – 75% or more",
+      "Ownership of voting rights - 75% or more",
+      "Right to appoint or remove directors"
+     ],
+     "ukCompanyNumber": "16534947"
     }
    ],
    "statements": [
@@ -3294,6 +4278,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/16482453",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/16482453/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2025-05-29",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3335,11 +4328,47 @@
     "exception": null
    }
   },
+  "16534420": {
+   "name": "STELLANOR DATACENTERS GROUP HOLDINGS LIMITED",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/16534420",
+   "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/16534420/persons-with-significant-control",
+   "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2025-06-23",
+    "ceased": null,
+    "previousNames": []
+   },
+   "pscs": [],
+   "statements": [
+    {
+     "text": "The company knows or has reasonable cause to believe that there is no registrable person or registrable relevant legal entity in relation to the company",
+     "active": true
+    }
+   ],
+   "gleif": {
+    "lei": null,
+    "ultimateParent": null,
+    "exception": null
+   }
+  },
   "16534947": {
    "name": "STELLANOR DATACENTERS GROUP LIMITED",
    "url": "https://find-and-update.company-information.service.gov.uk/company/16534947",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/16534947/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2025-06-23",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3355,7 +4384,8 @@
       "Ownership of shares – 75% or more",
       "Ownership of voting rights - 75% or more"
      ],
-     "ukCompanyNumber": null
+     "ukCompanyNumber": "16534420",
+     "ukCompanyNumberFrom": "register-name"
     }
    ],
    "statements": [],
@@ -3370,6 +4400,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/16911579",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/16911579/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2025-12-15",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3401,6 +4440,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/16914674",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/16914674/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2025-12-16",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3432,6 +4480,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/17129152",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/17129152/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2026-03-31",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [],
    "statements": [
     {
@@ -3450,6 +4507,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/17129299",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/17129299/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2026-03-31",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3481,6 +4547,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/17129453",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/17129453/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2026-03-31",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3512,6 +4587,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/17129610",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/17129610/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2026-03-31",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3543,6 +4627,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/17129747",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/17129747/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2026-03-31",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3574,6 +4667,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/17130527",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/17130527/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2026-04-01",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3605,6 +4707,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/17130747",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/17130747/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2026-04-01",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3636,6 +4747,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/17294763",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/17294763/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2026-06-22",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3665,6 +4785,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/17295848",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/17295848/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2026-06-23",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3696,6 +4825,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/07662852",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/07662852/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2011-06-08",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "GSS DATA CENTRE LIMITED",
+      "from": "2011-06-08",
+      "to": "2012-04-17"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3757,6 +4901,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/07745598",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/07745598/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2011-08-18",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3777,7 +4930,7 @@
     },
     {
      "kind": "corporate",
-     "name": "Cyrus One Uk Holdco Llp",
+     "name": "Cyrus One  Uk Holdco Llp",
      "active": false,
      "countryRegistered": "England And Wales",
      "placeRegistered": "Companies House",
@@ -3810,6 +4963,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/03338799",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/03338799/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1997-03-24",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "TELEHOUSE SOUTH LIMITED",
+      "from": "2000-06-21",
+      "to": "2000-07-07"
+     },
+     {
+      "name": "INTERNET UK NETWORK LIMITED",
+      "from": "1997-03-24",
+      "to": "2000-06-21"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3840,6 +5013,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/OE003126",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/OE003126/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "registered",
+    "statusDetail": null,
+    "type": "registered-overseas-entity",
+    "jurisdiction": "united-kingdom",
+    "created": "2022-11-04",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3906,6 +5088,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/09959151",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/09959151/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2016-01-19",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -3937,6 +5128,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC204560",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC204560/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "plc",
+    "jurisdiction": "scotland",
+    "created": "2000-02-28",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4028,24 +5228,27 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/04239332",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/04239332/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2001-06-22",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "GYRON INTERNET LIMITED",
+      "from": "2001-07-30",
+      "to": "2020-07-04"
+     },
+     {
+      "name": "WILLOUGHBY (342) LIMITED",
+      "from": "2001-06-22",
+      "to": "2001-07-30"
+     }
+    ]
+   },
    "pscs": [
-    {
-     "kind": "corporate",
-     "name": "Ntt Limited",
-     "active": true,
-     "countryRegistered": "United Kingdom",
-     "placeRegistered": "Companies House",
-     "legalAuthority": "England And Wales",
-     "legalForm": "Private Limited Company",
-     "registrationNumber": "12035182",
-     "countryOfResidence": null,
-     "natureOfControl": [
-      "Ownership of shares – 75% or more",
-      "Ownership of voting rights - 75% or more",
-      "Right to appoint or remove directors"
-     ],
-     "ukCompanyNumber": "12035182"
-    },
     {
      "kind": "corporate",
      "name": "Nippon Telegraph And Telephone Corporation",
@@ -4070,6 +5273,23 @@
      "countryRegistered": "United Kingdom",
      "placeRegistered": "Register Of England And Wales",
      "legalAuthority": "Companies Act 2006",
+     "legalForm": "Private Limited Company",
+     "registrationNumber": "12035182",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – 75% or more",
+      "Ownership of voting rights - 75% or more",
+      "Right to appoint or remove directors"
+     ],
+     "ukCompanyNumber": "12035182"
+    },
+    {
+     "kind": "corporate",
+     "name": "Ntt Limited",
+     "active": true,
+     "countryRegistered": "United Kingdom",
+     "placeRegistered": "Companies House",
+     "legalAuthority": "England And Wales",
      "legalForm": "Private Limited Company",
      "registrationNumber": "12035182",
      "countryOfResidence": null,
@@ -4109,6 +5329,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/09227383",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/09227383/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2014-09-19",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "NEWINCCO 1323 LIMITED",
+      "from": "2014-09-19",
+      "to": "2014-09-29"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4171,6 +5406,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/03176761",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/03176761/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1996-03-22",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "ANS GROUP PLC",
+      "from": "2007-03-09",
+      "to": "2016-03-11"
+     },
+     {
+      "name": "ASSOCIATED NETWORK SOLUTIONS PLC",
+      "from": "1996-05-20",
+      "to": "2007-03-09"
+     },
+     {
+      "name": "BRIONY LIMITED",
+      "from": "1996-03-22",
+      "to": "1996-05-20"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4202,6 +5462,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/01471587",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/01471587/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1980-01-07",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "RACAL-VODAFONE LIMITED",
+      "from": "1984-05-10",
+      "to": "1991-09-16"
+     },
+     {
+      "name": "RACAL-MILLICOM (OPERATING) LIMITED",
+      "from": "1983-05-05",
+      "to": "1984-05-10"
+     },
+     {
+      "name": "RACAL-VIKONICS LIMITED",
+      "from": "1980-01-07",
+      "to": "1983-05-05"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4273,6 +5558,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/03672650",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/03672650/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1998-11-18",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "INTERCONNECT EXCHANGE EUROPE LIMITED",
+      "from": "1998-11-18",
+      "to": "2007-09-17"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4310,6 +5610,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC045551",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC045551/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "plc",
+    "jurisdiction": "scotland",
+    "created": "1968-03-25",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "THE ROYAL BANK OF SCOTLAND GROUP PUBLIC LIMITED COMPANY",
+      "from": "1982-03-10",
+      "to": "2020-07-22"
+     },
+     {
+      "name": "THE ROYAL BANK OF SCOTLAND GROUP LIMITED",
+      "from": "1979-09-03",
+      "to": "1982-03-10"
+     },
+     {
+      "name": "NATIONAL AND COMMERCIAL BANKING GROUP LIMITED",
+      "from": "1968-03-25",
+      "to": "1979-09-03"
+     }
+    ]
+   },
    "pscs": [],
    "statements": [],
    "gleif": {
@@ -4323,6 +5648,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/06762600",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/06762600/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2008-12-01",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4354,23 +5688,22 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/04759927",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/04759927/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2003-05-12",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "WILLOUGHBY (444) LIMITED",
+      "from": "2003-05-12",
+      "to": "2003-09-08"
+     }
+    ]
+   },
    "pscs": [
-    {
-     "kind": "corporate",
-     "name": "Node 4 Holdings Limited",
-     "active": true,
-     "countryRegistered": "United Kingdom",
-     "placeRegistered": "Companies House",
-     "legalAuthority": "Companies Act 2006",
-     "legalForm": "Private Limited Comany",
-     "registrationNumber": "08519735",
-     "countryOfResidence": null,
-     "natureOfControl": [
-      "Ownership of shares – 75% or more",
-      "Ownership of voting rights - 75% or more"
-     ],
-     "ukCompanyNumber": "08519735"
-    },
     {
      "kind": "corporate",
      "name": "Bowmark Gp Llp",
@@ -4401,6 +5734,22 @@
       "Has significant influence or control over the trustees of a trust"
      ],
      "ukCompanyNumber": null
+    },
+    {
+     "kind": "corporate",
+     "name": "Node 4 Holdings Limited",
+     "active": true,
+     "countryRegistered": "United Kingdom",
+     "placeRegistered": "Companies House",
+     "legalAuthority": "Companies Act 2006",
+     "legalForm": "Private Limited Comany",
+     "registrationNumber": "08519735",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – 75% or more",
+      "Ownership of voting rights - 75% or more"
+     ],
+     "ukCompanyNumber": "08519735"
     }
    ],
    "statements": [],
@@ -4415,15 +5764,24 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/09616816",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/09616816/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2015-06-01",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [],
    "statements": [
     {
-     "text": "The company knows or has reasonable cause to believe that there is no registrable person or registrable relevant legal entity in relation to the company",
-     "active": true
-    },
-    {
      "text": "The company has not yet completed taking reasonable steps to find out if there is anyone who is a registrable person or a registrable relevant legal entity in relation to the company",
      "active": false
+    },
+    {
+     "text": "The company knows or has reasonable cause to believe that there is no registrable person or registrable relevant legal entity in relation to the company",
+     "active": true
     }
    ],
    "gleif": {
@@ -4437,6 +5795,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/07306352",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/07306352/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2010-07-06",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [],
    "statements": [
     {
@@ -4455,6 +5822,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/05813740",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/05813740/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2006-05-11",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4485,6 +5861,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/03625971",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/03625971/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1998-09-03",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "DEDIPOWER MANAGED HOSTING LIMITED",
+      "from": "2005-03-22",
+      "to": "2012-03-08"
+     },
+     {
+      "name": "ASUK CREATIVE LIMITED",
+      "from": "1998-09-03",
+      "to": "2005-03-22"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4533,6 +5929,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC467509",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC467509/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "scotland",
+    "created": "2014-01-15",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "DATAVITA LIMITED",
+      "from": "2015-08-28",
+      "to": "2021-06-30"
+     },
+     {
+      "name": "HFD DATA MANAGEMENT SERVICES LIMITED",
+      "from": "2014-03-31",
+      "to": "2015-08-28"
+     },
+     {
+      "name": "PACIFIC SHELF 1764 LIMITED",
+      "from": "2014-01-15",
+      "to": "2014-03-31"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4613,6 +6034,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC418769",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC418769/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "scotland",
+    "created": "2012-03-07",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4678,6 +6108,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/02346249",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/02346249/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1989-02-10",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "SWALE BUSINESS COMPUTERS LIMITED",
+      "from": "1989-02-10",
+      "to": "1996-12-01"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -4707,6 +6152,41 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/01767980",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/01767980/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1983-11-07",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "BARCLAYS SERVICES LIMITED",
+      "from": "2017-02-07",
+      "to": "2019-05-07"
+     },
+     {
+      "name": "BARCLAYS CAPITAL SERVICES LIMITED",
+      "from": "1998-05-01",
+      "to": "2017-02-07"
+     },
+     {
+      "name": "BZW SERVICES LIMITED",
+      "from": "1996-06-01",
+      "to": "1998-05-01"
+     },
+     {
+      "name": "BARCLAYS DE ZOETE WEDD SERVICES LIMITED",
+      "from": "1985-08-19",
+      "to": "1996-06-01"
+     },
+     {
+      "name": "BARCLAYS SERVICES LIMITED",
+      "from": "1983-11-07",
+      "to": "1985-08-19"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4761,6 +6241,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/09568551",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/09568551/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2015-04-30",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "ABSOLUTE DEVOPS LTD",
+      "from": "2015-04-30",
+      "to": "2019-04-09"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -4791,6 +6286,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/07196855",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/07196855/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2010-03-19",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "LYCA FINANCE UK LIMITED",
+      "from": "2010-03-19",
+      "to": "2013-04-18"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -4822,6 +6332,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/07954217",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/07954217/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2012-02-17",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "AMPHORA DATACO LIMITED",
+      "from": "2012-03-06",
+      "to": "2012-05-22"
+     },
+     {
+      "name": "NEWINCCO 1157 LIMITED",
+      "from": "2012-02-17",
+      "to": "2012-03-06"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4853,6 +6383,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/05656968",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/05656968/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2005-12-16",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "ARK CONTINUITY LIMITED",
+      "from": "2006-05-09",
+      "to": "2013-09-25"
+     },
+     {
+      "name": "OVAL (2078) LIMITED",
+      "from": "2005-12-16",
+      "to": "2006-05-09"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4895,6 +6445,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/06132144",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/06132144/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2007-03-01",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "NEXT GENERATION DATA LTD",
+      "from": "2007-03-01",
+      "to": "2021-01-07"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4946,6 +6511,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/06238341",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/06238341/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2007-05-04",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "DATA CENTRE INVESTMENTS LIMITED",
+      "from": "2007-05-17",
+      "to": "2009-06-10"
+     },
+     {
+      "name": "3532ND SINGLE MEMBER SHELF TRADING COMPANY LIMITED",
+      "from": "2007-05-04",
+      "to": "2007-05-17"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -4982,6 +6567,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/06501672",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/06501672/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2008-02-12",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "ISDC DEVELOPMENTS (NO2) LIMITED",
+      "from": "2008-02-12",
+      "to": "2023-03-25"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -5046,6 +6646,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/02138407",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/02138407/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1987-06-08",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "PLEDGESIDE LIMITED",
+      "from": "1987-06-08",
+      "to": "1987-09-04"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -5084,6 +6699,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC161678",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC161678/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "scotland",
+    "created": "1995-11-16",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "BRIGHTSOLID LIMITED",
+      "from": "2008-06-25",
+      "to": "2009-11-06"
+     },
+     {
+      "name": "SCOTLAND ON LINE LIMITED",
+      "from": "1996-03-19",
+      "to": "2008-06-25"
+     },
+     {
+      "name": "DALGLEN (NO. 626) LIMITED",
+      "from": "1995-11-16",
+      "to": "1996-03-19"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -5113,6 +6753,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/02294747",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/02294747/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "plc",
+    "jurisdiction": "england-wales",
+    "created": "1988-09-12",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "ABBEY NATIONAL PLC",
+      "from": "1988-09-12",
+      "to": "2010-01-11"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -5150,6 +6805,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/02591237",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/02591237/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1991-03-13",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "NTL GROUP LIMITED",
+      "from": "1991-10-09",
+      "to": "2007-02-08"
+     },
+     {
+      "name": "159TH SHELF INVESTMENT COMPANY LIMITED",
+      "from": "1991-03-13",
+      "to": "1991-10-09"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -5221,6 +6896,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/03036806",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/03036806/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1995-03-23",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "SIX DEGREES MANAGED DATA LIMITED",
+      "from": "2011-09-30",
+      "to": "2015-04-01"
+     },
+     {
+      "name": "UKS LIMITED",
+      "from": "2003-04-04",
+      "to": "2011-09-30"
+     },
+     {
+      "name": "CREATIVE AUTOMOTIVE DESIGN LIMITED",
+      "from": "1995-03-23",
+      "to": "2003-04-04"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -5252,6 +6952,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/07878023",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/07878023/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2011-12-12",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -5299,22 +7008,16 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/06491361",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/06491361/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2008-02-01",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
-    {
-     "kind": "individual",
-     "name": null,
-     "active": true,
-     "countryRegistered": null,
-     "placeRegistered": null,
-     "legalAuthority": null,
-     "legalForm": null,
-     "registrationNumber": null,
-     "countryOfResidence": "United Kingdom",
-     "natureOfControl": [
-      "Ownership of shares – 75% or more"
-     ],
-     "ukCompanyNumber": null
-    },
     {
      "kind": "individual",
      "name": null,
@@ -5327,6 +7030,21 @@
      "countryOfResidence": "England",
      "natureOfControl": [
       "Ownership of shares – More than 25% but not more than 50%"
+     ],
+     "ukCompanyNumber": null
+    },
+    {
+     "kind": "individual",
+     "name": null,
+     "active": true,
+     "countryRegistered": null,
+     "placeRegistered": null,
+     "legalAuthority": null,
+     "legalForm": null,
+     "registrationNumber": null,
+     "countryOfResidence": "United Kingdom",
+     "natureOfControl": [
+      "Ownership of shares – 75% or more"
      ],
      "ukCompanyNumber": null
     }
@@ -5343,6 +7061,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/03507910",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/03507910/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1998-02-11",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -5391,6 +7118,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/05696509",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/05696509/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "liquidation",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2006-02-02",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -5420,6 +7156,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/07098838",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/07098838/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2009-12-08",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -5449,6 +7194,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC095000",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC095000/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "plc",
+    "jurisdiction": "scotland",
+    "created": "1985-10-21",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "LLOYDS TSB GROUP PLC",
+      "from": "1995-12-28",
+      "to": "2009-01-16"
+     },
+     {
+      "name": "TSB GROUP PUBLIC LIMITED COMPANY",
+      "from": "1985-10-21",
+      "to": "1995-12-28"
+     }
+    ]
+   },
    "pscs": [],
    "statements": [],
    "gleif": {
@@ -5462,11 +7227,20 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/05256461",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/05256461/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2004-10-12",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "individual",
      "name": null,
-     "active": true,
+     "active": false,
      "countryRegistered": null,
      "placeRegistered": null,
      "legalAuthority": null,
@@ -5481,7 +7255,7 @@
     {
      "kind": "individual",
      "name": null,
-     "active": false,
+     "active": true,
      "countryRegistered": null,
      "placeRegistered": null,
      "legalAuthority": null,
@@ -5506,6 +7280,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/08413665",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/08413665/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2013-02-21",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "GLOBAL DATA CENTRES LTD",
+      "from": "2013-02-21",
+      "to": "2015-07-24"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -5556,6 +7345,36 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/05643503",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/05643503/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2005-12-02",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "ARROW MOBILE COMMUNICATIONS LIMITED",
+      "from": "2009-12-22",
+      "to": "2011-05-31"
+     },
+     {
+      "name": "ARROW MOBILE COMMUNICATIONS PLC",
+      "from": "2006-04-10",
+      "to": "2009-12-22"
+     },
+     {
+      "name": "ARROW MOBILE COMMUNICATIONS LIMITED",
+      "from": "2006-01-09",
+      "to": "2006-04-10"
+     },
+     {
+      "name": "INHOCO 3272 LIMITED",
+      "from": "2005-12-02",
+      "to": "2006-01-09"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -5619,22 +7438,16 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/08992383",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/08992383/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2014-04-11",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
-    {
-     "kind": "individual",
-     "name": null,
-     "active": true,
-     "countryRegistered": null,
-     "placeRegistered": null,
-     "legalAuthority": null,
-     "legalForm": null,
-     "registrationNumber": null,
-     "countryOfResidence": "England",
-     "natureOfControl": [
-      "Ownership of shares – 75% or more"
-     ],
-     "ukCompanyNumber": null
-    },
     {
      "kind": "individual",
      "name": null,
@@ -5647,6 +7460,21 @@
      "countryOfResidence": "England",
      "natureOfControl": [
       "Ownership of shares – More than 25% but not more than 50%"
+     ],
+     "ukCompanyNumber": null
+    },
+    {
+     "kind": "individual",
+     "name": null,
+     "active": true,
+     "countryRegistered": null,
+     "placeRegistered": null,
+     "legalAuthority": null,
+     "legalForm": null,
+     "registrationNumber": null,
+     "countryOfResidence": "England",
+     "natureOfControl": [
+      "Ownership of shares – 75% or more"
      ],
      "ukCompanyNumber": null
     }
@@ -5663,6 +7491,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/02452736",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/02452736/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "private-unlimited",
+    "jurisdiction": "england-wales",
+    "created": "1989-12-15",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "COLT TELECOMMUNICATIONS",
+      "from": "1995-01-11",
+      "to": "2010-03-04"
+     },
+     {
+      "name": "ADVANCED MOBILE COMMUNICATIONS INTERNATIONAL LIMITED",
+      "from": "1990-01-26",
+      "to": "1995-01-11"
+     },
+     {
+      "name": "EARNTWIN LIMITED",
+      "from": "1989-12-15",
+      "to": "1990-01-26"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -5699,6 +7552,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/OE025523",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/OE025523/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "registered",
+    "statusDetail": null,
+    "type": "registered-overseas-entity",
+    "jurisdiction": "united-kingdom",
+    "created": "2023-02-10",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "DIGITAL REALTY (REDHILL) LIMITED",
+      "from": "2023-02-10",
+      "to": "2025-02-25"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -5820,11 +7688,20 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/06941945",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/06941945/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2009-06-23",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "individual",
      "name": null,
-     "active": true,
+     "active": false,
      "countryRegistered": null,
      "placeRegistered": null,
      "legalAuthority": null,
@@ -5840,7 +7717,7 @@
     {
      "kind": "individual",
      "name": null,
-     "active": false,
+     "active": true,
      "countryRegistered": null,
      "placeRegistered": null,
      "legalAuthority": null,
@@ -5866,6 +7743,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/09447087",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/09447087/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2015-02-18",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -5903,6 +7789,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/07670473",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/07670473/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2011-06-15",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [],
    "statements": [
     {
@@ -5921,23 +7816,22 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/08519735",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/08519735/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2013-05-08",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "CASTLEGATE YAMAHA INVESTMENT LIMITED",
+      "from": "2013-05-08",
+      "to": "2013-09-11"
+     }
+    ]
+   },
    "pscs": [
-    {
-     "kind": "corporate",
-     "name": "Chiron Bidco Limited",
-     "active": true,
-     "countryRegistered": "United Kingdom",
-     "placeRegistered": "Companies House",
-     "legalAuthority": "Companies Act 2006",
-     "legalForm": "Private Limited Company",
-     "registrationNumber": "10397327",
-     "countryOfResidence": null,
-     "natureOfControl": [
-      "Ownership of shares – 75% or more",
-      "Ownership of voting rights - 75% or more"
-     ],
-     "ukCompanyNumber": "10397327"
-    },
     {
      "kind": "corporate",
      "name": "Bowmark Gp Llp",
@@ -5968,6 +7862,22 @@
       "Has significant influence or control over the trustees of a trust"
      ],
      "ukCompanyNumber": null
+    },
+    {
+     "kind": "corporate",
+     "name": "Chiron Bidco Limited",
+     "active": true,
+     "countryRegistered": "United Kingdom",
+     "placeRegistered": "Companies House",
+     "legalAuthority": "Companies Act 2006",
+     "legalForm": "Private Limited Company",
+     "registrationNumber": "10397327",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – 75% or more",
+      "Ownership of voting rights - 75% or more"
+     ],
+     "ukCompanyNumber": "10397327"
     }
    ],
    "statements": [],
@@ -5982,6 +7892,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC806309",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC806309/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "scotland",
+    "created": "2024-04-09",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6013,6 +7932,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/00048839",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/00048839/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "plc",
+    "jurisdiction": "england-wales",
+    "created": "1896-07-20",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "BARCLAYS BANK PLC",
+      "from": "1982-02-15",
+      "to": "1985-01-01"
+     },
+     {
+      "name": "BARCLAYS BANK LIMITED",
+      "from": "1916-02-17",
+      "to": "1982-02-15"
+     },
+     {
+      "name": "BARCLAY & COMPANY LIMITED",
+      "from": "1896-07-20",
+      "to": "1916-02-17"
+     }
+    ]
+   },
    "pscs": [],
    "statements": [],
    "gleif": {
@@ -6026,6 +7970,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/07703699",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/07703699/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2011-07-13",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "DE FACTO 1883 LIMITED",
+      "from": "2011-07-13",
+      "to": "2011-08-11"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6042,7 +8001,8 @@
       "Ownership of voting rights - 75% or more",
       "Right to appoint or remove directors"
      ],
-     "ukCompanyNumber": null
+     "ukCompanyNumber": "10332374",
+     "ukCompanyNumberFrom": "register-name"
     },
     {
      "kind": "corporate",
@@ -6090,6 +8050,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/05395063",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/05395063/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2005-03-16",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6121,6 +8090,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC274983",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC274983/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "scotland",
+    "created": "2004-10-20",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "BRIGHTSOLID GROUP LIMITED",
+      "from": "2008-09-17",
+      "to": "2009-11-06"
+     },
+     {
+      "name": "SOL HOLDINGS LIMITED",
+      "from": "2004-12-02",
+      "to": "2008-09-17"
+     },
+     {
+      "name": "CASTLELAW (NO.549) LIMITED",
+      "from": "2004-10-20",
+      "to": "2004-12-02"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6150,6 +8144,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/08700698",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/08700698/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "plc",
+    "jurisdiction": "england-wales",
+    "created": "2013-09-23",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "SANTANDER UK GROUP HOLDINGS LIMITED",
+      "from": "2014-01-22",
+      "to": "2015-03-25"
+     },
+     {
+      "name": "SANTANDER UK GROUP LIMITED",
+      "from": "2013-12-16",
+      "to": "2014-01-22"
+     },
+     {
+      "name": "NUEVO TOPCO LIMITED",
+      "from": "2013-09-23",
+      "to": "2013-12-16"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6187,6 +8206,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/03265299",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/03265299/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1996-10-18",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "BROOMCO (1151) LIMITED",
+      "from": "1996-10-18",
+      "to": "1996-11-07"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6223,6 +8257,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/09514560",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/09514560/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2015-03-27",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "DE FACTO 2184 LIMITED",
+      "from": "2015-03-27",
+      "to": "2015-10-14"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6254,6 +8303,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/09996711",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/09996711/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2016-02-09",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6318,6 +8376,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/02797438",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/02797438/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1993-03-09",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "INCOMETIDY LIMITED",
+      "from": "1993-03-09",
+      "to": "1993-03-24"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6355,6 +8428,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC362322",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC362322/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "scotland",
+    "created": "2009-07-08",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6416,6 +8498,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/04995163",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/04995163/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2003-12-15",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "NEWINCCO 316 LIMITED",
+      "from": "2003-12-15",
+      "to": "2004-07-06"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6468,6 +8565,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC005830",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC005830/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "scotland",
+    "created": "1905-03-27",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6504,6 +8610,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/04925679",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/04925679/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2003-10-08",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "TELEWEST UK LIMITED",
+      "from": "2003-10-08",
+      "to": "2016-08-12"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6552,6 +8673,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/03889002",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/03889002/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1999-12-06",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "TRUSHELFCO (NO.2575) LIMITED",
+      "from": "1999-12-06",
+      "to": "2000-01-17"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6588,6 +8724,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/OC343906",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/OC343906/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "llp",
+    "jurisdiction": "england-wales",
+    "created": "2009-03-10",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "ARCUS EUROPEAN INFRASTRUCTURE FUND GP LLP",
+      "from": "2009-03-10",
+      "to": "2017-07-17"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6618,6 +8769,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/00000871",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/00000871/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1857-05-14",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "GRESHAM HOUSE PLC",
+      "from": "1982-09-15",
+      "to": "2024-01-02"
+     },
+     {
+      "name": "GRESHAM HOUSE ESTATE PLC",
+      "from": "1857-05-14",
+      "to": "1982-09-15"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -6682,6 +8853,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/03961908",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/03961908/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "private-unlimited",
+    "jurisdiction": "england-wales",
+    "created": "2000-03-31",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "NEW VODAFONE AIRTOUCH LIMITED",
+      "from": "2000-06-12",
+      "to": "2000-10-18"
+     },
+     {
+      "name": "LINKSCARD LIMITED",
+      "from": "2000-03-31",
+      "to": "2000-06-12"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6713,6 +8904,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC750566",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC750566/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "scotland",
+    "created": "2022-11-16",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6776,6 +8976,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC859647",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC859647/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "scotland",
+    "created": "2025-08-20",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -6812,6 +9021,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/07108297",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/07108297/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2009-12-18",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6860,6 +9078,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/03232904",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/03232904/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1996-08-02",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "COLT TELECOM GROUP LIMITED",
+      "from": "2006-06-30",
+      "to": "2010-03-01"
+     },
+     {
+      "name": "COLT TELECOM GROUP PUBLIC LIMITED COMPANY",
+      "from": "1996-09-27",
+      "to": "2006-06-30"
+     },
+     {
+      "name": "TIMEDCITY PUBLIC LIMITED COMPANY",
+      "from": "1996-08-02",
+      "to": "1996-09-27"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6896,6 +9139,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/OC346666",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/OC346666/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "llp",
+    "jurisdiction": "england-wales",
+    "created": "2009-06-24",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -6926,6 +9178,46 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/01833679",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/01833679/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "plc",
+    "jurisdiction": "england-wales",
+    "created": "1984-07-17",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "VODAFONE AIRTOUCH PUBLIC LIMITED COMPANY",
+      "from": "1999-06-29",
+      "to": "2000-07-28"
+     },
+     {
+      "name": "VODAFONE GROUP PUBLIC LIMITED COMPANY",
+      "from": "1991-09-16",
+      "to": "1999-06-29"
+     },
+     {
+      "name": "RACAL TELECOM PUBLIC LIMITED COMPANY",
+      "from": "1989-01-11",
+      "to": "1991-09-16"
+     },
+     {
+      "name": "RACAL TELECOM LIMITED",
+      "from": "1988-09-05",
+      "to": "1989-01-11"
+     },
+     {
+      "name": "RACAL TELECOMMUNICATIONS GROUP LIMITED",
+      "from": "1985-09-17",
+      "to": "1988-09-05"
+     },
+     {
+      "name": "RACAL STRATEGIC RADIO LIMITED",
+      "from": "1984-07-17",
+      "to": "1985-09-17"
+     }
+    ]
+   },
    "pscs": [],
    "statements": [],
    "gleif": {
@@ -6939,6 +9231,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC825520",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC825520/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "scotland",
+    "created": "2024-10-10",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -7004,6 +9305,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/OC307140",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/OC307140/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "llp",
+    "jurisdiction": "england-wales",
+    "created": "2004-03-04",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -7035,6 +9345,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/OC343340",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/OC343340/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "llp",
+    "jurisdiction": "england-wales",
+    "created": "2009-02-13",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [],
    "statements": [
     {
@@ -7053,6 +9372,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/SC430244",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/SC430244/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "private-limited-guarant-nsc",
+    "jurisdiction": "scotland",
+    "created": "2012-08-13",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "ALEXANDER NOMINEES LIMITED",
+      "from": "2012-09-28",
+      "to": "2012-10-03"
+     },
+     {
+      "name": "HILL FAMILY TRUSTEES LIMITED",
+      "from": "2012-08-13",
+      "to": "2012-09-28"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -7097,6 +9436,15 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/OC307139",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/OC307139/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "llp",
+    "jurisdiction": "england-wales",
+    "created": "2004-03-04",
+    "ceased": null,
+    "previousNames": []
+   },
    "pscs": [
     {
      "kind": "individual",
@@ -7127,6 +9475,26 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/05061787",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/05061787/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "plc",
+    "jurisdiction": "england-wales",
+    "created": "2004-03-03",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "NTL CABLE PLC",
+      "from": "2004-03-05",
+      "to": "2007-02-08"
+     },
+     {
+      "name": "NTL TELECOMMUNICATIONS PLC",
+      "from": "2004-03-03",
+      "to": "2004-03-05"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -7159,11 +9527,102 @@
     "exception": null
    }
   },
+  "01546400": {
+   "name": "UBS ASSET MANAGEMENT (UK) LTD",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/01546400",
+   "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/01546400/persons-with-significant-control",
+   "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1981-02-19",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "UBS GLOBAL ASSET MANAGEMENT (UK) LTD",
+      "from": "2002-04-08",
+      "to": "2015-10-30"
+     },
+     {
+      "name": "UBS ASSET MANAGEMENT LIMITED",
+      "from": "2000-07-17",
+      "to": "2002-04-08"
+     },
+     {
+      "name": "PHILLIPS & DREW FUND MANAGEMENT LIMITED",
+      "from": "1998-07-06",
+      "to": "2000-07-17"
+     },
+     {
+      "name": "PDFM LIMITED",
+      "from": "1993-06-30",
+      "to": "1998-07-06"
+     },
+     {
+      "name": "PHILLIPS & DREW FUND MANAGEMENT LIMITED",
+      "from": "1985-09-19",
+      "to": "1993-06-30"
+     },
+     {
+      "name": "PHILLIPS & DREW INVESTMENT MANAGEMENT LIMITED",
+      "from": "1981-02-19",
+      "to": "1985-09-19"
+     }
+    ]
+   },
+   "pscs": [
+    {
+     "kind": "corporate",
+     "name": "Ubs Asset Management Holding Ltd",
+     "active": true,
+     "countryRegistered": "England",
+     "placeRegistered": "Uk Companies House",
+     "legalAuthority": "Companies Act 2006",
+     "legalForm": "Private Company Limited By Shares",
+     "registrationNumber": "02251850",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – 75% or more",
+      "Ownership of voting rights - 75% or more",
+      "Right to appoint or remove directors"
+     ],
+     "ukCompanyNumber": "02251850"
+    }
+   ],
+   "statements": [],
+   "gleif": {
+    "lei": "549300SGDHJDHGZYMB20",
+    "ultimateParent": null,
+    "exception": "NON_CONSOLIDATING"
+   }
+  },
   "03521915": {
    "name": "VIRGIN MEDIA COMMUNICATIONS LIMITED",
    "url": "https://find-and-update.company-information.service.gov.uk/company/03521915",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/03521915/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1998-03-04",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "NTL COMMUNICATIONS LIMITED",
+      "from": "1998-05-05",
+      "to": "2007-02-16"
+     },
+     {
+      "name": "DE FACTO 702 LIMITED",
+      "from": "1998-03-04",
+      "to": "1998-05-05"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -7224,11 +9683,118 @@
     "exception": null
    }
   },
+  "02251850": {
+   "name": "UBS ASSET MANAGEMENT HOLDING LTD",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/02251850",
+   "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/02251850/persons-with-significant-control",
+   "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1988-05-05",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "UBS GLOBAL ASSET MANAGEMENT HOLDING LTD",
+      "from": "2002-04-08",
+      "to": "2015-10-30"
+     },
+     {
+      "name": "UBS ASSET MANAGEMENT HOLDING LIMITED",
+      "from": "2000-07-17",
+      "to": "2002-04-08"
+     },
+     {
+      "name": "PHILLIPS & DREW LIMITED",
+      "from": "1998-07-06",
+      "to": "2000-07-17"
+     },
+     {
+      "name": "UBS ASSET MANAGEMENT LONDON LIMITED",
+      "from": "1993-06-30",
+      "to": "1998-07-06"
+     },
+     {
+      "name": "UBS ASSET MANAGEMENT (UK) LIMITED",
+      "from": "1988-12-12",
+      "to": "1993-06-30"
+     },
+     {
+      "name": "FORGESCAN LIMITED",
+      "from": "1988-05-05",
+      "to": "1988-12-12"
+     }
+    ]
+   },
+   "pscs": [
+    {
+     "kind": "corporate",
+     "name": "Ubs Group Ag",
+     "active": true,
+     "countryRegistered": "Switzerland",
+     "placeRegistered": "Commercial Registry Office Of The Canton Of Zurich",
+     "legalAuthority": "Swiss",
+     "legalForm": "Corporation Limited By Shares",
+     "registrationNumber": "Che-395.345.924",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – 75% or more",
+      "Ownership of voting rights - 75% or more",
+      "Right to appoint or remove directors"
+     ],
+     "ukCompanyNumber": null
+    },
+    {
+     "kind": "corporate",
+     "name": "Ubs Asset Management Holding (No.2) Ltd",
+     "active": false,
+     "countryRegistered": "England",
+     "placeRegistered": "England & Wales",
+     "legalAuthority": "Companies Act 2006",
+     "legalForm": "Private Company Limited By Shares",
+     "registrationNumber": "03528371",
+     "countryOfResidence": null,
+     "natureOfControl": [
+      "Ownership of shares – 75% or more"
+     ],
+     "ukCompanyNumber": "03528371"
+    }
+   ],
+   "statements": [],
+   "gleif": {
+    "lei": "549300MOMNGW0OI5CD23",
+    "ultimateParent": {
+     "lei": "549300SZJ9VS8SGXAN81",
+     "name": "UBS Group AG",
+     "country": "CH",
+     "jurisdiction": "CH",
+     "url": "https://search.gleif.org/#/record/549300SZJ9VS8SGXAN81"
+    },
+    "exception": null
+   }
+  },
   "02091894": {
    "name": "LEGAL & GENERAL INVESTMENT MANAGEMENT LIMITED",
    "url": "https://find-and-update.company-information.service.gov.uk/company/02091894",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/02091894/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "1987-01-21",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "TRUSHELFCO (NO. 1063) LIMITED",
+      "from": "1987-01-21",
+      "to": "1987-05-20"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -7266,6 +9832,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/04303322",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/04303322/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2001-10-11",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "LEGAL & GENERAL INVESTMENT MANAGEMENT (HOLDINGS) LIMITED",
+      "from": "2002-05-24",
+      "to": "2025-03-07"
+     },
+     {
+      "name": "LEGAL & GENERAL WHOLESALE INVESTMENTS (HOLDINGS) LIMITED",
+      "from": "2001-11-29",
+      "to": "2002-05-24"
+     },
+     {
+      "name": "SPIRITPRAISE LIMITED",
+      "from": "2001-10-11",
+      "to": "2001-11-29"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -7303,6 +9894,41 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/05310128",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/05310128/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2004-12-10",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "TELEFONICA O2 HOLDINGS PLC",
+      "from": "2019-10-14",
+      "to": "2019-10-14"
+     },
+     {
+      "name": "TELEFONICA EUROPE PLC",
+      "from": "2011-02-11",
+      "to": "2019-10-14"
+     },
+     {
+      "name": "TELEFÓNICA EUROPE PLC",
+      "from": "2008-05-30",
+      "to": "2011-02-11"
+     },
+     {
+      "name": "TELEFONICA O2 EUROPE PLC",
+      "from": "2007-01-02",
+      "to": "2008-05-30"
+     },
+     {
+      "name": "O2 PLC",
+      "from": "2004-12-10",
+      "to": "2007-01-02"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -7334,6 +9960,36 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/08380130",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/08380130/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2013-01-29",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "LIBERTY GLOBAL EUROPE 2 LIMITED LIMITED",
+      "from": "2015-07-07",
+      "to": "2015-07-13"
+     },
+     {
+      "name": "LYNX EUROPE 2 LIMITED",
+      "from": "2013-06-05",
+      "to": "2015-07-07"
+     },
+     {
+      "name": "LIBERTY GLOBAL LIMITED",
+      "from": "2013-03-26",
+      "to": "2013-06-05"
+     },
+     {
+      "name": "LYNX EUROPE 2 LIMITED",
+      "from": "2013-01-29",
+      "to": "2013-03-26"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
@@ -7371,6 +10027,21 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/01417162",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/01417162/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "plc",
+    "jurisdiction": "england-wales",
+    "created": "1979-02-27",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "TRUSHELFCO (NO. 210) LIMITED",
+      "from": "1979-02-27",
+      "to": "1979-12-31"
+     }
+    ]
+   },
    "pscs": [],
    "statements": [],
    "gleif": {
@@ -7384,6 +10055,31 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/08379990",
    "pscUrl": "https://find-and-update.company-information.service.gov.uk/company/08379990/persons-with-significant-control",
    "found": true,
+   "profile": {
+    "status": "active",
+    "statusDetail": null,
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "created": "2013-01-29",
+    "ceased": null,
+    "previousNames": [
+     {
+      "name": "LIBERTY GLOBAL PLC",
+      "from": "2013-06-05",
+      "to": "2023-11-23"
+     },
+     {
+      "name": "LIBERTY GLOBAL CORPORATION LIMITED",
+      "from": "2013-02-26",
+      "to": "2013-06-05"
+     },
+     {
+      "name": "LYNX EUROPE LIMITED",
+      "from": "2013-01-29",
+      "to": "2013-02-26"
+     }
+    ]
+   },
    "pscs": [
     {
      "kind": "corporate",
