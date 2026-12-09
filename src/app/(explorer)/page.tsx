@@ -20,7 +20,8 @@ export default async function Home({searchParams}: {searchParams: Promise<Record
     const query = parseQuery(params);
     const initial = await loadExplorer(context.repository, query, context.mode, context.dataset);
     const stats = await loadHeaderStats(context.repository, context.mode);
-    return <AppShell initial={initial} stats={stats} />;
+    // The dataset credit is shown on /about, not on the map; keep it out of the page payload too.
+    return <AppShell initial={{ ...initial, dataset: null }} stats={stats} />;
   }
   finally { context.close(); }
 }

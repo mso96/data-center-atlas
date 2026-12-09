@@ -162,7 +162,10 @@ export function siteOwnership(siteId: string, snapshot: OwnershipSnapshot): Site
   };
 }
 
-export interface OwnershipSite { id: string; operator: string | null; mw: number | null }
+export interface OwnershipSite { id: string; operator: string | null; mw: number | null; name?: string; path?: string | null }
+
+/** One traced site, for the ownership table. Individuals stay grouped as "Individuals", never named. */
+export interface OwnershipSiteRow { id: string; name: string; path: string | null; operatingCompany: string; owner: string; country: string; mw: number | null }
 
 export interface OwnershipSummary {
   visible: number;
@@ -180,6 +183,7 @@ export interface OwnershipSummary {
   /** Share of covered sites whose owner is outside the UK (shared control counted separately). */
   foreignShare: number;
   foreignSites: number;
+  sites: OwnershipSiteRow[];
 }
 
 /** A named country other than the UK. Shared control, "Not stated" and the no-controller bucket are not counted as foreign. */
@@ -237,5 +241,11 @@ export function buildOwnership(sites: readonly OwnershipSite[], snapshot: Owners
     ownerRows: withShare(owners.slice(0, limit).map(owner => ({ label: owner.name, value: owner.sites, valueLabel: formatCount(owner.sites), note: owner.country }))),
     foreignShare: covered ? foreignSites / covered : 0,
     foreignSites,
+    sites: resolved.map(({ site, ownership }) => ({
+      id: site.id, name: site.name ?? site.id, path: site.path ?? null,
+      operatingCompany: ownership.operatingCompany,
+      owner: ownership.owners.map(owner => owner.name).join(" · "),
+      country: ownership.country, mw: site.mw,
+    })).sort((a, b) => a.name.localeCompare(b.name, "en-GB")),
   };
 }

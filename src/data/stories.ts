@@ -29,7 +29,7 @@ export async function loadStories(repository: DataCenterRepository): Promise<Sto
     if (power) homesSites.push({ id: site.id, name: named.name, path: named.path, operator: site.operator, power });
     if (site.status === "planned" || site.status === "under-construction") pipeline.push({ id: site.id, name: named.name, path: named.path, status: site.status, glances: site.glances });
     const mw = power && (power.basis === "it-power" || power.basis === "site-power") ? power.mw : null;
-    return { id: site.id, operator: site.operator, mw };
+    return { id: site.id, operator: site.operator, mw, name: named.name, path: named.path };
   });
 
   return {

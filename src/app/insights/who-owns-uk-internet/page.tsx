@@ -15,5 +15,5 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function OwnershipPage() {
   const { stories, demo } = await getStories();
-  return <StoryPage demo={demo}><OwnershipStory stories={stories} standalone /></StoryPage>;
+  return <StoryPage demo={demo}><OwnershipStory stories={stories} /></StoryPage>;
 }

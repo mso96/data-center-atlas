@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, Globe2 } from "lucide-react";
+import { ArrowLeft, Download, Globe2 } from "lucide-react";
 import type { ReactNode } from "react";
 import { ogImages, siteName } from "@/lib/site";
 
@@ -13,6 +13,18 @@ export function storyMetadata({ path, title, description, image }: { path: strin
     openGraph: { type: "article", siteName, locale: "en_GB", url: path, title: `${title} | ${siteName}`, description, images: [image] },
     twitter: { card: "summary_large_image", title: `${title} | ${siteName}`, description, images: [image.url] },
   };
+}
+
+/** Sources, definitions and the arithmetic, closed by default at the very bottom of a page so the story reads first.
+ * Native <details> keeps it keyboard- and screen-reader-accessible with no script. */
+export function Methodology({ children, title = "How we calculated this", id = "how-we-calculated", dataset }: { children: ReactNode; title?: string; id?: string; dataset?: string }) {
+  return <details className="methodology" id={id}>
+    <summary>{title}</summary>
+    <div className="methodology-body">
+      <p><Link className="methodology-data-link" href={dataset ? `/data#${dataset}` : "/data"}><Download size={14} aria-hidden="true" />Download the data behind this page (CSV or JSON)</Link></p>
+      {children}
+    </div>
+  </details>;
 }
 
 export function StoryPage({ children, demo }: { children: ReactNode; demo: boolean }) {
