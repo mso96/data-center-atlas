@@ -5,9 +5,9 @@ import type { ReactNode } from "react";
 import { BarList, ColumnList, SplitBar } from "@/components/insights/charts";
 import { DataGrid } from "@/components/insights/data-grid";
 import type { GridColumn } from "@/components/insights/grid-types";
-import { storyTeasers } from "@/components/insights/stories";
+import { storyPaths, storyTeasers } from "@/components/insights/stories";
 import { Methodology } from "@/components/insights/story-page";
-import { loadStories } from "@/data/stories";
+import { loadStories, ownershipSnapshot } from "@/data/stories";
 import { openRepository } from "@/data";
 import { loadInsightsPage } from "@/data/insights";
 import cca from "@/data/insights/snapshots/cca-data-centres.json";
@@ -18,6 +18,7 @@ import type { AtlasInsights } from "@/domain/insights";
 import { carbonRows, demandHourRows, demandSwing, demandYearRows, energyCoverage, epcBandRows, formatCarbon, formatMva, formatPercent, gspUtilisationRows, largeDemandRows, largeDemandSummary, localAuthorityRows, localAuthorityTotals, ltdsRows, queueRows, windowLabel } from "@/domain/energy";
 import { ccaTargetRows, desnzAreaRows, desnzYearRows, formatGridShare, formatTwh, nesoDemandRows } from "@/domain/official-figures";
 import { formatCount, formatMegawatts, megawattDigits } from "@/domain/header-stats";
+import { atlasOwnershipCards, isForeign, NO_CONTROLLER } from "@/domain/ownership";
 import { ogImages, siteName } from "@/lib/site";
 
 export const runtime = "nodejs";
@@ -57,11 +58,12 @@ const gspColumns: GridColumn[] = [
 ];
 
 /** A chart card:a heading, one plain sentence, the chart. Its sources go in the collapsed section at the bottom. */
-function Card({ title, deck, wide, children }: { title: string; deck: ReactNode; wide?: boolean; children?: ReactNode }) {
+function Card({ title, deck, wide, more, children }: { title: string; deck: ReactNode; wide?: boolean; more?: { href: string; label: string }; children?: ReactNode }) {
   return <article className={wide ? "insight-card wide" : "insight-card"}>
     <h3>{title}</h3>
     <p className="insight-deck">{deck}</p>
     {children}
+    {more && <p className="insight-callout"><Link className="story-teaser-link" href={more.href}>{more.label} <ArrowRight size={14} aria-hidden="true" /></Link></p>}
   </article>;
 }
 
@@ -86,7 +88,14 @@ export default async function InsightsPage() {
     const first = desnz.greatBritain[0];
     const latest = desnz.greatBritain[desnz.greatBritain.length - 1];
     const docklands = docklandsSentence(atlas);
-    const powerLabel = atlas.powerSites > 0 ? formatMegawatts(atlas.powerMw, megawattDigits(atlas.powerMw)) : null;
+    const owned = stories.ownership;
+    const ownerCards = atlasOwnershipCards(owned);
+    const foreignLeader = owned.byCountry.find(row => isForeign(row.country));
+    const ownedPercent = (count: number) => `${new Intl.NumberFormat("en-GB", { maximumFractionDigits: 0 }).format(owned.covered ? count / owned.covered * 100 : 0)}%`;
+    const ownershipStory = { href: storyPaths.ownership, label: "See the full story" };
+    const ownershipSources = ownershipSnapshot.sources;
+    const untraced = "None of the sites on this map has been traced to an owner yet.";
+    const powerLabel =atlas.powerSites > 0 ? formatMegawatts(atlas.powerMw, megawattDigits(atlas.powerMw)) : null;
     return <div className="profile-page">
       <header className="atlas-header">
         <Link className="wordmark" href="/" aria-label="Data Center Atlas home"><Globe2 size={20} strokeWidth={1.4} /><span>Data Center <strong>Atlas</strong></span></Link>
@@ -136,6 +145,14 @@ export default async function InsightsPage() {
             <Card title="Operators" deck={`${formatCount(atlas.operatorCount)} companies run the sites on the map. Longer bars mean more sites, not more power.`}>
               <BarList rows={atlas.operators} label="Sites by operator" />
             </Card>
+            <Card title="Owners" more={ownershipStory} deck={owned.covered === 0 ? untraced
+              : `${formatCount(owned.covered)} of ${formatCount(owned.visible)} mapped sites were traced through Companies House. Their ${formatCount(ownerCards.operatingCompanies)} operating companies lead up to ${formatCount(ownerCards.ownerCount)} parent groups, because several operators can share one parent.`}>
+              {ownerCards.ownerRows.length > 0 && <BarList rows={ownerCards.ownerRows} label="Sites by ultimate owner" />}
+            </Card>
+            <Card title="Owner’s home country" more={ownershipStory} deck={owned.covered === 0 ? untraced
+              : `At least ${ownedPercent(owned.foreignSites)} of the ${formatCount(owned.covered)} traced sites (${formatCount(owned.foreignSites)}) are owned from outside the UK${foreignLeader ? `, most often from ${foreignLeader.country === "United States" ? "the United States" : foreignLeader.country}` : ""}. ${formatCount(owned.ukTopNoController)} stop at a UK company that names no controller, so their owner’s country is unknown.`}>
+              {ownerCards.countryRows.length > 0 && <BarList rows={ownerCards.countryRows} label="Sites by owner’s home country" />}
+            </Card>
             <Card title="Towns" deck={`${formatCount(atlas.townCount)} towns and cities. London and Slough are the big clusters.`}>
               <BarList rows={atlas.towns} label="Sites by town" />
               {docklands && <p className="insight-callout">{docklands}</p>}
@@ -143,11 +160,11 @@ export default async function InsightsPage() {
             <Card title="Country of the postcode" deck="England, Scotland, Wales and Northern Ireland, worked out from each address’s postcode.">
               <BarList rows={atlas.nations} label="Sites by country of postcode" />
             </Card>
-            <Card wide title="Published IT power" deck={<>{powerLabel ? `${powerLabel} across the ${formatCount(atlas.powerSites)} of ${formatCount(atlas.total)} sites that say how much power their computers can draw.` : "No site publishes a single IT-power figure."}</>}>
-              {atlas.power.length > 0 && <BarList rows={atlas.power} label="Published IT power by operator" />}
-            </Card>
             <Card title="Opening year" deck={atlas.openingNote}>
               {atlas.openingTimeline && <ColumnList rows={atlas.openingTimeline} label="Sites by opening year" />}
+            </Card>
+            <Card wide title="Published IT power" deck={<>{powerLabel ? `${powerLabel} across the ${formatCount(atlas.powerSites)} of ${formatCount(atlas.total)} sites that say how much power their computers can draw.` : "No site publishes a single IT-power figure."}</>}>
+              {atlas.power.length > 0 && <BarList rows={atlas.power} label="Published IT power by operator" />}
             </Card>
           </div>
         </section>
@@ -241,6 +258,8 @@ export default async function InsightsPage() {
           <p><strong>Status.</strong> {atlas.statusNote} Planned and under-construction sites are labelled; everything else on the map is listed as operating.</p>
           <p><strong>Carrier-neutral.</strong> Only a reviewed profile that says so is counted. Silence is not a no. {formatCount(atlas.carrierYes)} of {formatCount(atlas.total)} mapped sites have a reviewed carrier-neutral fact. The header uses the same count.</p>
           <p><strong>Operators.</strong> Operator names as published on the record, with placeholder names removed. {formatCount(atlas.operatorCount)} in total.</p>
+          <p><strong>Owners.</strong> Each site’s operating company, matched to Companies House in an earlier review, is followed up the register of persons with significant control until the chain reaches a company registered outside the UK, an individual, or a UK company that names no controller. Where the register names none, the ultimate parent the company reports to the Global LEI Index is used. The bar is the company at the top. A site under shared control counts once under each owner, so the bars can add up to more than the sites. Individuals are not named or charted. {formatCount(owned.covered)} of {formatCount(owned.visible)} mapped sites have a matched operating company; the rest are left out. Same sites and rules as <Link href={storyPaths.ownership}>Who owns the UK’s internet?</Link></p>
+          <p><strong>Owner’s home country.</strong> Where the owner is incorporated; for an individual, their stated country of residence. Holding companies in Luxembourg, Jersey or the Netherlands count as those places: the UK register does not show who owns them. “Shared control” means two or more controllers in different places. “{NO_CONTROLLER}” is counted as neither UK-owned nor foreign ({formatCount(owned.ukTopNoController)} {owned.ukTopNoController === 1 ? "site" : "sites"}), which is why the foreign share is a minimum. Each traced site is in exactly one bar. {external(ownershipSources.companiesHouse.url, ownershipSources.companiesHouse.name)}, read {formatDate(ownershipSnapshot.retrieved)}. {ownershipSources.companiesHouse.attribution} {external(ownershipSources.gleif.url, ownershipSources.gleif.name)}, {ownershipSources.gleif.licence}.</p>
           <p><strong>Towns.</strong> Towns are the town on each record, including the reviewed corrections. {formatCount(atlas.townCount)} in total.</p>
           <p><strong>Country of the postcode.</strong> ONS postal geography. CH5 to CH8 count as Wales and other CH districts as England. HR, SY and TD cross the England boundary and would be left unclassified. {atlas.unclassified === 0 ? "Every mapped site's postcode falls in one country." : `${formatCount(atlas.unclassified)} ${atlas.unclassified === 1 ? "site is" : "sites are"} unclassified.`}</p>
           <p><strong>Published IT power.</strong> {atlas.powerNote} Operators with nothing to add are absent.</p>
