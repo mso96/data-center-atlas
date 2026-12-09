@@ -1,0 +1,444 @@
+{
+  "title": "How foreign is your internet? Which hosting providers popular UK online services run on",
+  "retrieved": "2026-12-09",
+  "method": [
+    "Each service links to one or more hosting providers. Every link has at least one public source: the service's own announcement or engineering blog, its cloud provider's case study or press release, a company filing, a government publication, or credible press. No link is inferred from brand names or guessed.",
+    "The claim is made at the level of the provider, not the building. Where a source says a service runs on a cloud (for example 'runs on AWS'), the quiz shows that provider's UK sites already in the Atlas. It does not say the service runs in those buildings: cloud providers do not publish which customer runs where, and many services are served from outside the UK.",
+    "A bank's own data centre is linked to the bank's services when a UK government permit register names the bank's company as the operator of that data centre. The register proves the bank runs the data centre; that the bank's apps run there is the ordinary reading, not a quote, so those links are 'medium'.",
+    "Provider sites are the Atlas's public, mapped UK sites whose operator matches the provider (sites array below), read from the Atlas database on the retrieved date. Ownership of each site comes from src/data/insights/snapshots/ownership.json through siteOwnership() in src/domain/ownership.ts, the same classification as the 'Who owns the UK's internet' story.",
+    "Some sources are search-result summaries of pages that refuse automated fetches; those are noted in the link's note."
+  ],
+  "confidence": {
+    "high": "A first-party source: the service, its owner or its cloud provider says so (announcement, engineering blog, filing, provider case study), or a government publication.",
+    "medium": "Credible press or a delivery partner's case study; or a first-party source that covers part of the service or is several years old; or a government register naming the operator of a company's own data centre.",
+    "low": "Indirect: the source covers a related part of the business (an ad platform, analytics only, the wider group) rather than the service itself. Low links are shown but not counted in the quiz's shares."
+  },
+  "providers": {
+    "aws": {
+      "name": "Amazon Web Services (AWS)",
+      "kind": "cloud",
+      "atlasOperators": ["amazon web services"],
+      "footprint": [
+        { "url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/", "note": "AWS lists a Europe (London) region among its cloud regions." }
+      ],
+      "sites": [
+        { "id": "dc-07e8d3de7bbbbd5bf4435f26c7d8c07f", "name": "AWS Bracknell", "path": "/united-kingdom/aws-bracknell", "status": "operational" },
+        { "id": "dc-b0294659d22ce65dd2d808dc2e339e04", "name": "AWS Didcot", "path": "/united-kingdom/aws-didcot", "status": null },
+        { "id": "dc-6b91505d4bc8c03385c5415f110ad86d", "name": "AWS Didcot (Purchas Road)", "path": "/united-kingdom/aws-didcot-purchas-road", "status": "planned" },
+        { "id": "dc-b793a897a79f1b3fe1b481e3899541e0", "name": "AWS Didcot North Campus", "path": "/united-kingdom/aws-didcot-north-campus", "status": "planned" },
+        { "id": "dc-eb2501ffcba67dac1c4d63d0abdf2adc", "name": "AWS Hayes", "path": "/united-kingdom/aws-hayes", "status": "operational" },
+        { "id": "dc-77fd75042a8e2f10c4e04d795c409475", "name": "AWS Hayes (Silverdale Road)", "path": "/united-kingdom/aws-hayes-silverdale-road", "status": "planned" },
+        { "id": "dc-f1cb8d264953872f6d670ab639da5d41", "name": "AWS Hemel Hempstead", "path": "/united-kingdom/aws-hemel-hempstead", "status": "operational" },
+        { "id": "dc-6e4f9c90623106160a1d43907067f2c3", "name": "AWS Hemel Hempstead (Maylands Avenue)", "path": "/united-kingdom/aws-hemel-hempstead-maylands-avenue", "status": "planned" },
+        { "id": "dc-ff5e62c10a0427642fed5869cbf0ed7a", "name": "AWS Iver (Thorney Lane)", "path": "/united-kingdom/aws-iver-thorney-lane", "status": "planned" },
+        { "id": "dc-27f5ac5d14913ea5ce28727e5a271236", "name": "AWS Linmere Island (Luton)", "path": "/united-kingdom/aws-linmere-island-luton", "status": "planned" },
+        { "id": "dc-3ae36ed054f1aee65736766298666cca", "name": "AWS Slough (Buckingham Avenue)", "path": "/united-kingdom/aws-slough-buckingham-avenue", "status": "operational" },
+        { "id": "dc-9bb20bff0bc9e5e1937dacf67d8be2a6", "name": "AWS Swindon", "path": "/united-kingdom/aws-swindon", "status": "operational" }
+      ],
+      "note": "Every AWS site in the Atlas is operated by Amazon Data Services UK Limited, which the ownership snapshot traces to Amazon.com, Inc. (United States)."
+    },
+    "microsoft-azure": {
+      "name": "Microsoft Azure",
+      "kind": "cloud",
+      "atlasOperators": ["microsoft", "microsoft azure"],
+      "footprint": [
+        { "url": "https://azure.microsoft.com/en-gb/explore/global-infrastructure/geographies/", "note": "Microsoft lists UK South (London) and UK West (Cardiff) Azure regions." }
+      ],
+      "sites": [
+        { "id": "dc-1e6e9f0e46831ddf54526825d0348df9", "name": "Microsoft Newport (CWL01 and CWL02)", "path": "/united-kingdom/microsoft-newport-cwl01-and-cwl02", "status": "under-construction" },
+        { "id": "dc-11055bef544401e287de6cbcec802eea", "name": "Microsoft Thames Valley Park Data Centre", "path": "/united-kingdom/microsoft-thames-valley-park-data-centre", "status": "planned" }
+      ],
+      "note": "The Atlas maps two Microsoft sites, both not yet built. The buildings behind the existing UK South and UK West regions are not mapped in the Atlas, so a service on Azure reaches no counted site."
+    },
+    "google": {
+      "name": "Google (Google Cloud and Google's own data centres)",
+      "kind": "cloud",
+      "atlasOperators": ["google"],
+      "footprint": [
+        { "url": "https://cloud.google.com/about/locations", "note": "Google lists a London (europe-west2) Google Cloud region." },
+        { "url": "https://datacenters.google/locations/waltham-cross/", "note": "Google's own page for its Waltham Cross data centre." }
+      ],
+      "sites": [
+        { "id": "dc-53fc692783deb2e0af589555f545702f", "name": "Google North Weald", "path": "/united-kingdom/google-north-weald", "status": "planned" },
+        { "id": "dc-bac91c7d9da4a007f54aaf73294809cb", "name": "Google Waltham Cross", "path": "/united-kingdom/google-waltham-cross", "status": null }
+      ],
+      "note": "Neither Google site has a matched operating company in the ownership snapshot, so their owner is shown as not traced."
+    },
+    "meta": {
+      "name": "Meta's own data centres",
+      "kind": "own-data-centres",
+      "atlasOperators": [],
+      "footprint": [
+        { "url": "https://about.fb.com/news/2016/01/county-meath/", "note": "Meta (then Facebook) announced Clonee, Ireland, as its second European data centre after Luleå, Sweden." }
+      ],
+      "sites": [],
+      "note": "The Atlas has no Meta data centre in the UK."
+    },
+    "tiktok-europe": {
+      "name": "TikTok's European data enclave (Norway, Ireland, US)",
+      "kind": "own-data-centres",
+      "atlasOperators": [],
+      "footprint": [
+        { "url": "https://newsroom.tiktok.com/uk-enhanced-data-security-with-norwegian-data-centre-fully-online?lang=en-GB", "note": "TikTok says European (including UK) user data is stored by default in a European enclave hosted across data centres in Norway, Ireland and the US." }
+      ],
+      "sites": [],
+      "note": "None of these data centres is in the UK."
+    },
+    "tesco-private-cloud": {
+      "name": "Tesco's on-premise private cloud",
+      "kind": "own-data-centres",
+      "atlasOperators": [],
+      "footprint": [],
+      "sites": [],
+      "note": "No source names the buildings; the Atlas has no Tesco data centre."
+    },
+    "barclays-dc": {
+      "name": "Barclays' own data centre",
+      "kind": "own-data-centres",
+      "atlasOperators": ["barclays"],
+      "footprint": [],
+      "sites": [
+        { "id": "dc-3dab230e7e3dda3b16d0fa9ee0ccd978", "name": "Barclays Gloucester Data Centre", "path": "/united-kingdom/barclays-gloucester-data-centre", "status": "operational" }
+      ],
+      "note": "Traced to Barclays PLC, listed on the London Stock Exchange (United Kingdom)."
+    },
+    "lloyds-dc": {
+      "name": "Lloyds Banking Group's own data centre",
+      "kind": "own-data-centres",
+      "atlasOperators": ["lloyds banking group"],
+      "footprint": [],
+      "sites": [
+        { "id": "dc-b611e7687e1387f0d571702484a5b0ce", "name": "Lloyds Peterborough Computer Centre (P4)", "path": "/united-kingdom/lloyds-peterborough-computer-centre-p4", "status": "operational" }
+      ],
+      "note": "Traced to Lloyds Banking Group plc (United Kingdom)."
+    },
+    "natwest-dc": {
+      "name": "NatWest Group's own data centres",
+      "kind": "own-data-centres",
+      "atlasOperators": ["natwest group"],
+      "footprint": [],
+      "sites": [
+        { "id": "dc-49978e04e2939815f14ff6d5d3e705df", "name": "NatWest Macmerry Data Centre", "path": "/united-kingdom/natwest-macmerry-data-centre", "status": "operational" },
+        { "id": "dc-1b393e7231affbc8835f1cd8a492a376", "name": "NatWest Melville Gate Data Centre", "path": "/united-kingdom/natwest-melville-gate-data-centre", "status": "operational" }
+      ],
+      "note": "Traced to NatWest Group plc (United Kingdom)."
+    },
+    "santander-dc": {
+      "name": "Santander UK's own data centre",
+      "kind": "own-data-centres",
+      "atlasOperators": ["santander uk"],
+      "footprint": [],
+      "sites": [
+        { "id": "dc-5a754bf887d33fde18e2c0c33908d9dd", "name": "Santander Carlton Park Data Centre", "path": "/united-kingdom/santander-carlton-park-data-centre", "status": null }
+      ],
+      "note": "Santander UK plc is traced to Banco Santander, S.A. (Spain)."
+    }
+  },
+  "services": [
+    {
+      "id": "netflix", "name": "Netflix", "category": "streaming", "confidence": "high",
+      "hosting": [
+        { "provider": "aws", "confidence": "high", "claim": "Netflix runs its streaming service on AWS.", "sources": [
+          { "url": "https://about.netflix.com/en/news/completing-the-netflix-cloud-migration", "note": "Netflix (2016): completed its cloud migration to AWS and shut down the last data-centre pieces used by its streaming service." }
+        ] }
+      ],
+      "note": "Netflix does not say which AWS regions serve UK viewers."
+    },
+    {
+      "id": "prime-video", "name": "Amazon Prime Video", "category": "streaming", "confidence": "high",
+      "hosting": [
+        { "provider": "aws", "confidence": "high", "claim": "Prime Video's back end runs on AWS.", "sources": [
+          { "url": "https://aws.amazon.com/solutions/case-studies/prime_video_dynamodb/", "note": "AWS case study: Prime Video moved its video-management system from Oracle to DynamoDB, Lambda and SQS on AWS." },
+          { "url": "https://aws.amazon.com/solutions/case-studies/prime-video-lambda-case-study", "note": "AWS case study: Prime Video's near-real-time recommendations run on AWS Lambda." }
+        ] }
+      ],
+      "note": "Prime Video and AWS are both Amazon."
+    },
+    {
+      "id": "disney-plus", "name": "Disney+", "category": "streaming", "confidence": "high",
+      "hosting": [
+        { "provider": "aws", "confidence": "high", "claim": "Disney+ runs on AWS, Disney's preferred public cloud provider.", "sources": [
+          { "url": "https://press.aboutamazon.com/2021/4/the-walt-disney-company-uses-aws-to-support-the-global-expansion-of-disney", "note": "Amazon and Disney (April 2021): Disney+ uses AWS as its preferred public cloud infrastructure provider." },
+          { "url": "https://www.computerweekly.com/news/252499973/Walt-Disney-Company-confirms-AWS-as-preferred-cloud-partner-for-Disney-streaming-service", "note": "Computer Weekly: Disney confirms AWS as preferred cloud partner for Disney+." }
+        ] }
+      ],
+      "note": "Sources are from 2021; no later change was found."
+    },
+    {
+      "id": "bbc-iplayer", "name": "BBC iPlayer", "category": "streaming", "confidence": "medium",
+      "hosting": [
+        { "provider": "aws", "confidence": "medium", "claim": "iPlayer's video processing (ingest, transcode, delivery) runs on AWS.", "sources": [
+          { "url": "https://www.computerweekly.com/news/2240219866/Case-study-How-the-BBC-uses-the-cloud-to-process-media-for-iPlayer", "note": "Computer Weekly: the BBC's Video Factory rebuilt iPlayer's ingest, transcode and delivery workflows on public cloud." },
+          { "url": "https://www.computerweekly.com/news/2240233217/BBC-takes-iPlayer-video-production-to-AWS-cloud-to-beat-bottleneck-and-storage-woes", "note": "Computer Weekly: the BBC takes iPlayer video production to the AWS cloud." }
+        ] }
+      ],
+      "note": "Press from 2013 to 2014 about iPlayer's video pipeline; the BBC has not published where the whole player runs today."
+    },
+    {
+      "id": "itvx", "name": "ITVX", "category": "streaming", "confidence": "low",
+      "hosting": [
+        { "provider": "aws", "confidence": "low", "claim": "Planet V, ITV's ad-booking platform for ITVX, runs on AWS.", "sources": [
+          { "url": "https://aws.amazon.com/blogs/apn/how-the-scale-factory-overhauled-itv-video-on-demand-ad-platform-with-saas-on-aws", "note": "AWS Partner blog: The Scale Factory built ITV's Planet V, which books ad campaigns on ITVX, on AWS (Lambda, Step Functions)." }
+        ] }
+      ],
+      "note": "Weak: the source covers ITVX's advertising platform, not the streaming service itself."
+    },
+    {
+      "id": "channel-4", "name": "Channel 4 streaming", "category": "streaming", "confidence": "medium",
+      "hosting": [
+        { "provider": "aws", "confidence": "medium", "claim": "Channel 4's on-demand service has its back end almost entirely on AWS.", "sources": [
+          { "url": "https://www.computing.co.uk/analysis/3071317/devops-at-channel-4-staying-ahead-of-the-on-demand-curve", "note": "Computing: Channel 4's All 4 on-demand service has 'back-end applications running almost entirely on AWS'." }
+        ] }
+      ],
+      "note": "The article covers All 4, the service's earlier name; it is undated in the fetched text."
+    },
+    {
+      "id": "spotify", "name": "Spotify", "category": "streaming", "confidence": "high",
+      "hosting": [
+        { "provider": "google", "confidence": "high", "claim": "Spotify moved its infrastructure from its own data centres to Google Cloud.", "sources": [
+          { "url": "https://cloud.google.com/blog/products/gcp/spotify-chooses-google-cloud-platform-to-power-data-infrastructure/", "note": "Google Cloud blog (2016): Spotify chooses Google Cloud Platform for its infrastructure and data services." },
+          { "url": "https://www.infoq.com/news/2016/02/Spotify-Google-Cloud/", "note": "InfoQ: Spotify to move its technical infrastructure from owned and leased data centres to Google Cloud Platform." }
+        ] }
+      ],
+      "note": "Announced 2016; no later change found."
+    },
+    {
+      "id": "youtube", "name": "YouTube", "category": "streaming", "confidence": "medium",
+      "hosting": [
+        { "provider": "google", "confidence": "medium", "claim": "YouTube runs in Google's data centres and is moving parts to Google Cloud.", "sources": [
+          { "url": "https://www.datacenterknowledge.com/data-center-chips/google-s-new-custom-data-center-chip-improves-youtube-videos", "note": "Data Center Knowledge: Google's video chip processes YouTube video in Google data centres worldwide." },
+          { "url": "https://itpro.com/cloud/cloud-computing/359785/google-is-shifting-youtube-infrastructure-to-google-cloud", "note": "ITPro: Google plans to move parts of YouTube from its internal data centres to Google Cloud." }
+        ] }
+      ],
+      "note": "YouTube is owned by Google."
+    },
+    {
+      "id": "barclays", "name": "Barclays", "category": "banking", "confidence": "medium",
+      "hosting": [
+        { "provider": "barclays-dc", "confidence": "medium", "claim": "Barclays operates its own data centre in Gloucester.", "sources": [
+          { "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-LP3426SK", "note": "Environment Agency public register: the permit for the Barclays data centre at Barnwood, Gloucester (the Atlas's source for the site)." }
+        ] },
+        { "provider": "aws", "confidence": "medium", "claim": "Barclays has moved workloads to AWS public cloud.", "sources": [
+          { "url": "https://www.computerweekly.com/news/252443653/Barclays-banks-on-DevOps-to-support-all-in-move-to-AWS-public-cloud", "note": "Computer Weekly (2018): Barclays describes an all-in move to AWS public cloud." },
+          { "url": "https://www.theregister.com/2021/12/16/barclays_hpe_greenlake/", "note": "The Register (2021): Barclays then chose HPE GreenLake for a global private cloud, a change in direction." }
+        ] }
+      ],
+      "note": "Barclays runs a hybrid estate; the split between its own data centres and AWS is not public."
+    },
+    {
+      "id": "hsbc", "name": "HSBC", "category": "banking", "confidence": "high",
+      "hosting": [
+        { "provider": "aws", "confidence": "high", "claim": "HSBC uses AWS as a long-term strategic cloud provider.", "sources": [
+          { "url": "https://computerweekly.com/news/252486161/HSBC-chooses-AWS-for-public-cloud-business-operations", "note": "Computer Weekly (2020): HSBC chooses AWS as a long-term cloud provider, starting with customer-facing wealth and personal banking apps." }
+        ] },
+        { "provider": "google", "confidence": "high", "claim": "More than 600 HSBC applications run on Google Cloud.", "sources": [
+          { "url": "https://hsbc.com/news-and-views/news/media-releases/2026/hsbc-and-google-cloud-announce-transformative-ai-banking-partnership", "note": "HSBC (June 2026): partnership with Google Cloud; more than 600 HSBC applications already run on Google Cloud." }
+        ] }
+      ],
+      "note": "HSBC's own UK data centres are not in the Atlas."
+    },
+    {
+      "id": "lloyds", "name": "Lloyds Bank", "category": "banking", "confidence": "high",
+      "hosting": [
+        { "provider": "lloyds-dc", "confidence": "medium", "claim": "Lloyds Banking Group operates its own computer centre in Peterborough.", "sources": [
+          { "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-UP3229LC", "note": "Environment Agency public register: the permit for the Lloyds Peterborough computer centre (the Atlas's source for the site)." }
+        ] },
+        { "provider": "google", "confidence": "high", "claim": "Lloyds Banking Group runs workloads on Google Cloud.", "sources": [
+          { "url": "https://www.googlecloudpresscorner.com/2020-03-10-Lloyds-Banking-Group-collaborates-with-Google-Cloud", "note": "Google Cloud (2020): five-year strategic collaboration for Lloyds' cloud transformation." },
+          { "url": "https://www.googlecloudpresscorner.com/2025-04-09-Lloyds-Banking-Group-Accelerates-AI-Innovation-with-Google-Cloud", "note": "Google Cloud (2025): Lloyds moved its data science and AI platforms to Google Cloud." }
+        ] }
+      ],
+      "note": "The Google sources cover data and AI platforms; where the banking app itself runs is not public."
+    },
+    {
+      "id": "natwest", "name": "NatWest", "category": "banking", "confidence": "high",
+      "hosting": [
+        { "provider": "natwest-dc", "confidence": "medium", "claim": "NatWest Group operates its own data centres at Macmerry and Melville Gate, Scotland.", "sources": [
+          { "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations/export?authorisationNo=PPC/B/SEPA2021-7025", "note": "SEPA public register: permit for the NatWest data centre at Macmerry, Tranent." },
+          { "url": "https://webservices.sepa.org.uk/web.SEPA.PublicRegister.api.live/api/authorisations/export?authorisationNo=PPC/B/5007709", "note": "SEPA public register: permit for the NatWest data centre at Melville Gate, Dalkeith." }
+        ] },
+        { "provider": "aws", "confidence": "high", "claim": "NatWest works with AWS on its data, digital and AI platforms.", "sources": [
+          { "url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/ai-and-data/2025/jul/natwest-group-to-accelerate-bank-wide-data-and-ai-transformation.html", "note": "NatWest Group (July 2025): five-year collaboration with AWS and Accenture to modernise its digital, data and AI capabilities." }
+        ] }
+      ],
+      "note": "The AWS source covers data and AI, not core banking."
+    },
+    {
+      "id": "santander", "name": "Santander UK", "category": "banking", "confidence": "medium",
+      "hosting": [
+        { "provider": "santander-dc", "confidence": "medium", "claim": "Santander UK operates its own data centre at Carlton Park, Leicestershire.", "sources": [
+          { "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-QP3533ED", "note": "Environment Agency public register: the permit for the Santander data centre at Carlton Park, Narborough (the Atlas's source for the site)." }
+        ] },
+        { "provider": "aws", "confidence": "low", "claim": "Santander group uses AWS alongside its own servers.", "sources": [
+          { "url": "https://www.theregister.com/2022/05/16/santander_says_80_percent_in_cloud", "note": "The Register (2022): Santander group uses AWS and Microsoft Azure as well as its own servers." }
+        ] },
+        { "provider": "microsoft-azure", "confidence": "low", "claim": "Santander group uses Microsoft Azure alongside its own servers.", "sources": [
+          { "url": "https://www.theregister.com/2022/05/16/santander_says_80_percent_in_cloud", "note": "The Register (2022): Santander group uses AWS and Microsoft Azure as well as its own servers." }
+        ] }
+      ],
+      "note": "The cloud links are for the Santander group, not Santander UK, so they are low."
+    },
+    {
+      "id": "monzo", "name": "Monzo", "category": "banking", "confidence": "high",
+      "hosting": [
+        { "provider": "aws", "confidence": "high", "claim": "Monzo runs its infrastructure on AWS.", "sources": [
+          { "url": "https://monzo.com/blog/2022/03/31/how-we-secure-monzos-banking-platform/", "note": "Monzo (2022): 'We run our infrastructure on AWS'." },
+          { "url": "https://aws.amazon.com/solutions/case-studies/monzo-case-study/", "note": "AWS case study: Monzo's primary stack is hosted on AWS." }
+        ] }
+      ],
+      "note": "Monzo keeps a small backup system, Stand-in, on a different cloud; its blog does not name it."
+    },
+    {
+      "id": "starling", "name": "Starling Bank", "category": "banking", "confidence": "high",
+      "hosting": [
+        { "provider": "aws", "confidence": "high", "claim": "Starling Bank was built on AWS.", "sources": [
+          { "url": "https://aws.amazon.com/blogs/startups/reinventing-the-banking-model", "note": "AWS Startups Blog: Starling built its mobile-only current account from scratch on AWS." },
+          { "url": "https://www.infoq.com/podcasts/cloud-based-banking-startup-java", "note": "InfoQ podcast with Starling's CTO on building a cloud bank." }
+        ] }
+      ],
+      "note": ""
+    },
+    {
+      "id": "revolut", "name": "Revolut", "category": "banking", "confidence": "high",
+      "hosting": [
+        { "provider": "google", "confidence": "high", "claim": "Revolut runs its global systems on Google Cloud.", "sources": [
+          { "url": "https://www.googlecloudpresscorner.com/2025-09-04-Revolut-and-Google-Cloud-Deepen-Strategic-Partnership-to-Power-Global-Growth-to-100M-Customers", "note": "Google Cloud and Revolut (September 2025): Revolut will use Google Cloud's infrastructure to run its global systems." },
+          { "url": "https://cloud.google.com/customers/revolut", "note": "Google Cloud customer story: Revolut built its core infrastructure on Compute Engine." }
+        ] }
+      ],
+      "note": ""
+    },
+    {
+      "id": "amazon", "name": "Amazon.co.uk", "category": "retail", "confidence": "high",
+      "hosting": [
+        { "provider": "aws", "confidence": "high", "claim": "Amazon's retail business runs on AWS.", "sources": [
+          { "url": "https://aws.amazon.com/blogs/industries/see-how-amazon-com-is-using-aws-to-drive-innovation-at-massive-scale", "note": "AWS for Industries blog: how Amazon.com uses AWS across its retail business." }
+        ] }
+      ],
+      "note": "Amazon.co.uk and AWS are both Amazon."
+    },
+    {
+      "id": "tesco", "name": "Tesco", "category": "retail", "confidence": "low",
+      "hosting": [
+        { "provider": "tesco-private-cloud", "confidence": "low", "claim": "Tesco runs its own on-premise private cloud built on VMware.", "sources": [
+          { "url": "https://blogs.vmware.com/emea-en/2019/08/cloud-and-security-insights-from-tesco/", "note": "VMware (2019): 'Tesco is using a range of VMware solutions for its on-premise cloud'." }
+        ] }
+      ],
+      "note": "Weak: a 2019 vendor blog that names no buildings and does not say tesco.com runs there. No public-cloud provider for tesco.com was found."
+    },
+    {
+      "id": "argos", "name": "Argos", "category": "retail", "confidence": "medium",
+      "hosting": [
+        { "provider": "aws", "confidence": "medium", "claim": "Argos's online basket system was rebuilt as microservices on AWS.", "sources": [
+          { "url": "https://medium.com/sainsburys-engineering/a-large-scale-upheaval-of-argos-basket-system-from-monolithic-to-microservice-f8071460baeb", "note": "Sainsbury's Tech engineering blog (2023): moving the Argos basket from a monolith to microservices on AWS. The page blocks automated fetches; read from its search summary." }
+        ] }
+      ],
+      "note": "Covers one part of argos.co.uk (the basket)."
+    },
+    {
+      "id": "ocado", "name": "Ocado", "category": "retail", "confidence": "high",
+      "hosting": [
+        { "provider": "aws", "confidence": "high", "claim": "The Ocado Smart Platform runs on AWS.", "sources": [
+          { "url": "https://ocadointelligentautomation.com/insights/cloud-logistics", "note": "Ocado: its warehouse execution system is hosted in the AWS cloud as a suite of microservices." },
+          { "url": "https://www.computerweekly.com/news/252511915/CTO-interview-James-Donkin-Ocado-Technology", "note": "Computer Weekly: Ocado's CTO says it uses over 80 AWS services." }
+        ] }
+      ],
+      "note": "Ocado also uses Google Cloud for data analytics."
+    },
+    {
+      "id": "asos", "name": "ASOS", "category": "retail", "confidence": "high",
+      "hosting": [
+        { "provider": "microsoft-azure", "confidence": "high", "claim": "ASOS runs its e-commerce platform on Microsoft Azure.", "sources": [
+          { "url": "https://www.microsoft.com/en/customers/story/718983-asos-retail-and-consumer-goods-azure", "note": "Microsoft customer story: ASOS moved to microservices on Azure (Cosmos DB, Azure SQL Database)." }
+        ] }
+      ],
+      "note": ""
+    },
+    {
+      "id": "gov-uk", "name": "GOV.UK", "category": "government", "confidence": "high",
+      "hosting": [
+        { "provider": "aws", "confidence": "high", "claim": "GOV.UK runs on Kubernetes clusters on AWS (EKS).", "sources": [
+          { "url": "https://docs.publishing.service.gov.uk/kubernetes/how-platform-works", "note": "GOV.UK developer docs: GOV.UK applications run in containers on Kubernetes clusters hosted on AWS Elastic Kubernetes Service." },
+          { "url": "https://github.com/alphagov/govuk-infrastructure", "note": "GDS's public repository for the EKS clusters that host GOV.UK." }
+        ] }
+      ],
+      "note": ""
+    },
+    {
+      "id": "nhs-app", "name": "NHS App", "category": "government", "confidence": "medium",
+      "hosting": [
+        { "provider": "microsoft-azure", "confidence": "medium", "claim": "The NHS App is hosted on Microsoft Azure.", "sources": [
+          { "url": "https://www.kainos.com/case-study-the-nhs-app", "note": "Kainos, NHS Digital's delivery partner: 'the Microsoft Azure platform was chosen' to host the NHS App." }
+        ] }
+      ],
+      "note": "A delivery partner's case study, not an NHS England statement."
+    },
+    {
+      "id": "hmrc", "name": "HMRC online services", "category": "government", "confidence": "medium",
+      "hosting": [
+        { "provider": "aws", "confidence": "medium", "claim": "HMRC's digital tax platform (MDTP) runs on AWS in the UK.", "sources": [
+          { "url": "https://www.theregister.com/2019/04/02/why_the_tax_man_needs_4000_it_staff/", "note": "The Register (2019): HMRC moved its tax platform into AWS in 2017; workloads spread across three AWS availability zones in the UK." },
+          { "url": "https://technologymagazine.com/news/aws-lands-hmrcs-473m-deal-to-exit-legacy-data-centres", "note": "Technology Magazine: AWS wins a £473m HMRC contract to move from legacy data centres to cloud." }
+        ] }
+      ],
+      "note": "HMRC's own procurement notices say the same but refuse automated fetches."
+    },
+    {
+      "id": "facebook", "name": "Facebook", "category": "social", "confidence": "high",
+      "hosting": [
+        { "provider": "meta", "confidence": "high", "claim": "Facebook runs in Meta's own data centres; its European ones are in Ireland, Denmark and Sweden.", "sources": [
+          { "url": "https://about.fb.com/news/2016/01/county-meath/", "note": "Meta (2016): Clonee, Ireland, will be its second European data centre after Luleå, Sweden." }
+        ] }
+      ],
+      "note": "No Meta data centre is in the UK."
+    },
+    {
+      "id": "instagram", "name": "Instagram", "category": "social", "confidence": "high",
+      "hosting": [
+        { "provider": "meta", "confidence": "high", "claim": "Instagram moved from AWS into Meta's own data centres.", "sources": [
+          { "url": "https://instagram-engineering.com/migrating-from-aws-to-fb-86b16f6766e2", "note": "Instagram Engineering: from April 2013 Instagram moved its back end from AWS into Facebook's data centres." }
+        ] }
+      ],
+      "note": ""
+    },
+    {
+      "id": "x", "name": "X (Twitter)", "category": "social", "confidence": "low",
+      "hosting": [
+        { "provider": "google", "confidence": "low", "claim": "Twitter moved some Hadoop clusters and cold storage to Google Cloud.", "sources": [
+          { "url": "https://blog.x.com/engineering/en_us/topics/infrastructure/2018/a-new-collaboration-with-google-cloud", "note": "Twitter Engineering (2018): moving cold storage and flexible-compute Hadoop clusters to Google Cloud." }
+        ] }
+      ],
+      "note": "Weak: the source covers analytics, not the service; X runs mostly in its own US data centres, and its Google Cloud use after 2022 is unclear."
+    },
+    {
+      "id": "tiktok", "name": "TikTok", "category": "social", "confidence": "high",
+      "hosting": [
+        { "provider": "tiktok-europe", "confidence": "high", "claim": "UK users' data is stored by default in TikTok's European enclave in Norway, Ireland and the US.", "sources": [
+          { "url": "https://newsroom.tiktok.com/uk-enhanced-data-security-with-norwegian-data-centre-fully-online?lang=en-GB", "note": "TikTok (April 2025): European user data, which TikTok says includes the UK, is stored in data centres in Norway, Ireland and the US." }
+        ] }
+      ],
+      "note": "None of these data centres is in the UK."
+    },
+    {
+      "id": "whatsapp", "name": "WhatsApp", "category": "messaging", "confidence": "medium",
+      "hosting": [
+        { "provider": "meta", "confidence": "medium", "claim": "WhatsApp moved from IBM's cloud into Meta's own data centres.", "sources": [
+          { "url": "https://www.cnbc.com/2017/06/07/facebook-planning-to-move-whatsapp-off-ibms-public-cloud.html", "note": "CNBC (2017): Facebook planning to move WhatsApp off IBM's SoftLayer cloud into its own data centres." }
+        ] }
+      ],
+      "note": "Reported from an unnamed source; Meta did not confirm."
+    },
+    {
+      "id": "snapchat", "name": "Snapchat", "category": "messaging", "confidence": "high",
+      "hosting": [
+        { "provider": "google", "confidence": "high", "claim": "Snap committed to buy at least $400m a year of Google Cloud.", "sources": [
+          { "url": "https://www.sec.gov/Archives/edgar/data/1564408/000156459021004377/snap-10k_20201231.htm", "note": "Snap Inc. Form 10-K for 2020: Google Cloud agreement with a minimum $400m a year, and an AWS agreement of $1.1bn from 2017 to 2022." }
+        ] },
+        { "provider": "aws", "confidence": "high", "claim": "Snap committed to spend $1.1bn on AWS from 2017 to 2022.", "sources": [
+          { "url": "https://www.sec.gov/Archives/edgar/data/1564408/000156459021004377/snap-10k_20201231.htm", "note": "Snap Inc. Form 10-K for 2020: AWS Enterprise Agreement, $1.1bn in aggregate from January 2017 to December 2022." }
+        ] }
+      ],
+      "note": "The filing is for 2020."
+    }
+  ]
+}
