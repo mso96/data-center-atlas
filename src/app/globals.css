@@ -426,6 +426,10 @@ a.bar-hit:hover .bar-name, button.bar-hit:hover .bar-name { color: var(--accent)
 .data-grid-fallback { max-height: min(520px, 70vh); overflow: auto; border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; }
 .data-grid-link, .data-grid-fallback a { color: var(--foreground); text-decoration: underline; text-decoration-color: #525252; text-underline-offset: 3px; }
 .data-grid-link:hover, .data-grid-fallback a:hover { color: var(--accent); text-decoration-color: currentColor; }
+/* One short credit under each table, including the plain-table fallback. Muted so it stays out of the way on a phone. */
+.data-grid-credit { margin: 6px 2px 0; text-align: right; font-size: 11px; line-height: 1.4; color: #737373; }
+.data-grid-credit a { color: inherit; text-decoration: underline; text-decoration-color: #404040; text-underline-offset: 2px; }
+.data-grid-credit a:hover, .data-grid-credit a:focus-visible { color: var(--secondary-text); text-decoration-color: currentColor; }
 /* /data: one card per dataset with its downloads. */
 .dataset-list { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 14px; }
 .dataset { display: flex; gap: 24px; justify-content: space-between; align-items: flex-start; padding: 20px 22px; background: var(--sidebar); border: 1px solid var(--border); border-radius: 8px; }
