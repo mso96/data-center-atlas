@@ -3,6 +3,8 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Globe2 } from "lucide-react";
 import type { ReactNode } from "react";
 import { BarList, ColumnList, SplitBar } from "@/components/insights/charts";
+import { DataGrid } from "@/components/insights/data-grid";
+import type { GridColumn } from "@/components/insights/grid-types";
 import { storyTeasers } from "@/components/insights/stories";
 import { Methodology } from "@/components/insights/story-page";
 import { loadStories } from "@/data/stories";
@@ -13,7 +15,7 @@ import desnz from "@/data/insights/snapshots/desnz-gb-electricity.json";
 import neso from "@/data/insights/snapshots/neso-data-centre-demand.json";
 import { certificateSnapshot, demandProfile, networkSnapshot, siteGridSnapshot } from "@/data/energy";
 import type { AtlasInsights } from "@/domain/insights";
-import { carbonRows, demandHourRows, demandSwing, demandYearRows, energyCoverage, epcBandRows, formatCarbon, formatMva, formatMw, formatPercent, gspUtilisationRows, largeDemandRows, largeDemandSummary, localAuthorityRows, localAuthorityTotals, ltdsRows, queueRows, windowLabel } from "@/domain/energy";
+import { carbonRows, demandHourRows, demandSwing, demandYearRows, energyCoverage, epcBandRows, formatCarbon, formatMva, formatPercent, gspUtilisationRows, largeDemandRows, largeDemandSummary, localAuthorityRows, localAuthorityTotals, ltdsRows, queueRows, windowLabel } from "@/domain/energy";
 import { ccaTargetRows, desnzAreaRows, desnzYearRows, formatGridShare, formatTwh, nesoDemandRows } from "@/domain/official-figures";
 import { formatCount, formatMegawatts, megawattDigits } from "@/domain/header-stats";
 import { ogImages, siteName } from "@/lib/site";
@@ -40,7 +42,21 @@ function docklandsSentence(atlas: AtlasInsights): string | null {
   return `${formatCount(atlas.docklands)} mapped ${atlas.docklands === 1 ? "site publishes" : "sites publish"} an E14 postcode, the Docklands and Canary Wharf district. ${formatCount(atlas.docklandsInLondon)} of them are recorded as London.`;
 }
 
-/** A chart card: a heading, one plain sentence, the chart. Its sources go in the collapsed section at the bottom. */
+const gspColumns: GridColumn[] = [
+  { field: "name", header: "Grid supply point", flex: 2, minWidth: 190 },
+  { field: "sites", header: "Atlas sites", format: "count", minWidth: 100 },
+  { field: "used", header: "Import used (%)", format: "count", minWidth: 130 },
+  { field: "peak", header: "Peak (MW)", format: "decimal", minWidth: 110 },
+  { field: "limit", header: "Asset limit (MW)", format: "decimal", minWidth: 130 },
+  { field: "limits", header: "Technical limits", minWidth: 130 },
+  { field: "projects", header: "Large projects", format: "count", minWidth: 120 },
+  { field: "demandMva", header: "Large demand (MVA)", format: "decimal", minWidth: 150 },
+  { field: "forecastFirst", header: "GB peak forecast, first year (MW)", format: "decimal", minWidth: 200 },
+  { field: "forecastLast", header: "GB peak forecast, last year (MW)", format: "decimal", minWidth: 200 },
+  { field: "carbon", header: "Carbon (gCO₂/kWh)", format: "count", minWidth: 150 },
+];
+
+/** A chart card:a heading, one plain sentence, the chart. Its sources go in the collapsed section at the bottom. */
 function Card({ title, deck, wide, children }: { title: string; deck: ReactNode; wide?: boolean; children?: ReactNode }) {
   return <article className={wide ? "insight-card wide" : "insight-card"}>
     <h3>{title}</h3>
@@ -187,19 +203,19 @@ export default async function InsightsPage() {
               <BarList rows={ltdsRows(network)} label="LTDS Table 6 demand applications by status" />
             </Card>
             <Card wide title="Every substation serving a site on the map" deck="One row per grid supply point. A dash means UK Power Networks publishes no value.">
-              <div className="insight-table-wrap"><table className="insight-table">
-                <thead><tr><th>Grid supply point</th><th className="num">Atlas sites</th><th className="num">Import used</th><th className="num">Peak / asset limit</th><th>Technical limits</th><th className="num">Large demand</th><th className="num">GB peak forecast</th><th className="num">Carbon</th></tr></thead>
-                <tbody>{network.gsps.map(gsp => <tr key={gsp.name}>
-                  <td>{gsp.name}</td>
-                  <td className="num">{formatCount(gsp.atlasSites)}</td>
-                  <td className="num">{gsp.overview?.importUtilisationPercent !== null && gsp.overview?.importUtilisationPercent !== undefined ? `${gsp.overview.importUtilisationPercent.toFixed(0)}%` : "–"}</td>
-                  <td className="num">{gsp.overview?.maxObservedMw !== null && gsp.overview?.maxObservedMw !== undefined && gsp.overview.assetImportLimitMw !== null ? `${formatMw(gsp.overview.maxObservedMw)} / ${formatMw(gsp.overview.assetImportLimitMw)}` : "–"}</td>
-                  <td>{gsp.overview?.technicalLimitsAvailable?.toLowerCase() ?? "–"}</td>
-                  <td className="num">{gsp.largeDemand.largeDemand.projects ? `${formatCount(gsp.largeDemand.largeDemand.projects)} · ${formatMva(gsp.largeDemand.largeDemand.kva)}` : "–"}</td>
-                  <td className="num">{gsp.gbPeakForecastMw && gsp.gbPeakForecastMw.first.mw !== null && gsp.gbPeakForecastMw.last.mw !== null ? `${formatMw(gsp.gbPeakForecastMw.first.mw)} → ${formatMw(gsp.gbPeakForecastMw.last.mw)}` : "–"}</td>
-                  <td className="num">{gsp.carbon?.blendedMean !== null && gsp.carbon?.blendedMean !== undefined ? formatCarbon(gsp.carbon.blendedMean) : "–"}</td>
-                </tr>)}</tbody>
-              </table></div>
+              <DataGrid label="Substations" columns={gspColumns} rows={network.gsps.map(gsp => ({
+                name: gsp.name,
+                sites: gsp.atlasSites,
+                used: gsp.overview?.importUtilisationPercent ?? null,
+                peak: gsp.overview?.maxObservedMw ?? null,
+                limit: gsp.overview?.assetImportLimitMw ?? null,
+                limits: gsp.overview?.technicalLimitsAvailable?.toLowerCase() ?? null,
+                projects: gsp.largeDemand.largeDemand.projects || null,
+                demandMva: gsp.largeDemand.largeDemand.projects ? gsp.largeDemand.largeDemand.kva / 1000 : null,
+                forecastFirst: gsp.gbPeakForecastMw?.first.mw ?? null,
+                forecastLast: gsp.gbPeakForecastMw?.last.mw ?? null,
+                carbon: gsp.carbon?.blendedMean ?? null,
+              }))} />
             </Card>
           </div>
         </section>

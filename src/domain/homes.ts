@@ -138,6 +138,8 @@ export interface HomesSummary {
   /** Capacity figures only (MW, including MVA read as MW). */
   totalMw: number;
   top: HomesSite[];
+  /** Every covered site, in the same order as `top` (the leaderboard table). */
+  ranked: HomesSite[];
   rows: ChartRow[];
 }
 
@@ -152,6 +154,7 @@ export function buildHomesLeaderboard(sites: readonly HomesSite[], visible: numb
     totalHomes: sites.reduce((sum, site) => sum + site.power.homes, 0),
     totalMw: sites.reduce((sum, site) => sum + (site.power.mw ?? 0), 0),
     top,
+    ranked,
     rows: top.map(site => ({
       label: site.name,
       value: site.power.homes,

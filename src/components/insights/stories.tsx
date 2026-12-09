@@ -7,7 +7,9 @@ import type { Stories } from "@/data/stories";
 import { comparisonFactors as factors, ownershipSnapshot } from "@/data/stories";
 import { networkSnapshot } from "@/data/energy";
 import { formatCount } from "@/domain/header-stats";
-import { roundHomes } from "@/domain/homes";
+import { DataGrid } from "@/components/insights/data-grid";
+import type { GridColumn, GridRow } from "@/components/insights/grid-types";
+import { basisLabel, roundHomes } from "@/domain/homes";
 import { isForeign, NO_CONTROLLER } from "@/domain/ownership";
 
 export const storyPaths = { queue: "/insights/ai-power", homes: "/insights/homes", ownership: "/insights/who-owns-uk-internet" } as const;
@@ -53,6 +55,45 @@ export function storyTeasers(stories: Stories) {
       sentence: "Share of the UK data centres we could trace that are controlled by an owner outside the UK. At least." },
   ];
 }
+
+/** Table rows and columns for each story, built on the server and handed to the client grid. */
+export function storyTables(stories: Stories) {
+  const homes: GridRow[] = stories.homes.ranked.map((site, index) => ({
+    rank: index + 1, name: site.name, path: site.path, operator: site.operator,
+    homes: roundHomes(site.power.homes), homesPrefix: site.power.ceiling ? "up to " : "",
+    mw: site.power.mw, basis: basisLabel[site.power.basis], published: site.power.published,
+  }));
+  const ownership: GridRow[] = stories.ownership.sites.map(site => ({ ...site }));
+  const areas: GridRow[] = networkSnapshot.dataCentresByLocalAuthority.map(row => ({
+    area: row.localAuthority, county: row.county, operational: row.operationalMva, pipeline: row.pipelineMva,
+  }));
+  return { homes, ownership, areas };
+}
+
+export const tableColumns = {
+  homes: [
+    { field: "rank", header: "#", format: "count", flex: 0.5, minWidth: 64 },
+    { field: "name", header: "Data centre", linkField: "path", flex: 2.4, minWidth: 190 },
+    { field: "operator", header: "Operator", minWidth: 140 },
+    { field: "homes", header: "Homes", format: "count", prefixField: "homesPrefix", minWidth: 130 },
+    { field: "mw", header: "MW", format: "decimal", minWidth: 90 },
+    { field: "basis", header: "Based on", minWidth: 140 },
+    { field: "published", header: "Published figure", minWidth: 150 },
+  ],
+  ownership: [
+    { field: "name", header: "Data centre", linkField: "path", flex: 2.4, minWidth: 190 },
+    { field: "operatingCompany", header: "Operating company", minWidth: 180 },
+    { field: "owner", header: "Ultimate owner", minWidth: 180 },
+    { field: "country", header: "Owner’s country", minWidth: 150 },
+    { field: "mw", header: "MW", format: "decimal", minWidth: 90 },
+  ],
+  areas: [
+    { field: "area", header: "Council area", flex: 2, minWidth: 170 },
+    { field: "county", header: "County", minWidth: 140 },
+    { field: "operational", header: "Connected today (MVA)", format: "count", minWidth: 150 },
+    { field: "pipeline", header: "Waiting to connect (MVA)", format: "count", minWidth: 160 },
+  ],
+} satisfies Record<string, GridColumn[]>;
 
 /** The story body: headline, big number, one-sentence explanation, then charts and tables. */
 function Story({ id, eyebrow, headline, figure, figureNote, children }: {
@@ -108,6 +149,8 @@ export function AiPowerStory({ stories }: { stories: Stories }) {
       <p className="insight-callout">On our map, {formatCount(q.atlas.planned)} sites are planned and {formatCount(q.atlas.building)} are being built. {q.atlas.withFigure.length > 0
         ? <>{formatCount(q.atlas.withFigure.length)} of them say how much power they will use, {whole(q.atlas.mw)} MW in total: {q.atlas.withFigure.map((site, index) => <span key={site.id}>{index > 0 ? ", " : ""}{site.path ? <Link href={site.path}>{site.name}</Link> : site.name} ({site.published})</span>)}.</>
         : "None of them says how much power it will use."}</p>
+      <h2 className="story-subhead">Every council area, connected and waiting</h2>
+      <DataGrid rows={storyTables(stories).areas} columns={tableColumns.areas} label="Council areas" />
     </Story>
     <Methodology>
       <Glossary terms={[terms.mva, terms.ukpn, ["Pipeline", "A connection the customer has accepted an offer for, but which is not connected yet."]]} />
@@ -131,6 +174,8 @@ export function HomesStory({ stories }: { stories: Stories }) {
       figureNote={<>homes at most, if every one of these sites ran flat out all year. Only {formatCount(h.covered)} of the {formatCount(h.visible)} sites on the map publish a figure, so this is not a UK total.{leader ? <> The biggest, {leader.name}, matches up to {homesWords(leader.power.homes)} homes on its own.</> : null}</>}>
       <h2 className="story-subhead">The {formatCount(h.top.length)} biggest, in homes</h2>
       <BarList rows={h.rows} label="Top 20 data centres by homes-equivalent electricity" />
+      <h2 className="story-subhead">All {formatCount(h.covered)} sites with a figure</h2>
+      <DataGrid rows={storyTables(stories).homes} columns={tableColumns.homes} label="Data centres" />
     </Story>
     <Methodology>
       <Glossary terms={[terms.mw, ["IT power", "The power for the computers alone. Site power adds cooling and lighting."], ["Display energy certificate", "A public certificate showing a building’s metered electricity use for a year."]]} />
@@ -158,6 +203,8 @@ export function OwnershipStory({ stories }: { stories: Stories }) {
       </div>
       <h2 className="story-subhead">Biggest owners, by number of sites</h2>
       <BarList rows={o.ownerRows} label="Top owners by number of sites" />
+      <h2 className="story-subhead">Every traced site and its owner</h2>
+      <DataGrid rows={storyTables(stories).ownership} columns={tableColumns.ownership} label="Data centres" />
     </Story>
     <Methodology>
       <Glossary terms={[["Companies House", "The UK’s official register of companies."], ["Person with significant control", "Whoever the register says owns or controls more than 25% of a company. It can be another company."], ["Global LEI Index", "A public worldwide list of companies and their parent companies."], ["“" + NO_CONTROLLER + "”", "The register stops at a UK company that names no one above it. These are counted as neither UK-owned nor foreign."]]} />
