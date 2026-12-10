@@ -1,4 +1,5 @@
 import type { FacilityMetrics, MapFeature } from "../data/repository";
+import type { FacilityStatus } from "./data-center";
 
 /** The first year the timeline shows. Sites that opened earlier are already on the map in this year. */
 export const TIMELINE_START = 2000;
@@ -57,13 +58,23 @@ export interface TimelineSite extends OpeningYear {
   fact: { label: string; value: string };
 }
 
+export interface UndatedSite {
+  /** [longitude, latitude]. */
+  coordinates: [number, number];
+  /** The site's listed status; null is listed with no stage, which the Atlas treats as operating. */
+  status: FacilityStatus | null;
+}
+
+/** Planned or under construction: on the map, but not open. */
+export const isUpcoming = (site: Pick<UndatedSite, "status">): boolean => site.status === "planned" || site.status === "under-construction";
+
 export interface Timeline {
   start: number;
   end: number;
   /** Visible sites with a year from a cited, verified "Opened" fact, oldest first. */
   sites: TimelineSite[];
-  /** [longitude, latitude] of visible sites with no sourced year. They are never animated. */
-  undated: [number, number][];
+  /** Visible sites with no sourced year. They are never animated: they are on the map for the whole period. */
+  undated: UndatedSite[];
   /** Every visible mapped site, dated or not. */
   total: number;
 }
@@ -94,10 +105,10 @@ export function openingYear(glances: FacilityMetrics["glances"], currentYear: nu
 export function buildTimeline(metrics: readonly FacilityMetrics[], features: readonly MapFeature[], currentYear: number, start = TIMELINE_START): Timeline {
   const glances = new Map(metrics.map(site => [site.id, site.glances]));
   const sites: TimelineSite[] = [];
-  const undated: [number, number][] = [];
+  const undated: UndatedSite[] = [];
   for (const feature of features) {
     const year = openingYear(glances.get(feature.id) ?? [], currentYear);
-    if (!year) { undated.push(feature.geometry.coordinates); continue; }
+    if (!year) { undated.push({ coordinates: feature.geometry.coordinates, status: feature.properties.status ?? null }); continue; }
     sites.push({ id: feature.id, name: feature.properties.name, operator: feature.properties.operator, detailPath: feature.properties.detailPath ?? null,
       coordinates: feature.geometry.coordinates, ...year });
   }
@@ -129,7 +140,7 @@ export function timelineFor(timeline: Timeline, view: TimelineView): Timeline {
   if (view === "uk") return timeline;
   const bounds = timelineViews[view].bounds;
   const sites = timeline.sites.filter(site => inBounds(site.coordinates, bounds));
-  const undated = timeline.undated.filter(point => inBounds(point, bounds));
+  const undated = timeline.undated.filter(site => inBounds(site.coordinates, bounds));
   return { ...timeline, sites, undated, total: sites.length + undated.length };
 }
 
@@ -144,17 +155,20 @@ export function clampYear(year: number, timeline: Pick<Timeline, "start" | "end"
   return Math.min(timeline.end, Math.max(timeline.start, Math.round(year)));
 }
 
-export interface TimelineParams { view: TimelineView; autoplay: boolean; year: number | null }
-/** `?view=london|uk`, `?autoplay=1` (full screen, no page chrome, for screen recording) and `?year=2016`. */
+export interface TimelineParams { view: TimelineView; autoplay: boolean; year: number | null; undated: boolean }
+/** `?view=london|uk`, `?autoplay=1` (full screen, no page chrome, for screen recording), `?year=2016` and
+ * `?undated=0`, which hides the grey dots of the sites without a known year (they are shown by default). */
 export function parseTimelineParams(params: Record<string, string | string[] | undefined>): TimelineParams {
   const first = (key: string) => { const value = params[key]; return Array.isArray(value) ? value[0] : value; };
   const view = first("view")?.toLowerCase();
   const autoplay = first("autoplay");
   const year = Number(first("year"));
+  const undated = first("undated")?.toLowerCase();
   return {
     view: view === "london" ? "london" : "uk",
     autoplay: autoplay === "1" || autoplay === "true",
     year: Number.isInteger(year) && year > 0 ? year : null,
+    undated: !(undated === "0" || undated === "false" || undated === "off"),
   };
 }
 
@@ -162,4 +176,63 @@ export function parseTimelineParams(params: Record<string, string | string[] | u
 export function coverageNote(timeline: Pick<Timeline, "sites" | "total">): string {
   const sites = timeline.sites.length;
   return `${sites.toLocaleString("en-GB")} of ${timeline.total.toLocaleString("en-GB")} ${timeline.total === 1 ? "site has" : "sites have"} a known opening year`;
+}
+
+const n = (value: number) => value.toLocaleString("en-GB");
+const plural = (count: number, one: string, many: string) => count === 1 ? one : many;
+
+/** Sites open in the last year (today): dated sites not closed by then, plus undated sites that are not planned,
+ * under construction or listed as closed. Undated sites have no year, so this is only known for today. */
+export function openToday(timeline: Pick<Timeline, "sites" | "undated" | "end">): number {
+  return sitesOpenIn(timeline.sites, timeline.end).length + timeline.undated.filter(site => !isUpcoming(site) && site.status !== "closed").length;
+}
+
+export interface Headline {
+  /** The big number. */
+  count: number;
+  /** What it counts, e.g. "dated sites open". */
+  label: string;
+  /** The context after it, e.g. "239 sites in the Atlas". */
+  detail: string;
+}
+
+/** The counter over the map. Each year shows the dated sites open that year against the Atlas total
+ * ("17 dated sites open · 239 sites in the Atlas"). Only the last year (today), with the undated sites shown, counts
+ * every open site, as that is the one year it is known for them ("218 sites open · 35 with a known opening year"). */
+export function headline(timeline: Pick<Timeline, "sites" | "undated" | "end" | "total">, year: number, showUndated: boolean, view: TimelineView = "uk"): Headline {
+  const dated = sitesOpenIn(timeline.sites, year).length;
+  if (showUndated && timeline.undated.length && year >= timeline.end) {
+    const count = openToday(timeline);
+    return { count, label: plural(count, "site open", "sites open"), detail: `${n(dated)} with a known opening year` };
+  }
+  const sites = plural(timeline.total, "site", "sites");
+  // The UK view is the whole Atlas; a smaller view names its area so its total is not read as the Atlas's.
+  const total = view === "uk" ? `${n(timeline.total)} ${sites} in the Atlas` : `${n(timeline.total)} Atlas ${sites} in ${timelineViews[view].area}`;
+  return { count: dated, label: plural(dated, "dated site open", "dated sites open"), detail: total };
+}
+
+export const headlineText = ({ count, label, detail }: Headline): string => `${n(count)} ${label} · ${detail}`;
+
+/** Sites on the map today that are not open: closed (by their cited fact or listed status), planned or under construction. */
+export function notOpenToday(timeline: Pick<Timeline, "sites" | "undated" | "end">): { closed: number; upcoming: number } {
+  return {
+    closed: timeline.sites.filter(site => !isOpenIn(site, timeline.end)).length + timeline.undated.filter(site => site.status === "closed").length,
+    upcoming: timeline.undated.filter(isUpcoming).length,
+  };
+}
+
+/** What the grey dots are, and why today's count is lower than the total. Empty without undated sites. E.g.
+ * "The grey dots are the 203 sites with no known opening year; they are shown for the whole period. 20 of them
+ * (the rings) are planned or under construction and 1 site has closed, so 218 are open today." */
+export function undatedNote(timeline: Pick<Timeline, "sites" | "undated" | "end">): string {
+  const undated = timeline.undated.length;
+  if (!undated) return "";
+  const { closed, upcoming } = notOpenToday(timeline);
+  const reasons = [
+    upcoming ? `${n(upcoming)} of them (the rings) ${plural(upcoming, "is", "are")} planned or under construction` : "",
+    closed ? `${n(closed)} ${plural(closed, "site has", "sites have")} closed` : "",
+  ].filter(Boolean);
+  const today = openToday(timeline);
+  return `The grey dots are the ${n(undated)} ${plural(undated, "site", "sites")} with no known opening year; they are shown for the whole period.`
+    + (reasons.length ? ` ${reasons.join(" and ")}, so ${n(today)} ${plural(today, "is", "are")} open today.` : "");
 }

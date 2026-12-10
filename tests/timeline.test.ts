@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import type { FacilityMetrics, MapFeature } from "../src/data/repository";
-import { buildTimeline, cameraBounds, countsByYear, coverageNote, inBounds, isOpenIn, openingYear, parseTimelineParams, sitesNewIn, sitesOpenIn, timelineFor, timelineViews, TIMELINE_START } from "../src/domain/timeline";
+import { buildTimeline, cameraBounds, countsByYear, coverageNote, headline, headlineText, inBounds, isOpenIn, isUpcoming, notOpenToday, openingYear, openToday,
+  parseTimelineParams, sitesNewIn, sitesOpenIn, timelineFor, timelineViews, TIMELINE_START, undatedNote } from "../src/domain/timeline";
 
 const opened = (value: string, label = "Opened") => [{ glance: "opened", value, label }];
 const metrics = (id: string, glances: FacilityMetrics["glances"]): FacilityMetrics =>
@@ -105,9 +106,58 @@ test("the camera: the UK shows the country; London fits its dated sites, with a 
   assert.deepEqual(cameraBounds("london", london.sites.slice(0, 1)), area);
 });
 
-test("URL parameters: autoplay and view, defaulting to the UK", () => {
-  assert.deepEqual(parseTimelineParams({ autoplay: "1", view: "london" }), { view: "london", autoplay: true, year: null });
-  assert.deepEqual(parseTimelineParams({ view: "uk" }), { view: "uk", autoplay: false, year: null });
-  assert.deepEqual(parseTimelineParams({ view: "paris", autoplay: "0", year: "2016" }), { view: "uk", autoplay: false, year: 2016 });
-  assert.deepEqual(parseTimelineParams({ view: ["LONDON", "uk"], year: "abc" }), { view: "london", autoplay: false, year: null });
+test("URL parameters: autoplay and view, defaulting to the UK with the undated sites shown", () => {
+  assert.deepEqual(parseTimelineParams({}), { view: "uk", autoplay: false, year: null, undated: true });
+  assert.deepEqual(parseTimelineParams({ autoplay: "1", view: "london" }), { view: "london", autoplay: true, year: null, undated: true });
+  assert.deepEqual(parseTimelineParams({ view: "uk" }), { view: "uk", autoplay: false, year: null, undated: true });
+  assert.deepEqual(parseTimelineParams({ view: "paris", autoplay: "0", year: "2016" }), { view: "uk", autoplay: false, year: 2016, undated: true });
+  assert.deepEqual(parseTimelineParams({ view: ["LONDON", "uk"], year: "abc" }), { view: "london", autoplay: false, year: null, undated: true });
+  for (const off of ["0", "false", "OFF"]) assert.equal(parseTimelineParams({ autoplay: "1", undated: off }).undated, false);
+  assert.equal(parseTimelineParams({ undated: "1" }).undated, true);
+});
+
+// Every site on the map: dated (one closed in 2024), listed with no year, and planned / under construction / closed by status.
+const status = (id: string, value: MapFeature["properties"]["status"], lon = -1.5, lat = 52.5): MapFeature => ({ ...pin(id, lon, lat), properties: { ...pin(id, lon, lat).properties, status: value } });
+const atlas = buildTimeline(timeline.sites.map(site => metrics(site.id, opened(site.fact.value, site.fact.label))), [
+  ...timeline.sites.map(site => pin(site.id, ...site.coordinates)),
+  status("listed-a", null), status("listed-b", "operational", -0.1, 51.5), status("planned-pin", "planned"),
+  status("building", "under-construction", -0.12, 51.52), status("gone", "closed"),
+], 2026);
+
+test("undated sites keep their status, so planned, under-construction and closed ones are not counted as open", () => {
+  assert.equal(atlas.total, 10);
+  assert.equal(atlas.sites.length, 5);
+  assert.deepEqual(atlas.undated.map(site => site.status), [null, "operational", "planned", "under-construction", "closed"]);
+  assert.deepEqual(atlas.undated.filter(isUpcoming).length, 2);
+  assert.deepEqual(notOpenToday(atlas), { closed: 2, upcoming: 2 });
+  // 4 dated sites open in 2026 (the 2024 closure is out) + 2 listed undated sites.
+  assert.equal(openToday(atlas), 6);
+});
+
+test("the headline: dated sites open that year against the Atlas total, and every open site today", () => {
+  const text = (year: number, shown = true) => headlineText(headline(atlas, year, shown));
+  assert.equal(text(2000), "2 dated sites open · 10 sites in the Atlas");
+  assert.equal(text(2016), "4 dated sites open · 10 sites in the Atlas");
+  assert.equal(text(2024), "3 dated sites open · 10 sites in the Atlas");
+  assert.equal(text(2025), "4 dated sites open · 10 sites in the Atlas");
+  assert.deepEqual(headline(atlas, 2026, true), { count: 6, label: "sites open", detail: "4 with a known opening year" });
+  // Without the grey dots, the last year is the dated count too.
+  assert.equal(text(2026, false), "4 dated sites open · 10 sites in the Atlas");
+  // Singular, and no undated sites: the dated count is all there is.
+  const one = buildTimeline([metrics("a", opened("2001"))], [pin("a", 0, 51)], 2026);
+  assert.equal(headlineText(headline(one, 2026, true)), "1 dated site open · 1 site in the Atlas");
+  // Per view: London has 2 undated sites, one under construction.
+  const london = timelineFor(atlas, "london");
+  assert.equal(london.total, 6);
+  assert.equal(headlineText(headline(london, 2026, true, "london")), "4 sites open · 3 with a known opening year");
+  assert.equal(headlineText(headline(london, 2016, true, "london")), "4 dated sites open · 6 Atlas sites in London and around");
+});
+
+test("the notes explain the grey dots and the numbers, all computed", () => {
+  assert.equal(coverageNote(atlas), "5 of 10 sites have a known opening year");
+  assert.equal(undatedNote(atlas), "The grey dots are the 5 sites with no known opening year; they are shown for the whole period. "
+    + "2 of them (the rings) are planned or under construction and 2 sites have closed, so 6 are open today.");
+  const plain = buildTimeline([metrics("a", opened("2001"))], [pin("a", 0, 51), pin("b", 0, 52)], 2026);
+  assert.equal(undatedNote(plain), "The grey dots are the 1 site with no known opening year; they are shown for the whole period.");
+  assert.equal(undatedNote(buildTimeline([metrics("a", opened("2001"))], [pin("a", 0, 51)], 2026)), "");
 });
