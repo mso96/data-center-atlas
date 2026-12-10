@@ -8,6 +8,7 @@ import { AddSiteLink } from "@/components/layout/contribute-links";
 import type { DataCenterFilters } from "@/domain/data-center";
 import type { ExplorerResult } from "@/data/explorer";
 import { parseQuery,serializeQuery,type ExplorerQuery } from "@/domain/explorer-query";
+import { parseMapView,withMapView,type MapView } from "@/domain/map-heatmap";
 import { FilterControls,ActiveFilterTags,countryLocked } from "@/components/explorer/filters";
 import { coverage } from "@/domain/countries";
 import { FacilityList,ResultCount } from "@/components/explorer/facility-list";
@@ -18,7 +19,15 @@ import { HeaderStats } from "@/components/layout/header-stats";
 import type { HeaderStatsModel } from "@/domain/header-stats";
 const WorldMap = dynamic(() => import("@/components/map/world-map"),{ssr:false,loading:() => <LoadingState message="Preparing the map…" />});
 
-export function AppShell({ initial, stats }: { initial: ExplorerResult; stats: HeaderStatsModel }) {
+/** The explorer URL: filters and selection, plus the map view when it is not the default dots. */
+function explorerUrl(queryKey: string, view: MapView) {
+  const search = withMapView(queryKey,view);
+  return `${location.pathname}${search ? `?${search}` : ""}`;
+}
+
+export function AppShell({ initial, stats, initialView = "dots" }: { initial: ExplorerResult; stats: HeaderStatsModel; initialView?: MapView }) {
+  const [mapView,setMapView] = useState<MapView>(initialView);
+  const mapViewRef = useRef<MapView>(initialView);
   const [result,setResult] = useState(initial);
   const [query,setQuery] = useState(initial.query);
   const [expanded,setExpanded] = useState(true);
@@ -30,10 +39,10 @@ export function AppShell({ initial, stats }: { initial: ExplorerResult; stats: H
   const wantedFocus = useRef<string|null>(null);
   const queryKey = serializeQuery(query);
   useEffect(() => {
-    const fromHistory = () => { const next=parseQuery(new URLSearchParams(location.search)); queryRef.current=next; setQuery(next); setShowDetails(Boolean(next.selectedId)); setError(null); };
+    const fromHistory = () => { const params=new URLSearchParams(location.search); const next=parseQuery(params); queryRef.current=next; setQuery(next); mapViewRef.current=parseMapView(params); setMapView(mapViewRef.current); setShowDetails(Boolean(next.selectedId)); setError(null); };
     window.addEventListener("popstate",fromHistory);
     // Server-canonical state also normalizes invalid shared URLs on first load.
-    history.replaceState(null,"",`${location.pathname}${lastLoaded.current ? `?${lastLoaded.current}` : ""}`);
+    history.replaceState(null,"",explorerUrl(lastLoaded.current,mapViewRef.current));
     return () => window.removeEventListener("popstate",fromHistory);
   },[]);
   useEffect(() => {
@@ -49,7 +58,7 @@ export function AppShell({ initial, stats }: { initial: ExplorerResult; stats: H
         if(!active) return;
         lastLoaded.current=serializeQuery(next.query);
         queryRef.current=next.query; setResult(next); setQuery(next.query);
-        history.replaceState(null,"",`${location.pathname}${lastLoaded.current ? `?${lastLoaded.current}` : ""}`);
+        history.replaceState(null,"",explorerUrl(lastLoaded.current,mapViewRef.current));
         if(wantedFocus.current) {
           const focusId = wantedFocus.current; wantedFocus.current=null;
           requestAnimationFrame(() => (document.getElementById(focusId) ?? document.getElementById("results-heading"))?.focus({preventScroll:true}));
@@ -62,13 +71,16 @@ export function AppShell({ initial, stats }: { initial: ExplorerResult; stats: H
     const next = change(queryRef.current); const key=serializeQuery(next);
     if (key === serializeQuery(queryRef.current)) return;
     queryRef.current=next; setError(null);
-    if(push) history.pushState(null,"",`${location.pathname}${key ? `?${key}` : ""}`);
-    else history.replaceState(null,"",`${location.pathname}${key ? `?${key}` : ""}`);
+    if(push) history.pushState(null,"",explorerUrl(key,mapViewRef.current));
+    else history.replaceState(null,"",explorerUrl(key,mapViewRef.current));
     setQuery(next);
   },[]);
   const select = useCallback((id: string) => { wantedFocus.current="detail-title"; setShowDetails(true); setExpanded(true); requestAnimationFrame(() => document.getElementById("detail-title")?.focus({preventScroll:true})); update(current => ({...current,selectedId:id})); },[update]);
   function back() { setShowDetails(false); requestAnimationFrame(() => (document.getElementById(`facility-${query.selectedId}`) ?? document.getElementById("results-heading"))?.focus({preventScroll:true})); }
   function changeFilters(filters: DataCenterFilters) { update(current => ({...current,filters,page:1}),false); }
+  // Only the map changes: no reload, and the URL keeps every filter.
+  const changeView = useCallback((view: MapView) => { mapViewRef.current=view; setMapView(view); history.replaceState(null,"",explorerUrl(serializeQuery(queryRef.current),view)); },[]);
+  const returnKey = withMapView(queryKey,mapView);
   const pending = queryKey !== serializeQuery(result.query);
   const selected = result.selected;
   const detailsOpen = showDetails && selected !== null;
@@ -86,14 +98,14 @@ export function AppShell({ initial, stats }: { initial: ExplorerResult; stats: H
             {Object.entries(query.filters).some(([key,value]) => key !== "mappedOnly" && !(key === "countryCode" && countryLocked) && Boolean(value)) && <button className="clear-filters" onClick={() => changeFilters({})}>Clear all filters</button>}
             <ResultCount total={result.page.total} mapped={result.features.features.length} />
             {!!result.features.missingCoordinatesCount && <p className="unmapped-count">{result.features.missingCoordinatesCount} {result.features.missingCoordinatesCount === 1 ? "facility has" : "facilities have"} no valid coordinates and {result.features.missingCoordinatesCount === 1 ? "is" : "are"} not mapped.</p>}
-            <div className="results-scroll" inert={pending || !!error}>{pending && <LoadingState message="Updating results…" />}<FacilityList facilities={result.page.items} selectedId={query.selectedId} returnQuery={queryKey} /></div>
+            <div className="results-scroll" inert={pending || !!error}>{pending && <LoadingState message="Updating results…" />}<FacilityList facilities={result.page.items} selectedId={query.selectedId} returnQuery={returnKey} /></div>
             {result.page.totalPages > 1 && <nav className="pagination" aria-label="Results pages"><Button variant="outline" size="sm" disabled={pending || result.page.page === 1} onClick={() => update(current => ({...current,page:current.page-1}))}>Previous</Button><span>Page {result.page.page} of {result.page.totalPages}</span><Button variant="outline" size="sm" disabled={pending || result.page.page >= result.page.totalPages} onClick={() => update(current => ({...current,page:current.page+1}))}>Next</Button></nav>}
             <ExplorerFooter mode={result.mode} />
           </div>
-          {detailsOpen && selected && <div className="details-scroll">{pending && <LoadingState message="Updating facility…" />}<FacilityDetails facility={selected} onBack={back} returnQuery={queryKey} /><ExplorerFooter mode={result.mode} /></div>}
+          {detailsOpen && selected && <div className="details-scroll">{pending && <LoadingState message="Updating facility…" />}<FacilityDetails facility={selected} onBack={back} returnQuery={returnKey} /><ExplorerFooter mode={result.mode} /></div>}
         </div>
       </aside>
-      <main className="map-region" aria-label={coverage ? `Map of data centres in the ${coverage.name}` : "Data center world map"}><WorldMap features={result.features} selected={selected} onSelect={select} area={[result.query.filters.countryCode,result.query.filters.city].filter(Boolean).join("/")} />{(pending || error) && <div className="map-pending" aria-live="polite">{error ? "Map shows the last successful results" : "Updating list and map…"}</div>}</main>
+      <main className="map-region" aria-label={coverage ? `Map of data centres in the ${coverage.name}` : "Data center world map"}><WorldMap features={result.features} selected={selected} onSelect={select} view={mapView} onViewChange={changeView}area={[result.query.filters.countryCode,result.query.filters.city].filter(Boolean).join("/")} />{(pending || error) && <div className="map-pending" aria-live="polite">{error ? "Map shows the last successful results" : "Updating list and map…"}</div>}</main>
     </div>
     <span className="sr-only" role="status" aria-live="polite">{selected ? `${selected.name} selected` : `${result.page.total} matching facilities`}</span>
   </div>;

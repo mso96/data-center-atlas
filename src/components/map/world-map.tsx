@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { LngLatBounds, Map as LibreMap, NavigationControl, FullscreenControl, AttributionControl, Popup, setWorkerUrl, type GeoJSONSource, type MapLayerMouseEvent } from "maplibre-gl";
+import { LngLatBounds, Map as LibreMap, NavigationControl, FullscreenControl, AttributionControl, Popup, setWorkerUrl, type GeoJSONSource, type MapLayerMouseEvent, type DataDrivenPropertyValueSpecification, type ExpressionSpecification } from "maplibre-gl";
 import { RotateCcw } from "lucide-react";
 import type { MapFeature, MapFeatures } from "@/data/repository";
 import { hasValidCoordinates, type DataCenter } from "@/domain/data-center";
@@ -10,6 +10,8 @@ import { detailHref } from "@/domain/detail-navigation";
 import { Button } from "@/components/ui/button";
 import { LoadingState, ErrorState } from "@/components/explorer/states";
 import { coverage } from "@/domain/countries";
+import { heatmapPoints, mwCoverage, type HeatmapSite, type MapView } from "@/domain/map-heatmap";
+import { HEAT_RAMP, MapViewControl } from "@/components/map/map-view-control";
 
 // Verified against the Dark button in https://openfreemap.org/quick_start/.
 export const DARK_STYLE = "https://tiles.openfreemap.org/styles/dark";
@@ -21,6 +23,16 @@ const SELECTED = "atlas-selected";
 const SELECTED_SOURCE = "atlas-selected-source";
 const CLUSTERS = "atlas-clusters";
 const STACK_COUNT = "atlas-stack-count";
+const CLUSTER_COUNT = "atlas-cluster-count";
+const HEAT_SOURCE = "atlas-heat-source";
+const HEAT = "atlas-heat";
+/** Layers of the default dot view, hidden while a heatmap is shown. */
+const DOT_LAYERS = [CLUSTERS, CLUSTER_COUNT, POINTS, STACK_COUNT];
+/** Count mode: every site weighs 1. MW mode: the weight is the site's sourced MW, linear (no capping or scaling
+ * by rank), with a lower intensity so the densest area does not wash out at the country zoom. */
+const heatPaint = (view: MapView): { weight: DataDrivenPropertyValueSpecification<number>; intensity: ExpressionSpecification } => view === "heatmap-mw"
+  ? { weight: ["get", "weight"], intensity: ["interpolate", ["linear"], ["zoom"], 3, 0.02, 6, 0.035, 9, 0.08, 12, 0.16] }
+  : { weight: 1, intensity: ["interpolate", ["linear"], ["zoom"], 3, 0.12, 6, 0.3, 9, 0.7, 12, 1.4] };
 const motionDuration = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 1200;
 const displayName = (name: unknown) => String(name ?? "Facility").replace(/^Demo — /, "");
 
@@ -49,7 +61,8 @@ function siteList(sites: MapFeature[]): HTMLElement {
   return content;
 }
 
-export default function WorldMap({ features, selected, onSelect, area = "" }: { features: MapFeatures; selected: DataCenter | null; onSelect: (id: string) => void; /** Changes when the visible area (country/city filter) changes; empty means worldwide. */ area?: string }) {
+export default function WorldMap({ features, selected, onSelect, area = "", view = "dots", onViewChange }: { features: MapFeatures; selected: DataCenter | null; onSelect: (id: string) => void; /** Changes when the visible area (country/city filter) changes; empty means worldwide. */ area?: string;
+  /** Dots (default) or a heatmap weighted by site count or by sourced MW. */ view?: MapView; onViewChange?: (view: MapView) => void }) {
   const container = useRef<HTMLDivElement>(null);
   const frame = useRef<HTMLDivElement>(null);
   const mapRef = useRef<LibreMap | null>(null);
@@ -61,6 +74,8 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
   // Sites on (practically) the same point share one marker that knows its site count.
   const stacked = useMemo(() => stackFeatures(features.features), [features]);
   const stackedRef = useRef<StackedFeatures>(stacked);
+  const heatSites = useMemo<HeatmapSite[]>(() => features.features.map(feature => ({ id: feature.id, coordinates: feature.geometry.coordinates, sourcedMw: feature.properties.sourcedMw })), [features]);
+  const mw = useMemo(() => mwCoverage(heatSites), [heatSites]);
 
   useEffect(() => {
     if (!container.current) return;
@@ -91,12 +106,22 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
     map.on("style.load", () => {
       try { map.setProjection({ type: "globe" }); }
       catch { map.setProjection({ type: "mercator" }); setProjection("World map · globe unavailable"); }
+      // One point per site (not per shared marker), so every site counts. Hidden until a heatmap view is chosen.
+      map.addSource(HEAT_SOURCE, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+      map.addLayer({ id: HEAT, type: "heatmap", source: HEAT_SOURCE, layout: { visibility: "none" },
+        paint: {
+          "heatmap-weight": heatPaint("heatmap").weight,
+          "heatmap-intensity": heatPaint("heatmap").intensity,
+          "heatmap-radius": ["interpolate", ["linear"], ["zoom"], 3, 10, 5, 16, 8, 28, 12, 44, 16, 64],
+          "heatmap-opacity": 0.88,
+          "heatmap-color": ["interpolate", ["linear"], ["heatmap-density"], ...HEAT_RAMP.flat()],
+        } });
       // Clusters sum the site count of their markers, so the number shown is the number of sites inside.
       map.addSource(SOURCE, { type: "geojson", data: { type: "FeatureCollection", features: [] }, cluster: true, clusterMaxZoom: 14, clusterRadius: 45,
         clusterProperties: { sites: ["+", ["get", "count"]] } });
       map.addLayer({ id: CLUSTERS, type: "circle", source: SOURCE, filter: ["has", "point_count"],
         paint: { "circle-color": "#262626", "circle-radius": ["step", ["get", "sites"], 18, 100, 23, 1000, 29], "circle-stroke-color": "#A3A3A3", "circle-stroke-width": 1 } });
-      map.addLayer({ id: "atlas-cluster-count", type: "symbol", source: SOURCE, filter: ["has", "point_count"],
+      map.addLayer({ id: CLUSTER_COUNT, type: "symbol", source: SOURCE, filter: ["has", "point_count"],
         layout: { "text-field": ["number-format", ["get", "sites"], { locale: "en-GB" }], "text-font": ["Noto Sans Regular"], "text-size": 12 }, paint: { "text-color": "#F5F5F5" } });
       map.addSource(SELECTED_SOURCE, { type: "geojson", data: {type:"FeatureCollection",features:[]} });
       // A marker for several sites at one point is larger and shows how many it holds.
@@ -200,6 +225,20 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
     if (ready && source) source.setData({ type: "FeatureCollection", features: stacked.features });
   }, [stacked, ready]);
 
+  // Dots and heatmap are never shown together; the selected site stays marked in every view.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready || !map.getLayer(HEAT)) return;
+    const heat = view !== "dots";
+    map.getSource<GeoJSONSource>(HEAT_SOURCE)?.setData({ type: "FeatureCollection", features: heat ? heatmapPoints(heatSites, view) : [] });
+    const paint = heatPaint(view);
+    map.setPaintProperty(HEAT, "heatmap-weight", paint.weight);
+    map.setPaintProperty(HEAT, "heatmap-intensity", paint.intensity);
+    map.setLayoutProperty(HEAT, "visibility", heat ? "visible" : "none");
+    for (const layer of DOT_LAYERS) map.setLayoutProperty(layer, "visibility", heat ? "none" : "visible");
+    if (heat) map.getCanvas().style.cursor = "";
+  }, [view, heatSites, ready]);
+
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready || !map.getLayer(SELECTED)) return;
@@ -243,6 +282,7 @@ export default function WorldMap({ features, selected, onSelect, area = "" }: { 
     <div className="map-canvas" ref={container} />
     <div className="map-caption"><span className="eyebrow">{coverage ? coverage.name.toUpperCase() : "GLOBAL INFRASTRUCTURE"}</span><span>{coverage ? `${features.features.length} ${features.features.length === 1 ? "site" : "sites"} mapped` : `${projection} overview`}</span></div>
     <Button className="reset-map" variant="outline" size="sm" onClick={reset} disabled={!ready} aria-label={coverage ? "Reset the map view" : "Reset to global view"}><RotateCcw size={13} />{coverage ? "Reset view" : "Global view"}</Button>
+    {onViewChange && <MapViewControl view={view} onChange={onViewChange} coverage={mw} disabled={!ready} />}
     {!ready && !error && <div className="map-message"><LoadingState message="Loading map…" /></div>}
     {error && <div className="map-message"><ErrorState message={error} onRetry={retry} /></div>}
 
