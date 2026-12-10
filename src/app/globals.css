@@ -464,6 +464,9 @@ a.bar-hit:hover .bar-name, button.bar-hit:hover .bar-name { color: var(--accent)
 .data-grid-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border: 1px solid var(--accent); border-radius: 99px; color: var(--accent); font-size: 12px; }
 .data-grid-count { margin-left: auto; font-size: 12px; color: var(--secondary-text); font-variant-numeric: tabular-nums; }
 .data-grid-frame { width: 100%; }
+.chart-or-table { min-width: 0; margin-top: 12px; }
+.chart-or-table .chart-toggle { margin-bottom: 10px; }
+.chart-or-table .data-grid { margin-top: 0; }
 .data-grid-fallback { max-height: min(520px, 70vh); overflow: auto; border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; }
 .data-grid-link, .data-grid-fallback a { color: var(--foreground); text-decoration: underline; text-decoration-color: #525252; text-underline-offset: 3px; }
 .data-grid-link:hover, .data-grid-fallback a:hover { color: var(--accent); text-decoration-color: currentColor; }
