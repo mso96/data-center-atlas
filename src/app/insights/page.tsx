@@ -4,7 +4,9 @@ import { ArrowRight, ArrowUpRight, Globe2 } from "lucide-react";
 import { SiteNav } from "@/components/layout/site-nav";
 import type { ReactNode } from "react";
 import { BarList, ColumnList, SplitBar } from "@/components/insights/charts";
+import { ChartOrTable } from "@/components/insights/chart-or-table";
 import { DataGrid } from "@/components/insights/data-grid";
+import { areaTableRows, desnzAreaTableRows, desnzYearTableRows, ltdsTableRows, nesoTableRows, operatorPowerTableRows, ownerTableRows, queueTableRows, tableColumns } from "@/components/insights/insight-tables";
 import type { GridColumn } from "@/components/insights/grid-types";
 import { storyPaths, storyTeasers } from "@/components/insights/stories";
 import { Methodology } from "@/components/insights/story-page";
@@ -150,7 +152,9 @@ export default async function InsightsPage() {
             </Card>
             <Card title="Owners" more={ownershipStory} deck={owned.covered === 0 ? untraced
               : `${formatCount(owned.covered)} of ${formatCount(owned.visible)} mapped sites were traced through Companies House. Their ${formatCount(ownerCards.operatingCompanies)} operating companies lead up to ${formatCount(ownerCards.ownerCount)} parent groups, because several operators can share one parent.`}>
-              {ownerCards.ownerRows.length > 0 && <BarList rows={ownerCards.ownerRows} label="Sites by ultimate owner" />}
+              {ownerCards.ownerRows.length > 0 && <ChartOrTable label="Owners" rows={ownerTableRows(owned.owners)} columns={tableColumns.owners}>
+                <BarList rows={ownerCards.ownerRows} label="Sites by ultimate owner" />
+              </ChartOrTable>}
             </Card>
             <Card title="Owner’s home country" more={ownershipStory} deck={owned.covered === 0 ? untraced
               : `At least ${ownedPercent(owned.foreignSites)} of the ${formatCount(owned.covered)} traced sites (${formatCount(owned.foreignSites)}) are owned from outside the UK${foreignLeader ? `, most often from ${foreignLeader.country === "United States" ? "the United States" : foreignLeader.country}` : ""}. ${formatCount(owned.ukTopNoController)} stop at a UK company that names no controller, so their owner’s country is unknown.`}>
@@ -167,7 +171,9 @@ export default async function InsightsPage() {
               {atlas.openingTimeline && <ColumnList rows={atlas.openingTimeline} label="Sites by opening year" />}
             </Card>
             <Card wide title="Published IT power" deck={<>{powerLabel ? `${powerLabel} across the ${formatCount(atlas.powerSites)} of ${formatCount(atlas.total)} sites that say how much power their computers can draw.` : "No site publishes a single IT-power figure."}</>}>
-              {atlas.power.length > 0 && <BarList rows={atlas.power} label="Published IT power by operator" />}
+              {atlas.power.length > 0 && <ChartOrTable label="Operators" rows={operatorPowerTableRows(atlas.powerByOperator)} columns={tableColumns.operatorPower}>
+                <BarList rows={atlas.power} label="Published IT power by operator" />
+              </ChartOrTable>}
             </Card>
           </div>
         </section>
@@ -176,13 +182,19 @@ export default async function InsightsPage() {
           <h2 id="official-heading">Official figures</h2>
           <div className="insight-grid">
             <Card title="Electricity from the GB grid" deck="How much electricity data centres used each year, measured. The percentage is their share of all grid electricity.">
-              <ColumnList rows={years} label="Data centre electricity consumption in Great Britain" />
+              <ChartOrTable label="Years" rows={desnzYearTableRows(desnz.greatBritain)} columns={tableColumns.desnzYears}>
+                <ColumnList rows={years} label="Data centre electricity consumption in Great Britain" />
+              </ChartOrTable>
             </Card>
             <Card title={`Where that electricity was used in ${latest.year}`} deck="By region of Great Britain.">
-              <BarList rows={areas} label={`Data centre electricity by area in ${latest.year}`} />
+              <ChartOrTable label="Areas" rows={desnzAreaTableRows(desnz.areas2024)} columns={tableColumns.desnzAreas}>
+                <BarList rows={areas} label={`Data centre electricity by area in ${latest.year}`} />
+              </ChartOrTable>
             </Card>
             <Card title="NESO ten-year forecast" deck="What the grid operator expects data centres to use each year. A forecast, not a measurement.">
-              <BarList rows={demand} label="NESO data centre annual demand by financial year" />
+              <ChartOrTable label="Forecast years" rows={nesoTableRows(neso.demand)} columns={tableColumns.neso}>
+                <BarList rows={demand} label="NESO data centre annual demand by financial year" />
+              </ChartOrTable>
             </Card>
             <Card title="Climate Change Agreements" deck={`${formatCount(cca.facilities.currentlyInScheme)} data-centre sites have signed up to cut energy use in return for a tax discount. The bars are the targets they agreed.`}>
               <BarList rows={targets} label="Climate Change Agreement improvement targets for data centres" />
@@ -205,7 +217,9 @@ export default async function InsightsPage() {
               <BarList rows={demandYearRows(profile)} label="Mean data centre utilisation by year" />
             </Card>
             <Card title="Where new data centres want to connect" deck={`${formatMva(laTotals.pipelineMva * 1000)} waiting to connect, against ${formatMva(laTotals.operationalMva * 1000)} running today, across ${formatCount(laTotals.areas)} council areas.`}>
-              <BarList rows={localAuthorityRows(network, "pipelineMva")} label="Pipeline data centre capacity by local authority" />
+              <ChartOrTable label="Council areas" rows={areaTableRows(network)} columns={tableColumns.areas}>
+                <BarList rows={localAuthorityRows(network, "pipelineMva")} label="Pipeline data centre capacity by local authority" />
+              </ChartOrTable>
             </Card>
             <Card title="How busy the local grid is" deck={`${formatCount(energy.ukpn)} of ${formatCount(energy.visible)} mapped sites are fed by UK Power Networks, through ${formatCount(network.gsps.length)} big substations (grid supply points). The bars show how much of each one’s import capacity is used.`}>
               <BarList rows={gspUtilisationRows(network)} label="Import capacity utilisation by grid supply point" />
@@ -217,10 +231,14 @@ export default async function InsightsPage() {
               <BarList rows={carbonRows(network)} label="Blended carbon intensity by grid supply point" />
             </Card>
             <Card title="The queue for new power generation" deck="Solar, wind and batteries waiting to connect in UK Power Networks’ area, and what has happened to them since the 2025 queue reform. Not data centres.">
-              <BarList rows={queueRows(network)} label="UK Power Networks connections queue by status" />
+              <ChartOrTable label="Queue statuses" rows={queueTableRows(network.queue)} columns={tableColumns.queue}>
+                <BarList rows={queueRows(network)} label="UK Power Networks connections queue by status" />
+              </ChartOrTable>
             </Card>
             <Card title="New requests to connect" deck="Applications for new demand at local substations, September 2025 to March 2026. Any customer, not only data centres.">
-              <BarList rows={ltdsRows(network)} label="LTDS Table 6 demand applications by status" />
+              <ChartOrTable label="Application statuses" rows={ltdsTableRows(network.ltds6Totals)} columns={tableColumns.ltds}>
+                <BarList rows={ltdsRows(network)} label="LTDS Table 6 demand applications by status" />
+              </ChartOrTable>
             </Card>
             <Card wide title="Every substation serving a site on the map" deck="One row per grid supply point. A dash means UK Power Networks publishes no value.">
               <DataGrid label="Substations" columns={gspColumns} rows={network.gsps.map(gsp => ({
