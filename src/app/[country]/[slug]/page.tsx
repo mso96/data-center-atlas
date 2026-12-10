@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { cache } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, Globe2, MapPin, Server, Zap, BookOpen, BadgeCheck } from "lucide-react";
-import { GithubLink } from "@/components/layout/github-link";
+import { ArrowUpRight, Globe2, MapPin, Server, Zap, BookOpen, BadgeCheck } from "lucide-react";
+import { SiteNav } from "@/components/layout/site-nav";
 import { ReportErrorLink } from "@/components/layout/contribute-links";
 import { openRepository } from "@/data";
 import { hasValidCoordinates, locationNote } from "@/domain/data-center";
@@ -81,7 +81,7 @@ export default async function FacilityPage({params,searchParams}:Props){
  const tree=siteOwnerTree(id,ownershipSnapshot);
  const retrieved=new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(ownershipSnapshot.retrieved));
  return <div className="profile-page">
-  <header className="atlas-header"><Link className="wordmark" href={backHref}><Globe2 size={20}/><span>Data Center <strong>Atlas</strong></span></Link><nav className="header-nav" aria-label="Site"><Link href="/about">About &amp; sources</Link><Link className="profile-back" href={backHref}><ArrowLeft size={14}/>Back to map</Link><GithubLink /></nav></header>
+  <header className="atlas-header"><Link className="wordmark" href={backHref}><Globe2 size={20}/><span>Data Center <strong>Atlas</strong></span></Link><SiteNav map={{ href: backHref, back: true }} /></header>
   <main className="profile-main">
    <div className="profile-breadcrumb"><Link href={backHref}>Explore</Link><span>/</span>{facility.country && facility.countryCode ? <Link href={`/?countryCode=${facility.countryCode}`}>{facility.country}</Link> : <span>Data center</span>}</div>
    <section className="profile-hero"><div><p className="eyebrow">{facility.countryCode === "GB" ? "DATA CENTRE" : "DATA CENTER"}</p><h1>{facility.name.replace(/^Demo — /,"")}</h1>{location && <p className="profile-location"><MapPin size={16}/>{location}</p>}

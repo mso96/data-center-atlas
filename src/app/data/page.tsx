@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, Download, Globe2 } from "lucide-react";
-import { GithubLink } from "@/components/layout/github-link";
+import { SiteNav } from "@/components/layout/site-nav";
 import { openRepository } from "@/data";
 import { downloadPath, formats, loadAllDatasets } from "@/data/downloads";
 import { formatCount } from "@/domain/header-stats";
@@ -26,7 +26,7 @@ export default async function DataPage() {
     return <div className="profile-page">
       <header className="atlas-header">
         <Link className="wordmark" href="/" aria-label="Data Center Atlas home"><Globe2 size={20} strokeWidth={1.4} /><span>Data Center <strong>Atlas</strong></span></Link>
-        <nav className="header-nav" aria-label="Site"><Link href="/">Map</Link><Link href="/insights">Insights</Link><Link href="/about">About &amp; sources</Link><GithubLink /></nav>
+        <SiteNav map={{ href: "/" }} />
       </header>
       <main className="profile-main insights-main">
         <p className="eyebrow">OPEN DATA</p>

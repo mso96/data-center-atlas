@@ -81,7 +81,8 @@ export function storyTables(stories: Stories) {
     homes: roundHomes(site.power.homes), homesPrefix: site.power.ceiling ? "up to " : "",
     mw: site.power.mw, basis: basisLabel[site.power.basis], published: site.power.published,
   }));
-  const ownership: GridRow[] = stories.ownership.sites.map(site => ({ ...site }));
+  // Each traced site links straight to its owner tree on the site page.
+  const ownership: GridRow[] = stories.ownership.sites.map(site => ({ ...site, path: site.path ? `${site.path}#ownership` : null }));
   const areas: GridRow[] = networkSnapshot.dataCentresByLocalAuthority.map(row => ({
     area: row.localAuthority, county: row.county, operational: row.operationalMva, pipeline: row.pipelineMva,
   }));
