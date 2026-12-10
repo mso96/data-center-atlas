@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { ChevronLeft, ChevronRight, Globe2, Pause, Play } from "lucide-react";
-import { GithubLink } from "@/components/layout/github-link";
+import { SiteNav } from "@/components/layout/site-nav";
 import { LoadingState } from "@/components/explorer/states";
 import { Button } from "@/components/ui/button";
 import { canonicalOrigin } from "@/lib/site";
@@ -105,7 +105,7 @@ export function TimelineView({ timeline, params, demo }: { timeline: Timeline; p
   return <div className="timeline-shell">
     <header className="atlas-header">
       <Link className="wordmark" href="/" aria-label="Data Center Atlas home"><Globe2 size={20} strokeWidth={1.4} /><span>Data Center <strong>Atlas</strong></span></Link>
-      <nav className="header-nav" aria-label="Site"><Link href="/">Map</Link><Link href="/insights">Insights</Link><Link href="/about">About &amp; sources</Link><GithubLink /></nav>
+      <SiteNav current="timeline" map={{ href: "/" }} />
     </header>
     <main className="timeline-main">
       <h1 className="sr-only">Data centres in {area} by opening year</h1>
