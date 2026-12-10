@@ -107,6 +107,7 @@ export default async function InsightsPage() {
         <h1>What the map, and the official figures, actually say</h1>
         <p className="insights-lead">Three short stories, then the numbers behind them. Every figure has a source: open “How we calculated this” at the bottom of the page to see it, or <Link href="/data">download the data</Link>.</p>
         <p className="insight-callout"><Link className="story-teaser-link" href="/timeline">Watch UK data centres open, year by year since 2000 <ArrowRight size={14} aria-hidden="true" /></Link></p>
+        <p className="insight-callout"><Link className="story-teaser-link" href="/quiz">How foreign is your internet? Pick the apps you use and see who owns the UK sites behind them <ArrowRight size={14} aria-hidden="true" /></Link></p>
         {demo && <p className="insight-demo">The Atlas charts on this page use the demo facilities, not the UK import. The government charts below are the published snapshots.</p>}
 
         <section className="story-teasers" aria-label="Stories">
