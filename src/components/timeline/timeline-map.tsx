@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { AttributionControl, Map as LibreMap, NavigationControl, Popup, setWorkerUrl, type GeoJSONSource, type MapLayerMouseEvent } from "maplibre-gl";
 import type { MapFeature } from "@/data/repository";
 import { stackFeatures } from "@/domain/map-stacks";
-import { cameraBounds, sitesNewIn, sitesOpenIn, type Bounds, type TimelineSite, type TimelineView } from "@/domain/timeline";
+import { cameraBounds, isUpcoming, sitesNewIn, sitesOpenIn, type Bounds, type TimelineSite, type TimelineView, type UndatedSite } from "@/domain/timeline";
 import { DARK_STYLE } from "@/components/map/world-map";
 import { LoadingState, ErrorState } from "@/components/explorer/states";
 
@@ -21,6 +21,8 @@ const ACCENT_FALLBACK = "#F97316";
 const accentColour = () => getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || ACCENT_FALLBACK;
 /** This year's new sites: a lighter tint of the accent, inside their ring. */
 const NEW_TINT = "#FDBA74";
+/** Sites without a known opening year. */
+const UNDATED_GREY = "#9CA3AF";
 /** Dots grow with the window: 1 on a laptop map or a phone, about 1.8 on a 1080 px recording. */
 const dotScale = (element: HTMLElement) => Math.min(2.4, Math.max(1, Math.min(element.clientWidth, element.clientHeight) / 600));
 /** Room for the year and count overlaid at the top and the note at the bottom. */
@@ -38,11 +40,14 @@ function sizeDots(map: LibreMap) {
   map.setPaintProperty(POINTS, "circle-stroke-width", Math.min(3, 1.5 * scale));
   map.setPaintProperty(PULSE, "circle-radius", 18 * scale);
   map.setLayoutProperty(COUNT, "text-size", Math.round(11 * scale));
+  // Grey: listed sites are small filled dots; planned and under-construction ones are rings (not open yet).
+  map.setPaintProperty(UNDATED_POINTS, "circle-radius", 3.5 * scale);
+  map.setPaintProperty(UNDATED_POINTS, "circle-stroke-width", ["case", ["==", ["get", "upcoming"], true], Math.min(2, 1.2 * scale), 0]);
 }
 
 /** Year-by-year map. Open sites are orange (accent) dots; sites that appear in the current year are a lighter tint with a ring. */
 export default function TimelineMap({ sites, undated, year, start, view, showUndated, reducedMotion, interactive, onReady }: {
-  sites: TimelineSite[]; undated: [number, number][]; year: number; start: number; view: TimelineView;
+  sites: TimelineSite[]; undated: UndatedSite[]; year: number; start: number; view: TimelineView;
   showUndated: boolean; reducedMotion: boolean; interactive: boolean; onReady: (ready: boolean) => void;
 }) {
   const container = useRef<HTMLDivElement>(null);
@@ -94,8 +99,10 @@ export default function TimelineMap({ sites, undated, year, start, view, showUnd
       map.addSource(UNDATED, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
       map.addSource(SITES, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
       const accent = accentColour();
+      // Under the orange layers, so the dated sites stay on top. Visible on the dark map, but quiet.
       map.addLayer({ id: UNDATED_POINTS, type: "circle", source: UNDATED, layout: { visibility: "none" },
-        paint: { "circle-radius": 3, "circle-color": "#525252", "circle-opacity": 0.7 } });
+        paint: { "circle-color": UNDATED_GREY, "circle-opacity": ["case", ["==", ["get", "upcoming"], true], 0, 0.6],
+          "circle-stroke-color": UNDATED_GREY, "circle-stroke-opacity": 0.75 } });
       map.addLayer({ id: PULSE, type: "circle", source: SITES, filter: ["==", ["get", "isNew"], true],
         paint: { "circle-color": accent, "circle-opacity": 0.28, "circle-stroke-color": accent, "circle-stroke-width": 1.5, "circle-stroke-opacity": 0.8 } });
       // Every open site is an accent dot, not only the year's new ones (those used to be the only orange dots).
@@ -169,7 +176,8 @@ export default function TimelineMap({ sites, undated, year, start, view, showUnd
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready) return;
-    map.getSource<GeoJSONSource>(UNDATED)?.setData({ type: "FeatureCollection", features: undated.map((coordinates, i) => ({ type: "Feature", id: i, geometry: { type: "Point", coordinates }, properties: {} })) });
+    map.getSource<GeoJSONSource>(UNDATED)?.setData({ type: "FeatureCollection", features: undated.map((site, i) => ({ type: "Feature", id: i,
+      geometry: { type: "Point", coordinates: site.coordinates }, properties: { upcoming: isUpcoming(site) } })) });
     if (map.getLayer(UNDATED_POINTS)) map.setLayoutProperty(UNDATED_POINTS, "visibility", showUndated ? "visible" : "none");
   }, [undated, showUndated, ready]);
 
