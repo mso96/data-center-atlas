@@ -52,6 +52,13 @@
       "title": "Environment Agency public register — permit EPR/CP3409BH (Equinix (UK) Limited)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://newsroom.equinix.com/2022-11-23-UKs-Digital-Infrastructure-Boosted-by-179M-to-Meet-Evolving-Business-and-Consumer-Needs",
+      "title": "Equinix newsroom — UK's digital infrastructure boosted by $179M",
+      "accessedAt": "2026-12-10",
+      "publishedAt": "2022-11-23"
     }
   ],
   "facts": [
@@ -212,6 +219,18 @@
       "value": "Equinix, Inc. (United States (Delaware)), registration 77-0487526",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "November 2022",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

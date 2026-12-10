@@ -54,6 +54,13 @@
       "title": "Environment Agency public register — permit EPR/CP3409BH (Equinix (UK) Limited)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://newsroom.equinix.com/2010-03-30-Equinix-Opens-50th-Premier-IBX-Data-Center",
+      "title": "Equinix newsroom — Equinix opens 50th premier IBX data center",
+      "accessedAt": "2026-12-10",
+      "publishedAt": "2010-03-30"
     }
   ],
   "facts": [
@@ -287,6 +294,18 @@
       "value": "Equinix, Inc. (United States (Delaware)), registration 77-0487526",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "March 2010",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

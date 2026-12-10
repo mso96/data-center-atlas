@@ -52,6 +52,13 @@
       "title": "Kao Data — website legal notice",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://www.prnewswire.com/news-releases/kao-data-opens-for-business-at-premium-greater-london-data-centre-campus-670679843.html",
+      "title": "PR Newswire — Kao Data opens for business at premium Greater London data centre campus",
+      "accessedAt": "2026-12-10",
+      "publishedAt": "2018-01-23"
     }
   ],
   "facts": [
@@ -234,6 +241,18 @@
       "value": "Kd Opco Limited (United Kingdom (England & Wales)), registration 15109506",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "First building opened",
+      "value": "January 2018",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

@@ -38,6 +38,13 @@
       "title": "Companies House — DATATECH UK LTD (05696509)",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://www.datatechuk.com/",
+      "title": "Datatech — announcement of the completed Alvechurch data centre (26 August 2008)",
+      "accessedAt": "2026-12-10",
+      "publishedAt": "2008-08-26"
     }
   ],
   "facts": [
@@ -164,6 +171,18 @@
       ],
       "sourceIds": [
         "ch-company"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Completed",
+      "value": "August 2008",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

@@ -45,6 +45,13 @@
       "title": "Companies House — persons with significant control of DIGITAL REALTY (UK) LIMITED",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://www.cnbc.com/2012/10/03/digital-realty-opens-new-london-data-centre.html",
+      "title": "Digital Realty press release (via CNBC) — Digital Realty opens new London data centre",
+      "accessedAt": "2026-12-10",
+      "publishedAt": "2012-10-03"
     }
   ],
   "facts": [
@@ -197,6 +204,18 @@
       "value": "Digital Realty Trust Inc (Maryland), registration D07840788",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "October 2012",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

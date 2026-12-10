@@ -17,6 +17,13 @@
       "title": "PeeringDB — ServerChoice SC-2",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://www.serverchoice.com/welwyn-colocation",
+      "title": "ServerChoice — Welwyn colocation (\"Opened in 2012\")",
+      "accessedAt": "2026-12-10",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -39,6 +46,18 @@
       "value": "PeeringDB lists 1 network at this facility (record \"ServerChoice SC-2\")",
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "2012",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

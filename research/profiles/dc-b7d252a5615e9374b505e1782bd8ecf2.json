@@ -62,6 +62,13 @@
       "title": "Companies House — persons with significant control of DIGITAL REALTY (UK) LIMITED",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://newswire.telecomramblings.com/2012/07/interxion-opens-new-data-centres-in-paris-and-london/",
+      "title": "Interxion press release — Interxion opens new data centres in Paris and London",
+      "accessedAt": "2026-12-10",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -282,6 +289,18 @@
       "value": "Digital Realty Trust Inc (Maryland), registration D07840788",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "July 2012",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

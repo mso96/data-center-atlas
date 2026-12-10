@@ -52,6 +52,13 @@
       "title": "Brightsolid — website legal notice",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://www.agcc.co.uk/news-article/brightsolid-officially-opens-its-new-tier-iii-data-centre",
+      "title": "Aberdeen & Grampian Chamber of Commerce — brightsolid officially opens its new Tier III data centre",
+      "accessedAt": "2026-12-10",
+      "publishedAt": "2015-10-01"
     }
   ],
   "facts": [
@@ -162,6 +169,18 @@
       "value": "Brightsolid Online Innovation Limited (Companies Act 2006), registration Sc274983",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "October 2015",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

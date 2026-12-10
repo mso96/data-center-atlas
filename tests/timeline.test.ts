@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import type { FacilityMetrics, MapFeature } from "../src/data/repository";
-import { buildTimeline, countsByYear, coverageNote, isOpenIn, openingYear, parseTimelineParams, sitesNewIn, sitesOpenIn, timelineFor, TIMELINE_START } from "../src/domain/timeline";
+import { buildTimeline, cameraBounds, countsByYear, coverageNote, inBounds, isOpenIn, openingYear, parseTimelineParams, sitesNewIn, sitesOpenIn, timelineFor, timelineViews, TIMELINE_START } from "../src/domain/timeline";
 
 const opened = (value: string, label = "Opened") => [{ glance: "opened", value, label }];
 const metrics = (id: string, glances: FacilityMetrics["glances"]): FacilityMetrics =>
@@ -88,6 +88,21 @@ test("the London view counts only sites in its area, dated and undated", () => {
   assert.equal(london.total, 4);
   assert.equal(timelineFor(timeline, "uk"), timeline);
   assert.equal(coverageNote(timeline), "5 of 7 sites have a known opening year");
+});
+
+test("the camera: the UK shows the country; London fits its dated sites, with a floor and a fallback", () => {
+  assert.deepEqual(cameraBounds("uk", timeline.sites), timelineViews.uk.bounds);
+  const london = timelineFor(timeline, "london");
+  const [west, south, east, north] = cameraBounds("london", london.sites);
+  // Every dated London site is inside, and the frame is much tighter than the whole London area.
+  for (const site of london.sites) assert.ok(inBounds(site.coordinates, [west, south, east, north]), site.id);
+  const area = timelineViews.london.bounds;
+  assert.ok(east - west < (area[2] - area[0]) / 3);
+  // Sites a street apart still get a readable minimum span.
+  assert.ok(east - west >= 0.16 && north - south >= 0.08);
+  // Sites outside the area (Manchester) do not pull the London camera; under two sites falls back to the area.
+  assert.deepEqual(cameraBounds("london", timeline.sites), [west, south, east, north]);
+  assert.deepEqual(cameraBounds("london", london.sites.slice(0, 1)), area);
 });
 
 test("URL parameters: autoplay and view, defaulting to the UK", () => {

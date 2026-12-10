@@ -38,6 +38,13 @@
       "title": "Companies House — persons with significant control of NTT GLOBAL DATA CENTERS EMEA UK LTD.",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://www.nttdata.com/en-gb/news/2022/ntt-adds-7th-data-center-site-with-further-planned-investments",
+      "title": "NTT DATA UK — NTT adds 7th data center site with further planned investments",
+      "accessedAt": "2026-12-10",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -176,6 +183,18 @@
       "value": "Ntt Limited (England And Wales), registration 12035182",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "December 2021",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

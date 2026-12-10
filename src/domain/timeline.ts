@@ -6,12 +6,39 @@ export const TIMELINE_START = 2000;
 export type TimelineView = "uk" | "london";
 /** [west, south, east, north] in degrees. */
 export type Bounds = [number, number, number, number];
-export const timelineViews: Record<TimelineView, { label: string; area: string; bounds: Bounds }> = {
+export const timelineViews: Record<TimelineView, { label: string; area: string; bounds: Bounds; fit: "area" | "sites" }> = {
   // Great Britain and Northern Ireland, without Shetland, so the mainland fills a phone screen.
-  uk: { label: "UK", area: "the UK", bounds: [-8.3, 49.9, 1.9, 58.8] },
+  // The camera shows the whole country: its outline is the picture.
+  uk: { label: "UK", area: "the UK", bounds: [-8.3, 49.9, 1.9, 58.8], fit: "area" },
   // Greater London and the cluster just outside it (Slough, Hayes, Farnborough, Waltham Cross, Romford).
-  london: { label: "London", area: "London and around", bounds: [-0.82, 51.24, 0.3, 51.74] },
+  // The bounds decide which sites count as London; the camera fits the dated sites inside them.
+  london: { label: "London", area: "London and around", bounds: [-0.82, 51.24, 0.3, 51.74], fit: "sites" },
 };
+
+/** Smallest span the camera shows around the sites, in degrees: two sites a street apart stay in context. */
+const MIN_SPAN: [number, number] = [0.16, 0.08];
+/** Room around the outermost sites, as a share of their span, so edge dots and their rings are not cut off. */
+const MARGIN = 0.03;
+
+/** What the camera shows for a view during the whole timeline (it does not move from year to year).
+ * "area" views show their bounds; "sites" views fit every dated site in the view, so the dots fill the
+ * frame instead of the empty countryside around them. Too few sites fall back to the view's bounds. */
+export function cameraBounds(view: TimelineView, sites: readonly Pick<TimelineSite, "coordinates">[]): Bounds {
+  const { bounds, fit } = timelineViews[view];
+  const inside = sites.filter(site => inBounds(site.coordinates, bounds));
+  if (fit === "area" || inside.length < 2) return bounds;
+  const lons = inside.map(site => site.coordinates[0]);
+  const lats = inside.map(site => site.coordinates[1]);
+  const box: Bounds = [Math.min(...lons), Math.min(...lats), Math.max(...lons), Math.max(...lats)];
+  const grow = (low: number, high: number, min: number): [number, number] => {
+    const span = Math.max(high - low, min) * (1 + 2 * MARGIN);
+    const middle = (low + high) / 2;
+    return [middle - span / 2, middle + span / 2];
+  };
+  const [west, east] = grow(box[0], box[2], MIN_SPAN[0]);
+  const [south, north] = grow(box[1], box[3], MIN_SPAN[1]);
+  return [west, south, east, north];
+}
 
 export interface OpeningYear {
   opened: number;
@@ -131,7 +158,7 @@ export function parseTimelineParams(params: Record<string, string | string[] | u
   };
 }
 
-/** "17 of 239 sites have a known opening year": the honest denominator for every view. */
+/** "36 of 239 sites have a known opening year" (an example): the honest denominator for every view. */
 export function coverageNote(timeline: Pick<Timeline, "sites" | "total">): string {
   const sites = timeline.sites.length;
   return `${sites.toLocaleString("en-GB")} of ${timeline.total.toLocaleString("en-GB")} ${timeline.total === 1 ? "site has" : "sites have"} a known opening year`;

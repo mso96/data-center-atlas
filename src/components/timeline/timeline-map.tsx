@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { AttributionControl, Map as LibreMap, NavigationControl, Popup, setWorkerUrl, type GeoJSONSource, type MapLayerMouseEvent } from "maplibre-gl";
 import type { MapFeature } from "@/data/repository";
 import { stackFeatures } from "@/domain/map-stacks";
-import { sitesNewIn, sitesOpenIn, timelineViews, type TimelineSite, type TimelineView } from "@/domain/timeline";
+import { cameraBounds, sitesNewIn, sitesOpenIn, type Bounds, type TimelineSite, type TimelineView } from "@/domain/timeline";
 import { DARK_STYLE } from "@/components/map/world-map";
 import { LoadingState, ErrorState } from "@/components/explorer/states";
 
@@ -15,14 +15,32 @@ const PULSE = "timeline-pulse";
 const COUNT = "timeline-count";
 const UNDATED_POINTS = "timeline-undated-points";
 const PULSE_MS = 900;
+/** The design's accent (--accent in globals.css). MapLibre paints in WebGL and cannot resolve CSS
+ * variables, so the value is read from the page when the style loads, with the same colour as fallback. */
+const ACCENT_FALLBACK = "#F97316";
+const accentColour = () => getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || ACCENT_FALLBACK;
+/** This year's new sites: a lighter tint of the accent, inside their ring. */
+const NEW_TINT = "#FDBA74";
+/** Dots grow with the window: 1 on a laptop map or a phone, about 1.8 on a 1080 px recording. */
+const dotScale = (element: HTMLElement) => Math.min(2.4, Math.max(1, Math.min(element.clientWidth, element.clientHeight) / 600));
 /** Room for the year and count overlaid at the top and the note at the bottom. */
 const padding = (element: HTMLElement) => {
   const { clientWidth: width, clientHeight: height } = element;
-  const side = Math.min(48, Math.round(width * 0.05));
+  // Just enough at the sides for an edge dot's ring: the sites, not the margin, should fill a portrait frame.
+  const side = Math.min(40, Math.round(width * 0.035));
   return { top: Math.round(height * 0.2) + 16, bottom: Math.round(height * 0.12) + 16, left: side, right: side };
 };
 
-/** Year-by-year map. Open sites are white dots; sites that appear in the current year get an orange ring. */
+/** Dot, ring and label sizes for the current window size. */
+function sizeDots(map: LibreMap) {
+  const scale = dotScale(map.getContainer());
+  map.setPaintProperty(POINTS, "circle-radius", ["case", [">", ["get", "count"], 1], 10 * scale, 6 * scale]);
+  map.setPaintProperty(POINTS, "circle-stroke-width", Math.min(3, 1.5 * scale));
+  map.setPaintProperty(PULSE, "circle-radius", 18 * scale);
+  map.setLayoutProperty(COUNT, "text-size", Math.round(11 * scale));
+}
+
+/** Year-by-year map. Open sites are orange (accent) dots; sites that appear in the current year are a lighter tint with a ring. */
 export default function TimelineMap({ sites, undated, year, start, view, showUndated, reducedMotion, interactive, onReady }: {
   sites: TimelineSite[]; undated: [number, number][]; year: number; start: number; view: TimelineView;
   showUndated: boolean; reducedMotion: boolean; interactive: boolean; onReady: (ready: boolean) => void;
@@ -32,8 +50,10 @@ export default function TimelineMap({ sites, undated, year, start, view, showUnd
   const [ready, setReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
-  const viewRef = useRef(view);
-  useEffect(() => { viewRef.current = view; }, [view]);
+  // The camera fits the view once for the whole timeline, so it stays still while the years play.
+  const camera = useMemo(() => cameraBounds(view, sites), [view, sites]);
+  const cameraRef = useRef<Bounds>(camera);
+  useEffect(() => { cameraRef.current = camera; }, [camera]);
   const byId = useMemo(() => new Map(sites.map(site => [site.id, site])), [sites]);
   const byIdRef = useRef(byId);
   useEffect(() => { byIdRef.current = byId; }, [byId]);
@@ -59,7 +79,7 @@ export default function TimelineMap({ sites, undated, year, start, view, showUnd
     const timer = window.setTimeout(() => { if (!disposed && !loaded) setError("The map is taking longer than expected. Check your connection and retry."); }, 25000);
     let map: LibreMap;
     try {
-      map = new LibreMap({ container: container.current, style: DARK_STYLE, bounds: timelineViews[viewRef.current].bounds,
+      map = new LibreMap({ container: container.current, style: DARK_STYLE, bounds: cameraRef.current,
         fitBoundsOptions: { padding: padding(container.current) }, attributionControl: false, interactive, maxZoom: 14, minZoom: 3, fadeDuration: 0 });
     } catch {
       window.clearTimeout(timer);
@@ -73,15 +93,17 @@ export default function TimelineMap({ sites, undated, year, start, view, showUnd
     map.on("style.load", () => {
       map.addSource(UNDATED, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
       map.addSource(SITES, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+      const accent = accentColour();
       map.addLayer({ id: UNDATED_POINTS, type: "circle", source: UNDATED, layout: { visibility: "none" },
         paint: { "circle-radius": 3, "circle-color": "#525252", "circle-opacity": 0.7 } });
       map.addLayer({ id: PULSE, type: "circle", source: SITES, filter: ["==", ["get", "isNew"], true],
-        paint: { "circle-radius": 18, "circle-color": "#F97316", "circle-opacity": 0.28, "circle-stroke-color": "#F97316", "circle-stroke-width": 1.5, "circle-stroke-opacity": 0.8 } });
+        paint: { "circle-color": accent, "circle-opacity": 0.28, "circle-stroke-color": accent, "circle-stroke-width": 1.5, "circle-stroke-opacity": 0.8 } });
+      // Every open site is an accent dot, not only the year's new ones (those used to be the only orange dots).
       map.addLayer({ id: POINTS, type: "circle", source: SITES,
-        paint: { "circle-radius": ["case", [">", ["get", "count"], 1], 10, 6], "circle-color": ["case", ["==", ["get", "isNew"], true], "#F97316", "#F5F5F5"],
-          "circle-stroke-width": 2, "circle-stroke-color": "#050505" } });
+        paint: { "circle-color": ["case", ["==", ["get", "isNew"], true], NEW_TINT, accent], "circle-stroke-color": "#050505" } });
       map.addLayer({ id: COUNT, type: "symbol", source: SITES, filter: [">", ["get", "count"], 1],
-        layout: { "text-field": ["to-string", ["get", "count"]], "text-font": ["Noto Sans Regular"], "text-size": 11, "text-allow-overlap": true }, paint: { "text-color": "#050505" } });
+        layout: { "text-field": ["to-string", ["get", "count"]], "text-font": ["Noto Sans Regular"], "text-allow-overlap": true }, paint: { "text-color": "#050505" } });
+      sizeDots(map);
     });
     map.on("load", () => { loaded = true; window.clearTimeout(timer); setReady(true); setError(null); });
     map.on("error", () => { if (!disposed && !loaded) setError("Some map resources could not load. Check your connection, then retry the map."); });
@@ -112,7 +134,11 @@ export default function TimelineMap({ sites, undated, year, start, view, showUnd
       });
     }
     // Without interaction (the recording mode) the view keeps fitting the area when the window is resized.
-    const observer = new ResizeObserver(() => { map.resize(); if (!interactive) map.fitBounds(timelineViews[viewRef.current].bounds, { padding: padding(map.getContainer()), duration: 0 }); });
+    const observer = new ResizeObserver(() => {
+      map.resize();
+      if (map.getLayer(POINTS)) sizeDots(map);
+      if (!interactive) map.fitBounds(cameraRef.current, { padding: padding(map.getContainer()), duration: 0 });
+    });
     observer.observe(container.current);
     return () => { disposed = true; window.clearTimeout(timer); observer.disconnect(); popup?.remove(); map.remove(); mapRef.current = null; setReady(false); };
   }, [attempt, interactive]);
@@ -131,7 +157,7 @@ export default function TimelineMap({ sites, undated, year, start, view, showUnd
       const t = Math.min(1, (now - began) / PULSE_MS);
       if (!map.getLayer(PULSE)) return;
       const ease = 1 - (1 - t) ** 3;
-      map.setPaintProperty(PULSE, "circle-radius", 6 + ease * 22);
+      map.setPaintProperty(PULSE, "circle-radius", (6 + ease * 22) * dotScale(map.getContainer()));
       map.setPaintProperty(PULSE, "circle-opacity", 0.45 * (1 - t) + 0.12);
       map.setPaintProperty(PULSE, "circle-stroke-opacity", 0.9 * (1 - t) + 0.2);
       if (t < 1) raf = requestAnimationFrame(step);
@@ -150,8 +176,8 @@ export default function TimelineMap({ sites, undated, year, start, view, showUnd
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready) return;
-    map.fitBounds(timelineViews[view].bounds, { padding: padding(map.getContainer()), duration: reducedMotion ? 0 : 1200, essential: false });
-  }, [view, ready, reducedMotion]);
+    map.fitBounds(camera, { padding: padding(map.getContainer()), duration: reducedMotion ? 0 : 1200, essential: false });
+  }, [camera, ready, reducedMotion]);
 
   return <div className="timeline-map">
     <div className="map-canvas" ref={container} />

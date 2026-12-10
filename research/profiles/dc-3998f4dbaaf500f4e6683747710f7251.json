@@ -45,6 +45,13 @@
       "title": "Companies House — persons with significant control of NTT GLOBAL DATA CENTERS EMEA UK LTD.",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://www.gov.uk/government/news/japanese-tech-giant-invests-in-dagenham-with-new-data-centre",
+      "title": "GOV.UK — Japanese tech giant invests in Dagenham with new data centre",
+      "accessedAt": "2026-12-10",
+      "publishedAt": "2020-12-14"
     }
   ],
   "facts": [
@@ -197,6 +204,18 @@
       "value": "Ntt Limited (England And Wales), registration 12035182",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "December 2020",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

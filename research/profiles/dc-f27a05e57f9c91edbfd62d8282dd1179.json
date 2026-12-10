@@ -24,6 +24,13 @@
       "title": "PeeringDB — UK Servers Coventry",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://www.ukservers.com/about-us/",
+      "title": "UK Servers — About us (Continuity House datacentre launch, 2023)",
+      "accessedAt": "2026-12-10",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -46,6 +53,18 @@
       "value": "PeeringDB lists 26 networks at this facility (record \"UK Servers Coventry\")",
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "2023",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }
