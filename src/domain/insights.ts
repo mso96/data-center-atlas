@@ -41,6 +41,8 @@ export interface AtlasInsights {
   nations: ChartRow[];
   unclassified: number;
   power: ChartRow[];
+  /** Every operator with a published IT-power figure, unranked and unfolded: the table behind `power`. */
+  powerByOperator: { operator: string; sites: number; powerSites: number; mw: number }[];
   powerSites: number;
   powerMw: number;
   powerNote: string;
@@ -206,16 +208,16 @@ export function buildAtlasInsights(sites: readonly InsightSite[]): AtlasInsights
   ].filter(entry => entry.value > 0);
 
   const power = summarizeItPower(sites);
-  const powerGroups = [...byOperator.entries()].flatMap(([label, group]) => {
+  const powerByOperator = [...byOperator.entries()].flatMap(([operator, group]) => {
     const summary = summarizeItPower(group);
-    if (summary.sites === 0) return [];
-    return [{
-      label,
-      value: summary.mw,
-      valueLabel: formatMegawatts(summary.mw),
-      note: `${formatCount(summary.sites)} of ${sitesPhrase(group.length)}`,
-    }];
+    return summary.sites === 0 ? [] : [{ operator, sites: group.length, powerSites: summary.sites, mw: summary.mw }];
   });
+  const powerGroups = powerByOperator.map(row => ({
+    label: row.operator,
+    value: row.mw,
+    valueLabel: formatMegawatts(row.mw),
+    note: `${formatCount(row.powerSites)} of ${sitesPhrase(row.sites)}`,
+  }));
 
   const openingNote = total === 0
     ? "No mapped sites."
@@ -253,6 +255,7 @@ export function buildAtlasInsights(sites: readonly InsightSite[]): AtlasInsights
       const mw = rest.reduce((sum, entry) => sum + entry.value, 0);
       return { label: "All other operators", value: mw, valueLabel: formatMegawatts(mw), note: `${formatCount(rest.length)} operators` };
     }),
+    powerByOperator,
     powerSites: power.sites,
     powerMw: power.mw,
     powerNote: power.sites > 0

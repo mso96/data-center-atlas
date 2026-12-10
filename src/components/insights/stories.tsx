@@ -8,7 +8,9 @@ import { comparisonFactors as factors, ownershipSnapshot } from "@/data/stories"
 import { networkSnapshot } from "@/data/energy";
 import { formatCount } from "@/domain/header-stats";
 import type { BarRow } from "@/components/insights/charts";
-import type { GridColumn, GridRow } from "@/components/insights/grid-types";
+import type { GridRow } from "@/components/insights/grid-types";
+import { areaTableRows, ownerTableRows, ownershipTableRows, powerQueueTableRows, tableColumns } from "@/components/insights/insight-tables";
+import { ChartOrTable } from "@/components/insights/chart-or-table";
 import { AreasExplorer, HomesExplorer, OwnershipExplorer } from "@/components/insights/story-explorers";
 import { localAuthorityRows } from "@/domain/energy";
 import { basisLabel, roundHomes } from "@/domain/homes";
@@ -82,37 +84,10 @@ export function storyTables(stories: Stories) {
     mw: site.power.mw, basis: basisLabel[site.power.basis], published: site.power.published,
   }));
   // Each traced site links straight to its owner tree on the site page.
-  const ownership: GridRow[] = stories.ownership.sites.map(site => ({ ...site, path: site.path ? `${site.path}#ownership` : null }));
-  const areas: GridRow[] = networkSnapshot.dataCentresByLocalAuthority.map(row => ({
-    area: row.localAuthority, county: row.county, operational: row.operationalMva, pipeline: row.pipelineMva,
-  }));
-  return { homes, ownership, areas };
+  return { homes, ownership: ownershipTableRows(stories.ownership.sites, stories.ownership.owners), areas: areaTableRows(networkSnapshot), owners: ownerTableRows(stories.ownership.owners) };
 }
 
-export const tableColumns = {
-  homes: [
-    { field: "rank", header: "#", format: "count", flex: 0.5, minWidth: 64 },
-    { field: "name", header: "Data centre", linkField: "path", flex: 2.4, minWidth: 190 },
-    { field: "operator", header: "Operator", minWidth: 140 },
-    { field: "homes", header: "Homes", format: "count", prefixField: "homesPrefix", minWidth: 130 },
-    { field: "mw", header: "MW", format: "decimal", minWidth: 90 },
-    { field: "basis", header: "Based on", minWidth: 140 },
-    { field: "published", header: "Published figure", minWidth: 150 },
-  ],
-  ownership: [
-    { field: "name", header: "Data centre", linkField: "path", flex: 2.4, minWidth: 190 },
-    { field: "operatingCompany", header: "Operating company", minWidth: 180 },
-    { field: "owner", header: "Ultimate owner", minWidth: 180 },
-    { field: "country", header: "Owner’s country", minWidth: 150 },
-    { field: "mw", header: "MW", format: "decimal", minWidth: 90 },
-  ],
-  areas: [
-    { field: "area", header: "Council area", flex: 2, minWidth: 170 },
-    { field: "county", header: "County", minWidth: 140 },
-    { field: "operational", header: "Connected today (MVA)", format: "count", minWidth: 150 },
-    { field: "pipeline", header: "Waiting to connect (MVA)", format: "count", minWidth: 160 },
-  ],
-} satisfies Record<string, GridColumn[]>;
+export { tableColumns };
 
 /** The story body: headline, big number, one-sentence explanation, then charts and tables. */
 function Story({ id, eyebrow, headline, figure, figureNote, children }: {
@@ -164,7 +139,9 @@ export function AiPowerStory({ stories }: { stories: Stories }) {
         <div><strong>{one(q.headline.stations)}×</strong><span>the output of {factors.powerStation.name}, the new nuclear power station</span></div>
       </div>
       <h2 className="story-subhead">The queue, with a power station for scale</h2>
-      <BarList rows={q.rows} label="Data-centre and large-demand capacity in the UK Power Networks area, with Hinkley Point C for scale" />
+      <ChartOrTable label="Capacities" rows={powerQueueTableRows(q.rows)} columns={tableColumns.powerQueue}>
+        <BarList rows={q.rows} label="Data-centre and large-demand capacity in the UK Power Networks area, with Hinkley Point C for scale" />
+      </ChartOrTable>
       <p className="insight-callout">On our map, {formatCount(q.atlas.planned)} sites are planned and {formatCount(q.atlas.building)} are being built. {q.atlas.withFigure.length > 0
         ? <>{formatCount(q.atlas.withFigure.length)} of them say how much power they will use, {whole(q.atlas.mw)} MW in total: {q.atlas.withFigure.map((site, index) => <span key={site.id}>{index > 0 ? ", " : ""}{site.path ? <Link href={site.path}>{site.name}</Link> : site.name} ({site.published})</span>)}.</>
         : "None of them says how much power it will use."}</p>
