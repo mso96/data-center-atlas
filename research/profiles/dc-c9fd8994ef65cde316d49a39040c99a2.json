@@ -31,6 +31,13 @@
       "title": "PeeringDB — IP House Data Centre",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://www.prnewswire.co.uk/news-releases/uk-colocation-company-ip-house-opens-for-business-at-new-london-data-centre-678015213.html",
+      "title": "PR Newswire — UK colocation company IP House opens for business at new London data centre",
+      "accessedAt": "2026-12-10",
+      "publishedAt": "2018-03-27"
     }
   ],
   "facts": [
@@ -108,6 +115,18 @@
       ],
       "sourceIds": [
         "pdb"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "March 2018",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

@@ -45,6 +45,13 @@
       "title": "Kao Data — website legal notice",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://www.prnewswire.co.uk/news-releases/kao-data-expands-uk-data-centre-footprint-with-16mw-facility-in-slough-871390690.html",
+      "title": "PR Newswire — Kao Data expands UK data centre footprint with 16MW facility in Slough",
+      "accessedAt": "2026-12-10",
+      "publishedAt": "2022-02-07"
     }
   ],
   "facts": [
@@ -190,6 +197,18 @@
       "value": "Kd Opco Limited (United Kingdom (England & Wales)), registration 15109506",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "February 2022",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

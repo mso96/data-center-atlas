@@ -52,6 +52,13 @@
       "title": "Telehouse — website legal notice",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://www.telehouse.com/global-data-centers/emea/london-data-centers/",
+      "title": "Telehouse — London data centers (\"Telehouse East (opened 1999)\")",
+      "accessedAt": "2026-12-10",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -227,6 +234,18 @@
       "value": "Kddi Corporation (Tokyo Legal Affairs Bureau), registration 00165816",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "1999",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

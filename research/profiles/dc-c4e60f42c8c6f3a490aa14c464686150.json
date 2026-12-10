@@ -45,6 +45,13 @@
       "title": "Companies House — persons with significant control of VIRTUS (DATA CENTRES) LTD",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://virtusdatacentres.com/press-releases/london-s-largest-data-centre-campus-goes-live",
+      "title": "VIRTUS — London's largest data centre campus goes live",
+      "accessedAt": "2026-12-10",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -204,6 +211,18 @@
       "value": "Virtus Holdco Limited (Limited Liability Partnership Act 2000), registration 07670473",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "2018",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

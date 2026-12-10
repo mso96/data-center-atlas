@@ -52,6 +52,13 @@
       "title": "Vantage Data Centers — website legal notice",
       "accessedAt": "2026-12-06",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://vantage-dc-cardiff.co.uk/",
+      "title": "Vantage Data Centers — Cardiff campus (\"since opening in 2010\")",
+      "accessedAt": "2026-12-10",
+      "publishedAt": null
     }
   ],
   "facts": [
@@ -234,6 +241,18 @@
       "value": "Digitalbridge Group, Inc. (Nyse Regulation (Nyser))",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "2010",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

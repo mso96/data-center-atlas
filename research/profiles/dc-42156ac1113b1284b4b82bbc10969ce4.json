@@ -54,6 +54,13 @@
       "title": "Environment Agency public register — permit EPR/CP3409BH (Equinix (UK) Limited)",
       "accessedAt": "2026-12-04",
       "publishedAt": null
+    },
+    {
+      "id": "opened-src",
+      "url": "https://equinix.mediaroom.com/2007-12-18-Equinix-London-Slough-Data-centre-open-for-customers",
+      "title": "Equinix newsroom — Equinix London Slough data centre open for customers",
+      "accessedAt": "2026-12-10",
+      "publishedAt": "2007-12-18"
     }
   ],
   "facts": [
@@ -314,6 +321,18 @@
       "value": "Equinix, Inc. (United States (Delaware)), registration 77-0487526",
       "sourceIds": [
         "ch-psc"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "opened",
+      "section": "overview",
+      "category": "History",
+      "label": "Opened",
+      "value": "December 2007",
+      "glance": "opened",
+      "sourceIds": [
+        "opened-src"
       ],
       "status": "verified"
     }

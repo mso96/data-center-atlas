@@ -158,7 +158,7 @@ export function parseTimelineParams(params: Record<string, string | string[] | u
   };
 }
 
-/** "17 of 239 sites have a known opening year" (an example): the honest denominator for every view. */
+/** "36 of 239 sites have a known opening year" (an example): the honest denominator for every view. */
 export function coverageNote(timeline: Pick<Timeline, "sites" | "total">): string {
   const sites = timeline.sites.length;
   return `${sites.toLocaleString("en-GB")} of ${timeline.total.toLocaleString("en-GB")} ${timeline.total === 1 ? "site has" : "sites have"} a known opening year`;
