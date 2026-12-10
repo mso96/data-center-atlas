@@ -614,10 +614,7 @@ a.bar-hit:hover .bar-name, button.bar-hit:hover .bar-name { color: var(--accent)
 .quiz-chip[aria-pressed="true"] { background: rgba(249, 115, 22, 0.14); border-color: var(--accent); color: var(--foreground); }
 .quiz-badge { display: inline-block; padding: 1px 6px; font-size: 10px; font-weight: 500; line-height: 1.5; letter-spacing: .2px; border-radius: 99px; white-space: nowrap; vertical-align: middle; }
 .quiz-badge.medium { color: #A3A3A3; border: 1px solid #3a3a3a; font-size: 9px; }
-.quiz-badge.low { color: #FDBA74; border: 1px dashed rgba(249, 115, 22, 0.6); }
 .quiz-picker-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 13px; color: var(--secondary-text); }
-.quiz-toggle { display: inline-flex; align-items: center; gap: 8px; color: var(--foreground); cursor: pointer; }
-.quiz-toggle input { width: 16px; height: 16px; accent-color: var(--accent); }
 .quiz-count { font-variant-numeric: tabular-nums; }
 .quiz-clear { color: var(--foreground); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .quiz-rule { margin-top: 10px; font-size: 12px; line-height: 1.6; color: var(--secondary-text); max-width: 90ch; }
@@ -640,7 +637,6 @@ a.bar-hit:hover .bar-name, button.bar-hit:hover .bar-name { color: var(--accent)
 .quiz-service h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; font-size: 16px; font-weight: 500; letter-spacing: -.2px; color: var(--foreground); text-transform: none; }
 .quiz-links { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 12px; }
 .quiz-link { padding-left: 12px; border-left: 2px solid var(--accent); }
-.quiz-link.is-uncounted { border-left: 2px dashed #525252; }
 .quiz-link p { margin: 0; }
 .quiz-link-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 13px; }
 .quiz-link-head strong { font-weight: 550; color: var(--foreground); }

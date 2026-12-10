@@ -5,7 +5,8 @@
  * the Atlas", never "your data is in building X". */
 import { isForeign, NO_CONTROLLER, siteOwnership, type OwnershipSnapshot } from "./ownership";
 
-export type QuizConfidence = "high" | "medium" | "low";
+/** Only high and medium links are published; indirect, lower-confidence links were dropped from the research. */
+export type QuizConfidence = "high" | "medium";
 export const quizCategories = ["streaming", "banking", "retail", "government", "social", "messaging"] as const;
 export type QuizCategory = (typeof quizCategories)[number];
 export const categoryLabels: Record<QuizCategory, string> = {
@@ -84,16 +85,11 @@ export function quizProviders(data: QuizData, snapshot: OwnershipSnapshot): Reco
   return Object.fromEntries(Object.entries(data.providers).map(([id, provider]) => [id, providerOwnership(id, provider, snapshot)]));
 }
 
-/** A link counts towards the shares unless it is low confidence and low links are switched off. */
-export const linkCounts = (hosting: QuizHosting, includeLow: boolean) => includeLow || hosting.confidence !== "low";
-
 export interface QuizShare { weight: number; share: number }
 export interface QuizResult {
   selected: QuizService[];
-  /** Selected services with at least one counted link: the denominator. */
+  /** Selected services with at least one link to a known provider: the denominator. */
   counted: QuizService[];
-  /** Selected services whose every link is low confidence (only when low links are off). */
-  uncounted: QuizService[];
   classes: ({ class: OwnershipClass; label: string } & QuizShare)[];
   foreignShare: number;
   ukShare: number;
@@ -103,19 +99,19 @@ export interface QuizResult {
   providers: { id: string; name: string; services: string[] }[];
 }
 
-/** Each counted service weighs 1, split equally across its counted hosting links; each link passes its weight to the
+/** Each counted service weighs 1, split equally across its hosting links; each link passes its weight to the
  * provider's owners (providerOwnership's parts). Shares are of the counted services, so they sum to 1. */
-export function scoreQuiz(data: QuizData, providers: Readonly<Record<string, ProviderOwnership>>, selectedIds: readonly string[], includeLow = false): QuizResult {
+export function scoreQuiz(data: QuizData, providers: Readonly<Record<string, ProviderOwnership>>, selectedIds: readonly string[]): QuizResult {
   const wanted = new Set(selectedIds);
   const selected = data.services.filter(service => wanted.has(service.id));
-  const counted: QuizService[] = [], uncounted: QuizService[] = [];
+  const counted: QuizService[] = [];
   const classes = new Map<OwnershipClass, number>();
   const byOwner = new Map<string, { name: string; country: string; weight: number; services: Set<string> }>();
   const byCountry = new Map<string, number>();
   const byProvider = new Map<string, Set<string>>();
   for (const service of selected) {
-    const links = service.hosting.filter(link => linkCounts(link, includeLow) && providers[link.provider]);
-    if (!links.length) { uncounted.push(service); continue; }
+    const links = service.hosting.filter(link => providers[link.provider]);
+    if (!links.length) continue;
     counted.push(service);
     for (const link of links) {
       byProvider.set(link.provider, (byProvider.get(link.provider) ?? new Set()).add(service.name));
@@ -136,7 +132,7 @@ export function scoreQuiz(data: QuizData, providers: Readonly<Record<string, Pro
   const share = (weight: number) => total ? weight / total : 0;
   const byWeight = <T extends { weight: number }>(key: (item: T) => string) => (a: T, b: T) => b.weight - a.weight || key(a).localeCompare(key(b), "en-GB");
   return {
-    selected, counted, uncounted,
+    selected, counted,
     classes: classOrder.filter(cls => classes.has(cls)).map(cls => ({ class: cls, label: classLabels[cls], weight: classes.get(cls)!, share: share(classes.get(cls)!) })),
     foreignShare: share(classes.get("foreign") ?? 0),
     ukShare: share(classes.get("uk") ?? 0),
@@ -155,17 +151,15 @@ export function parseSelection(value: string | string[] | undefined | null, serv
   return services.filter(service => wanted.has(service.id)).map(service => service.id);
 }
 
-export const parseIncludeLow = (value: string | string[] | undefined | null) => (Array.isArray(value) ? value[0] : value) === "1";
-
-/** The query string for a selection ("s=netflix,monzo&low=1"), empty for no selection. Ids keep the data's order. */
-export function selectionQuery(ids: readonly string[], services: readonly Pick<QuizService, "id">[], includeLow = false): string {
+/** The query string for a selection ("s=netflix,monzo"), empty for no selection. Ids keep the data's order.
+ * Other parameters (such as the retired "low=1") are not read, so old links still load. */
+export function selectionQuery(ids: readonly string[], services: readonly Pick<QuizService, "id">[]): string {
   const known = parseSelection(ids.join(","), services);
-  const parts = [...(known.length ? [`s=${known.map(encodeURIComponent).join(",")}`] : []), ...(includeLow ? ["low=1"] : [])];
-  return parts.join("&");
+  return known.length ? `s=${known.map(encodeURIComponent).join(",")}` : "";
 }
 
-export const quizPath = (ids: readonly string[], services: readonly Pick<QuizService, "id">[], includeLow = false) => {
-  const query = selectionQuery(ids, services, includeLow);
+export const quizPath = (ids: readonly string[], services: readonly Pick<QuizService, "id">[]) => {
+  const query = selectionQuery(ids, services);
   return query ? `/quiz?${query}` : "/quiz";
 };
 
