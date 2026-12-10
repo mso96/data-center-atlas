@@ -555,7 +555,8 @@ a.bar-hit:hover .bar-name, button.bar-hit:hover .bar-name { color: var(--accent)
 .timeline-toggle input { accent-color: var(--accent); width: 16px; height: 16px; }
 .timeline-recording { height: 100vh; height: 100dvh; }
 .timeline-recording .maplibregl-ctrl-attrib { opacity: .6; }
-.timeline-recording-note { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; padding: 0 56px clamp(14px, 3vmin, 40px) clamp(16px, 4vmin, 56px); font-size: clamp(10px, 1.8vmin, 20px); color: var(--secondary-text); pointer-events: none; text-shadow: 0 2px 10px #000c; }
+/* Sits above the map attribution (bottom right, about 24px tall), so neither covers the other at any width. */
+.timeline-recording-note { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; padding: 0 clamp(16px, 4vmin, 56px) calc(clamp(14px, 3vmin, 40px) + 28px); font-size: clamp(10px, 1.8vmin, 20px); color: var(--secondary-text); pointer-events: none; text-shadow: 0 2px 10px #000c; }
 @media (max-width: 767px) {
   .timeline-controls { padding: 12px 16px calc(14px + env(safe-area-inset-bottom)); gap: 8px; }
   .timeline-note, .timeline-toggle { font-size: 11px; }

@@ -4,6 +4,9 @@ import facilityRedirects from "./src/data/facility-redirects.json";
 const nextConfig: NextConfig = {
   // Resolve local profile metadata before headers, including true 404 responses.
   htmlLimitedBots: /.*/,
+  // The dev-only "N" badge sat over the bottom-left text of full-screen pages (the /timeline coverage note
+  // and recording link) and ended up in local screen recordings. Build and runtime errors still show.
+  devIndicators: false,
   // Inline the public origin at build time; Workers only see wrangler vars at runtime.
   // When ATLAS_SITE_URL is unset, src/lib/site.ts uses https://datacenteratlas.sefaoruc.com.
   ...(process.env.ATLAS_SITE_URL ? { env: { ATLAS_SITE_URL: process.env.ATLAS_SITE_URL } } : {}),
