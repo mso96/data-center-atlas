@@ -33,7 +33,8 @@ export interface MapFeature {
   type: "Feature";
   id: string;
   geometry: { type: "Point"; /** GeoJSON order: [longitude, latitude]. */ coordinates: [number, number] };
-  properties: Pick<DataCenter, "id" | "name" | "operator" | "status" | "isDemo"> & { /** The facility page, e.g. /united-kingdom/equinix-ld8. */ detailPath?: string };
+  properties: Pick<DataCenter, "id" | "name" | "operator" | "status" | "isDemo"> & { /** The facility page, e.g. /united-kingdom/equinix-ld8. */ detailPath?: string;
+    /** Published IT power from a verified, sourced research fact (see domain/map-heatmap). Absent when there is none. */ sourcedMw?: number };
 }
 export interface MapFeatures {
   type: "FeatureCollection";
