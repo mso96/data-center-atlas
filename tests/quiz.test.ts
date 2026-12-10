@@ -5,7 +5,7 @@ import ownershipJson from "../src/data/insights/snapshots/ownership.json" with {
 import bundled from "../src/data/quiz/services.json" with { type: "json" };
 import { NO_CONTROLLER, type OwnershipSnapshot } from "../src/domain/ownership";
 import {
-  NO_UK_SITE, NOT_TRACED, ownershipClass, parseIncludeLow, parseSelection, providerOwnership, quizCategories, quizPath, quizProviders,
+  NO_UK_SITE, NOT_TRACED, ownershipClass, parseSelection, providerOwnership, quizCategories, quizPath, quizProviders,
   resultSentence, scoreQuiz, selectionQuery, type ProviderOwnership, type QuizData,
 } from "../src/domain/quiz";
 
@@ -22,14 +22,13 @@ const fixtureProviders: Record<string, ProviderOwnership> = {
   uk: prov("uk", [part("UK Bank plc", "United Kingdom")]),
   none: prov("none", [part(NO_UK_SITE, NO_UK_SITE)]),
 };
-const link = (provider: string, confidence: "high" | "medium" | "low" = "high") => ({ provider, confidence, claim: "", sources: [{ url: "https://example.org", note: "n" }] });
+const link = (provider: string, confidence: "high" | "medium" = "high") => ({ provider, confidence, claim: "", sources: [{ url: "https://example.org", note: "n" }] });
 const fixture: QuizData = {
-  title: "", retrieved: "2026-12-09", method: [], confidence: { high: "", medium: "", low: "" }, providers: {},
+  title: "", retrieved: "2026-12-09", method: [], confidence: { high: "", medium: "" }, providers: {},
   services: [
     { id: "a", name: "A", category: "streaming", confidence: "high", hosting: [link("us")], note: "" },
     { id: "b", name: "B", category: "banking", confidence: "high", hosting: [link("uk"), link("us")], note: "" },
-    { id: "c", name: "C", category: "social", confidence: "low", hosting: [link("us", "low")], note: "" },
-    { id: "d", name: "D", category: "banking", confidence: "medium", hosting: [link("uk", "medium"), link("us", "low"), link("none", "low")], note: "" },
+    { id: "d", name: "D", category: "banking", confidence: "medium", hosting: [link("uk", "medium"), link("us", "medium"), link("none", "medium")], note: "" },
     { id: "e", name: "E", category: "social", confidence: "high", hosting: [link("none")], note: "" },
   ],
 };
@@ -74,19 +73,12 @@ test("empty selection: no shares, no division by zero", () => {
   }
 });
 
-test("low-confidence links are left out by default and counted when the toggle is on", () => {
-  const off = scoreQuiz(fixture, fixtureProviders, ["a", "c", "d"]);
-  assert.deepEqual(off.counted.map(s => s.id), ["a", "d"]);
-  assert.deepEqual(off.uncounted.map(s => s.id), ["c"]);
-  close(off.foreignShare, 0.5); // A US; D only its medium UK link
-  close(off.ukShare, 0.5);
-
-  const on = scoreQuiz(fixture, fixtureProviders, ["a", "c", "d"], true);
-  assert.deepEqual(on.counted.map(s => s.id), ["a", "c", "d"]);
-  assert.deepEqual(on.uncounted, []);
-  close(on.foreignShare, (1 + 1 + 1 / 3) / 3); // A, C US; D a third US
-  close(on.ukShare, 1 / 3 / 3);
-  close(on.classes.find(row => row.class === "no-uk-site")!.share, 1 / 3 / 3);
+test("medium links count like high ones: a three-provider service splits in thirds", () => {
+  const result = scoreQuiz(fixture, fixtureProviders, ["a", "d"]);
+  assert.deepEqual(result.counted.map(s => s.id), ["a", "d"]);
+  close(result.foreignShare, (1 + 1 / 3) / 2); // A US; D a third US
+  close(result.ukShare, 1 / 3 / 2);
+  close(result.classes.find(row => row.class === "no-uk-site")!.share, 1 / 3 / 2);
 });
 
 test("multi-provider services with real data: Snapchat is half AWS, half Google; Lloyds half its own centre", () => {
@@ -99,19 +91,37 @@ test("multi-provider services with real data: Snapchat is half AWS, half Google;
   assert.equal(lloyds.byOwner.find(o => o.country === "United Kingdom")?.name, "Lloyds Banking Group plc");
 });
 
-test("real data: AWS services are US-owned, Santander's own centre is Spanish, ITVX, Tesco and X are low", () => {
+test("real data: AWS services are US-owned, Santander UK is its own Spanish-owned centre", () => {
   const aws = providers.aws;
   assert.equal(aws.sites.length, aws.tracedSites);
   assert.deepEqual(aws.parts.map(p => p.country), ["United States"]);
   assert.equal(scoreQuiz(data, providers, ["netflix", "monzo", "gov-uk"]).foreignShare, 1);
-  assert.equal(scoreQuiz(data, providers, ["santander"]).byCountry[0].country, "Spain");
+  const santander = scoreQuiz(data, providers, ["santander"]);
+  assert.deepEqual(santander.providers.map(p => p.id), ["santander-dc"]);
+  assert.deepEqual(santander.byCountry.map(row => row.country), ["Spain"]);
   assert.equal(providers.meta.parts[0].country, NO_UK_SITE);
   assert.equal(providers.google.parts[0].country, NOT_TRACED);
-  const low = data.services.filter(s => s.confidence === "low").map(s => s.id).sort();
-  assert.deepEqual(low, ["itvx", "tesco", "x"]);
-  const result = scoreQuiz(data, providers, ["itvx", "tesco", "x", "barclays"]);
-  assert.deepEqual(result.uncounted.map(s => s.id), ["itvx", "tesco", "x"]);
-  assert.deepEqual(result.counted.map(s => s.id), ["barclays"]);
+});
+
+test("real data: no lower-confidence service or link; ITVX, Tesco and X are gone", () => {
+  const confidences = new Set<string>(data.services.flatMap(s => [s.confidence, ...s.hosting.map(h => h.confidence)]));
+  assert.deepEqual([...confidences].sort(), ["high", "medium"]);
+  assert.deepEqual(Object.keys(data.confidence).sort(), ["high", "medium"]);
+  assert.equal(data.services.length, 27);
+  for (const gone of ["itvx", "tesco", "x"]) assert.ok(!data.services.some(s => s.id === gone), gone);
+  assert.ok(!("tesco-private-cloud" in data.providers));
+  const used = new Set(data.services.flatMap(s => s.hosting.map(h => h.provider)));
+  assert.deepEqual(Object.keys(data.providers).filter(id => !used.has(id)), [], "every provider is linked to a service");
+});
+
+test("old links: removed ids (s=itvx, s=x) and the retired low=1 parameter are ignored", () => {
+  const params = new URLSearchParams("s=netflix,itvx,tesco,x&low=1");
+  const ids = parseSelection(params.get("s"), data.services);
+  assert.deepEqual(ids, ["netflix"]);
+  assert.equal(quizPath(ids, data.services), "/quiz?s=netflix");
+  assert.deepEqual(parseSelection("itvx,x", data.services), []);
+  assert.equal(quizPath(["itvx", "tesco", "x"], data.services), "/quiz");
+  assert.equal(scoreQuiz(data, providers, ["itvx", "tesco", "x"]).selected.length, 0);
 });
 
 test("ownership classes reuse the ownership story's buckets", () => {
@@ -148,13 +158,8 @@ test("selection URL: encode in data order, decode ignoring unknown ids, duplicat
   assert.deepEqual(parseSelection("<script>", data.services), []);
   assert.equal(selectionQuery(["monzo", "netflix", "bogus"], data.services), "s=netflix,monzo");
   assert.equal(selectionQuery([], data.services), "");
-  assert.equal(selectionQuery(["x"], data.services, true), "s=x&low=1");
   assert.equal(quizPath([], data.services), "/quiz");
   assert.equal(quizPath(["gov-uk"], data.services), "/quiz?s=gov-uk");
-  assert.equal(parseIncludeLow("1"), true);
-  assert.equal(parseIncludeLow(["1"]), true);
-  assert.equal(parseIncludeLow("yes"), false);
-  assert.equal(parseIncludeLow(undefined), false);
   const ids = ["netflix", "monzo", "gov-uk"];
   assert.deepEqual(parseSelection(new URLSearchParams(selectionQuery(ids, data.services)).get("s"), data.services), ids);
 });

@@ -10,8 +10,7 @@
   ],
   "confidence": {
     "high": "A first-party source: the service, its owner or its cloud provider says so (announcement, engineering blog, filing, provider case study), or a government publication.",
-    "medium": "Credible press or a delivery partner's case study; or a first-party source that covers part of the service or is several years old; or a government register naming the operator of a company's own data centre.",
-    "low": "Indirect: the source covers a related part of the business (an ad platform, analytics only, the wider group) rather than the service itself. Low links are shown but not counted in the quiz's shares."
+    "medium": "Credible press or a delivery partner's case study; or a first-party source that covers part of the service or is several years old; or a government register naming the operator of a company's own data centre."
   },
   "providers": {
     "aws": {
@@ -83,14 +82,6 @@
       ],
       "sites": [],
       "note": "None of these data centres is in the UK."
-    },
-    "tesco-private-cloud": {
-      "name": "Tesco's on-premise private cloud",
-      "kind": "own-data-centres",
-      "atlasOperators": [],
-      "footprint": [],
-      "sites": [],
-      "note": "No source names the buildings; the Atlas has no Tesco data centre."
     },
     "barclays-dc": {
       "name": "Barclays' own data centre",
@@ -173,15 +164,6 @@
         ] }
       ],
       "note": "Press from 2013 to 2014 about iPlayer's video pipeline; the BBC has not published where the whole player runs today."
-    },
-    {
-      "id": "itvx", "name": "ITVX", "category": "streaming", "confidence": "low",
-      "hosting": [
-        { "provider": "aws", "confidence": "low", "claim": "Planet V, ITV's ad-booking platform for ITVX, runs on AWS.", "sources": [
-          { "url": "https://aws.amazon.com/blogs/apn/how-the-scale-factory-overhauled-itv-video-on-demand-ad-platform-with-saas-on-aws", "note": "AWS Partner blog: The Scale Factory built ITV's Planet V, which books ad campaigns on ITVX, on AWS (Lambda, Step Functions)." }
-        ] }
-      ],
-      "note": "Weak: the source covers ITVX's advertising platform, not the streaming service itself."
     },
     {
       "id": "channel-4", "name": "Channel 4 streaming", "category": "streaming", "confidence": "medium",
@@ -268,15 +250,9 @@
       "hosting": [
         { "provider": "santander-dc", "confidence": "medium", "claim": "Santander UK operates its own data centre at Carlton Park, Leicestershire.", "sources": [
           { "url": "https://environment.data.gov.uk/public-register/industrial-installations/registration/EPR-QP3533ED", "note": "Environment Agency public register: the permit for the Santander data centre at Carlton Park, Narborough (the Atlas's source for the site)." }
-        ] },
-        { "provider": "aws", "confidence": "low", "claim": "Santander group uses AWS alongside its own servers.", "sources": [
-          { "url": "https://www.theregister.com/2022/05/16/santander_says_80_percent_in_cloud", "note": "The Register (2022): Santander group uses AWS and Microsoft Azure as well as its own servers." }
-        ] },
-        { "provider": "microsoft-azure", "confidence": "low", "claim": "Santander group uses Microsoft Azure alongside its own servers.", "sources": [
-          { "url": "https://www.theregister.com/2022/05/16/santander_says_80_percent_in_cloud", "note": "The Register (2022): Santander group uses AWS and Microsoft Azure as well as its own servers." }
         ] }
       ],
-      "note": "The cloud links are for the Santander group, not Santander UK, so they are low."
+      "note": ""
     },
     {
       "id": "monzo", "name": "Monzo", "category": "banking", "confidence": "high",
@@ -316,15 +292,6 @@
         ] }
       ],
       "note": "Amazon.co.uk and AWS are both Amazon."
-    },
-    {
-      "id": "tesco", "name": "Tesco", "category": "retail", "confidence": "low",
-      "hosting": [
-        { "provider": "tesco-private-cloud", "confidence": "low", "claim": "Tesco runs its own on-premise private cloud built on VMware.", "sources": [
-          { "url": "https://blogs.vmware.com/emea-en/2019/08/cloud-and-security-insights-from-tesco/", "note": "VMware (2019): 'Tesco is using a range of VMware solutions for its on-premise cloud'." }
-        ] }
-      ],
-      "note": "Weak: a 2019 vendor blog that names no buildings and does not say tesco.com runs there. No public-cloud provider for tesco.com was found."
     },
     {
       "id": "argos", "name": "Argos", "category": "retail", "confidence": "medium",
@@ -400,15 +367,6 @@
         ] }
       ],
       "note": ""
-    },
-    {
-      "id": "x", "name": "X (Twitter)", "category": "social", "confidence": "low",
-      "hosting": [
-        { "provider": "google", "confidence": "low", "claim": "Twitter moved some Hadoop clusters and cold storage to Google Cloud.", "sources": [
-          { "url": "https://blog.x.com/engineering/en_us/topics/infrastructure/2018/a-new-collaboration-with-google-cloud", "note": "Twitter Engineering (2018): moving cold storage and flexible-compute Hadoop clusters to Google Cloud." }
-        ] }
-      ],
-      "note": "Weak: the source covers analytics, not the service; X runs mostly in its own US data centres, and its Google Cloud use after 2022 is unclear."
     },
     {
       "id": "tiktok", "name": "TikTok", "category": "social", "confidence": "high",

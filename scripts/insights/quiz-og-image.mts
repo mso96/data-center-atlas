@@ -10,17 +10,17 @@ import path from "node:path";
 import snapshotJson from "../../src/data/insights/snapshots/ownership.json" with { type: "json" };
 import servicesJson from "../../src/data/quiz/services.json" with { type: "json" };
 import type { OwnershipSnapshot } from "../../src/domain/ownership";
-import { linkCounts, quizProviders, type QuizData } from "../../src/domain/quiz";
+import { quizProviders, type QuizData } from "../../src/domain/quiz";
 
 const chrome = process.env.CHROME_PATH ?? "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const data = servicesJson as unknown as QuizData;
 const providers = quizProviders(data, snapshotJson as unknown as OwnershipSnapshot);
 const escape = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const counted = data.services.filter(service => service.hosting.some(link => linkCounts(link, false)));
-const onAws = counted.filter(service => service.hosting.some(link => link.provider === "aws" && linkCounts(link, false))).length;
+const onAwsLink = (service: QuizData["services"][number]) => service.hosting.some(link => link.provider === "aws");
+const onAws = data.services.filter(onAwsLink).length;
 const aws = providers.aws;
 const awsOwner = aws.parts[0];
-const chips = data.services.map(service => `<span class="chip${service.hosting.some(l => l.provider === "aws" && linkCounts(l, false)) ? " on" : ""}">${escape(service.name)}</span>`).join("");
+const chips = data.services.map(service => `<span class="chip${onAwsLink(service) ? " on" : ""}">${escape(service.name)}</span>`).join("");
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>
   html,body{margin:0;width:1200px;height:630px;background:#050505;overflow:hidden;font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;color:#F5F5F5}
@@ -37,7 +37,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 </style></head><body><div class="wrap"><div><div class="brand">Data Center <b>Atlas</b> · Quiz</div>
 <div class="kicker">HOW FOREIGN IS YOUR INTERNET?</div><h1>Who owns the UK data centres behind your apps?</h1>
 <p>Pick the services you use. See which cloud providers they run on, and who owns those providers’ UK sites.</p></div>
-<div class="chips">${chips}<div class="legend"><i></i>${onAws} of ${counted.length} counted services run on AWS: ${aws.sites.length} UK sites in the Atlas, owned by ${escape(awsOwner.owner)} (${escape(awsOwner.ownerCountry)})</div></div></div>
+<div class="chips">${chips}<div class="legend"><i></i>${onAws} of ${data.services.length} services run on AWS: ${aws.sites.length} UK sites in the Atlas, owned by ${escape(awsOwner.owner)} (${escape(awsOwner.ownerCountry)})</div></div></div>
 <div class="foot">Every link has a public source · Companies House (OGL v3.0) ownership · services researched ${escape(data.retrieved)}</div></body></html>`;
 
 const dir = mkdtempSync(path.join(tmpdir(), "atlas-quiz-og-"));
