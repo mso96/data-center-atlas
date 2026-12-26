@@ -1,0 +1,54 @@
+name: Refresh UKPN data
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Mondays, 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: refresh-ukpn-queue
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Refresh UKPN snapshots
+        id: refresh
+        env:
+          UKPN_API_KEY: ${{ secrets.UKPN_API_KEY }}
+        run: npm run refresh:ukpn -- --summary "$RUNNER_TEMP/ukpn-summary.md"
+      - name: Test
+        if: steps.refresh.outputs.changed == 'true'
+        run: npm test
+      - name: Type check
+        if: steps.refresh.outputs.changed == 'true'
+        run: npm run typecheck
+      - name: Add the summary to the run page
+        if: steps.refresh.outputs.changed == 'true'
+        run: cat "$RUNNER_TEMP/ukpn-summary.md" >> "$GITHUB_STEP_SUMMARY"
+      # Pull requests opened with the default token do not start other workflows, so the checks run above.
+      - name: Open or update the pull request
+        if: steps.refresh.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          base: main
+          branch: chore/ukpn-queue-refresh
+          title: "Data: refresh the UK Power Networks snapshots"
+          commit-message: "Data: refresh the UK Power Networks snapshots"
+          author: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+          body-path: ${{ runner.temp }}/ukpn-summary.md
+          add-paths: src/data/insights/snapshots/ukpn-*.json

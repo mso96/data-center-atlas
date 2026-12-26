@@ -54,6 +54,25 @@ From [Data Centre Demand Profiles](https://ukpowernetworks.opendatasoft.com/expl
 - **Queue**: [Overall Queue Insights](https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-overall-queue-insights/), all 20 rows; the page charts the `UKPN` total row by status. It is distributed generation and storage, not demand.
 - **Data centres by local authority**: all 45 rows of [Data Centres by Local Authority](https://ukpowernetworks.opendatasoft.com/explore/dataset/ukpn-data-centres-by-local-authority/), MVA, as published.
 
+### Automated UKPN refresh
+
+`.github/workflows/refresh-ukpn-queue.yml` runs `npm run refresh:ukpn` every Monday at 06:00 UTC, or by hand from the Actions tab. When UKPN data has changed, it runs the tests and type check, then opens or updates one pull request from `chore/ukpn-queue-refresh`, with old and new figures in the description. When nothing has changed, it writes no files and opens nothing. Merging does not deploy the site.
+
+Setup, once, in the repository settings:
+
+- Secrets and variables > Actions: add `UKPN_API_KEY`, a UKPN Open Data Portal key. No other key or database is needed.
+- Actions > General > Workflow permissions: turn on "Allow GitHub Actions to create and approve pull requests".
+
+To run it locally: `node --env-file=<keys> scripts/insights/refresh-ukpn-queue.mjs`. How it behaves:
+
+- **What counts as a change**: any published figure, except carbon intensity. Carbon is a rolling 30-day average and moves on every run, so it is updated only alongside another change in `ukpn-network.json`. Retrieval dates, dataset titles, links and modified dates do not count either.
+- **Sites**: the GSPs and primary substation of each site are taken from the existing `ukpn-site-grid.json`; only their figures are refreshed. A site that is new to the atlas, or has moved, is mapped when the full fetch above is next run with SQLite. If a primary has no single matching row, its previous load figures are kept and the pull request names it.
+- **Failures**: if a request fails, a dataset comes back empty or a mapped GSP is no longer published, the run fails and writes nothing.
+- **Certificates**: `epc-dec-certificates.json` is never touched.
+- **Checks**: pull requests opened with the default GitHub token do not start other workflows, so the tests run inside the refresh job.
+
+`ukpn-queue-history.json` keeps the headline figures over time: data-centre pipeline and connected MVA, large demand projects and kVA (type `Large Demand`), and the `UKPN` total rows of the generation and storage queue in MW. An entry is added only when one of these differs from the latest entry. The date is when the change was retrieved, not when UKPN made it. If a refresh pull request stays open for several weeks, only its latest figures are recorded.
+
 ### `epc-dec-certificates.json`
 
 Every visible site with a postcode (239) was searched in the non-domestic EPC (`/api/non-domestic/search`) and DEC (`/api/display/search`) registers by postcode. 211 postcodes returned at least one certificate. The script writes every candidate to a file in the system temp directory (or `EPC_CANDIDATES_OUT`) for review; that file is not committed. Candidates were scored on shared address words and building numbers, then reviewed by hand; the reviewed list, with the basis for each match, is `scripts/insights/epc-dec-review.json`. A certificate is attached only when its address names the data centre or its operator at the site's street (`named`), or it is the whole building at exactly the site's published address (`address`). Rejected: single floors and offices, other occupants (for example a previous tenant's name), neighbouring unit numbers, a different house number, and campuses whose certificates cannot be split between atlas sites (Colt London 4, 5 and 6–8 at Hayes; VIRTUS LONDON3 and LONDON4 at 14 Liverpool Road). The registers cover England and Wales only, so Scottish and Northern Irish sites cannot match.

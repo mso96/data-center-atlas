@@ -16,6 +16,7 @@
     "import": "node --import tsx scripts/import.ts",
     "research": "node --import tsx scripts/research.ts",
     "curate": "node --import tsx scripts/curate.ts",
+    "refresh:ukpn": "node scripts/insights/refresh-ukpn-queue.mjs",
     "cf:types": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts --include-runtime=false",
     "cf:build": "ATLAS_RUNTIME=cloudflare opennextjs-cloudflare build && node scripts/check-cloudflare-bundle.mjs",
     "cf:preview": "opennextjs-cloudflare preview --port 3002",
