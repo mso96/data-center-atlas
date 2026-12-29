@@ -1,0 +1,25 @@
+{
+ "licence": "CC BY 4.0",
+ "attribution": "UK Power Networks",
+ "entries": [
+  {
+   "date": "2026-12-06",
+   "dataCentresPipelineMva": 7386.3,
+   "dataCentresOperationalMva": 1184.293,
+   "largeDemandProjects": 252,
+   "largeDemandKva": 7249897,
+   "generationQueueMw": {
+    "Connected, cancelled, CMP446 or reduced capacity since the opening of the window": 6157,
+    "Gate 1 - Failed Detailed Checks or Queue Formation": 7431,
+    "Gate 1 - Self Elected, Failed to Submit or Failed Initial Checks": 3779,
+    "Gate 2 to Whole Queue - Phase 1": 4902,
+    "Gate 2 to Whole Queue - Phase 2": 5015
+   },
+   "sourceModified": {
+    "dataCentresByLocalAuthority": "2026-04-24",
+    "largeDemand": "2025-11-04",
+    "queue": "2026-08-18"
+   }
+  }
+ ]
+}

@@ -45,6 +45,10 @@ Open http://localhost:3000. Requires Node >=22.13. Map worker assets are generat
 before dev/build. Run `npm run validate` for lint, type checking, tests and the build.
 `node scripts/og-images.mjs` redraws the share images in `public/og` from the local data.
 
+The UK Power Networks figures refresh themselves: a GitHub Actions workflow checks for new
+data every Monday and opens a pull request when something changed. It needs a `UKPN_API_KEY`
+repository secret; see [Automated UKPN refresh](src/data/insights/snapshots/NOTES.md#automated-ukpn-refresh).
+
 - [Contributing: PRs welcome](CONTRIBUTING.md)
 - [Project plan and verification](PROJECT_PLAN.md)
 - [Cloudflare Workers + D1: live setup, next deploy and rollback](CLOUDFLARE.md)
