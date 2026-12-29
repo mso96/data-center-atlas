@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-06",
+ "retrieved": "2026-12-29",
  "sites": {
   "dc-026fe2d71b110481d63226f31fd2660f": {
    "gsps": [
@@ -10,7 +10,7 @@
     "name": "CITY RD B 11KV",
     "gsp": "City Road",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 55.39,
+    "unutilisedPercent": 54.45,
     "heatmap": {
      "name": "City Rd B 11kV",
      "demandAvailableMw": 74.8,
@@ -28,7 +28,7 @@
     "name": "CITY RD B 11KV",
     "gsp": "City Road",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 55.39,
+    "unutilisedPercent": 54.45,
     "heatmap": {
      "name": "City Rd B 11kV",
      "demandAvailableMw": 74.8,
@@ -46,7 +46,7 @@
     "name": "WESTFERRY CIRCUS",
     "gsp": "West Ham",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 53.56,
+    "unutilisedPercent": 55.78,
     "heatmap": null,
     "newDemandApplications": null
    }
@@ -60,7 +60,7 @@
     "name": "INDUSTRIAL PRIMARY",
     "gsp": "Elstree",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 45.41,
+    "unutilisedPercent": 43.67,
     "heatmap": {
      "name": "Industrial Primary 11kV",
      "demandAvailableMw": 10.6,
@@ -77,8 +77,8 @@
    "primary": {
     "name": "EAST ENFIELD PRIMARY",
     "gsp": "Brimsdown",
-    "demandRag": "Yellow (Between 5% overloaded and 5% headroom)",
-    "unutilisedPercent": 2.61,
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 6.52,
     "heatmap": {
      "name": "East Enfield Primary 11kV",
      "demandAvailableMw": 0.7,
@@ -96,7 +96,7 @@
     "name": "ORTON PRIMARY",
     "gsp": "Walpole",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 28.47,
+    "unutilisedPercent": 30.96,
     "heatmap": {
      "name": "Orton Primary 11kV",
      "demandAvailableMw": 8.2,
@@ -114,7 +114,7 @@
     "name": "FINSBURY MKT D 11KV",
     "gsp": "City Road",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 39.49,
+    "unutilisedPercent": 47.46,
     "heatmap": {
      "name": "Finsbury Mkt D 11kV",
      "demandAvailableMw": 11.8,
@@ -150,7 +150,7 @@
     "name": "WESTFERRY CIRCUS",
     "gsp": "West Ham",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 53.56,
+    "unutilisedPercent": 55.78,
     "heatmap": null,
     "newDemandApplications": null
    }
@@ -164,7 +164,7 @@
     "name": "BYFLEET 132/11KV",
     "gsp": "West Weybridge",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 38.8,
+    "unutilisedPercent": 38.25,
     "heatmap": {
      "name": "Byfleet 11kV",
      "demandAvailableMw": 12.9,
@@ -182,7 +182,7 @@
     "name": "WESTFERRY CIRCUS",
     "gsp": "West Ham",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 53.56,
+    "unutilisedPercent": 55.78,
     "heatmap": null,
     "newDemandApplications": null
    }
@@ -196,7 +196,7 @@
     "name": "WARE PRIMARY",
     "gsp": "Rye House",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 35.26,
+    "unutilisedPercent": 43.35,
     "heatmap": {
      "name": "Ware Primary 11kV",
      "demandAvailableMw": 5.7,
@@ -215,7 +215,7 @@
     "name": "OSBORN ST B 11KV",
     "gsp": "New Cross 132kV",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 77.8,
+    "unutilisedPercent": 75.51,
     "heatmap": {
      "name": "Osborn St B 11kV",
      "demandAvailableMw": 137,
@@ -233,7 +233,7 @@
     "name": "DEVONSHIRE SQ",
     "gsp": "City Road",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 44.03,
+    "unutilisedPercent": 41.1,
     "heatmap": null,
     "newDemandApplications": null
    }
@@ -247,7 +247,7 @@
     "name": "MAY AND BAKER PRIMARY",
     "gsp": "Barking West 33kV",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 62.25,
+    "unutilisedPercent": 61.76,
     "heatmap": {
      "name": "May & Baker Primary 11kV",
      "demandAvailableMw": 11.5,
@@ -265,7 +265,7 @@
     "name": "SITTINGBOURNE WEST 33/11KV",
     "gsp": "Kemsley",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 47.3,
+    "unutilisedPercent": 41.89,
     "heatmap": {
      "name": "Sittingbourne West 11kV",
      "demandAvailableMw": 17.6,
@@ -283,7 +283,7 @@
     "name": "CENTRAL WELWYN PRIMARY",
     "gsp": "Rye House",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 45.14,
+    "unutilisedPercent": 31.94,
     "heatmap": {
      "name": "Central Welwyn Primary 11kV",
      "demandAvailableMw": 12.6,
@@ -301,7 +301,7 @@
     "name": "WESTFERRY CIRCUS",
     "gsp": "West Ham",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 53.56,
+    "unutilisedPercent": 55.78,
     "heatmap": null,
     "newDemandApplications": null
    }
@@ -315,7 +315,7 @@
     "name": "GLAUCUS ST",
     "gsp": "West Ham",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 26.74,
+    "unutilisedPercent": 32.89,
     "heatmap": {
      "name": "Glaucus St 11kV",
      "demandAvailableMw": 10.4,
@@ -333,7 +333,7 @@
     "name": "WEST CROYDON 33/11KV",
     "gsp": "Beddington",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 43.95,
+    "unutilisedPercent": 43.5,
     "heatmap": {
      "name": "West Croydon 11kV",
      "demandAvailableMw": 10.2,
@@ -351,7 +351,7 @@
     "name": "NEW HARLOW PRIMARY",
     "gsp": "Rye House",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 54.1,
+    "unutilisedPercent": 50.27,
     "heatmap": {
      "name": "New Harlow Primary 11kV",
      "demandAvailableMw": 33,
@@ -368,8 +368,8 @@
    "primary": {
     "name": "NORTH CHESSINGTON 33/11KV",
     "gsp": "Chessington",
-    "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 27.54,
+    "demandRag": "Red (More than 5% overloaded)",
+    "unutilisedPercent": -18.26,
     "heatmap": {
      "name": "North Chessington 11kV",
      "demandAvailableMw": 4.1,
@@ -386,8 +386,8 @@
    "primary": {
     "name": "BOW 11KV",
     "gsp": "West Ham",
-    "demandRag": "Red (More than 5% overloaded)",
-    "unutilisedPercent": -6.38,
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 5.01,
     "heatmap": {
      "name": "Bow 11kV",
      "demandAvailableMw": 0,
@@ -405,7 +405,7 @@
     "name": "ROMFORD NORTH PRIMARY",
     "gsp": "Warley",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 79.78,
+    "unutilisedPercent": 76.74,
     "heatmap": {
      "name": "Romford North Primary 11kV",
      "demandAvailableMw": 25.9,
@@ -423,7 +423,7 @@
     "name": "LINDSEY ST PRIMARY",
     "gsp": "Rye House",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 15.65,
+    "unutilisedPercent": 27.83,
     "heatmap": {
      "name": "Lindsey St Primary 11kV",
      "demandAvailableMw": 3.8,
@@ -440,8 +440,8 @@
    "primary": {
     "name": "BOW 11KV",
     "gsp": "West Ham",
-    "demandRag": "Red (More than 5% overloaded)",
-    "unutilisedPercent": -6.38,
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 5.01,
     "heatmap": {
      "name": "Bow 11kV",
      "demandAvailableMw": 0,
@@ -459,7 +459,7 @@
     "name": "CRAWLEY INDUSTRIAL WEST",
     "gsp": "Bolney",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 31.82,
+    "unutilisedPercent": 36.82,
     "heatmap": {
      "name": "Crawley Industrial West 11kV",
      "demandAvailableMw": 7.3,
@@ -477,7 +477,7 @@
     "name": "CRAWLEY INDUSTRIAL WEST",
     "gsp": "Bolney",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 31.82,
+    "unutilisedPercent": 36.82,
     "heatmap": {
      "name": "Crawley Industrial West 11kV",
      "demandAvailableMw": 7.3,
@@ -494,8 +494,8 @@
    "primary": {
     "name": "BOW 11KV",
     "gsp": "West Ham",
-    "demandRag": "Red (More than 5% overloaded)",
-    "unutilisedPercent": -6.38,
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 5.01,
     "heatmap": {
      "name": "Bow 11kV",
      "demandAvailableMw": 0,
@@ -512,8 +512,8 @@
    "primary": {
     "name": "BOW 11KV",
     "gsp": "West Ham",
-    "demandRag": "Red (More than 5% overloaded)",
-    "unutilisedPercent": -6.38,
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 5.01,
     "heatmap": {
      "name": "Bow 11kV",
      "demandAvailableMw": 0,
@@ -531,7 +531,7 @@
     "name": "HEMEL EAST PRIMARY",
     "gsp": "Elstree",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 39.8,
+    "unutilisedPercent": 42.86,
     "heatmap": {
      "name": "Hemel East Primary 11kV",
      "demandAvailableMw": 4.1,
@@ -549,7 +549,7 @@
     "name": "WATERSIDE 33/11KV",
     "gsp": "Canterbury",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 42.35,
+    "unutilisedPercent": 39.34,
     "heatmap": {
      "name": "Waterside 11kV",
      "demandAvailableMw": 13.4,
@@ -567,7 +567,7 @@
     "name": "HORSELL 33/11KV",
     "gsp": "West Weybridge",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 33.33,
+    "unutilisedPercent": 29.89,
     "heatmap": {
      "name": "Horsell 11kV",
      "demandAvailableMw": 5.9,
@@ -585,7 +585,7 @@
     "name": "INDUSTRIAL PRIMARY",
     "gsp": "Elstree",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 45.41,
+    "unutilisedPercent": 43.67,
     "heatmap": {
      "name": "Industrial Primary 11kV",
      "demandAvailableMw": 10.6,
@@ -603,7 +603,7 @@
     "name": "BRIGHTON TOWN 33/11KV",
     "gsp": "Bolney",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 35.41,
+    "unutilisedPercent": 40.58,
     "heatmap": {
      "name": "Brighton Town 11kV",
      "demandAvailableMw": 24.2,
@@ -621,7 +621,7 @@
     "name": "MILTON RD PRIMARY",
     "gsp": "Burwell",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 29.86,
+    "unutilisedPercent": 27.04,
     "heatmap": {
      "name": "Milton Rd Primary 11kV",
      "demandAvailableMw": 4.7,
@@ -639,7 +639,7 @@
     "name": "RICHBOROUGH 33/11KV",
     "gsp": "Richborough",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 58.47,
+    "unutilisedPercent": 54.66,
     "heatmap": {
      "name": "Richborough 11kV",
      "demandAvailableMw": 12.2,
@@ -656,8 +656,8 @@
    "primary": {
     "name": "BOW 11KV",
     "gsp": "West Ham",
-    "demandRag": "Red (More than 5% overloaded)",
-    "unutilisedPercent": -6.38,
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 5.01,
     "heatmap": {
      "name": "Bow 11kV",
      "demandAvailableMw": 0,
@@ -675,7 +675,7 @@
     "name": "FARJEON RD",
     "gsp": "Hurst",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 41.01,
+    "unutilisedPercent": 42.51,
     "heatmap": {
      "name": "Farjeon Rd 11kV",
      "demandAvailableMw": 20.1,
@@ -693,7 +693,7 @@
     "name": "CENTRAL WELWYN PRIMARY",
     "gsp": "Rye House",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 45.14,
+    "unutilisedPercent": 31.94,
     "heatmap": {
      "name": "Central Welwyn Primary 11kV",
      "demandAvailableMw": 12.6,
@@ -711,7 +711,7 @@
     "name": "INDUSTRIAL PRIMARY",
     "gsp": "Elstree",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 45.41,
+    "unutilisedPercent": 43.67,
     "heatmap": {
      "name": "Industrial Primary 11kV",
      "demandAvailableMw": 10.6,
@@ -729,7 +729,7 @@
     "name": "DEPTFORD GRID 11KV",
     "gsp": "New Cross 132kV",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 44.62,
+    "unutilisedPercent": 47.24,
     "heatmap": {
      "name": "Deptford Grid 11kV",
      "demandAvailableMw": 67.4,
@@ -747,7 +747,7 @@
     "name": "CENTRAL WELWYN PRIMARY",
     "gsp": "Rye House",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 45.14,
+    "unutilisedPercent": 31.94,
     "heatmap": {
      "name": "Central Welwyn Primary 11kV",
      "demandAvailableMw": 12.6,
@@ -764,8 +764,8 @@
    "primary": {
     "name": "BOW 11KV",
     "gsp": "West Ham",
-    "demandRag": "Red (More than 5% overloaded)",
-    "unutilisedPercent": -6.38,
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 5.01,
     "heatmap": {
      "name": "Bow 11kV",
      "demandAvailableMw": 0,
@@ -801,7 +801,7 @@
     "name": "CROSSWAYS",
     "gsp": "Northfleet",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 69.79,
+    "unutilisedPercent": 72.16,
     "heatmap": {
      "name": "Crossways 11KV",
      "demandAvailableMw": 13.1,
@@ -819,7 +819,7 @@
     "name": "GIBBONS RD",
     "gsp": "Willesden 132kV",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 65.22,
+    "unutilisedPercent": 42.15,
     "heatmap": {
      "name": "Gibbons Rd 11kV",
      "demandAvailableMw": 94.5,
@@ -837,7 +837,7 @@
     "name": "BUCKINGHAM RD PRIMARY",
     "gsp": "Sundon",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 22.46,
+    "unutilisedPercent": 28.34,
     "heatmap": {
      "name": "Buckingham Rd Primary 11kV",
      "demandAvailableMw": 8.2,
@@ -855,7 +855,7 @@
     "name": "WESTFERRY CIRCUS",
     "gsp": "West Ham",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 53.56,
+    "unutilisedPercent": 55.78,
     "heatmap": null,
     "newDemandApplications": null
    }
@@ -869,7 +869,7 @@
     "name": "THE LIMES",
     "gsp": "Rayleigh",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 38.8,
+    "unutilisedPercent": 34.97,
     "heatmap": {
      "name": "The Limes 11kV",
      "demandAvailableMw": 7.4,
@@ -905,7 +905,7 @@
     "name": "WEST HAM GRID 11KV",
     "gsp": "West Ham",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 61.78,
+    "unutilisedPercent": 65.31,
     "heatmap": {
      "name": "West Ham Grid 11kV",
      "demandAvailableMw": 73.8,
@@ -923,7 +923,7 @@
     "name": "PETERBOROUGH NORTH GRID",
     "gsp": "Walpole",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 41.12,
+    "unutilisedPercent": 42.35,
     "heatmap": {
      "name": "Peterborough North Grid 11kV",
      "demandAvailableMw": 23.3,
@@ -941,7 +941,7 @@
     "name": "DEVONSHIRE SQ",
     "gsp": "City Road",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 44.03,
+    "unutilisedPercent": 41.1,
     "heatmap": null,
     "newDemandApplications": null
    }
@@ -955,7 +955,7 @@
     "name": "HOLYWELL GRID",
     "gsp": "Watford South",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 37.48,
+    "unutilisedPercent": 37.63,
     "heatmap": null,
     "newDemandApplications": 5
    }
@@ -969,7 +969,7 @@
     "name": "THE CROSS",
     "gsp": "Brimsdown",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 51.77,
+    "unutilisedPercent": 44.69,
     "heatmap": {
      "name": "The Cross 11kV",
      "demandAvailableMw": 16.4,
@@ -987,7 +987,7 @@
     "name": "GIBBONS RD",
     "gsp": "Willesden 132kV",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 65.22,
+    "unutilisedPercent": 42.15,
     "heatmap": {
      "name": "Gibbons Rd 11kV",
      "demandAvailableMw": 94.5,
@@ -1005,7 +1005,7 @@
     "name": "HORSELL 33/11KV",
     "gsp": "West Weybridge",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 33.33,
+    "unutilisedPercent": 29.89,
     "heatmap": {
      "name": "Horsell 11kV",
      "demandAvailableMw": 5.9,
@@ -1022,8 +1022,8 @@
    "primary": {
     "name": "BOW 11KV",
     "gsp": "West Ham",
-    "demandRag": "Red (More than 5% overloaded)",
-    "unutilisedPercent": -6.38,
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 5.01,
     "heatmap": {
      "name": "Bow 11kV",
      "demandAvailableMw": 0,
@@ -1041,7 +1041,7 @@
     "name": "DEVONSHIRE SQ",
     "gsp": "City Road",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 44.03,
+    "unutilisedPercent": 41.1,
     "heatmap": null,
     "newDemandApplications": null
    }
@@ -1054,8 +1054,8 @@
    "primary": {
     "name": "BOW 11KV",
     "gsp": "West Ham",
-    "demandRag": "Red (More than 5% overloaded)",
-    "unutilisedPercent": -6.38,
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 5.01,
     "heatmap": {
      "name": "Bow 11kV",
      "demandAvailableMw": 0,
@@ -1073,7 +1073,7 @@
     "name": "BEDDINGTON 132/11KV",
     "gsp": "Beddington",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 55.08,
+    "unutilisedPercent": 53.23,
     "heatmap": null,
     "newDemandApplications": 6
    }
@@ -1088,7 +1088,7 @@
     "name": "NECKINGER",
     "gsp": "New Cross 132kV",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 25.05,
+    "unutilisedPercent": 20.91,
     "heatmap": {
      "name": "Neckinger 11kV",
      "demandAvailableMw": 11.5,
@@ -1106,7 +1106,7 @@
     "name": "MARSTON RD PRIMARY",
     "gsp": "Sundon",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 40,
+    "unutilisedPercent": 24.8,
     "heatmap": {
      "name": "Marston Rd Primary 11kV",
      "demandAvailableMw": 2.7,
@@ -1124,7 +1124,7 @@
     "name": "BLACKWALL WAY 11KV",
     "gsp": "West Ham",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 93.2,
+    "unutilisedPercent": 51.82,
     "heatmap": {
      "name": "Blackwall Way 11kV",
      "demandAvailableMw": 79.4,
@@ -1142,7 +1142,7 @@
     "name": "RYE HOUSE LOCAL PRIMARY",
     "gsp": "Rye House",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 60.69,
+    "unutilisedPercent": 51.45,
     "heatmap": {
      "name": "Rye House Local Primary 11kV",
      "demandAvailableMw": 9.7,
@@ -1159,8 +1159,8 @@
    "primary": {
     "name": "PONDWICKS PRIMARY",
     "gsp": "Sundon",
-    "demandRag": null,
-    "unutilisedPercent": null,
+    "demandRag": "Green (Over 5% headroom)",
+    "unutilisedPercent": 81.94,
     "heatmap": null,
     "newDemandApplications": null
    }
@@ -1174,7 +1174,7 @@
     "name": "INDUSTRIAL PRIMARY",
     "gsp": "Elstree",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 45.41,
+    "unutilisedPercent": 43.67,
     "heatmap": {
      "name": "Industrial Primary 11kV",
      "demandAvailableMw": 10.6,
@@ -1192,7 +1192,7 @@
     "name": "NUTFIELD 33/11KV",
     "gsp": "Bolney",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 27.27,
+    "unutilisedPercent": 31.58,
     "heatmap": {
      "name": "Nutfield 11kV",
      "demandAvailableMw": 5.1,
@@ -1210,7 +1210,7 @@
     "name": "CRAWLEY INDUSTRIAL WEST",
     "gsp": "Bolney",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 31.82,
+    "unutilisedPercent": 36.82,
     "heatmap": {
      "name": "Crawley Industrial West 11kV",
      "demandAvailableMw": 7.3,
@@ -1228,7 +1228,7 @@
     "name": "TOTTENHAM GRID",
     "gsp": "Tottenham",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 36.99,
+    "unutilisedPercent": 39.58,
     "heatmap": null,
     "newDemandApplications": 9
    }
@@ -1242,7 +1242,7 @@
     "name": "DEPTFORD GRID 11KV",
     "gsp": "New Cross 132kV",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 44.62,
+    "unutilisedPercent": 47.24,
     "heatmap": {
      "name": "Deptford Grid 11kV",
      "demandAvailableMw": 67.4,
@@ -1260,7 +1260,7 @@
     "name": "HEMEL NORTH PRIMARY",
     "gsp": "Elstree",
     "demandRag": "Green (Over 5% headroom)",
-    "unutilisedPercent": 40.27,
+    "unutilisedPercent": 34.94,
     "heatmap": {
      "name": "Hemel North Primary 11kV",
      "demandAvailableMw": 7.5,
