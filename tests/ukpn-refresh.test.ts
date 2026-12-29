@@ -103,6 +103,55 @@ test("the client retries busy responses and keeps the key out of URLs and errors
   assert.throws(() => createUkpnClient({ apiKey: undefined }), /UKPN_API_KEY/);
 });
 
+const resetError = () => Object.assign(new TypeError("fetch failed"), { cause: Object.assign(new Error("read ECONNRESET"), { code: "ECONNRESET" }) });
+
+test("the client retries a dropped connection and then succeeds", async () => {
+  const ok = fakeUkpnFetch(ukpnRows());
+  let calls = 0;
+  const client = createUkpnClient({ apiKey, sleep: async () => {}, fetch: async (...args) => { if (++calls === 1) throw resetError(); return ok(...args); } });
+  assert.equal((await client.all("ukpn-overall-queue-insights")).length, 2);
+  assert.equal(calls, 2);
+});
+
+test("the client names the dataset when network retries run out", async () => {
+  let calls = 0;
+  const client = createUkpnClient({ apiKey, sleep: async () => {}, fetch: async () => { calls++; throw resetError(); } });
+  await assert.rejects(client.meta("ukpn-large-demand-list"), (error: Error) =>
+    error.message.includes("ukpn-large-demand-list") && error.message.includes("ECONNRESET") && error.message.includes("/") && !error.message.includes(apiKey));
+  assert.equal(calls, 6);
+});
+
+test("the client retries a timed-out request", async () => {
+  const ok = fakeUkpnFetch(ukpnRows());
+  let calls = 0;
+  const client = createUkpnClient({
+    apiKey, sleep: async () => {},
+    fetch: async (...args) => {
+      if (++calls === 1) throw new DOMException("The operation was aborted due to timeout", "TimeoutError");
+      return ok(...args);
+    },
+  });
+  assert.equal((await client.meta("ukpn-large-demand-list")).dataset, "ukpn-large-demand-list");
+  assert.equal(calls, 2);
+});
+
+test("the client never runs more than three requests at once", async () => {
+  const ok = fakeUkpnFetch(ukpnRows());
+  let inFlight = 0, peak = 0;
+  const client = createUkpnClient({
+    apiKey, sleep: async () => {},
+    fetch: async (...args) => {
+      inFlight++; peak = Math.max(peak, inFlight);
+      await new Promise(resolve => setTimeout(resolve, 20));
+      try { return await ok(...args); }
+      finally { inFlight--; }
+    },
+  });
+  const ids = ["ukpn-grid-supply-points", "ukpn_primary_postcode_area", "ukpn-grid-supply-points-overview", "ukpn-gsp-insights", "ukpn-large-demand-list", "ukpn-ltds-table-6-interest-connections", "ukpn-capacity-heatmap", "ukpn-carbon-intensity", "ukpn-overall-queue-insights", "ukpn-data-centres-by-local-authority"];
+  await Promise.all(ids.map(id => client.meta(id)));
+  assert.equal(peak, 3);
+});
+
 test("history adds an entry only for new figures, one per day", async () => {
   const { network } = await build(ukpnRows(), "2026-12-06");
   const first = appendHistory({ entries: [] }, network);

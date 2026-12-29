@@ -9,16 +9,74 @@ export const round = (value, digits = 4) => value === null || value === undefine
 /** The on-disk format of every snapshot. */
 export const serialise = value => `${JSON.stringify(value, null, 1)}\n`;
 
+const retryableCodes = new Set(["ECONNRESET", "ETIMEDOUT", "ECONNREFUSED", "EAI_AGAIN"]);
+const requestPath = suffix => suffix || "/";
+const retryDelay = attempt => 1000 * 2 ** attempt + Math.floor(Math.random() * 250);
+
+function errorChain(error) {
+  const chain = [];
+  for (let current = error, seen = new Set(); current && typeof current === "object" && !seen.has(current); current = current.cause) {
+    seen.add(current);
+    chain.push(current);
+  }
+  return chain;
+}
+
+function causeCode(error) {
+  for (const item of errorChain(error)) {
+    if (typeof item.code === "string" && item.code) return item.code;
+    if (item.name === "TimeoutError" || item.name === "AbortError") return item.name;
+  }
+  if (error instanceof TypeError && String(error.message).includes("fetch failed")) return "fetch failed";
+  return error?.code ?? error?.name ?? "unknown";
+}
+
+function isRetryableNetworkError(error) {
+  return errorChain(error).some(item =>
+    (typeof item.code === "string" && (retryableCodes.has(item.code) || item.code.startsWith("UND_ERR_")))
+    || item.name === "TimeoutError" || item.name === "AbortError"
+    || (item instanceof TypeError && String(item.message).includes("fetch failed")));
+}
+
+function createLimiter(max) {
+  let active = 0;
+  const waiting = [];
+  return async function limit(task) {
+    if (active >= max) await new Promise(resolve => waiting.push(resolve));
+    else active++;
+    try { return await task(); }
+    finally {
+      const next = waiting.shift();
+      if (next) next();
+      else active--;
+    }
+  };
+}
+
+function requestFailure(id, suffix, detail) {
+  return new Error(`${id} ${requestPath(suffix)}: ${detail}`);
+}
+
 /** The key is only ever sent in the Authorization header, so it cannot appear in a URL, an error or a file. */
 export function createUkpnClient({ apiKey, fetch: fetchImpl = globalThis.fetch, sleep = ms => new Promise(resolve => setTimeout(resolve, ms)) }) {
   if (!apiKey) throw new Error("UKPN_API_KEY must be set");
+  const limit = createLimiter(3);
   async function get(id, suffix) {
-    for (let attempt = 0; ; attempt++) {
-      const res = await fetchImpl(`${ukpnBase}/${id}${suffix}`, { headers: { Authorization: `Apikey ${apiKey}` } });
-      if (res.ok) return res.json();
-      if ((res.status === 429 || res.status >= 500) && attempt < 5) { await sleep(10_000); continue; }
-      throw new Error(`${id}: HTTP ${res.status} ${await res.text()}`);
-    }
+    return limit(async () => {
+      for (let attempt = 0; ; attempt++) {
+        try {
+          const res = await fetchImpl(`${ukpnBase}/${id}${suffix}`, { headers: { Authorization: `Apikey ${apiKey}` }, signal: AbortSignal.timeout(30_000) });
+          if (res.ok) return res.json();
+          if ((res.status === 429 || res.status >= 500) && attempt < 5) { await sleep(retryDelay(attempt)); continue; }
+          if (res.status === 429 || res.status >= 500) throw requestFailure(id, suffix, `HTTP ${res.status}`);
+          throw new Error(`${id}: HTTP ${res.status} ${await res.text()}`);
+        } catch (error) {
+          if (error instanceof Error && (error.message.startsWith(`${id}: HTTP `) || error.message.startsWith(`${id} ${requestPath(suffix)}:`))) throw error;
+          if (isRetryableNetworkError(error) && attempt < 5) { await sleep(retryDelay(attempt)); continue; }
+          throw requestFailure(id, suffix, causeCode(error));
+        }
+      }
+    });
   }
   return {
     /** Up to 100 rows, or grouped rows. */
